@@ -1,0 +1,1 @@
+culture=sapmi religion=theravada discovered_by=NOV 

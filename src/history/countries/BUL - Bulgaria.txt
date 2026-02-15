@@ -1,0 +1,53 @@
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+# BUL - Bulgaria
+
+government_rank = 1 #Tsardom
+mercantilism = 0.0
+technology_group = eastern
+primary_culture = odrysian
+
+religion = confucianism
+capital = 157
+
+1000.1.1 = {
+	add_country_modifier = { name = title_2 duration = -1 }
+	set_country_flag = title_2
+	add_absolutism = -100
+	add_prestige = -25
+	add_absolutism = 0 #Ivan Alexander's first son and co-emperor (Ivan Sracimir) effectively becomes independent of Bulgaria; allowed Wallachia and Dobruja to regain their independence
+}
+1356.1.1 = {
+	Stab_Subtract3 = yes
+}
+
+#1371.1.1 = {
+#	#clr_country_flag = bulgarian_dynastic_struggle
+#}
+
+#1393.1.1 = {
+#	heir = {
+#		name = "Konstant�nos"
+#		monarch_name = "Konstant�nos II"
+#		dynasty = "Asen"
+#		birth_date = 1371.1.1
+#		death_date = 1441.1.1
+#		claim = 95
+#		ADM = 3
+#		DIP = 4
+#		MIL = 2
+#	}
+#}
+
+#1396.1.1 = {
+#}
+#
+## 1422 conquest by the Ottomans
+
+#1530.1.1 = {
+#	remove_historical_rival = WAL
+#}

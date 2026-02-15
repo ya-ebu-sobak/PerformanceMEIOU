@@ -1,0 +1,102 @@
+#Country Name: Please see filename.
+
+# modded by Solo for MEIOU.
+
+graphical_culture = westerngfx
+
+color = { 142 127 126 }
+
+historical_idea_groups = {
+	aristocracy_ideas
+	fortification_ideas
+	administrative_ideas
+}
+
+historical_units = { #French group
+	western_halberd_infantry
+	western_knight_cavalry
+	unique_FRA_chevalier_cavalry
+	western_manatarms_infantry
+	western_runner_cavalry
+	western_lance_infantry
+	western_gendarme_cavalry
+	western_pikeandshot_infantry
+	western_earlytercio_infantry
+	western_caracole_cavalry
+	western_tercio_infantry
+	western_musketeersquare_infantry
+	western_dragoon_cavalry
+	western_countermarch_infantry
+	western_volley_infantry
+	western_regular_infantry
+	western_line_infantry
+	western_carabinier_cavalry
+	western_drill_infantry
+	western_hunter_cavalry
+	western_columnar_infantry
+	western_lancer_cavalry
+	western_jominian_infantry
+}
+
+monarch_names = {
+	#Aquitanian
+	"Lavrco" = 10
+	"Borsei" = 10
+	"Andereseni" = 10
+	"Nescato" = 10
+	"Cissonbonnis" = 10
+	"Sembeconni" = 10
+	"Gerexo" = 10
+	"Bihossi" = 10
+	"Talsconis" = 10
+	"Halscotarris" = 10
+	"Arixo" = 10
+	"Andos" = 10
+	"Aio" = 10
+	"Ilun" = 10
+	"Ilunosi" = 10
+	"Ilurberrixo" = 10
+	"Leheren" = 10
+	"Seme" = 10
+	#Vascones
+	"Ummesahar" = 10
+	"Serhuroris" = 10
+	"Dusanharis" = 10
+	"Abisunhar" = 10
+	"Hartz" = 10
+	"Lohitz" = 10
+	"Ubeltso" = 10
+	"Xemeno" = 10
+
+	#Aquitanian
+	"Belexeia" = -10
+	"Edunxe" = -10
+	"Andere" = -10
+	"Hahan" = -10
+	"Iluna" = -10
+	"Maura" = -10
+	"Neskato" = -10
+	#Vascones
+	"Araika" = -10
+	"Ederetta" = -10
+	"Bihotza" = -10
+	"Arai" = -10
+}
+
+leader_names = {
+	"the Wise" "the Wolf" "the Old" "the Bear" "the Vasconi" "the Younger" "the Old"
+	"" "" "" "" "" "" "" "" "" "" "" "" "" ""
+}
+
+ship_names = {
+	Belenus Bodua Brigantia Cicolluis Epona Gobannos Maponos Matronae Nemetona Nodens Ogmios Rosmerta Sirona Sulis
+	Belisama Senuna Coventina Icovellauna Sequana Suleviae Taranis Toutatis Viducus Nemedus Crouga Neton Cnabetius
+}
+
+army_names = {
+	"Sons of Toutatis" "Spears of Lugus" "Men of Bodua" "Followers of Belenus" "Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Ships of $PROVINCE$"
+}

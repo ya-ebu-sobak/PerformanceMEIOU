@@ -1,0 +1,1 @@
+culture=dayak religion=hantu 

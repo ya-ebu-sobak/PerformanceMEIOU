@@ -1,0 +1,139 @@
+# 1399 - Angelokastron
+
+owner = EPI
+controller = EPI
+add_core = EPI
+
+capital = "Nupaktos"
+trade_goods = olive
+culture = epirot
+
+religion = lollard
+
+hre = no
+
+base_tax = 5
+base_production = 0
+base_manpower = 0
+
+is_city = yes
+set_key = { lhs = Infra_Garrison value = 1 }
+#temple = yes
+set_key = { lhs = Infra_Harbourage value = 1 }
+
+discovered_by = muslim
+discovered_by = eastern
+discovered_by = byzantine
+discovered_by = western
+discovered_by = ottoman
+
+200.1.1 = {
+    add_province_triggered_modifier = land2x
+	set_key = { lhs = Prov_TRPow value = 15.000 }
+}
+450.1.1 = {
+	# Commercial
+	set_key = { lhs = pop_level value = 4 }
+	#set_province_flag = tribals_control_province
+	#set_key = { lhs = tribals_ratio value = 23 }
+}
+#1359.1.1 = {
+#	owner = TSL
+#	controller = TSL
+#	add_core = TSL
+#}
+#1416.1.1 = {
+#	owner = TSL
+#	controller = TSL
+#	remove_core = ALB
+#}
+#1434.1.1 = {
+#	owner = TSL
+#	controller = TSL
+#	add_core = TSL
+#}
+#1481.6.1 = {
+#	controller = TSL
+#} # Civil war, Bayezid & Jem
+#1482.7.26 = {
+#	controller = TSL
+#} # Jem escapes to Rhodes
+#1530.1.3 = {
+#	set_key = { lhs = Infra_Pathing value = 0 }
+#	set_key = { lhs = Infra_Pathing value = 3 }
+#	fort_14th = yes
+#}
+#1532.1.1 = {
+#	controller = TSL
+#} # Rebellion against the Ottoman rule
+#1533.1.1 = {
+#	controller = TSL
+#}
+#1555.1.1 = {
+#	unrest = 5
+#} # General discontent with the Janissaries' dominance
+#1556.1.1 = {
+#	unrest = 0
+#}
+#1571.1.1 = {
+#	controller = TSL
+#} # Rebellion against Ottoman rule
+#1572.1.1 = {
+#	controller = TSL
+#} # Estimated
+#1688.1.1 = {
+#	controller = TSL
+#} # Occupied by Venice
+#1690.1.1 = {
+#	base_tax = 1
+#} #The Decentralizing Effect of the Provincial System
+#1699.1.26 = {
+#	owner = TSL
+#	add_core = TSL
+#} # Annexed by the Venetian republic
+#1716.1.1 = { } # Revival of commerce, agriculture/trade
+#1718.1.1 = {
+#	owner = TSL
+#	controller = TSL
+#	remove_core = VEN
+#}
+#1750.1.1 = {
+#	add_core = TSL
+#}
+#1821.3.1 = {
+#	controller = TSL
+#}
+#1829.1.1 = {
+#	owner = TSL
+#	controller = TSL
+#}
+#1832.5.7 = {
+#	remove_core = TUR
+#} # Treaty of Constantinople
+
+100.1.1 = {
+	set_key = { lhs = starting_rural_pop_1300 value = 54.278 }
+	set_key = { lhs = starting_urban_pop_1300 value = 2.500 }
+	set_key = { lhs = starting_rural_pop_1350 value = 150.278 }
+	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
+	set_key = { lhs = starting_rural_pop_1400 value = 37.880 }
+	set_key = { lhs = starting_urban_pop_1400 value = 3.000 }
+	set_key = { lhs = starting_rural_pop_1450 value = 39.152 }
+	set_key = { lhs = starting_urban_pop_1450 value = 4.000 }
+	set_key = { lhs = starting_rural_pop_1500 value = 40.923 }
+	set_key = { lhs = starting_urban_pop_1500 value = 4.500 }
+	set_key = { lhs = starting_rural_pop_1550 value = 51.778 }
+	set_key = { lhs = starting_urban_pop_1550 value = 5.000 }
+	set_key = { lhs = starting_rural_pop_1600 value = 62.134 }
+	set_key = { lhs = starting_urban_pop_1600 value = 6.000 }
+	set_key = { lhs = starting_rural_pop_1650 value = 61.634 }
+	set_key = { lhs = starting_urban_pop_1650 value = 6.500 }
+	set_key = { lhs = starting_rural_pop_1700 value = 60.634 }
+	set_key = { lhs = starting_urban_pop_1700 value = 7.500 }
+	set_key = { lhs = starting_rural_pop_1750 value = 75.532 }
+	set_key = { lhs = starting_urban_pop_1750 value = 8.500 }
+	set_key = { lhs = starting_rural_pop_1800 value = 88.701 }
+	set_key = { lhs = starting_urban_pop_1800 value = 13.500 }
+	set_key = { lhs = starting_rural_pop_1850 value = 113.768 }
+	set_key = { lhs = starting_urban_pop_1850 value = 22.500 }
+}

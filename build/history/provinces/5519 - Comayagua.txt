@@ -1,0 +1,1 @@
+capital="Comayagua" trade_goods=unknown culture=xinca religion=mayan hre=no base_tax=8 base_production=0 base_manpower=0 native_size=75 native_ferocity=4 native_hostileness=8 discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=4 }set_province_flag=coal }

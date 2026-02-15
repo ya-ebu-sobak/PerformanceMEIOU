@@ -1,0 +1,1 @@
+new_world_conquest={type=superiority attacker={badboy_factor=0.1 prestige_factor=2 peace_cost_factor=0.1 peace_options={po_demand_provinces}}defender={badboy_factor=0.1 prestige_factor=2 peace_cost_factor=0.1 allowed_provinces={OR={is_core=FROM is_claim=FROM }}peace_options={po_demand_provinces po_gold}}war_name=COLONIAL_WAR_NAME }

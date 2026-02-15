@@ -1,0 +1,63 @@
+guarantee = {
+	first = ROM
+	second = PRO
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+}
+
+guarantee = {
+	first = HAF
+	second = PRO
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+}
+
+guarantee = {
+	first = TSL
+	second = RAG
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+}
+
+warning = {
+	first = ROM
+	second = SIC
+	start_date = 1305.11.14
+	end_date = 1365.01.01
+}
+
+warning = {
+	first = KAR
+	second = QAR
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+}
+
+dependency = {
+	subject_type = "tributary_state"
+	first = SYR
+	second = FAD
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = MAM
+	second = BHA
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = KAR
+	second = TRE
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = KAR
+	second = CND
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}

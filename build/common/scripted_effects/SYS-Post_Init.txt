@@ -1,0 +1,420 @@
+
+Post_Init = {
+	2935 = {
+		HAF = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 90 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	4075 = {
+		HAF = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 90 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	1522 = {
+		HAF = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 90 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	343 = {
+		HAF = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 90 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	2311 = {
+		HAF = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	230 = {
+		HAF = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	220 = {
+		HAF = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	213 = {
+		HAF = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	358 = {
+		HAF = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	354 = {
+		SIC = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	805 = {
+		SIC = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	137 = {
+		SIC = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	356 = {
+		SIC = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	2381 = {
+		THD = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	2380 = {
+		THD = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	5081 = {
+		THD = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	1402 = {
+		THD = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	1437 = {
+		THD = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	328 = {
+		THD = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	330 = {
+		THD = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	2578 = {
+		THD = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	1302 = {
+		THD = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	976 = {
+		PRO = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 90 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	3373 = {
+		PRO = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	1384 = {
+		PRO = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	356 = {
+		HAF = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	213 = {
+		PRO = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	202 = {
+		PRO = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	2335 = {
+		PRO = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	204 = {
+		PRO = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	2385 = {
+		PRO = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 90 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	5639 = {
+		PRO = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 90 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	3862 = {
+		PRO = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	320 = {
+		ATH = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	2749 = {
+		ATH = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	2750 = {
+		ATH = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	332 = {
+		ATH = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	4649 = {
+		ATH = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	4647 = {
+		ATH = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	1755 = {
+		ATH = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	358 = {
+		ATH = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	every_province = {
+		limit = {
+			isValidProv = yes
+			has_province_flag = Post
+		}
+		Post_CreateAfter = yes
+	}
+}

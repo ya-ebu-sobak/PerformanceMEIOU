@@ -1,0 +1,275 @@
+namespace = PIF_AI_Boost
+
+country_event = {
+    id = PIF_AI_Boost.1
+    title = no_localisation
+    desc = ai_debug_1
+	picture = ai_only
+    hidden = yes
+    is_triggered_only = yes
+	trigger = {
+        ai = yes
+		isValidCountry = yes
+		has_global_flag = pif_aiboost_on
+    }
+	immediate = {
+		export_to_key = { lhs = Tmp_0 value = treasury }
+		export_to_key = { lhs = Tmp_1 value = monthly_income }
+
+		if = { # if income is below 1 assume 1 ducat
+			limit = {
+				NOT = {
+					check_key = { lhs = Tmp_1 value = 1 }
+				}
+			}
+			set_key = { lhs = Tmp_1 value = 1 }
+		}
+		multiply_key = { lhs = Tmp_1 value = 24 }
+		subtract_key = { lhs = Tmp_0 which = Tmp_1 }	
+		if = {
+			limit = {
+				NOT = { num_of_loans = 2 }
+				is_bankrupt = no
+				years_of_income = 1
+				OR = {
+					check_key = { lhs = Tmp_0 value = 0 } # has more than 2 years of monthly income saved and negative income
+					current_income_balance = 0.001 # or just have positive income
+				}
+			}
+			if = {
+				limit = { treasury = 10000 }
+				change_variable = { which = AI_Boost_Money_Hold value = 5 }
+			}
+			else_if = {
+				limit = { treasury = 5000 }
+				change_variable = { which = AI_Boost_Money_Hold value = 2.5 }
+			}
+			else_if = {
+				limit = { treasury = 2000 }
+				change_variable = { which = AI_Boost_Money_Hold value = 1 }
+			}
+			else_if = {
+				limit = { treasury = 1000 }
+				change_variable = { which = AI_Boost_Money_Hold value = 0.5 }
+			}
+		}
+		else = {
+			set_variable = { which = AI_Boost_Money_Hold value = 0 }
+		}
+		##
+		if = {
+			limit = { check_variable = { which = AI_Boost_Money_Hold value = 10 } } # 10 ou plus
+			random_list = {
+				100 = {
+					country_event = { id = PIF_AI_Boost.2 }
+					set_variable = { which = AI_Boost_Money_Hold value = 0 }
+				}
+			}
+		}
+		else_if = {
+			limit = { check_variable = { which = AI_Boost_Money_Hold value = 9 } }
+			random_list = {
+				90 = {
+					country_event = { id = PIF_AI_Boost.2 }
+					set_variable = { which = AI_Boost_Money_Hold value = 0 }
+				}
+				10 = { } # rien
+			}
+		}
+		else_if = {
+			limit = { check_variable = { which = AI_Boost_Money_Hold value = 8 } }
+			random_list = {
+				80 = {
+					country_event = { id = PIF_AI_Boost.2 }
+					set_variable = { which = AI_Boost_Money_Hold value = 0 }
+				}
+				20 = { }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { which = AI_Boost_Money_Hold value = 7 } }
+			random_list = {
+				70 = {
+					country_event = { id = PIF_AI_Boost.2 }
+					set_variable = { which = AI_Boost_Money_Hold value = 0 }
+				}
+				30 = { }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { which = AI_Boost_Money_Hold value = 6 } }
+			random_list = {
+				60 = {
+					country_event = { id = PIF_AI_Boost.2 }
+					set_variable = { which = AI_Boost_Money_Hold value = 0 }
+				}
+				40 = { }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { which = AI_Boost_Money_Hold value = 5 } }
+			random_list = {
+				50 = {
+					country_event = { id = PIF_AI_Boost.2 }
+					set_variable = { which = AI_Boost_Money_Hold value = 0 }
+				}
+				50 = { }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { which = AI_Boost_Money_Hold value = 4 } }
+			random_list = {
+				40 = {
+					country_event = { id = PIF_AI_Boost.2 }
+					set_variable = { which = AI_Boost_Money_Hold value = 0 }
+				}
+				60 = { }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { which = AI_Boost_Money_Hold value = 3 } }
+			random_list = {
+				30 = {
+					country_event = { id = PIF_AI_Boost.2 }
+					set_variable = { which = AI_Boost_Money_Hold value = 0 }
+				}
+				70 = { }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { which = AI_Boost_Money_Hold value = 2 } }
+			random_list = {
+				20 = {
+					country_event = { id = PIF_AI_Boost.2 }
+					set_variable = { which = AI_Boost_Money_Hold value = 0 }
+				}
+				80 = { }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { which = AI_Boost_Money_Hold value = 1 } }
+			random_list = {
+				10 = {
+					country_event = { id = PIF_AI_Boost.2 }
+					set_variable = { which = AI_Boost_Money_Hold value = 0 }
+				}
+				90 = { }
+			}
+		}
+		else = {
+		}
+	}
+	option = {
+		name = no_localisation
+	}
+}
+
+country_event = {
+    id = PIF_AI_Boost.2
+    title = no_localisation
+    desc = ai_debug_2
+	picture = ai_only
+    hidden = yes
+    is_triggered_only = yes
+	trigger = {
+        ai = yes
+		isValidCountry = yes
+    }
+    immediate = {
+		## debug
+		AAA = { change_variable = { which = aiboost_invest_lauched value = 1 } }
+		change_variable = { which = aiboost_invest_lauched value = 1 }
+		## get Treasury - ((Monthly_Income >= 1)*24)
+		export_to_key = { lhs = Tmp_0 value = treasury }
+		multiply_key = { lhs = Tmp_0 value = 0.9 } # `DEFINE_AI_STATE_BUILDING_USE_TREASURY_PERC~value`
+		if = {
+			limit = {
+				any_owned_province = {
+					is_in_capital_area = yes
+					NOT = { check_key = { lhs = Infra_Garrison value = 1 } }
+					NOT = { fort_level = 1}
+					Infra_CanGarrison = yes
+				}
+			}
+			AI_StateBuilding_FindHelplessProvince = { home = yes }
+			AI_StateBuilding_Garrison_HelplessProv = { budget = Tmp_0 type = value percentage = 0.4 } # `DEFINE_AI_STATE_BUILDING_BUDGET_HELPPROV~percentage`
+			AI_StateBuilding_Cleanup = yes
+		}
+		else_if = {
+			limit = {
+				any_owned_province = {
+					is_in_capital_area = no
+					NOT = { check_key = { lhs = Infra_Garrison value = 1 } }
+					NOT = { fort_level = 1}
+					Infra_CanGarrison = yes
+				}
+			}
+			AI_StateBuilding_FindHelplessProvince = { home = no }
+			AI_StateBuilding_Garrison_HelplessProv = { budget = Tmp_0 type = value percentage = 0.2 } # `DEFINE_AI_STATE_BUILDING_BUDGET_HELPPROV~percentage`
+			AI_StateBuilding_Cleanup = yes
+		}
+		export_to_key = { lhs = Tmp_0 value = treasury }
+		multiply_key = { lhs = Tmp_0 value = 0.9 } # `DEFINE_AI_STATE_BUILDING_USE_TREASURY_PERC~value`
+		if = {
+			limit = {
+				full_idea_group = naval_ideas
+				capital_scope = {
+					has_port = yes
+					NOT = { has_province_modifier = AI_Boost_Harbourage_done }
+				}
+				NOT = { has_country_modifier = AI_Boost_Harbourage_done }
+			}
+			add_country_modifier = { name = AI_Boost_Harbourage_done duration = -1 hidden = yes }
+			AI_StateBuilding_FindBiggestHomePort = yes # find the 3 biggest cities in the country as event targets
+			AI_StateBuilding_Harbourage_BiggestPort = { budget = Tmp_0 type = value percentage = 1 } # `DEFINE_AI_STATE_BUILDING_BUDGET_BIG_CITIES~percentage`
+
+			AI_StateBuilding_Cleanup = yes
+		}
+		else_if = {
+			limit = {
+				full_idea_group = naval_ideas
+				#capital_scope = {
+				#	has_port = no
+				#	has_province_modifier = AI_Boost_Harbourage_done
+				#}
+				NOT = { has_country_modifier = AI_Boost_Harbourage_done }
+			}
+			add_country_modifier = { name = AI_Boost_Harbourage_done duration = -1 hidden = yes }
+			AI_StateBuilding_FindBiggestHomePort = yes # find the 3 biggest cities in the country as event targets
+			AI_StateBuilding_Capital_LikeHumans = { budget = Tmp_0 type = value percentage = 0.5 }
+			export_to_key = { lhs = Tmp_0 value = treasury }
+			multiply_key = { lhs = Tmp_0 value = 0.9 }
+			AI_StateBuilding_Harbourage_BiggestPort = { budget = Tmp_0 type = value percentage = 1 } # `DEFINE_AI_STATE_BUILDING_BUDGET_BIG_CITIES~percentage`
+			AI_StateBuilding_Cleanup = yes
+		}
+		else = {
+			remove_country_modifier = AI_Boost_Harbourage_done
+			AI_StateBuilding_FindBiggestHomeCity = yes # find the 3 biggest cities in the country as event targets
+			AI_StateBuilding_Capital_LikeHumans = { budget = Tmp_0 type = value percentage = 1 }
+			export_to_key = { lhs = Tmp_0 value = treasury }
+			multiply_key = { lhs = Tmp_0 value = 0.9 }
+			AI_StateBuilding_City_LikeHumans = { budget = Tmp_0 type = value percentage = 1 } # `DEFINE_AI_STATE_BUILDING_BUDGET_BIG_CITIES~percentage`
+			AI_StateBuilding_Cleanup = yes
+		}
+		set_key = { lhs = Tmp_0 value = 0 }
+	}
+    option = {
+        name = no_localisation
+    }
+}
+### debug event
+country_event = { ##
+    id = PIF_AI_Boost.999
+    title = no_localisation
+    desc = ai_debug_999
+	picture = ai_only
+    hidden = yes
+    is_triggered_only = yes
+	trigger = {
+        ai = yes
+		isValidCountry = yes
+    }
+	option = {
+        name = no_localisation
+    }
+}

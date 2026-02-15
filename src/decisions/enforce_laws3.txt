@@ -1,0 +1,14 @@
+country_decisions = {
+	enforce_laws3 = {
+		potential = {
+			Rights_BGCom10Has = yes
+			}
+		allow = {
+			ai = no
+			Rights_BGCom10Has = yes
+			}
+			effect = {
+				every_subject_country = { Rights_BGCom10Apply }
+			}
+		}
+	}

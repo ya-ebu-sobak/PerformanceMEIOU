@@ -1,0 +1,133 @@
+# Country Name: Please see filename.
+
+graphical_culture = easterngfx
+
+color = { 36 68 40 } # Byzantium Color
+
+revolutionary_colors = { 5  8  5 }
+
+historical_idea_groups = {
+	bureaucracy_ideas
+	diplomacy_ideas
+    civic_religion_ideas
+}
+
+historical_units = { # Greek Group
+	eastern_toxotai_infantry
+	eastern_horse_archer_cavalry
+	eastern_skoutatoi_infantry
+	eastern_pronoia_cavalry
+	eastern_latinikon_infantry
+	eastern_deli_cavalry
+	eastern_draby_infantry
+	eastern_pomeste_cavalry
+	eastern_drabant_infantry
+	eastern_light_cossack_cavalry
+	eastern_slavic_western_infantry
+	eastern_reiter_cavalry
+	eastern_regular_infantry
+	eastern_armeblanche_cavalry
+	eastern_bayonet_infantry
+	eastern_uhlan_cavalry
+	eastern_drill_infantry
+	eastern_columnar_infantry
+	eastern_lancer_cavalry
+	eastern_breech_infantry
+}
+
+monarch_names = {
+	"Teres" = 20
+	"Sparatocos" = 20
+	"Sitalces" = 20
+	"Seuthes" = 20
+	"Amadocus" = 20
+	"Cotys" = 20
+	"Berisades" = 20
+	"Cetriporis" = 20
+	"Raizdos" = 20
+	"Pleuratus" = 20
+	"Beithys" = 20
+	"Rhoemetalces" = 10
+	"Rhescuporis" = 20
+	"Abendeinos" = 5
+	"Abezelmis" = 5
+	"Agatho" = 5
+	"Aulousoukos" = 5
+	"Aulouzenis" = 5
+	"Bergoule" = 5
+	"Bithys" = 5
+	"Bitoulousos" = 5
+	"Byzantas" = 5
+	"Dorpanas" = 5
+	"Drakolas" = 5
+	"Dromichaites" = 5
+	"Dyntas" = 5
+	"Dyrpanais" = 5
+	"Ebruzelmis" = 5
+	"Keilaebithys" = 5
+	"Koseitrales" = 5
+	"Mokapores" = 5
+	"Kozeimases" = 5
+	"Mokasos" = 5
+	"Mucatra" = 5
+	"Pulpu" = 5
+	"Sadalas" = 5
+	"Sese" = 5
+	"Scoris" = 5
+	"Scorinis" = 5
+	"Tyrimmas" = 5
+	"Meros" = 5
+	"Brytos" = 5
+	"Douros" = 5
+	"Kamoles" = 5
+	"Zeilas" = 5
+	"Stenes" = 5
+	"Balios" = 5
+	"Skaras" = 5
+	"Sartas" = 5
+	"Siltas" = 5
+	"Rudas" = 5
+	"Kersas" = 5
+	"Ermas" = 5
+	"Dindiporis" = 5
+	"Diaiporis" = 5
+	"Kotytaris" = 5
+	"Ouastobalos" = 5
+	"Daleporis" = 5
+	"Dizatelmis" = 5
+	"Ketriporis" = 5
+	"Skostodokos" = 5
+	"Kesrivaulos" = 5
+
+	"Kotys" = -1
+	"Elpinike" = -1
+	"Hegesipyle" = -1
+	"Sabia" = -1
+	"Brianda" = -1
+
+}
+
+leader_names = {
+	Rhaskuporis Orpheus Emolpos Maron Spartacus Sosias Thukydides Antisthenes Rhoimetlkes
+	Rhaskos Kotys Rhaskuporis Sadales Teres Amatokos Zibelmios Barsabas Diedylis Charaspes
+	Lysimachos Arsinoe Kavaros Skostokos Seuthes Syrmos Patraios Theres Kersebleptes Berisades
+	Maisades Medokos Sitalkes Sparadokos Oloros
+	Paurakis Beras Zvakas Zilas Berazenis Tithazenis Taruzenis Suradonos Suragavas Bruzas Dumas Gaidrus
+	Germas Kenthas Paivis Perus Ramus Raskus Zumos Udrenas Chalas
+}
+
+ship_names = {
+	Agessos Altas Arzas Asamus Bebrus Belsourdos Beos Beras Berzas Bolinthos Bredai Brentas Bruzas Buzas Carpatis Dakina Daphas Darsas
+	Datos Dobiros Drenis Dumas Eitiosaros Ermas Esvas Gaidrus Gesa Ieter Kandaon Kasibounon Kella Kenthas Kersas Kogaionon Krisos Mezena
+	Pautas Putras Raimas Ramus Raskus Rhomphaia Rudas Sabazias Saldas Sara Sartas Satras Serma Skalme Skaplis Skaras Skilas Stene Stra
+	Suchis Suras Taru Titha Udra Udrenas Ukas Zburul Zilas Zvakas
+	"Heros Karabazmos" Sabazios Zibelthiurdos Kotys Pleistoros Bendis Zemela Zalmoxis Derzelas "Zulmo-Drenos" Darzalas Manimiazoi Perkunei Kogaionon Tasagai
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Ships of $PROVINCE$"
+}

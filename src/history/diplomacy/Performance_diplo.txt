@@ -1,0 +1,128 @@
+guarantee = {
+	first = ROM
+	second = PRO
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+}
+
+guarantee = {
+	first = HAF
+	second = PRO
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+}
+
+guarantee = {
+	first = EPI
+	second = RAG
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+}
+
+guarantee = {
+	first = KAR
+	second = ARM
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+}
+
+guarantee = {
+	first = KAR
+	second = ABK
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+}
+
+alliance = {
+	first = ATH
+	second = TSL
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+}
+
+alliance = {
+	first = THD
+	second = ABK
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+}
+
+
+dependency = {
+	subject_type = "tributary_state"
+	first = SYR
+	second = FAD
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = MAM
+	second = BHA
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = KAR
+	second = TRE
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = KAR
+	second = CND
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = QAR
+	second = ARM
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = QAR
+	second = SHI
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = HAF
+	second = GHD
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = VEN
+	second = TTE
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = VEN
+	second = FER
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = MLO
+	second = GEN
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+dependency = {
+	subject_type = "tributary_state"
+	first = SDB
+	second = KHO
+	start_date = 1305.11.14
+	end_date = 1500.01.05
+	}
+

@@ -1,0 +1,217 @@
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+# HUN - Hungary
+
+government_rank = 1
+mercantilism = 0.0
+primary_culture = iapyges
+religion = theravada
+technology_group = eastern
+capital = 2612
+
+1000.1.1 = {
+	add_country_modifier = { name = title_2 duration = -1 }
+	set_country_flag = title_2
+	#set_key = { lhs = centralization_decentralization value = 5 }
+	add_absolutism = -100
+	add_absolutism = 0
+	#set_country_flag = pacta_conventa_accepted
+	add_corruption = 10
+}
+
+
+#1382.9.10 = {
+#}
+
+#1387.3.31 = {
+#}
+#
+## 1410.5.18 = { emperor = yes }
+
+#1437.1.1 = { leader = {	name = "J�nos Hunyadi"         	type = general	fire = 4	shock = 4	manuever = 4	siege = 1	death_date = 1456.8.11 } }
+
+#1437.12.9 = {
+#	heir = {
+#		name = "Wladyslaw"
+#		monarch_name = "Wladyslaw III"
+#		dynasty = "Jagiellon"
+#		birth_date = 1400.1.1
+#		death_date = 1444.11.11
+#		claim = 95
+#		ADM = 3
+#		DIP = 4
+#		MIL = 3
+#	}
+#}
+
+#1439.10.27 = {
+#	heir = {
+#		name = "L�szl�"
+#		monarch_name = "L�szl� V"
+#		dynasty = "von Habsburg"
+#		birth_date = 1439.2.22
+#		death_date = 1457.11.24
+#		claim = 95
+#		ADM = 4
+#		DIP = 4
+#		MIL = 3
+#	}
+#}
+
+#1457.11.11 = {
+#}
+
+#1457.11.24 = {
+#	define_ruler_to_general = {
+#		fire = 3
+#		shock = 4
+#		manuever = 3
+#		siege = 1
+#	}
+#	heir = {
+#		name = "Ul�szl�"
+#		monarch_name = "Ul�szl� II"
+#		dynasty = "Jagiellon"
+#		birth_date = 1440.1.1
+#		death_date = 1516.3.14
+#		claim = 95
+#		ADM = 1
+#		DIP = 4
+#		MIL = 2
+#	}
+#}
+
+#1462.1.1 = { leader = {	name = "Pal Kinizsi"           	type = general	fire = 2	shock = 3	manuever = 3	siege = 1	death_date = 1494.1.1 } }
+
+#1490.4.7 = {
+#	heir = {
+#		name = "Lajos"
+#		monarch_name = "Lajos II"
+#		dynasty = "Jagiellon"
+#		birth_date = 1460.1.1
+#		death_date = 1526.8.30
+#		claim = 95
+#		ADM = 2
+#		DIP = 3
+#		MIL = 1
+#	}
+#}
+#
+## 1500.1.1 = { decision = court_of_wards_and_liveries }
+
+#1515.1.1 = { leader = {	name = "Miklos Zrinyi"         	type = general	fire = 2	shock = 4	manuever = 3	siege = 1	death_date = 1530.1.1 } }
+
+#1516.3.14 = {
+#}
+
+#1526.8.30 = {
+#	define_ruler_to_general = {
+#		fire = 2
+#		shock = 2
+#		manuever = 2
+#		siege = 0
+#	}
+#	remove_historical_rival = KNP
+#}
+
+#1540.7.24 = {
+#}
+
+#1540.8.30 = {
+#	government = monarchy
+#	add_absolutism = -100
+#	add_absolutism = 70
+#	remove_country_modifier = title_5 clr_country_flag = title_5 add_country_modifier = { name = title_5 duration = -1 }
+#	set_country_flag = title_5 }
+
+#1541.1.1 = { capital = 154 } # Pressburg
+
+#1571.5.26 = {
+#}
+
+#1576.5.3 = {
+#}
+
+#1581.1.1 = {
+#}
+
+#1599.1.1 = {
+#}
+
+#1602.1.1 = {
+#}
+
+#1605.1.1 = {
+#}
+
+#1606.12.30 = {
+#}
+
+#1613.1.1 = {
+#	define_ruler_to_general = {
+#		fire = 2
+#		shock = 3
+#		manuever = 5
+#		siege = 1
+#	}
+#}
+
+#1629.11.17 = {
+#	heir = {
+#		name = "Gy�rgy"
+#		monarch_name = "Gy�rgy II"
+#		dynasty = "R�k�czy"
+#		birth_date = 1621.1.30
+#		death_date = 1660.6.7
+#		claim = 95
+#		ADM = 4
+#		DIP = 2
+#		MIL = 3
+#	}
+#}
+
+#1648.1.1 = {
+#	heir = {
+#		name = "Ferenc"
+#		monarch_name = "Ferenc I"
+#		dynasty = "R�k�czy"
+#		birth_date = 1645.2.24
+#		death_date = 1676.7.8
+#		claim = 50
+#		ADM = 4
+#		DIP = 2
+#		MIL = 3
+#	}
+#}
+
+#1649.1.1 = { leader = {	name = "Miklos Zrinyi II"      	type = general	fire = 3	shock = 3	manuever = 4	siege = 0	death_date = 1664.1.1 } }
+
+#1665.1.1 = {
+#}
+
+#1676.3.27 = {
+#	heir = {
+#		name = "Ferenc"
+#		monarch_name = "Ferenc II"
+#		dynasty = "R�k�czy"
+#		birth_date = 1676.3.27
+#		death_date = 1735.4.8
+#		claim = 95
+#		ADM = 5
+#		DIP = 6
+#		MIL = 5
+#	}
+#}
+
+#1676.7.8 = {
+#}
+
+#1739.1.1 = { leader = {	name = "Ferenc Nadasdy"        	type = general	fire = 1	shock = 4	manuever = 4	siege = 0	death_date = 1763.1.1 } }
+
+#1744.1.1 = { leader = {	name = "Andras Hadik"          	type = general	fire = 3	shock = 3	manuever = 3	siege = 0	death_date = 1790.3.12 } }
+
+#1784.1.1 = { capital = 153 } # Buda

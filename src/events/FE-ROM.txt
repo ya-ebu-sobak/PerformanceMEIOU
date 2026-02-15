@@ -1,0 +1,41 @@
+country_event = { ### FALL OF CARTHAGE
+	id = flavor_rom.001
+	title = "flavor_rom.001.name"
+	desc = "flavor_rom.001.desc"
+	picture = IMPALED_SOLDIERS_eventPicture
+	major = yes
+
+	trigger = {
+		tag = ROM
+		OR = {
+			341 = { owned_by = ROOT }
+			341 = { controlled_by = ROOT }
+		}
+		HAF = {
+		   exists = yes
+		NOT = { num_of_cities = 10 }
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = "EXCELLENT"
+		every_subject_country = {
+			limit = {
+				is_subject_of = HAF
+				}
+				HAF = { free_vassal = HAF }
+		}
+		every_province = {
+		    limit = { owned_by = HAF }
+			cede_province = ROOT
+		}
+		add_country_modifier = { 
+			name = defeated_carthage
+			duration = -1
+		}
+	}
+}

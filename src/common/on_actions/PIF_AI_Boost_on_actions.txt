@@ -1,0 +1,5 @@
+on_yearly_pulse_5 = {
+    events = {
+        PIF_AI_Boost.1
+    }
+}

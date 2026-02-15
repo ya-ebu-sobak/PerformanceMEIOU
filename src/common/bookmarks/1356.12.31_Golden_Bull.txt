@@ -1,0 +1,24 @@
+bookmark = {
+	name = "GOLDEN_BULL_NAME"
+	desc = "GOLDEN_BULL_DESC"
+	date = 1356.12.31
+	center = 2530
+
+	country = ROM
+	country = HAF
+	country = SYR
+	country = KAR
+	country = KTD
+	country = SIC
+	country = EPI
+	country = NOR
+	country = THD
+	country = SDB
+	country = WAL
+
+	easy_country = ROM
+	easy_country = HAF
+#	effect = {
+#		1 = { set_global_flag = f_game_start }
+#	}
+}

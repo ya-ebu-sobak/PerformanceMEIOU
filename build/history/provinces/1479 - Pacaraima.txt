@@ -1,0 +1,1 @@
+capital="Pacaraima" trade_goods=unknown culture=cariban religion=iocauna hre=no base_tax=8 base_production=0 base_manpower=0 native_size=55 native_ferocity=1 native_hostileness=2 450.1.1={set_province_flag=fur_medium add_province_triggered_modifier=land2x set_variable={which=acp value=1 }set_province_flag=iron }

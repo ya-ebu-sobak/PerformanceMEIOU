@@ -1,0 +1,1 @@
+owner=TPQ controller=TPQ add_core=TPQ capital="Oztoman" trade_goods=maize culture=chontal religion=nahuatl hre=no base_tax=14 base_production=0 base_manpower=0 is_city=yes set_variable={which=gck value=1 }discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=5 }}

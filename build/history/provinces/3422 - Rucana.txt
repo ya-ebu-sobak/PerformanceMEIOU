@@ -1,0 +1,1 @@
+owner=NZC controller=NZC add_core=NZC capital="Rucana" trade_goods=wool culture=nazca religion=inti hre=no base_tax=4 base_production=0 base_manpower=0 is_city=yes discovered_by=south_american 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=3.5 }set_province_flag=cotton set_province_flag=qanat }

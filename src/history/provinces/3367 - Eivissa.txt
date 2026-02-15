@@ -1,0 +1,102 @@
+# 3367 - Eivissa
+
+owner = HAF
+controller = HAF
+add_core = HAF
+
+capital = "Eivissa"
+trade_goods = fish # Mediterranean trade
+culture = ibero_phoenician
+
+religion = theravada
+
+hre = no
+
+base_tax = 1
+base_production = 0
+base_manpower = 0
+
+is_city = yes
+set_key = { lhs = Infra_Harbourage value = 1 }
+set_key = { lhs = Infra_Garrison value = 1 }
+
+discovered_by = western
+discovered_by = eastern
+discovered_by = byzantine
+discovered_by = muslim
+discovered_by = ottoman
+
+450.1.1 = {
+    add_province_triggered_modifier = land2x
+	# Features
+	set_province_flag = TN_Island
+	set_province_flag = TN_Natural_Minor
+	set_province_flag = mined_goods
+	set_province_flag = saltmarsh #Ibiza, saltftats
+	set_province_flag = supersalt #nr 1 produced of salt in Mediterranean
+	add_permanent_province_modifier = {
+		name = "pearls_large"
+		duration = -1
+	}
+}
+1356.1.1 = {
+	add_core = HAF
+}
+#1462.1.1 = {
+#	unrest = 2
+#} # Remena peasant revolt, in parallel with the Catalan civil war.
+#1472.1.1 = {
+#	unrest = 0
+#} # End of the First Remena revolt
+#1516.1.23 = {
+#	controller = HAF
+#	owner = HAF
+#	add_core = HAF
+#	remove_core = BLE
+#} # King Fernando dies, Carlos inherits Aragon and becomes co-regent of Castille
+#1521.3.16 = {
+#	controller = HAF
+#} # The Germanies movement reaches the archipelago, the viceroy is deposed by the revolters
+#1523.3.8 = {
+#	controller = HAF
+#} # The royal army retakes the city of Palma
+#1705.10.9 = {
+#	controller = HAF
+#} # Balearic isles side with the Austrian cause
+#1713.4.11 = {
+#	controller = HAF
+#} # The pro-Austrian forces in Mallorca and Evissa ignore the Treaty of Utrecht.
+#1713.7.13 = {
+#	remove_core = ARA
+#	remove_core = BLE
+#}
+#1714.9.14 = {
+#	controller = HAF
+#} # Mallorca and Evissa surrender shortly after the fall of Barcelona
+
+100.1.1 = {
+	set_key = { lhs = starting_rural_pop_1300 value = 11.155 }
+	set_key = { lhs = starting_urban_pop_1300 value = 0.000 }
+	set_key = { lhs = starting_rural_pop_1350 value = 40.430 }
+	set_key = { lhs = starting_urban_pop_1350 value = 15.000 }
+	set_key = { lhs = starting_rural_pop_1400 value = 8.257 }
+	set_key = { lhs = starting_urban_pop_1400 value = 0.000 }
+	set_key = { lhs = starting_rural_pop_1450 value = 8.909 }
+	set_key = { lhs = starting_urban_pop_1450 value = 0.000 }
+	set_key = { lhs = starting_rural_pop_1500 value = 9.561 }
+	set_key = { lhs = starting_urban_pop_1500 value = 0.000 }
+	set_key = { lhs = starting_rural_pop_1550 value = 11.300 }
+	set_key = { lhs = starting_urban_pop_1550 value = 0.000 }
+	set_key = { lhs = starting_rural_pop_1600 value = 13.038 }
+	set_key = { lhs = starting_urban_pop_1600 value = 0.000 }
+	set_key = { lhs = starting_rural_pop_1650 value = 11.737 }
+	set_key = { lhs = starting_urban_pop_1650 value = 0.000 }
+	set_key = { lhs = starting_rural_pop_1700 value = 13.432 }
+	set_key = { lhs = starting_urban_pop_1700 value = 0.000 }
+	set_key = { lhs = starting_rural_pop_1750 value = 15.222 }
+	set_key = { lhs = starting_urban_pop_1750 value = 0.000 }
+	set_key = { lhs = starting_rural_pop_1800 value = 19.614 }
+	set_key = { lhs = starting_urban_pop_1800 value = 0.000 }
+	set_key = { lhs = starting_rural_pop_1850 value = 19.521 }
+	set_key = { lhs = starting_urban_pop_1850 value = 5.551 }
+}

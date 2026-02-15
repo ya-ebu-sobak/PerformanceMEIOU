@@ -1,0 +1,1 @@
+capital="Camana" trade_goods=unknown culture=chiribaya religion=inti hre=no base_tax=4 base_production=0 base_manpower=0 native_size=20 native_ferocity=1 native_hostileness=8 discovered_by=south_american 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=3.5 }set_province_flag=TN_Harbour_Minor set_province_flag=TN_Natural_Minor set_province_flag=qanat }

@@ -1,0 +1,100 @@
+# Aragon
+# ARA
+
+graphical_culture = westerngfx
+
+color = { 55 113 132 }
+
+revolutionary_colors = { 4  8  4 }
+
+historical_score = 500
+
+historical_idea_groups = {
+	aristocracy_ideas
+	trade_ideas
+	diplomacy_ideas
+}
+
+historical_units = { #Iberian group
+	western_spearman_infantry
+	western_raid_cavalry
+	western_runner_cavalry
+	western_manatarms_infantry
+	western_pike_infantry
+	western_jinete_cavalry
+	western_pikeandshot_infantry
+	western_earlytercio_infantry
+	unique_SPA_tercio_infantry
+	western_escopeteros_cavalry
+	western_tercio_infantry
+	unique_POR_tanger_infantry
+	unique_SPA_coselete_infantry
+	western_musketeersquare_infantry
+	western_dragoon_cavalry
+	western_countermarch_infantry
+	western_volley_infantry
+	western_platoon_infantry
+	western_line_infantry
+	western_carabinier_cavalry
+	western_drill_infantry
+	western_hunter_cavalry
+	western_columnar_infantry
+	western_lancer_cavalry
+	western_breech_infantry
+}
+
+
+
+monarch_names = {
+	"Abadutiker" = 25
+	"Abararban" = 25
+	"Alucio" = 25
+	"Andobales" = 25
+	"Armitalsko" = 25
+	"Bailar" = 25
+	"Bartar" = 25
+	"Bilinos" = 25
+	"Biurtibes" = 25
+	"Budar" = 25
+	"Cerdubeles" = 25
+	"Edecon" = 25
+	"Eterindu" = 25
+	"Iceatin" = 25
+	"Isbataris" = 25
+	"Katulatin" = 25
+	"Korbis" = 25
+	"Lagunas" = 25
+	"Mandonio" = 25
+	"Seihar" = 25
+	"Selgiterar" = 25
+	"Sosian" = 25
+	"Talskubilos" = 25
+	"Teitebas" = 25
+	"Tibaste" = 25
+	"Turibas" = 25
+	"Unibetin" = 25
+
+	"Ana" = -1
+	"Auruningica" = -1
+	"Himilce" = -1
+	"Sicounin" = -1
+	"Stena" = -1
+}
+
+ship_names = {
+	Astarte Baal "Baalat Gebal" El Eshmun Ibussim Melqart Thammuz Abdalonim Abdeshmun "Abdi-Milki" Abdmelqart Abdosir Aderbaal Adonibaal Ahiram Akbar Aqhat Ashtartyaton
+	Ashtzaph Azemilk Baalhanno Baalshillek Bodashtart Bodeshmun Bodinelqart Bodmelqart Danel Elulaios Eshmunamash Germelqart Kanmi Khilletzbaal Maharbaal Melqartpilles
+	Milkherem Milkpilles Milkyaton Philosir Poumyathon "Rib-Addi" Sakarbaal Tabnit Yehawwielon Yutpan Zimrida
+}
+
+leader_names = {
+	"the Edetanian" "the Iberian" "the Strong" "the Wise" "the Old" "the Black" "the One-Eyed" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

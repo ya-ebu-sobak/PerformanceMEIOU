@@ -1,0 +1,130 @@
+country_decisions = {
+	centralization1 = {		          	
+		allow = {
+			AND = {
+				ai = no
+				NOT = {
+				has_country_modifier = recently_centralized
+						}
+					}
+				}
+		effect = { 
+			every_owned_province = {
+				limit = {
+					is_state_core = PREV
+					}
+					set_key = { lhs = Prov_BUPow which = capital }
+			}
+			add_corruption = 5
+			add_country_modifier = {
+				name = recently_centralized
+				duration = 1825
+			}
+		}
+	}
+	
+centralization_everywhere = {		          	
+		allow = {
+			AND = {
+				ai = no
+				NOT = {
+				has_country_modifier = recently_centralized
+						}
+					}
+				}	
+			effect = { 
+				every_owned_province = {
+					set_key = { lhs = Prov_BUPow which = capital }
+					}
+				add_corruption = 5
+				add_country_modifier = {
+				name = recently_centralized
+				duration = 1825
+				}
+			}
+		}
+centralization_AI = {
+		potential = {
+			ai = yes
+			}
+		allow = {
+			AND = {
+				ai = yes
+				NOT = {
+					has_country_modifier = ai_recently_centralized
+					}			
+				}
+			}
+			effect = { 
+				every_owned_province = {
+					set_key = { lhs = Prov_BUPow which = capital }
+					}
+				add_country_modifier = {
+				name = ai_recently_centralized
+				duration = 10950
+				}
+			}
+		}
+move_capital_to_america = {
+    major = yes
+    potential = {
+		tag = NOR
+        NOT = { capital_scope = { continent = north_america } }
+        NOT = { capital_scope = { continent = south_america } }
+		ai = no
+    }
+    allow = {
+        any_owned_province = {
+            OR = {
+                continent = north_america
+                continent = south_america
+            }
+        }
+        adm_power = 100
+        is_at_war = no
+    }
+    effect = {
+        add_adm_power = -100
+        random_owned_province = {
+            limit = {
+                OR = {
+                    continent = north_america
+                    continent = south_america
+                }
+            }
+            save_event_target_as = target_american_province
+        }
+        
+        set_capital = event_target:target_american_province
+    }
+}
+
+colonia_decision = {
+    potential = {
+		ai = no
+		OR = {
+        	culture_group = hellenic_group
+			culture_group = italic_group
+		}
+    }
+    effect = {
+            country_event = { id = colonia_event }
+    }
+}
+
+enforce_laws1 = { #anything under this decision wont work for some reason. if you read it and you know why - tell me. error.logs below
+		potential = {
+			Rights_BGCom8Has = yes
+			}
+		allow = {
+				Rights_BGCom8Has = yes
+				ai = no
+				}
+				effect = {
+					every_subject_country = {
+						Rights_BGCom8Apply }
+						}
+				}
+			}
+			#[persistent.cpp:88]: Parsing Error. File: "decisions/Performance_decisions.txt", Error: Unexpected token: country_decisions, near line: 81, Last good read: Rights_BGCom8Apply={
+			#[persistent.cpp:88]: Parsing Error. File: "decisions/Performance_decisions.txt", Error: Unexpected token: country_decisions, near line: 93, Last good read: Rights_BGCom8Apply={

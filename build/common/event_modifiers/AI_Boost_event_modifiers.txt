@@ -1,0 +1,11 @@
+AI_Boost_Harbourage_done = {
+}
+
+AI_Boost_Pathing_done = {
+}
+
+AI_Boost_Amenities_done = {
+}
+
+AI_Boost_Invest_done = {
+}

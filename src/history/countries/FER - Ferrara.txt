@@ -1,0 +1,79 @@
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+# FER - Ferrara
+
+government_rank = 1
+mercantilism = 0.0
+technology_group = western
+religion = theravada
+primary_culture = cisalpine_gaul
+capital = 1378		# Ferrara
+add_army_professionalism = 0.05
+
+#Ghibelline Alliances:
+# historical_friend = PIS
+# historical_friend = SIE
+# historical_friend = URB
+
+1000.1.1 = {
+	add_country_modifier = { name = title_2 duration = -1 }
+	set_country_flag = title_2
+	#set_key = { lhs = centralization_decentralization value = 4 }
+	add_absolutism = -100
+	add_absolutism = 20
+}
+
+# Duces of Ferrara
+1352.3.20 = {
+	heir = {
+		name = "Niccol�"
+		monarch_name = "Niccol� II"
+		dynasty = "d'Este"
+		birth_date = 1338.1.1
+		death_date = 1358.3.26
+		claim = 95
+		ADM = 4
+		DIP = 4
+		MIL = 3
+	}
+}
+
+#1361.1.1 = {
+#}
+
+#1388.3.26 = {
+#}
+
+#1393.7.30 = {
+#}
+
+#1441.12.26 = {
+#}
+
+#1450.10.2 = {
+#	add_government_reform = Pol_Succession1 #feudalism_reform
+#	remove_country_modifier = title_2 clr_country_flag = title_2 add_country_modifier = { name = title_3 duration = -1 }
+#	set_country_flag = title_3
+#}
+
+#1471.8.21 = {
+#}
+
+#1505.6.16 = {
+#}
+#1530.1.2 = {
+#	government = monarchy
+#	add_government_reform = Pol_Succession1
+#	add_government_reform = Pol_Assembly1
+#	add_government_reform = Pol_Nobility1
+#}
+
+#1534.10.30 = {
+#}
+
+#1559.10.4 = {
+#}

@@ -1,0 +1,170 @@
+# Milan / Lombardy
+# MLO
+
+graphical_culture = westerngfx
+
+color = { 73 64 47 }
+
+revolutionary_colors = { 9  0  5 } #Cisalpine Republic
+
+#preferred_religion = catholic #Removed
+
+historical_idea_groups = {
+	aristocracy_ideas
+	trade_ideas
+	administrative_ideas
+}
+
+historical_units = { #Italian group
+	western_spearman_infantry
+	western_knight_cavalry
+	western_manatarms_infantry
+	western_freecompany_infantry
+	unique_GEN_crossbow_infantry
+	western_condottieri_cavalry
+	western_jinete_cavalry
+	western_pike_infantry
+	western_stradioti_cavalry
+	western_wheellock_infantry
+	western_earlytercio_infantry
+	western_escopeteros_cavalry
+	western_tercio_infantry
+	western_musketeersquare_infantry
+	western_dragoon_cavalry
+	western_countermarch_infantry
+	western_volley_infantry
+	western_regular_infantry
+	western_line_infantry
+	western_carabinier_cavalry
+	western_drill_infantry
+	western_lighthussar_cavalry
+	western_columnar_infantry
+	western_lancer_cavalry
+	western_breech_infantry
+}
+
+
+monarch_names = {
+	"Aeso" = 1
+	"Akiui" = 1
+	"Akur" = 1
+	"Alios" = 1
+	"Amashilu" = 1
+	"Ariuonepos" = 1
+	"Atekua" = 1
+	"Atios" = 1
+	"Asheshios" = 1
+	"Auos" = 1
+	"Ashounos" = 1
+	"Ciposhis" = 1
+	"Ekr" = 1
+	"Enu" = 1
+	"Derios" = 1
+	"Deromos" = 1
+	"Ieikr" = 1
+	"Ishos" = 1
+	"Kalatos" = 1
+	"Keleshu" = 1
+	"Kepios" = 1
+	"Kipisos" = 1
+	"Klanos" = 1
+	"Koshio" = 1
+	"Krasanos" = 1
+	"Kuashoni" = 1
+	"Kuimitros" = 1
+	"Latumaros" = 1
+	"Lutou" = 1
+	"Lutu" = 1
+	"Maeshilos" = 1
+	"Metelos" = 1
+	"Namu" = 1
+	"Oletu" = 1
+	"Otios" = 1
+	"Oshorix" = 1
+	"Pelkui" = 1
+	"Pianu" = 1
+	"Piuotios" = 1
+	"Plialethu" = 1
+	"Plioiso" = 1
+	"Plios" = 1
+	"Remu" = 1
+	"Retos" = 1
+	"Uerkomui" = 1
+	"Sasamos" = 1
+	"Sexethu" = 1
+	"Suloikei" = 1
+	"Sunis" = 1
+	"Tekios" = 1
+	"Telios" = 1
+	"Teu" = 1
+	"Tiris" = 1
+	"Tisios" = 1
+	"Tonos" = 1
+	"Tunos" = 1
+	"Uerkos" = 1
+	"Uesa" = 1
+	"Uikos" = 1
+	"Ulkos" = 1
+	"Uvamokozis" = 1
+	"Vemetuvis" = 1
+	"Vixu" = 1
+	"Xosioio" = 1
+
+	"Aai" = -1
+	"Aesia" = -1
+	"Atepa" = -1
+	"Auia" = -1
+	"Atai" = -1
+	"Autesai" = -1
+	"Ashmina" = -1
+	"Ashuesa" = -1
+	"Dugiaua" = -1
+	"Exobna" = -1
+	"Katua" = -1
+	"Koimila" = -1
+	"Koisha" = -1
+	"Krasanika" = -1
+	"Mauila" = -1
+	"Mita" = -1
+	"Mokku" = -1
+	"Penilas" = -1
+	"Pisa" = -1
+	"Peuesa" = -1
+	"Piuonta" = -1
+	"Pritua" = -1
+	"Pruiam" = -1
+	"Rikanas" = -1
+	"Riashana" = -1
+	"Skarpia" = -1
+	"Sapsutai" = -1
+	"Slaniai" = -1
+	"Sola" = -1
+	"Surika" = -1
+	"Taka" = -1
+	"Tokra" = -1
+	"Tokua" = -1
+	"Toutas" = -1
+	"Uasekia" = -1
+	"Ueca" = -1
+	"Uenia" = -1
+	"Uisa" = -1
+	"Vesia" = -1
+}
+
+leader_names = {
+	Aniui Aui Ciposhis Kepi Kiphisi Klanalui Kuimitrui Krasanikna Kualui Maeshilalui Metelikna Meshiolano Natom Natosh Nashom Nialui Pelkui Penini Piuotialu
+	Telialui Tekialui Terialui Teromui Tiasui Tisiui Tunal Xosioiso
+}
+
+ship_names = {
+	Belenus Bodua Brigantia Cicolluis Epona Gobannos Maponos Matronae Nemetona Nodens Ogmios Rosmerta Sirona Sulis
+	Belisama Senuna Coventina Icovellauna Sequana Suleviae Taranis Toutatis Viducus Nemedus Crouga Neton Cnabetius
+}
+
+army_names = {
+	"Sons of Toutatis" "Spears of Lugus" "Men of Bodua" "Followers of Belenus" "Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Ships of $PROVINCE$"
+}

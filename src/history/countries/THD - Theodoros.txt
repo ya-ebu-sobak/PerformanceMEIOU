@@ -1,0 +1,125 @@
+#THD - Theodoros
+
+government = monarchy
+add_government_reform = Pol_Succession1
+add_government_reform = Pol_Assembly1
+add_government_reform = Pol_Nobility3
+add_government_reform = Pol_Centralisation2
+government_rank = 1 #Principality
+# centralization_decentralization = -5
+mercantilism = 0.0
+# quality_quantity = -5
+technology_group = western
+unit_type = eastern
+primary_culture = cimmerian_greek
+religion = lollard
+capital = 2573
+historical_friend = ATH
+historical_friend = ABK
+
+1000.1.1 = {
+	add_country_modifier = { name = title_4 duration = -1 }
+	set_country_flag = title_4
+	#set_key = { lhs = centralization_decentralization value = -5 }
+	add_absolutism = -100
+	add_absolutism = 60
+}
+
+1356.1.1 = {
+	monarch = {
+		name = "Spartocus"
+		dynasty = Spartocid
+		culture = greek
+		birth_date = 1326.2.5
+		ADM = 5
+		DIP = 5
+		MIL = 6
+	}
+	define_ruler_to_general = {
+		fire = 6
+		shock = 6
+		manuever = 4
+		siege = 2
+	}
+	add_ruler_personality = conqueror_personality
+	add_ruler_personality = lawgiver_personality
+}
+
+#1362.1.1 = {
+#	monarch = {
+#		name = "Dem�trios"
+#		dynasty = Gabras
+#		culture = greek
+#		ADM = 3
+#		DIP = 3
+#		MIL = 1
+#	}
+#}
+
+
+#1374.1.1 = {
+#	monarch = {
+#		name = "Bas�l"
+#		dynasty = Gabras
+#		culture = greek
+#		ADM = 3
+#		DIP = 3
+#		MIL = 1
+#	}
+#}
+
+#1380.5.6 = {
+#	monarch = {
+#		name = "Stepan Surogski"
+#		dynasty = Gabras
+#		culture = greek
+#		ADM = 3
+#		DIP = 3
+#		MIL = 1
+#	}
+#}
+
+
+#1403.2.12 = {
+#	monarch = {
+#		name = "Alexei"
+#		dynasty = Gabras
+#		culture = greek
+#		ADM = 4
+#		DIP = 4
+#		MIL = 4
+#	}
+#}
+
+#1447.11.29 = {
+#	monarch = {
+#		name = "Olobei"
+#		dynasty = Gabras
+#		culture = greek
+#		ADM = 1
+#		DIP = 2
+#		MIL = 2
+#	}
+#}
+
+#1458.8.23 = {
+#	monarch = {
+#		name = "Isaac"
+#		dynasty = Gabras
+#		culture = greek
+#		ADM = 2
+#		DIP = 4
+#		MIL = 2
+#	}
+#}
+
+#1474.3.14 = {
+#	monarch = {
+#		name = "Alexander"
+#		dynasty = Gabras
+#		culture = greek
+#		ADM = 3
+#		DIP = 2
+#		MIL = 2
+#	}
+#}

@@ -1,0 +1,128 @@
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+# ARA - Aragon
+
+government_rank = 1
+mercantilism = 0.0
+religion = theravada
+primary_culture = edetanian
+
+technology_group = western
+capital = 213	# Barcelona
+add_army_professionalism = 0.05
+
+
+1000.1.1 = {
+	add_country_modifier = { name = title_3 duration = -1 }
+	set_country_flag = title_3
+	#set_key = { lhs = centralization_decentralization value = 5 }
+	add_absolutism = -100
+	add_absolutism = 0
+}
+
+#1387.1.6 = {
+#	heir = {
+#		name = "Mart�"
+#		monarch_name = "Mart� l'Hum�"
+#		dynasty = "de Barchinona"
+#		birth_date = 1356.7.29
+#		death_date = 1410.5.31
+#		claim = 95
+#		ADM = 3
+#		DIP = 4
+#		MIL = 5
+#	}
+#}
+
+#1396.5.19 = {
+#}
+
+#1410.5.31 = {
+#}
+
+#1410.6.1 = { capital = 214 } # Zaragoza
+
+#1412.6.29 = {
+#	heir = {
+#		name = "Alfons"
+#		monarch_name = "Alfons V el Magn�nim"
+#		dynasty = "de Trast�mara"
+#		birth_date = 1396.1.1
+#		death_date = 1458.6.29
+#		claim = 95
+#		ADM = 3
+#		DIP = 5
+#		MIL = 6
+#	}
+#}
+
+#1416.4.2 = {
+#	define_ruler_to_general = {
+#		fire = 4
+#		shock = 3
+#		manuever = 4
+#		siege = 1
+#	}
+#	queen = {
+#		country_of_origin = CAS
+#		name = "Maria de Castella"
+#		dynasty = "de Trast�mara"
+#		birth_date = 1401.6.5
+#		death_date = 1458.1.1
+#		female = yes
+#		ADM = 2
+#		DIP = 2
+#		MIL = 2
+#	}
+#	heir = {
+#		name = "Joan"
+#		monarch_name = "Joan II el Sense Fe"
+#		dynasty = "de Trast�mara"
+#		birth_date = 1398.6.29
+#		death_date = 1479.1.20
+#		claim = 95
+#		ADM = 5
+#		DIP = 2
+#		MIL = 1
+#	} # Brother of Alfonso V
+#	capital = 220 # Val�ncia
+#}
+
+#1443.1.1 = { leader = {	name = "Bernat de Vilamar�" type = admiral	fire = 3 shock = 2 manuever = 2	siege = 0 death_date = 1463.9.1 } }
+
+#1458.6.29 = {
+#	heir = {
+#		name = "Ferran"
+#		monarch_name = "Ferran II el Cat�lic"
+#		dynasty = "de Trast�mara"
+#		birth_date = 1452.3.10
+#		death_date = 1516.1.23
+#		claim = 95
+#		ADM = 5
+#		DIP = 6
+#		MIL = 6
+#	}
+#}
+
+#1479.1.20 = {
+#	define_ruler_to_general = {
+#		fire = 3
+#		shock = 2
+#		manuever = 3
+#		siege = 1
+#	}
+#}
+
+#1492.3.31 = {
+#} #expultion of the jews
+
+#1495.7.1 = { leader = {	name = "Prospero Colonna" type = general	fire = 3 shock = 3 manuever = 3 siege = 0 death_date = 1516.1.23 } }
+
+#1508.1.1 = { leader = {	name = "Ram�n de Cardona" type = general	fire = 3 shock = 3 manuever = 2 siege = 1 death_date = 1516.1.23 } }
+#
+##1516.1.23 replaced by SPA
+#1516.1.23 = { primary_culture = aragonese }

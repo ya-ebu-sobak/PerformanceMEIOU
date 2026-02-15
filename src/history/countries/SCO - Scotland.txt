@@ -1,0 +1,61 @@
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+#SCO - Scotland
+
+government_rank = 1
+mercantilism = 10
+primary_culture = caledonian
+#add_accepted_culture = highland_scottish
+religion = theravada
+technology_group = western
+capital = 248	# Edinburgh
+
+1000.1.1 = {
+	add_country_modifier = { name = title_5 duration = -1 }
+	set_country_flag = title_5
+	#set_key = { lhs = centralization_decentralization value = 3 }
+	add_absolutism = -100
+	add_absolutism = 20
+}
+
+#1660.4.24 = {
+#}
+
+#1660.4.24 = {
+#	heir = {
+#		name = "James"
+#		monarch_name = "James VII"
+#		dynasty = "Stuart"
+#		birth_date = 1633.10.14
+#		death_date = 1701.9.16
+#		claim = 95
+#		ADM = 2
+#		DIP = 4
+#		MIL = 4
+#	}
+#}
+
+#1678.1.1 = { leader = {	name = "Dundee"                	type = general	fire = 1	shock = 3	manuever = 3	siege = 0	death_date = 1689.1.1 } }
+
+#1685.2.6 = {
+#}
+
+#1688.1.1 = {
+#	#set_key = { lhs = centralization_decentralization value = 0 }
+#	add_absolutism = -100
+#	add_absolutism = 50
+#} # The Glorious Revolution
+
+#1688.2.15 = {
+#}
+#1694.1.1 = { leader = {	name = "Berwick"               	type = general	fire = 3	shock = 3	manuever = 4	siege = 0	death_date = 1723.1.1 } }
+
+#1701.9.7 = {
+#}
+
+#1702.3.20 = {
+#}

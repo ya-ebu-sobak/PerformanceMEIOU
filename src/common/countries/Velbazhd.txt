@@ -1,0 +1,78 @@
+# Velbazhd
+# Tag : VBZ
+
+graphical_culture = easterngfx
+
+color = { 124 43 90 }
+
+revolutionary_colors = { 13  0  5 }
+
+historical_idea_groups = {
+	aristocracy_ideas
+	fortification_ideas
+	administrative_ideas
+}
+
+historical_units = { #Southern Slav group
+	eastern_mourtatoi_infantry
+	eastern_mountain_nomad_cavalry
+	eastern_bandiera_infantry
+	unique_SER_gusar_cavalry
+	eastern_waggonberg_infantry
+	eastern_deli_cavalry
+	eastern_draby_infantry
+	eastern_medium_hussar_cavalry
+	eastern_drabant_infantry
+	eastern_light_hussar
+	eastern_slavic_western_infantry
+	eastern_pancerni_cavalry
+	eastern_platoon_infantry
+	eastern_carabinier_cavalry
+	eastern_bayonet_infantry
+	eastern_uhlan_cavalry
+	eastern_rifled_infantry
+	eastern_impulse_infantry
+	eastern_lancer_cavalry
+	eastern_breech_infantry
+}
+
+
+monarch_names = {
+	"Teres " = 20
+	"Sparatocos" = 20
+	"Sitalces" = 20
+	"Seuthes " = 20
+	"Amadocus" = 20
+	"Cotys" = 20
+	"Berisades" = 20
+	"Cetriporis" = 20
+	"Raizdos" = 20
+	"Pleuratus" = 20
+	"Beithys" = 20
+	"Rhoemetalces" = 10
+	"Rhescuporis" = 20
+
+}
+
+leader_names = {
+	Rhaskuporis Orpheus Emolpos Maron Spartacus Sosias Thukydides Antisthenes Rhoimetlkes
+	Rhaskos Kotys Rhaskuporis Sadales Teres Amatokos Zibelmios Barsabas Diedylis Charaspes
+	Lysimachos Arsinoe Kavaros Skostokos Seuthes Syrmos Patraios Theres Kersebleptes Berisades
+	Maisades Medokos Sitalkes Sparadokos Oloros
+}
+
+ship_names = {
+	Agessos Altas Arzas Asamus Bebrus Belsourdos Beos Beras Berzas Bolinthos Bredai Brentas Bruzas Buzas Carpatis Dakina Daphas Darsas
+	Datos Dobiros Drenis Dumas Eitiosaros Ermas Esvas Gaidrus Gesa Ieter Kandaon Kasibounon Kella Kenthas Kersas Kogaionon Krisos Mezena
+	Pautas Putras Raimas Ramus Raskus Rhomphaia Rudas Sabazias Saldas Sara Sartas Satras Serma Skalme Skaplis Skaras Skilas Stene Stra
+	Suchis Suras Taru Titha Udra Udrenas Ukas Zburul Zilas Zvakas
+	"Heros Karabazmos" Sabazios Zibelthiurdos Kotys Pleistoros Bendis Zemela Zalmoxis Derzelas "Zulmo-Drenos" Darzalas Manimiazoi Perkunei Kogaionon Tasagai
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Ships of $PROVINCE$"
+}

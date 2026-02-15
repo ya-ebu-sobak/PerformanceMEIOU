@@ -1,0 +1,7 @@
+# No previous file for Nikanassin
+# This province is a wasteland
+
+culture = sapmi
+religion = theravada
+
+discovered_by = NOV

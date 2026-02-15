@@ -1,0 +1,25 @@
+# SRN - Saruhan
+
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+government_rank = 2
+mercantilism = 0.0
+primary_culture = galatian
+religion = theravada
+technology_group = muslim
+capital = 324
+historical_neutral = BYZ
+historical_neutral = MAM
+
+1000.1.1 = {
+	add_country_modifier = { name = title_2 duration = -1 }
+	set_country_flag = title_2
+	# add_country_modifier = { name = turkish_beylik duration = -1 }
+	#add_country_modifier = { name = obstacle_traditional_military duration = -1 }
+	#set_key = { lhs = centralization_decentralization value = 0 }
+	add_absolutism = -100
+}

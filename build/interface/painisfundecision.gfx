@@ -1,0 +1,8 @@
+spriteTypes = {
+
+spriteType = {
+    name = "GFX_00000000_pif"
+    textureFile = "gfx/texticons/decisions/pain_is_fun/pif.dds"
+}
+
+}

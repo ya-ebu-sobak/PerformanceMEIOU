@@ -1,0 +1,126 @@
+#Country Name: Please see filename.
+
+graphical_culture = muslimgfx
+
+color = { 79 108 142 }
+
+historical_idea_groups = {
+	aristocracy_ideas
+	leadership_ideas
+}
+
+historical_units = {
+#Egypt Group
+	muslim_rajjala_infantry
+	unique_MAM_mamluk_cavalry
+	muslim_amir_mamluk_cavalry
+	muslim_incendiary_infantry
+	muslim_royal_mamluk_cavalry
+	muslim_rammaha_lancer_cavalry
+	muslim_ghulam_infantry
+	muslim_arquebusier
+	muslim_qoorchilar_cavalry
+	muslim_reformed_qizilbash_cavalry
+	muslim_tofangchi_musketeer_infantry
+	muslim_jazayerchi_musketeer_infantry
+	muslim_zanbourak_camel_cavalry
+	muslim_gharachoorlooha_musketeer_infantry
+	muslim_savaran_saltani_cavalry
+	muslim_two_horned_tofangchi_infantry
+	muslim_lighthussar_cavalry
+	muslim_drill_infantry
+	muslim_columnar_infantry
+	muslim_lancer_cavalry
+	muslim_breech_infantry
+}
+
+monarch_names = {
+	"Ptolemaios #0" = 60
+	"Ptolemaios #0 Soter" = 40
+	"Ptolemaios #0 Philadelphoi" = 40
+	"Ptolemaios #0 Euergetes" = 40
+	"Ptolemaios #0 Philopator" = 40
+	"Ptolemaios #0 Epiphanes" = 40
+	"Ptolemaios #0 Philometor" = 40
+	"Ptolemaios #0 Euergetes Tryphon" = 40
+	"Ptolemaios #0 Physkon" = 10
+	"Ptolemaios #0 Neos Philopator" = 10
+	"Ptolemaios #0 Memphites" = 10
+	"Ptolemaios #0 Apion" = 10
+	"Ptolemaios #0 Lathyros" = 10
+	"Ptolemaios #0 Philometor Soter" = 40
+	"Ptolemaios #0 Alexandros" = 40
+	"Ptolemaios #0 Neos Dionisios" = 40
+	"Ptolemaios #0 Philopator Philadelphos" = 40
+	"Ptolemaios #0 Auletes" = 10
+	"Ptolemaios #0 Theos Philopator" = 10
+
+	"Lagos" = 0
+	"Lysanios" = 0
+	"Atrometos" = 0
+	"Hippasous" = 0
+	"Dienekes" = 0
+	"Idaios" = 0
+	"Skiron" = 0
+	"Prymneous" = 0
+	"Pyris" = 0
+	"Sosimenes" = 0
+	"Stratios" = 0
+	"Maron" = 0
+	"Xanthippos" = 0
+	"Elys" = 0
+	"Thersites" = 0
+	"Ophelestes" = 0
+
+	"Kleopatra" = -40
+	"Kleopatra #0 Syra" = -10
+	"Kleopatra #0 Selene" = -10
+	"Kleopatra #0 Tryphaina" = -10
+	"Kleopatra #0 Euergetes" = -10
+	"Kleopatra #0 Philometor Soteira" = -10
+	"Kleopatra #0 Kokke" = -10
+	"Kleopatra #0 Thea Philopator" = -10
+	"Berenike" = -30
+	"Berenike #0 Euergetes" = -10
+	"Berenike #0 Kleopatra" = -10
+	"Berenike #0 Epiphaneia" = -10
+	"Arsinoe" = -30
+	"Arsinoe #0 Philadelphoi" = -10
+	"Arsinoe #0 Thea Philopator" = -10
+
+	"Eirene" = -5
+	"Philotera" = -5
+	"Ptolemais" = -5
+	"Lysandra" = -5
+	"Tryphaina" = -5
+	"Eurydike" = -5
+	"Apama" = -5
+	"Stratonice" = -5
+	"Selene" = -5
+}
+
+leader_names = {
+	"of Alexandria" "of Sais" "of Xois" "of Naukratis"
+	"of Thonis" "of Menouthis" "of Pithom" "of Busiris" "of Athribis"
+	"of Leontopolis" "of Pharbaetus" "of Sebennytos" "of Pachnamunis"
+	"of Sile" "of Heliopolis" "of Pelousion" "of Hermopolis" "of Mendes"
+	"of Diospolis" "of Bubastis" "of Tanis" "of Avaris" "of Elephantine"
+	"of Hierakonpolis" "of Latopolis" "of Thebes" "of Aphroditopolis"
+	"of Hermonthis" "of Krokodilopolis" "of Koptos" "of Abydos" "of Athribis"
+	"of Hypselis" "of Amarna" "of Kynopolis"
+	"Pedanius" "Andronicus" "Alexandrinus" "the Younger" "Scholasticus"
+	"" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+}
+
+ship_names = {
+	Zeus Hera Aphrodite Apollo Ares Artemis Athena Demeter Dionysus Hades Hephaestos Hermes Hestia Poseidon
+	Achlys Aether Aion Ananke Chaos Chronos Erebus Eros Gaia Hemera Hypnos Nemesis Nyx Pontus Tartaros Thalassa
+	Thanatos Uranus Koios Kreios Kronos Hyperion Iapetos Oceanos Phoibe Rhea Theia Themis Asteria Atlas Aura
+	Clymene Dione Helios Eurybia Lelantos Leto Menoitios Pallas Perses Prometheus Alcyoneus Chthonius Damysus
+	Mimas Pallas Porphyrion Antaeus Agathodaemon Aegaeon Achelous Benthesikyme Ceto Graeae Delphin Aello
+	Celaeno Aphros Bythos Leucothea Achilles Heracles Aiax Jason Argo Odysseus Orpheus Theseus Aegea Antiope
+	Hippolyta Iphito Marpesia Otrera Penthesilea
+}
+
+army_names = {
+	"Ieros Lochos" "Lochos of $PROVINCE$"

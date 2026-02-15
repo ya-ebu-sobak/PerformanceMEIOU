@@ -1,0 +1,109 @@
+#Country Name: Please see filename.
+
+# modded by Solo for MEIOU. See comments for the altered parts.
+#2011-jun-05 FB	replaced ecumenism with leadership_ideas; move diplomacy_ideas to later (not valid in 1356)
+
+graphical_culture = westerngfx
+
+color = { 119 85 49 }
+
+revolutionary_colors = { 5  13  0 }
+
+#preferred_religion = protestant #Removed
+
+historical_score = 6500
+
+historical_idea_groups = {
+	aristocracy_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = { #English group
+	western_spearman_infantry
+	western_raid_cavalry
+	western_longbow_infantry
+	unique_ENG_yeoman_infantry
+	western_mountedarcher_cavalry
+	western_pike_infantry
+	western_gendarme_cavalry
+	western_pikeandshot_infantry
+	western_earlytercio_infantry
+	western_cuirassier_cavalry
+	western_tercio_infantry
+	western_musketeersquare_infantry
+	western_dragoon_cavalry
+	western_countermarch_infantry
+	western_volley_infantry
+	western_regular_infantry
+	western_line_infantry
+	western_mediumhussar_cavalry
+	western_rifled_infantry
+	western_lighthussar_cavalry
+	western_impulse_infantry
+	western_lancer_cavalry
+	western_breech_infantry
+}
+
+# First names using statistics and keeping the most common ones. List gathered from various sources including persons of interest after 1350.
+
+monarch_names = {
+	"Wehha" = 20
+	"Wuffa" = 20
+	"Tytila" = 20
+	"Raedwald" = 20
+	"Eorpwald" = 20
+	"Ricberht" = 20
+	"Ecgric" = 20
+	"Sigeberht" = 20
+	"Ethelhere" = 20
+	"Offa" = 20
+	"Eadwald" = 20
+	"Coenwulf" = 20
+	"Ceolwulf" = 20
+	"Beornwulf" = 20
+	"Saeberht" = 20
+	"Sledd" = 20
+	"Sighere" = 20
+	"Swithhelm" = 20
+	"Sigeric" = 20
+	"Icel" = 20
+	"Creoda" = 20
+	"Eowa" = 20
+	"Wulfhere" = 20
+	"Aethelred" = 20
+	"Boiorix" = 20
+	"Teutobod" = 20
+	"Aart" = 1
+	"Abbe" = 1
+	"Ade" = 1
+	"Adelmar" = 1
+	"Baldrick" = 1
+
+	"Adel" = -1
+	"Alida" = -1
+	"Sigfreda" = -1
+	"Walkiria" = -1
+	"Rella" = -1
+	"Gundula" = -1
+	"Hilda" = -1
+	"Jutte" = -1
+	"Odilla" = -1
+}
+
+leader_names = {
+	"the Teuton" "" "" "" "" "" "" "" "" "" "" "the Ferocious" "the Strong" "the Wolf" "the Older" "the Younger" "the Good"
+}
+
+ship_names = {
+	Odin Freya Tyr Loki	Thor Heimdahl Beowulf Balder Gungir Slaipnyr Midgard Asgard Frigg Urd Balderus Bous Frigga Fro Gevarus Hotherus Horvendillus Mimingus
+	Satyrus Mithothyn Nanna Ollerus Othinus Rinda Thoro
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

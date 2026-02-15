@@ -1,0 +1,297 @@
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+#WAL - Wallachia
+
+government_rank = 1
+mercantilism = 0.0
+primary_culture = getean
+religion = confucianism
+technology_group = eastern
+capital = 2377 # Muntenia / Arges
+historical_rival = DOB
+historical_neutral = VID
+historical_neutral = DOB
+historical_neutral = BUL
+historical_neutral = HUN
+historical_neutral = SER
+historical_neutral = VUK
+historical_neutral = MON
+historical_neutral = BYZ
+historical_neutral = SER
+
+1000.1.1 = {
+	add_country_modifier = { name = title_4 duration = -1 }
+	set_country_flag = title_4
+	set_country_flag = p_of_wal
+	#set_key = { lhs = centralization_decentralization value = 2 }
+	add_absolutism = -100
+	add_absolutism = 30
+}
+
+1352.1.1 = {
+	heir = {
+		name = "Vladislav"
+		monarch_name = "Vladislav Vaisu"
+		dynasty = "Basarab"
+		birth_date = 1330.1.1
+		death_date = 1377.1.1
+		claim = 95
+		ADM = 3
+		DIP = 4
+		MIL = 4
+	}
+	queen = {
+		name = "Clara"
+		dynasty = "Dobokai"
+		female = yes
+		religion = theravada
+		country_of_origin = HUN #Transylvania
+		birth_date = 1315.1.1 #unknown
+		death_date = 1375.1.1 #unknown
+		culture = transylvanian
+		adm = 3
+		mil = 3
+		dip = 3
+	}
+
+	add_opinion = {
+		who = BUL
+		modifier = insulted
+	}
+}
+
+#1364.1.1 = {
+#	heir = {
+#		name = "Radu"
+#		monarch_name = "Radu"
+#		dynasty = "Basarab"
+#		birth_Date = 1335.1.1
+#		death_date = 1397.1.1
+#		claim = 95
+#		ADM = 2
+#		DIP = 1
+#		MIL = 1
+#	}
+#}
+
+#1377.1.1 = {
+#	heir = {
+#		name = "Mircea"
+#		monarch_name = "Mircea"
+#		dynasty = "Basarab"
+#		birth_Date = 1355.1.1
+#		death_date = 1418.1.1
+#		claim = 95
+#		ADM = 3
+#		DIP = 3
+#		MIL = 2
+#	}
+#}
+
+#1397.1.1 = {
+#	heir = {
+#		name = "Mihail"
+#		monarch_name = "Mihail"
+#		dynasty = "Basarab"
+#		birth_Date = 1390.1.1
+#		death_date = 1420.8.1
+#		claim = 95
+#		ADM = 2
+#		DIP = 1
+#		MIL = 2
+#	}
+#}
+
+#1408.1.1 = {
+#	heir = {
+#		name = "Radu"
+#		monarch_name = "Radu II Chelul"
+#		dynasty = "Basarab"
+#		birth_date = 1400.1.1
+#		death_date = 1427.1.1
+#		claim = 95
+#		ADM = 1
+#		DIP = 4
+#		MIL = 1
+#	}
+#}
+
+#1420.1.1 = {
+#}
+
+#1422.1.1 = {
+#}
+
+#1431.1.1 = {
+#}
+
+#1436.12.1 = {
+#}
+
+#1442.1.1 = {
+#}
+
+#1443.1.1 = {
+#	heir = {
+#		name = "Vlad"
+#		monarch_name = "Vlad III Tepes"
+#		dynasty = "Draculesti"
+#		birth_Date = 1431.1.1
+#		death_date = 1476.1.1
+#		claim = 95
+#		ADM = 2
+#		DIP = 1
+#		MIL = 6
+#	}
+#}
+
+#1447.1.1 = {
+#	heir = {
+#		name = "Vlad"
+#		monarch_name = "Vlad III Tepes"
+#		dynasty = "Draculesti"
+#		birth_Date = 1431.1.1
+#		death_date = 1476.1.1
+#		claim = 95
+#		ADM = 2
+#		DIP = 1
+#		MIL = 6
+#	}
+#}
+
+#1456.1.1 = {
+#} # Vlad the Impaler
+
+#1456.4.1 = {
+#}
+
+#1462.11.1 = {
+#}
+
+#1475.1.1 = {
+#}
+
+#1477.11.1 = {
+#}
+
+#1482.3.1 = {
+#}
+
+#1495.9.17 = {
+#}
+
+#1508.4.2 = {
+#}
+
+#1521.9.16 = {
+#	heir = {
+#		name = "Vintila de la Slatina"
+#		monarch_name = "Vintila de la Slatina"
+#		dynasty = "Draculesti"
+#		birth_date = 1510.1.1
+#		death_date = 1535.1.1
+#		claim = 95
+#		adm = 0
+#		dip = 3
+#		mil = 0
+#	}
+#}
+#1530.1.2 = {
+#	government = monarchy
+#	add_government_reform = Pol_Succession1
+#	add_government_reform = Pol_Assembly1
+#	add_government_reform = Pol_Nobility1
+#	#set_country_flag = turkish_vassal
+#	#set_key = { lhs = centralization_decentralization value = 1 }
+#	add_absolutism = -100
+#	add_absolutism = 40
+#}
+
+#1545.3.18 = {
+#}
+
+#1559.9.22 = {
+#}
+
+#1568.6.15 = {
+#}
+
+#1577.6.26 = {
+#}
+
+#1591.2.1 = {
+#}
+
+#1602.8.20 = {
+#}
+
+#1623.8.2 = {
+#}
+
+#1627.11.14 = {
+#}
+
+#1632.7.30 = {
+#}
+
+#1654.4.20 = {
+#}
+
+#1658.3.2 = {
+#}
+
+#1659.1.1 = {
+#	capital = 161
+#}
+
+#1674.11.2 = {
+#}
+
+#1678.11.2 = {
+#}
+
+#1688.11.10 = {
+#}
+
+#1714.4.7 = {
+#}
+
+#1730.9.15 = {
+#}
+
+#1763.3.21 = {
+#}
+
+#1768.10.29 = {
+#}
+
+#1774.9.27 = {
+#}
+
+#1782.1.1 = {
+#}
+
+#1793.1.1 = {
+#}
+
+#1796.8.30 = {
+#}
+
+#1797.12.5 = {
+#}
+
+#1799.3.3 = {
+#}
+
+#1801.10.22 = {
+#}
+
+#1812.9.10 = {
+#}
+
+#1818.10.14 = {
+#}

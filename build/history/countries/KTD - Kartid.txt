@@ -1,0 +1,41 @@
+# KTD - Kartid (Herat)
+
+government = monarchy
+add_government_reform = Pol_Succession1
+add_government_reform = Pol_Assembly1
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+government_rank = 1 #KINGDOM
+mercantilism = 0.0
+technology_group = western
+primary_culture = greco_bactrian
+religion = lollard
+capital = 457
+
+1000.1.1 = {
+	add_country_modifier = { name = title_3 duration = -1 }
+	set_country_flag = title_3
+	#set_key = { lhs = centralization_decentralization value = 5 }
+	add_absolutism = -100
+	add_absolutism = 15
+}
+
+1356.1.1 = {
+	monarch = {
+		name = "Diodotus"
+		dynasty = Diodotid
+		culture = greek
+		birth_date = 1326.2.5
+		ADM = 5
+		DIP = 3
+		MIL = 6
+	}
+	define_ruler_to_general = {
+		fire = 5
+		shock = 4
+		manuever = 3
+		siege = 3
+	}
+	add_ruler_personality = conqueror_personality
+	add_ruler_personality = lawgiver_personality
+}

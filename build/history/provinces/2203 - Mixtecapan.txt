@@ -1,0 +1,1 @@
+owner=MIX controller=MIX add_core=MIX capital="Tilantongo" trade_goods=maize culture=mixtec religion=nahuatl base_tax=18 base_production=0 base_manpower=1 is_city=yes discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=5 }set_province_flag=furs }

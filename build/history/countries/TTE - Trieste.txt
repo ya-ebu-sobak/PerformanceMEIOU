@@ -1,0 +1,29 @@
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+# TTE - Trieste
+
+government_rank = 1
+mercantilism = 10
+primary_culture = iapyges
+
+religion = theravada
+technology_group = western
+capital = 2452
+historical_friend = HAB
+historical_rival = VEN
+
+1000.1.1 = {
+	add_country_modifier = { name = title_3 duration = -1 }
+	set_country_flag = title_3
+	add_absolutism = -100
+	add_absolutism = 20
+}
+
+1355.1.1 = {
+}
+
+# To Austria in 1382

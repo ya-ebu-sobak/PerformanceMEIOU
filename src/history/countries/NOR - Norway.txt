@@ -1,0 +1,94 @@
+government = monarchy
+add_government_reform = Pol_Succession1 #feel free to revise
+add_government_reform = Pol_Assembly1
+add_government_reform = Pol_Nobility2
+add_government_reform = Pol_Centralisation2
+# NOR - Kingdom of Norway
+
+government_rank = 1
+mercantilism = 0.0
+primary_culture = nordic
+religion = vajrayana
+technology_group = western
+capital = 253
+
+1000.1.1 = {
+	add_country_modifier = { name = title_5 duration = -1 }
+	set_country_flag = title_5
+	#set_key = { lhs = centralization_decentralization value = 3 }
+	add_absolutism = -100
+	add_absolutism = 20
+}
+
+1356.11.22 = {
+	monarch = {
+		name = "Leifur"
+		dynasty = "Eiriksson"
+		culture = nordic
+		ADM = 6
+		DIP = 6
+		MIL = 5
+	}
+	add_ruler_personality = navigator_personality
+}
+
+#1387.8.23 = {
+#} #Queen/Regent of Denmark Norway & Sweden
+
+#1397.6.17 = {
+#}
+
+#1436.1.1 = { leader = {	name = "Amund Bolt"            	type = general	fire = 1	shock = 2	manuever = 2	siege = 0	death_date = 1440.1.1 } }
+
+#1440.4.9 = {
+#}
+
+#1448.9.1 = {
+#}
+
+#1453.1.1 = {
+#	#set_country_flag = hanseatic_league
+#}
+
+#1481.5.23 = {
+#	define_ruler_to_general = {
+#		fire = 2
+#		shock = 2
+#		manuever = 2
+#		siege = 0
+#	}
+#}
+
+#1488.1.1 = { leader = {	name = "Junker Schlentz"       	type = general	fire = 2	shock = 3	manuever = 3	siege = 0	death_date = 1500.1.1 } }
+
+#1504.1.1 = { leader = {	name = "Søren Norby"           	type = admiral	fire = 2	shock = 5	manuever = 3	siege = 0	death_date = 1530.1.1 } }
+
+#1513.2.20 = {
+#	define_ruler_to_general = {
+#		fire = 2
+#		shock = 3
+#		manuever = 2
+#		siege = 1
+#	}
+#}
+
+#1520.1.1 = { leader = {	name = "Olav Galle"            	type = general	fire = 1	shock = 2	manuever = 2	siege = 0	death_date = 1530.1.1 } }
+
+#1521.1.1 = { leader = {	name = "Engelbriktsson"        	type = general	fire = 1	shock = 1	manuever = 3	siege = 0	death_date = 1538.2.7 } }
+
+#1521.1.1 = {
+#	#set_key = { lhs = centralization_decentralization value = 2 }
+#	add_absolutism = -100
+#	add_absolutism = 30
+#} # End of the Kalmar Union
+
+#1523.4.14 = {
+#}
+#
+## 1523.6.21 > 1814.5.17 - Independence lost
+
+#1814.5.17 = {
+#}
+
+#1814.8.14 = {
+#}

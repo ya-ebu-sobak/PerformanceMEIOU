@@ -1,0 +1,1 @@
+capital="Igneri" trade_goods=unknown culture=arawak religion=iocauna hre=no base_tax=4 base_production=0 base_manpower=0 native_size=35 native_ferocity=2 native_hostileness=5 450.1.1={add_province_triggered_modifier=land2x set_province_flag=TN_Island set_province_flag=TN_Harbour_Minor set_province_flag=TN_Natural_Minor set_variable={which=acp value=2 }}

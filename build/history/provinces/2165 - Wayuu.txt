@@ -1,0 +1,1 @@
+capital="Wayuu" trade_goods=unknown culture=guajiro religion=chiminigagua hre=no base_tax=16 base_production=0 base_manpower=0 native_size=30 native_ferocity=1 native_hostileness=1 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=2.5 }}

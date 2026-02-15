@@ -1,0 +1,194 @@
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+#URB - Urbino
+
+government_rank = 1
+mercantilism = 0.0
+technology_group = western
+primary_culture = piceni
+religion = theravada
+capital = 1414	# Urbino
+#fixed_capital = 1414
+add_army_professionalism = 0.05
+
+1000.1.1 = {
+	add_country_modifier = { name = title_1 duration = -1 }
+	set_country_flag = title_1
+	#set_key = { lhs = centralization_decentralization value = 4 }
+	add_absolutism = -100
+	add_absolutism = 20
+}
+
+#Counts of Urbino
+1322.1.1 = {
+}
+
+#1360.1.1 = {
+#	heir = {
+#		name = "Antonio"
+#		monarch_name = "Antonio"
+#		dynasty = "da Montefeltro"
+#		birth_date = 1350.1.1
+#		death_date = 1404.1.1
+#		claim = 95
+#		DIP = 4
+#		ADM = 3
+#		MIL = 4
+#	}
+#}
+
+#1363.1.1 = {
+#}
+
+#1377.1.1 = {
+#	heir = {
+#		name = "Gidantonio"
+#		monarch_name = "Gidantonio"
+#		dynasty = "da Montefeltro"
+#		birth_date = 1377.1.1
+#		death_date = 1443.2.1
+#		claim = 95
+#		ADM = 2
+#		DIP = 3
+#		MIL = 2
+#	}
+#}
+
+#1404.1.1 = {
+#}
+
+#1428.1.1 = {
+#	heir = {
+#		name = "Oddantonio"
+#		monarch_name = "Oddantonio"
+#		dynasty = "da Montefeltro"
+#		birth_date = 1428.1.1
+#		death_date = 1444.7.22
+#		claim = 95
+#		ADM = 1
+#		DIP = 4
+#		MIL = 3
+#	}
+#}
+#
+##Dukes of Urbino
+#1443.2.1 = {
+#	remove_country_modifier = title_1 clr_country_flag = title_1 add_country_modifier = { name = title_3 duration = -1 }
+#	set_country_flag = title_3
+#	heir = {
+#		name = "Federigo"
+#		monarch_name = "Federigo III"
+#		dynasty = "da Montefeltro"
+#		birth_date = 1422.6.7
+#		death_date = 1482.9.10
+#		claim = 95
+#		ADM = 3
+#		DIP = 3
+#		MIL = 3
+#	}
+#}
+
+#1444.7.22 = {
+#}
+
+#1472.1.17 = {
+#	heir = {
+#		name = "Guidobaldo"
+#		monarch_name = "Guidobaldo"
+#		dynasty = "da Montefeltro"
+#		birth_date = 1472.1.17
+#		death_date = 1508.4.10
+#		claim = 95
+#		ADM = 3
+#		DIP = 3
+#		MIL = 3
+#	}
+#}
+
+#1482.9.10 = {
+#}
+
+#1490.3.22 = {
+#	heir = {
+#		name = "Francesco"
+#		monarch_name = "Francesco"
+#		dynasty = "da Montefeltro"
+#		birth_date = 1490.3.22
+#		death_date = 1538.10.20
+#		claim = 95
+#		ADM = 3
+#		DIP = 3
+#		MIL = 3
+#	}
+#}
+
+#1502.1.1 = {
+#}
+
+#1503.8.19 = {
+#	heir = {
+#		name = "Francesco"
+#		monarch_name = "Francesco"
+#		dynasty = "da Montefeltro"
+#		birth_date = 1490.3.22
+#		death_date = 1538.10.20
+#		claim = 95
+#		ADM = 3
+#		DIP = 3
+#		MIL = 3
+#	}
+#}
+
+#1508.4.11 = {
+#}
+
+#1516.5.30 = {
+#} #Same as Lorenzo II di Medici of Florence
+
+#1519.5.4 = {
+#}
+
+#1521.12.22 = {
+#} #Same as above, restored
+
+#1523.1.1 = {
+#	set_country_flag = urbino_moved_to_pesaro
+#}
+
+#1528.10.20 = {
+#}
+#1530.1.2 = {
+#	government = monarchy
+#	add_government_reform = Pol_Succession1
+#	add_government_reform = Pol_Assembly1
+#	add_government_reform = Pol_Nobility1
+#}
+
+#1549.2.20 = {
+#	heir = {
+#		name = "Francesco Maria"
+#		monarch_name = "Francesco Maria II"
+#		dynasty = "della Rovere"
+#		birth_date = 1549.2.20
+#		death_date = 1631.4.23
+#		claim = 95
+#		ADM = 3
+#		DIP = 3
+#		MIL = 3
+#	}
+#}
+
+#1574.9.28 = {
+#}
+
+#1621.7.25 = {
+#}
+
+#1623.6.29 = {
+#} #Same as above, restored
+#
+##Annexed by Papal States 1631.4.28

@@ -1,0 +1,104 @@
+# 382 - Suriya
+# MEIOU-GG - Turko-Mongol mod
+
+owner = FAD
+controller = FAD
+add_core = FAD
+
+capital = "Dimashq" # Darmsuq in Syriac
+trade_goods = cotton #steel
+culture = syriac
+
+religion = jewish
+
+hre = no
+
+base_tax = 13
+base_production = 5
+base_manpower = 2
+
+is_city = yes
+set_key = { lhs = Infra_Amenities value = 3 }
+#corporation_guild = yes
+#marketplace = yes
+set_key = { lhs = Infra_Pathing value = 2 }
+#temple = yes
+fort_14th = yes
+set_province_flag = small_university
+
+discovered_by = muslim
+discovered_by = eastern
+discovered_by = byzantine
+discovered_by = western
+discovered_by = ottoman
+
+450.1.1 = {
+    add_province_triggered_modifier = land2x
+    set_province_flag = TN_Major
+	# Commercial
+	# Features
+	set_province_flag = TN_Natural_Major
+	set_province_flag = TN_Silk
+	set_key = { lhs = pop_level value = 5 }
+	add_permanent_province_modifier = {
+		name = urban_goods_steel
+		duration = -1
+	}
+	set_province_flag = silk_road_town
+	#add_permanent_province_modifier = {
+	#	name = "damas_silk_road"
+	#	duration = -1
+	#}
+	set_province_flag = qanat
+}
+#1500.3.3 = {
+#	base_tax = 17
+#	base_production = 0
+#}
+#1516.1.1 = {
+#	add_core = FAD
+#}
+#1516.11.8 = {
+#	controller = FAD
+#}
+#1517.4.13 = {
+#	owner = FAD
+#	remove_core = MAM
+#} # Conquered by Ottoman troops
+#1520.1.1 = {
+#	unrest = 4
+#} # Revolt against Ottoman rule
+#1521.1.1 = {
+#	unrest = 0
+#}
+#1530.1.3 = {
+#	set_key = { lhs = Infra_Pathing value = 0 }
+#	set_key = { lhs = Infra_Pathing value = 3 }
+#	#weapons = yes
+#}
+#1530.1.5 = {
+#	owner = FAD
+#	controller = FAD
+#	remove_core = TUR
+#}
+#1531.1.1 = {
+#	owner = FAD
+#	controller = FAD
+#	add_core = FAD
+#}
+#1771.1.1 = {
+#	unrest = 4
+#} # Ali Bey gained control of Syria, reconstituting the Mamluk state
+#1772.1.1 = {
+#	unrest = 0
+#}
+#1831.1.1 = {
+#	controller = FAD
+#}
+#1833.6.1 = {
+#	owner = FAD
+#}
+#1841.2.1 = {
+#	owner = FAD
+#	controller = FAD
+#} # Part of the Ottoman Empire

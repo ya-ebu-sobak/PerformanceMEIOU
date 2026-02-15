@@ -1,0 +1,1 @@
+owner=CJM controller=CJM add_core=CJM capital="Huamachugo" trade_goods=maize culture=culle religion=inti hre=no base_tax=9 base_production=0 base_manpower=0 is_city=yes set_variable={which=gch value=2 }discovered_by=south_american 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=4 }set_variable={which=ami value=5.000 }set_province_flag=coal }

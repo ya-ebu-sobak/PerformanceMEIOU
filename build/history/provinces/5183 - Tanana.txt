@@ -1,0 +1,1 @@
+culture=muisca religion=chiminigagua 

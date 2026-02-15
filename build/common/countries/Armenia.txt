@@ -1,0 +1,89 @@
+# Armenia
+# ARM
+
+graphical_culture = easterngfx
+
+color = { 45 68 47 }
+
+historical_idea_groups = {
+	aristocracy_ideas
+	fortification_ideas
+	leadership_ideas
+}
+
+historical_units = { #Caucasian group
+	eastern_mourtatoi_infantry
+	eastern_mountain_nomad_cavalry
+	eastern_skoutatoi_infantry
+	eastern_pronoia_cavalry
+	eastern_hand_gunner
+	eastern_deli_cavalry
+	eastern_draby_infantry
+	eastern_cossack_cavalry
+	eastern_drabant_infantry
+	eastern_light_cossack_cavalry
+	eastern_grenadier_infantry
+	eastern_pancerni_cavalry
+	eastern_platoon_infantry
+	eastern_carabinier_cavalry
+	eastern_skirmisher_infantry
+	eastern_uhlan_cavalry
+	eastern_rifled_infantry
+	eastern_impulse_infantry
+	eastern_lancer_cavalry
+	eastern_breech_infantry
+}
+
+
+monarch_names = {
+	# Armenian
+	"Orontes" = 50
+	"Artaxias" = 40
+	"Tigranes" = 30
+	"Artavasdes" = 20
+	"Artasyrus" = 20
+	"Vahagn" = 10
+	"Perdiccas" = 10
+	"Mithrenes" = 10
+	"Sames" = 10
+	"Abdissares" = 10
+	"Sanatruk" = 10
+	"Parthamasiris" = 10
+	"Khosrov" = 10
+	# Urartu
+	"Arame" = 10
+	"Argishti" = 10
+	"Ishpuini" = 10
+	"Lutipri" = 10
+	"Menua" = 10
+	"Sarduri #4" = 10
+	"Rusa #3" = 10
+
+
+	"Yesfir" = -1
+	"Zareen"  = -1
+	"Zhaleh" = -1
+	"Nahid" = -1
+	"Banu" = -1
+	"Esta" = -1
+	"Jaleh" = -1
+
+}
+
+leader_names = {
+	"the Armenian" "of Armavir" "of Oromantide" "of Tigranocerbi" "the One-Eyed" "the Wise" "the Black" "the Older" "the Strong" "Raven" "the Eagle" "the Lion"
+	"Artashesoi" "Yervanduni" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+}
+
+ship_names = {
+	Khaldi Aramazd Artinis Selardi Saris Aramazd Anadatus Anahit Mihr Omanos Spandaramet Tiur Tsovinar Vahagn Astghik
+	Barsamin Nane Shahapet Devs Aralez Nhang Piatek Vishap Ara Aram
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Ships of $PROVINCE$"
+}

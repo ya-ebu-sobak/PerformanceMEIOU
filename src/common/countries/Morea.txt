@@ -1,0 +1,193 @@
+# Country Name: Please see filename.
+
+graphical_culture = easterngfx
+
+color = { 100 5 5 } # Dark variation of Byzantium colour
+
+revolutionary_colors = { 5  8  5 }
+
+historical_idea_groups = {
+	fortification_ideas
+	professional_army_ideas
+}
+
+historical_units = { # Greek Group
+	eastern_toxotai_infantry
+	eastern_horse_archer_cavalry
+	eastern_skoutatoi_infantry
+	eastern_pronoia_cavalry
+	eastern_latinikon_infantry
+	eastern_deli_cavalry
+	eastern_draby_infantry
+	eastern_pomeste_cavalry
+	eastern_drabant_infantry
+	eastern_light_cossack_cavalry
+	eastern_slavic_western_infantry
+	eastern_reiter_cavalry
+	eastern_regular_infantry
+	eastern_armeblanche_cavalry
+	eastern_bayonet_infantry
+	eastern_uhlan_cavalry
+	eastern_drill_infantry
+	eastern_columnar_infantry
+	eastern_lancer_cavalry
+	eastern_breech_infantry
+}
+
+monarch_names = {
+	"Eurysthenes" = 1
+	"Agis" = 1
+	"Labotas" = 1
+	"Agesilaos" = 1
+	"Polydoros" = 1
+	"Leon" = 1
+	"Anaxandridas" = 1
+	"Leonidas" = 1
+	"Akrotatos" = 1
+	"Areus" = 1
+	"Pleistonanax" = 1
+	"Damaratos" = 1
+	"Ariston" = 1
+	"Eudamidas" = 1
+	"Diotimus" = 1
+	"Telekles" = 1
+	"Anaxicrates" = 1
+	"Aristonymos" = 1
+	"Philokrates" = 1
+	"Democles" = 1
+	"Eubulos" = 1
+	"Diognetus" = 1
+	"Arrheneides" = 1
+	"Thymochares" = 1
+	"Pheidostratos" = 1
+	"Lysiades" = 1
+	"Eurykleides" = 1
+	"Nicetes" = 1
+	"Demetrios" = 1
+	"Philocrates" = 1
+	"Diognetus" = 1
+	"Cranaus" = 1
+	"Amphictyon" = 1
+	"Erechtheus" = 1
+	"Aegeus" = 1
+	"Aristocles" = 1
+	"Critias" = 1
+	"Eucrates" = 1
+	"Solon" = 1
+	"Philippus" = 1
+	"Archestratidas" = 1
+	"Hippocleides" = 1
+	"Thericles" = 1
+	"Hippias" = 1
+	"Cleisthenes" = 1
+	"Pisistratus" = 1
+	"Hermocreon" = 1
+	"Aristides" = 1
+	"Philocrates" = 1
+	"Hypsichides" = 1
+	"Phaedon" = 1
+	"Euphemus" = 1
+	"Tisandrus" = 1
+	"Alexias" = 1
+	"Demostratos" = 1
+	"Charisandrus" = 1
+	"Lysimachides" = 1
+	"Euainetos" = 1
+	"Kimon" = 1
+	"Diotimus" = 1
+	"Telekles" = 1
+	"Anaxicrates" = 1
+	"Aristonymos" = 1
+	"Philokrates" = 1
+	"Democles" = 1
+	"Eubulos" = 1
+	"Diognetus" = 1
+	"Arrheneides" = 1
+	"Thymochares" = 1
+	"Pheidostratos" = 1
+	"Lysiades" = 1
+	"Eurykleides" = 1
+	"Nicetes" = 1
+	"Kleomenes" = 1
+	"Pausanias" = 1
+	"Kleombrotos" = 1
+	"Prokles" = 1
+	"Soos" = 1
+	"Eurypon" = 1
+	"Polydektes" = 1
+	"Eunomos" = 1
+	"Charilaos" = 1
+	"Nikander" = 1
+	"Theopompos" = 1
+	"Zeuxidamos" = 1
+	"Anaxidamos" = 1
+	"Archidamos" = 1
+	"Anaxilas" = 1
+	"Leotychidas" = 1
+	"Hippokratides" = 1
+	"Agasikles" = 1
+	"Lykourgos" = 1
+	"Pelops" = 1
+	"Machanidas" = 1
+	"Nabis" = 1
+	"Lakonikos" = 1
+	"Xanthippos" = 1
+	"Menelaos" = 1
+	"Lysander" = 1
+	"Chilon" = 1
+	"Chionis" = 1
+	"Dorieus" = 1
+	"Pleistarchos" = 1
+	"Agesipolis" = 1
+	"Kleonymos" = 1
+
+	"Achaia" = -1
+	"Agapia" = -1
+	"Anteia" = -1
+	"Basiane" = -1
+	"Caleope" = -1
+	"Chione" = -1
+	"Demophile" = -1
+	"Dynamene" = -1
+	"Harmonia" = -1
+	"Heliodora" = -1
+	"Hyrmina" = -1
+	"Ione" = -1
+	"Kassandra" = -1
+	"Kleopatra" = -1
+	"Klymene" = -1
+	"Lasthena" = -1
+	"Marpessa" = -1
+	"Nikaia" = -1
+	"Pelopia" = -1
+	"Rhea" = -1
+	"Rhodope" = -1
+	"Sophia" = -1
+	"Thaleia" = -1
+	"Zita" = -1
+}
+
+leader_names = {
+	"of Abonuteichos" "Socraticus" "Tacticus" "Aristides" "of Aphrodisias" "of Pherae" "Grammaticus" "Rhodius" "of Cyrrhus" "of Tralles" "of Carystus"
+	"of Ascalon" "of Sidon" "of Tyre" "Diogenes" "Liberalis" "of Phaleron" "of Tyana" "of Telmessus" "of Samos" "of Phlius" "Indicopleustes" "of Rhodes"
+	"Pedanius" "of Lesbos" "Ponticus" "Andronicus" "of Chios" "Alexandrinus" "the Younger" "Scholasticus" "of Aphrodisias"
+	"of Sparta" "of Sparta" "of Sparta" "of Sparta" "of Sparta" "of Sparta" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+}
+
+ship_names = {
+	Zeus Hera Aphrodite Apollo Ares Artemis Athena Demeter Dionysus Hades Hephaestos Hermes Hestia Poseidon
+	Achlys Aether Aion Ananke Chaos Chronos Erebus Eros Gaia Hemera Hypnos Nemesis Nyx Pontus Tartaros Thalassa
+	Thanatos Uranus Koios Kreios Kronos Hyperion Iapetos Oceanos Phoibe Rhea Theia Themis Asteria Atlas Aura
+	Clymene Dione Helios Eurybia Lelantos Leto Menoitios Pallas Perses Prometheus Alcyoneus Chthonius Damysus
+	Mimas Pallas Porphyrion Antaeus Agathodaemon Aegaeon Achelous Benthesikyme Ceto Graeae Delphin Aello
+	Celaeno Aphros Bythos Leucothea Achilles Heracles Aiax Jason Argo Odysseus Orpheus Theseus Aegea Antiope
+	Hippolyta Iphito Marpesia Otrera Penthesilea
+}
+
+army_names = {
+	"Ieros Lochos" "Lochos of $PROVINCE$"
+}
+
+fleet_names = {
+	"Ships of $PROVINCE$"
+}

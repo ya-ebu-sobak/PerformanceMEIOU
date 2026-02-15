@@ -1,0 +1,17 @@
+
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = steppestech
+discovered_by = YUA
+
+1356.1.1 = {
+    add_province_triggered_modifier = land2x
+	discovered_by = ADA
+}
+#1480.1.1 = {
+#	discovered_by = TUR
+#}
+#1488.1.1 = {
+#	discovered_by = POR
+#} # Pêro da Covilhã

@@ -1,0 +1,46 @@
+# 462 - Buzachi
+# MEIOU-GG - Turko-Mongol mod
+
+owner = BLU
+controller = BLU
+add_core = BLU
+add_core = BLU
+
+capital = "Aktau"
+trade_goods = wool #cloth
+culture = east_scythian
+religion = tengri_pagan
+
+base_tax = 2
+base_production = 0
+base_manpower = 0
+
+is_city = yes
+
+discovered_by = steppestech
+discovered_by = YUA
+discovered_by = ottoman
+discovered_by = muslim
+
+200.1.1 = {
+    add_province_triggered_modifier = land2x
+	set_key = { lhs = NM_Ratio value = 60.000 }
+	set_key = { lhs = Prov_TRPow value = 90.000 }
+}
+450.1.1 = {
+    set_province_flag = spices
+	set_key = { lhs = pop_level value = 2 }
+	#set_province_flag = tribals_control_province
+	set_province_flag = mined_goods
+	set_province_flag = salt
+}
+#1670.1.1 = {
+#	owner = BLU
+#	controller = BLU
+#	add_core = BLU
+#	remove_core = KZH
+#	fort_14th = yes
+#} # Khan of Khiva builds Mangyshlak fortress
+#1677.1.1 = {
+#	discovered_by = FRA
+#}

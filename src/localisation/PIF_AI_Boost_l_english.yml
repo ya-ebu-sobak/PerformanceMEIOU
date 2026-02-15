@@ -1,0 +1,5 @@
+﻿l_english:
+
+ ai_debug_2: "[prov_biggesthomeport_1.GetName]\n[prov_biggesthomeport_2.GetName]\n[prov_biggesthomeport_3.GetName]\n[prov_biggesthomecity_1.GetName]\n[prov_biggesthomecity_2.GetName]\n[prov_biggesthomecity_3.GetName]\n[prov_helplessprov_1.GetName]\n[prov_helplessprov_2.GetName]\n[prov_helplessprov_3.GetName]"
+
+ ai_debug_999: "number of global invest launch : [AAA.aiboost_invest_lauched.GetValue]\nnumber of local (ROOT) invest launch : [Root.aiboost_invest_lauched.GetValue]\nCurrent local (ROOT) hold variable valor: [Root.AI_Boost_Money_Hold.GetValue]"

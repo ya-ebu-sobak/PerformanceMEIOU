@@ -1,0 +1,49 @@
+title_1 = {
+	prestige = -0.25
+	
+	picture = "coronet_1_county"
+	
+}
+
+#Marquisate
+title_2 = {
+	prestige = -0.1
+	
+	picture = "coronet_2_marquisate"
+	
+}
+
+#Duchy
+title_3 = {
+	prestige = 0
+	
+	picture = "coronet_3_duchy"
+	
+}
+
+#Principality
+title_4 = {
+	prestige = 0.1
+	diplomats = 1
+	
+	picture = "coronet_4_principality"
+	
+}
+
+#Kingdom
+title_5 = {
+	prestige = 0.15
+	diplomats = 1
+	
+	picture = "coronet_5_kingdom"
+	
+}
+
+#Empire
+title_6 = {
+	prestige = 0.25
+	diplomats = 1
+	
+	picture = "coronet_6_empire"
+	
+}

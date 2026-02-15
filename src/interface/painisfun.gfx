@@ -1,0 +1,28 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "painisfun1_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_painisfun/painisfun1_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "painisfun2_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_painisfun/painisfun2_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "painisfun_centralization"
+		texturefile = "gfx/interface/ideas_EU4/painisfun_centralization.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "pif_london_natural"
+		texturefile = "gfx/interface/ideas_EU4/pif_london_natural.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "pif_farms"
+		texturefile = "gfx/interface/ideas_EU4/pif_farms.dds"
+		alwaystransparent = yes
+	}
+}

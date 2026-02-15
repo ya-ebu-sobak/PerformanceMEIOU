@@ -1,0 +1,25 @@
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+# CHG - ChagataiKhanate
+
+government_rank = 2
+mercantilism = 0.0
+primary_culture = saka
+religion = tengri_pagan
+technology_group = steppestech
+capital = 3292
+
+1000.1.1 = {
+	add_country_modifier = { name = title_5 duration = -1 }
+	set_country_flag = title_5
+	#set_key = { lhs = centralization_decentralization value = 2 }
+	add_absolutism = -100
+	add_absolutism = 30
+	add_adm_tech = 1
+	add_dip_tech = 1
+	add_mil_tech = 3
+}

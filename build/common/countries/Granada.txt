@@ -1,0 +1,91 @@
+#Country Name: Please see filename.
+
+graphical_culture = muslimgfx
+
+# color = { 255 166 201 }
+color = { 155 119 45 }
+
+revolutionary_colors = { 1  0  10 }
+
+historical_idea_groups = {
+	trade_ideas
+	fortification_ideas
+	culture_ideas
+}
+
+historical_units = { #Iberian Muslim group
+	muslim_armored_infantry
+	muslim_faris_cavalry
+	muslim_ghuzat_infantry
+	muslim_jinete_cavalry
+	muslim_rammaha_lancer_cavalry
+	muslim_elchee_infantry
+	muslim_arquebusier
+	muslim_qoorchilar_cavalry
+	muslim_reformed_qizilbash_cavalry
+	muslim_tofangchi_musketeer_infantry
+	muslim_jazayerchi_musketeer_infantry
+	muslim_zanbourak_camel_cavalry
+	muslim_piyadegan_infantry
+	muslim_savaran_saltani_cavalry
+	muslim_taifat_al_rusa_infantry
+	muslim_hunter_cavalry
+	muslim_drill_infantry
+	muslim_columnar_infantry
+	muslim_lancer_cavalry
+	muslim_breech_infantry
+}
+
+monarch_names = {
+	"Abadutiker" = 25
+	"Abararban" = 25
+	"Alucio" = 25
+	"Andobales" = 25
+	"Armitalsko" = 25
+	"Bailar" = 25
+	"Bartar" = 25
+	"Bilinos" = 25
+	"Biurtibes" = 25
+	"Budar" = 25
+	"Cerdubeles" = 25
+	"Edecon" = 25
+	"Eterindu" = 25
+	"Iceatin" = 25
+	"Isbataris" = 25
+	"Katulatin" = 25
+	"Korbis" = 25
+	"Lagunas" = 25
+	"Mandonio" = 25
+	"Seihar" = 25
+	"Selgiterar" = 25
+	"Sosian" = 25
+	"Talskubilos" = 25
+	"Teitebas" = 25
+	"Tibaste" = 25
+	"Turibas" = 25
+	"Unibetin" = 25
+
+	"Ana" = -1
+	"Auruningica" = -1
+	"Himilce" = -1
+	"Sicounin" = -1
+	"Stena" = -1
+}
+
+ship_names = {
+	Astarte Baal "Baalat Gebal" El Eshmun Ibussim Melqart Thammuz Abdalonim Abdeshmun "Abdi-Milki" Abdmelqart Abdosir Aderbaal Adonibaal Ahiram Akbar Aqhat Ashtartyaton
+	Ashtzaph Azemilk Baalhanno Baalshillek Bodashtart Bodeshmun Bodinelqart Bodmelqart Danel Elulaios Eshmunamash Germelqart Kanmi Khilletzbaal Maharbaal Melqartpilles
+	Milkherem Milkpilles Milkyaton Philosir Poumyathon "Rib-Addi" Sakarbaal Tabnit Yehawwielon Yutpan Zimrida
+}
+
+leader_names = {
+	"the Turdetanian" "the Strong" "the Wise" "the Old" "the Black" "the One-Eyed" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

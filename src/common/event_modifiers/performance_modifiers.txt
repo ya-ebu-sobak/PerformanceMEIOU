@@ -1,0 +1,21 @@
+defeated_carthage = {
+	province_warscore_cost = -0.25
+	ae_impact = -0.25
+	trade_efficiency = 0.15
+	core_creation = -0.25
+	overextension_impact_modifier = -0.30
+	}
+colonia = {
+	local_culture_conversion_cost = -0.25
+	local_autonomy = -0.2
+	local_unrest = 15
+	local_missionary_strength = 0.05
+	local_defensiveness = 0.20
+	expand_administration_cost = 0.01
+	local_tolerance_heathen = -2
+	local_tolerance_heretic = -2
+	# local build cost -10%
+	# local industrial district cost = -10%
+	# +10% migration attraction
+	# tribal power reduction
+}

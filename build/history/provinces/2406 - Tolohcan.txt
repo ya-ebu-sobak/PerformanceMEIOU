@@ -1,0 +1,1 @@
+owner=TEP controller=TEP add_core=TEP capital="Tolohcan" trade_goods=maize culture=matlatzinca religion=nahuatl hre=no base_tax=24 base_production=1 base_manpower=1 is_city=yes set_variable={which=gcj value=1 }set_variable={which=gck value=1 }discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_province_flag=TN_Minor set_variable={which=acp value=8 }}

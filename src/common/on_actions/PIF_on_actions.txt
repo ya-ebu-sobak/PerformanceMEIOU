@@ -1,0 +1,3228 @@
+on_yearly_pulse_2 = {
+##ADD1 AI nations have a minimum elite loyalty depending on culture and faith (currently only for nobles)
+	if = {
+		limit = { has_global_flag = pif_loyalty_boost }
+		if = { 
+			limit = { 
+				ai = yes
+				NOT = { government = tribal }
+				}
+			every_owned_province = {
+				if = {
+					limit = { 
+						has_owner_religion = yes
+						has_owner_culture = yes 
+						NOT = { check_key = { lhs = Prov_NOLoy value = 89 } }	
+					}
+					set_key = { lhs = Prov_NOLoy value = 90 }
+				}
+				else_if = {
+					limit = { 
+						has_owner_religion = yes
+						has_owner_accepted_culture = yes 
+						NOT = { check_key = { lhs = Prov_NOLoy value = 59 } }
+					}
+					set_key = { lhs = Prov_NOLoy value = 60 }
+				}
+				else_if = {
+					limit = { 
+						has_owner_religion = yes
+						has_owner_accepted_culture = no 
+						NOT = { check_key = { lhs = Prov_NOLoy value = 29 } }
+					}
+					set_key = { lhs = Prov_NOLoy value = 30 }
+				}
+				else_if = {
+					limit = { 
+						has_owner_religion = no
+						religion_group = owner
+						has_owner_culture = yes 
+						NOT = { check_key = { lhs = Prov_NOLoy value = 69 } }
+					}
+					set_key = { lhs = Prov_NOLoy value = 70 }
+				}
+				else_if = {
+					limit = { 
+						has_owner_religion = no
+						religion_group = owner
+						has_owner_accepted_culture = yes 
+						NOT = { check_key = { lhs = Prov_NOLoy value = 39 } }
+					}
+					set_key = { lhs = Prov_NOLoy value = 40 }
+				}
+				else_if = {
+					limit = { 
+						has_owner_religion = no
+						religion_group = owner
+						has_owner_accepted_culture = no 
+						NOT = { check_key = { lhs = Prov_NOLoy value = 9 } }
+					}
+					set_key = { lhs = Prov_NOLoy value = 10 }
+				}
+				else_if = {
+					limit = { 
+						has_owner_religion = no
+						NOT = { religion_group = owner }
+						has_owner_culture = yes
+						NOT = { check_key = { lhs = Prov_NOLoy value = 59 } }
+					}
+					set_key = { lhs = Prov_NOLoy value = 60 }
+				}
+				else_if = {
+					limit = { 
+						has_owner_religion = no
+						NOT = { religion_group = owner }
+						has_owner_accepted_culture = yes 
+						NOT = { check_key = { lhs = Prov_NOLoy value = 29 } }
+					}
+					set_key = { lhs = Prov_NOLoy value = 30 }
+				}
+				else_if = {
+					limit = { 
+						has_owner_religion = no
+						NOT = { religion_group = owner }
+						has_owner_accepted_culture = no  
+						NOT = { check_key = { lhs = Prov_NOLoy value = 0 } }
+					}
+					set_key = { lhs = Prov_NOLoy value = 0 }
+				}
+			}
+		}
+	}
+##ADD2 AI nations will have a maximum limit on the amount of provincial corruption possible in their provinces which will be inversely proportional to the local state reach
+	if = { 
+		limit = { 
+			has_global_flag = pif_corruption_boost
+			NOT = { religion = theravada }
+			has_institution = Legalism
+		}
+		if = { 
+			limit = { ai = yes }
+			every_owned_province = {
+				if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 100 }
+						check_key = { lhs = Prov_BULoy value = 0 }
+					}
+					set_key = { lhs = Prov_BULoy value = 0 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 99 }
+						check_key = { lhs = Prov_BULoy value = 1 }
+					}
+					set_key = { lhs = Prov_BULoy value = 1 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 98 }
+						check_key = { lhs = Prov_BULoy value = 2 }
+					}
+					set_key = { lhs = Prov_BULoy value = 2 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 97 }
+						check_key = { lhs = Prov_BULoy value = 3 }
+					}
+					set_key = { lhs = Prov_BULoy value = 3 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 96 }
+						check_key = { lhs = Prov_BULoy value = 4 }
+					}
+					set_key = { lhs = Prov_BULoy value = 4 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 95 }
+						check_key = { lhs = Prov_BULoy value = 5 }
+					}
+					set_key = { lhs = Prov_BULoy value = 5 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 94 }
+						check_key = { lhs = Prov_BULoy value = 6 }
+					}
+					set_key = { lhs = Prov_BULoy value = 6 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 93 }
+						check_key = { lhs = Prov_BULoy value = 7 }
+					}
+					set_key = { lhs = Prov_BULoy value = 7 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 92 }
+						check_key = { lhs = Prov_BULoy value = 8 }
+					}
+					set_key = { lhs = Prov_BULoy value = 8 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 91 }
+						check_key = { lhs = Prov_BULoy value = 9 }
+					}
+					set_key = { lhs = Prov_BULoy value = 9 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 90 }
+						check_key = { lhs = Prov_BULoy value = 10 }
+					}
+					set_key = { lhs = Prov_BULoy value = 10 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 89 }
+						check_key = { lhs = Prov_BULoy value = 11 }
+					}
+					set_key = { lhs = Prov_BULoy value = 11 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 88 }
+						check_key = { lhs = Prov_BULoy value = 12 }
+					}
+					set_key = { lhs = Prov_BULoy value = 12 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 87 }
+						check_key = { lhs = Prov_BULoy value = 13 }
+					}
+					set_key = { lhs = Prov_BULoy value = 13 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 86 }
+						check_key = { lhs = Prov_BULoy value = 14 }
+					}
+					set_key = { lhs = Prov_BULoy value = 14 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 85 }
+						check_key = { lhs = Prov_BULoy value = 15 }
+					}
+					set_key = { lhs = Prov_BULoy value = 15 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 84 }
+						check_key = { lhs = Prov_BULoy value = 16 }
+					}
+					set_key = { lhs = Prov_BULoy value = 16 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 83 }
+						check_key = { lhs = Prov_BULoy value = 17 }
+					}
+					set_key = { lhs = Prov_BULoy value = 17 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 82 }
+						check_key = { lhs = Prov_BULoy value = 18 }
+					}
+					set_key = { lhs = Prov_BULoy value = 18 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 81 }
+						check_key = { lhs = Prov_BULoy value = 19 }
+					}
+					set_key = { lhs = Prov_BULoy value = 19 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 80 }
+						check_key = { lhs = Prov_BULoy value = 20 }
+					}
+					set_key = { lhs = Prov_BULoy value = 20 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 79 }
+						check_key = { lhs = Prov_BULoy value = 21 }
+					}
+					set_key = { lhs = Prov_BULoy value = 21 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 78 }
+						check_key = { lhs = Prov_BULoy value = 22 }
+					}
+					set_key = { lhs = Prov_BULoy value = 22 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 77 }
+						check_key = { lhs = Prov_BULoy value = 23 }
+					}
+					set_key = { lhs = Prov_BULoy value = 23 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 76 }
+						check_key = { lhs = Prov_BULoy value = 24 }
+					}
+					set_key = { lhs = Prov_BULoy value = 24 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 75 }
+						check_key = { lhs = Prov_BULoy value = 25 }
+					}
+					set_key = { lhs = Prov_BULoy value = 25 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 74 }
+						check_key = { lhs = Prov_BULoy value = 26 }
+					}
+					set_key = { lhs = Prov_BULoy value = 26 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 73 }
+						check_key = { lhs = Prov_BULoy value = 27 }
+					}
+					set_key = { lhs = Prov_BULoy value = 27 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 72 }
+						check_key = { lhs = Prov_BULoy value = 28 }
+					}
+					set_key = { lhs = Prov_BULoy value = 28 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 71 }
+						check_key = { lhs = Prov_BULoy value = 29 }
+					}
+					set_key = { lhs = Prov_BULoy value = 29 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 70 }
+						check_key = { lhs = Prov_BULoy value = 30 }
+					}
+					set_key = { lhs = Prov_BULoy value = 30 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 69 }
+						check_key = { lhs = Prov_BULoy value = 31 }
+					}
+					set_key = { lhs = Prov_BULoy value = 31 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 68 }
+						check_key = { lhs = Prov_BULoy value = 32 }
+					}
+					set_key = { lhs = Prov_BULoy value = 32 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 67 }
+						check_key = { lhs = Prov_BULoy value = 33 }
+					}
+					set_key = { lhs = Prov_BULoy value = 33 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 66 }
+						check_key = { lhs = Prov_BULoy value = 34 }
+					}
+					set_key = { lhs = Prov_BULoy value = 34 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 65 }
+						check_key = { lhs = Prov_BULoy value = 35 }
+					}
+					set_key = { lhs = Prov_BULoy value = 35 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 64 }
+						check_key = { lhs = Prov_BULoy value = 36 }
+					}
+					set_key = { lhs = Prov_BULoy value = 36 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 63 }
+						check_key = { lhs = Prov_BULoy value = 37 }
+					}
+					set_key = { lhs = Prov_BULoy value = 37 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 62 }
+						check_key = { lhs = Prov_BULoy value = 38 }
+					}
+					set_key = { lhs = Prov_BULoy value = 38 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 61 }
+						check_key = { lhs = Prov_BULoy value = 39 }
+					}
+					set_key = { lhs = Prov_BULoy value = 39 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 60 }
+						check_key = { lhs = Prov_BULoy value = 40 }
+					}
+					set_key = { lhs = Prov_BULoy value = 40 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 59 }
+						check_key = { lhs = Prov_BULoy value = 41 }
+					}
+					set_key = { lhs = Prov_BULoy value = 41 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 58 }
+						check_key = { lhs = Prov_BULoy value = 42 }
+					}
+					set_key = { lhs = Prov_BULoy value = 42 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 57 }
+						check_key = { lhs = Prov_BULoy value = 43 }
+					}
+					set_key = { lhs = Prov_BULoy value = 43 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 56 }
+						check_key = { lhs = Prov_BULoy value = 44 }
+					}
+					set_key = { lhs = Prov_BULoy value = 44 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 55 }
+						check_key = { lhs = Prov_BULoy value = 45 }
+					}
+					set_key = { lhs = Prov_BULoy value = 45 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 54 }
+						check_key = { lhs = Prov_BULoy value = 46 }
+					}
+					set_key = { lhs = Prov_BULoy value = 46 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 53 }
+						check_key = { lhs = Prov_BULoy value = 47 }
+					}
+					set_key = { lhs = Prov_BULoy value = 47 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 52 }
+						check_key = { lhs = Prov_BULoy value = 48 }
+					}
+					set_key = { lhs = Prov_BULoy value = 48 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 51 }
+						check_key = { lhs = Prov_BULoy value = 49 }
+					}
+					set_key = { lhs = Prov_BULoy value = 49 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 50 }
+						check_key = { lhs = Prov_BULoy value = 50 }
+					}
+					set_key = { lhs = Prov_BULoy value = 50 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 49 }
+						check_key = { lhs = Prov_BULoy value = 51 }
+					}
+					set_key = { lhs = Prov_BULoy value = 51 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 48 }
+						check_key = { lhs = Prov_BULoy value = 52 }
+					}
+					set_key = { lhs = Prov_BULoy value = 52 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 47 }
+						check_key = { lhs = Prov_BULoy value = 53 }
+					}
+					set_key = { lhs = Prov_BULoy value = 53 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 46 }
+						check_key = { lhs = Prov_BULoy value = 54 }
+					}
+					set_key = { lhs = Prov_BULoy value = 54 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 45 }
+						check_key = { lhs = Prov_BULoy value = 55 }
+					}
+					set_key = { lhs = Prov_BULoy value = 55 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 44 }
+						check_key = { lhs = Prov_BULoy value = 56 }
+					}
+					set_key = { lhs = Prov_BULoy value = 56 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 43 }
+						check_key = { lhs = Prov_BULoy value = 57 }
+					}
+					set_key = { lhs = Prov_BULoy value = 57 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 42 }
+						check_key = { lhs = Prov_BULoy value = 58 }
+					}
+					set_key = { lhs = Prov_BULoy value = 58 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 41 }
+						check_key = { lhs = Prov_BULoy value = 59 }
+					}
+					set_key = { lhs = Prov_BULoy value = 59 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 40 }
+						check_key = { lhs = Prov_BULoy value = 60 }
+					}
+					set_key = { lhs = Prov_BULoy value = 60 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 39 }
+						check_key = { lhs = Prov_BULoy value = 61 }
+					}
+					set_key = { lhs = Prov_BULoy value = 61 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 38 }
+						check_key = { lhs = Prov_BULoy value = 62 }
+					}
+					set_key = { lhs = Prov_BULoy value = 62 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 37 }
+						check_key = { lhs = Prov_BULoy value = 63 }
+					}
+					set_key = { lhs = Prov_BULoy value = 63 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 36 }
+						check_key = { lhs = Prov_BULoy value = 64 }
+					}
+					set_key = { lhs = Prov_BULoy value = 64 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 35 }
+						check_key = { lhs = Prov_BULoy value = 65 }
+					}
+					set_key = { lhs = Prov_BULoy value = 65 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 34 }
+						check_key = { lhs = Prov_BULoy value = 66 }
+					}
+					set_key = { lhs = Prov_BULoy value = 66 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 33 }
+						check_key = { lhs = Prov_BULoy value = 67 }
+					}
+					set_key = { lhs = Prov_BULoy value = 67 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 32 }
+						check_key = { lhs = Prov_BULoy value = 68 }
+					}
+					set_key = { lhs = Prov_BULoy value = 68 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 31 }
+						check_key = { lhs = Prov_BULoy value = 69 }
+					}
+					set_key = { lhs = Prov_BULoy value = 69 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 30 }
+						check_key = { lhs = Prov_BULoy value = 70 }
+					}
+					set_key = { lhs = Prov_BULoy value = 70 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 29 }
+						check_key = { lhs = Prov_BULoy value = 71 }
+					}
+					set_key = { lhs = Prov_BULoy value = 71 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 28 }
+						check_key = { lhs = Prov_BULoy value = 72 }
+					}
+					set_key = { lhs = Prov_BULoy value = 72 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 27 }
+						check_key = { lhs = Prov_BULoy value = 73 }
+					}
+					set_key = { lhs = Prov_BULoy value = 73 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 26 }
+						check_key = { lhs = Prov_BULoy value = 74 }
+					}
+					set_key = { lhs = Prov_BULoy value = 74 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 25 }
+						check_key = { lhs = Prov_BULoy value = 75 }
+					}
+					set_key = { lhs = Prov_BULoy value = 75 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 24 }
+						check_key = { lhs = Prov_BULoy value = 76 }
+					}
+					set_key = { lhs = Prov_BULoy value = 76 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 23 }
+						check_key = { lhs = Prov_BULoy value = 77 }
+					}
+					set_key = { lhs = Prov_BULoy value = 77 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 22 }
+						check_key = { lhs = Prov_BULoy value = 78 }
+					}
+					set_key = { lhs = Prov_BULoy value = 78 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 21 }
+						check_key = { lhs = Prov_BULoy value = 79 }
+					}
+					set_key = { lhs = Prov_BULoy value = 79 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 20 }
+						check_key = { lhs = Prov_BULoy value = 80 }
+					}
+					set_key = { lhs = Prov_BULoy value = 80 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 19 }
+						check_key = { lhs = Prov_BULoy value = 81 }
+					}
+					set_key = { lhs = Prov_BULoy value = 81 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 18 }
+						check_key = { lhs = Prov_BULoy value = 82 }
+					}
+					set_key = { lhs = Prov_BULoy value = 82 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 17 }
+						check_key = { lhs = Prov_BULoy value = 83 }
+					}
+					set_key = { lhs = Prov_BULoy value = 83 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 16 }
+						check_key = { lhs = Prov_BULoy value = 84 }
+					}
+					set_key = { lhs = Prov_BULoy value = 84 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 15 }
+						check_key = { lhs = Prov_BULoy value = 85 }
+					}
+					set_key = { lhs = Prov_BULoy value = 85 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 14 }
+						check_key = { lhs = Prov_BULoy value = 86 }
+					}
+					set_key = { lhs = Prov_BULoy value = 86 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 13 }
+						check_key = { lhs = Prov_BULoy value = 87 }
+					}
+					set_key = { lhs = Prov_BULoy value = 87 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 12 }
+						check_key = { lhs = Prov_BULoy value = 88 }
+					}
+					set_key = { lhs = Prov_BULoy value = 88 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 11 }
+						check_key = { lhs = Prov_BULoy value = 89 }
+					}
+					set_key = { lhs = Prov_BULoy value = 89 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 10 }
+						check_key = { lhs = Prov_BULoy value = 90 }
+					}
+					set_key = { lhs = Prov_BULoy value = 90 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 9 }
+						check_key = { lhs = Prov_BULoy value = 91 }
+					}
+					set_key = { lhs = Prov_BULoy value = 91 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 8 }
+						check_key = { lhs = Prov_BULoy value = 92 }
+					}
+					set_key = { lhs = Prov_BULoy value = 92 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 7 }
+						check_key = { lhs = Prov_BULoy value = 93 }
+					}
+					set_key = { lhs = Prov_BULoy value = 93 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 6 }
+						check_key = { lhs = Prov_BULoy value = 94 }
+					}
+					set_key = { lhs = Prov_BULoy value = 94 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 5 }
+						check_key = { lhs = Prov_BULoy value = 95 }
+					}
+					set_key = { lhs = Prov_BULoy value = 95 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 4 }
+						check_key = { lhs = Prov_BULoy value = 96 }
+					}
+					set_key = { lhs = Prov_BULoy value = 96 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 3 }
+						check_key = { lhs = Prov_BULoy value = 97 }
+					}
+					set_key = { lhs = Prov_BULoy value = 97 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 2 }
+						check_key = { lhs = Prov_BULoy value = 98 }
+					}
+					set_key = { lhs = Prov_BULoy value = 98 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 1 }
+						check_key = { lhs = Prov_BULoy value = 99 }
+					}
+					set_key = { lhs = Prov_BULoy value = 99 }
+				}    
+				else_if = { 
+					limit = { 
+						check_key = { lhs = Prov_BUPow value = 0 }
+						check_key = { lhs = Prov_BULoy value = 100 }
+					}
+					set_key = { lhs = Prov_BULoy value = 100 }
+				}
+			}
+		}
+	}
+}
+on_yearly_pulse_3 = {
+##ADD3 AI nations now maintain a minimum state reach depending on the in game year
+	if = { 
+		limit = { 
+			has_global_flag = pif_statereach_boost
+			NOT = { religion = theravada }
+			has_institution = Legalism
+		}
+		if = { 
+			limit = { ai = yes }
+			has_institution = Legalism
+			if = { 
+				limit = { 
+					is_year = 1356
+					NOT = { is_year = 1361 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 0 } } }
+					set_key = { lhs = Prov_BUPow value = 0 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1361
+					NOT = { is_year = 1366 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 1 } } }
+					set_key = { lhs = Prov_BUPow value = 1 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1366
+					NOT = { is_year = 1371 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 2 } } }
+					set_key = { lhs = Prov_BUPow value = 2 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1371
+					NOT = { is_year = 1376 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 3 } } }
+					set_key = { lhs = Prov_BUPow value = 3 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1376
+					NOT = { is_year = 1381 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 4 } } }
+					set_key = { lhs = Prov_BUPow value = 4 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1381
+					NOT = { is_year = 1386 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 5 } } }
+					set_key = { lhs = Prov_BUPow value = 5 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1386
+					NOT = { is_year = 1391 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 6 } } }
+					set_key = { lhs = Prov_BUPow value = 6 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1391
+					NOT = { is_year = 1396 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 7 } } }
+					set_key = { lhs = Prov_BUPow value = 7 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1396
+					NOT = { is_year = 1401 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 8 } } }
+					set_key = { lhs = Prov_BUPow value = 8 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1401
+					NOT = { is_year = 1406 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 9 } } }
+					set_key = { lhs = Prov_BUPow value = 9 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1406
+					NOT = { is_year = 1411 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 10 } } }
+					set_key = { lhs = Prov_BUPow value = 10 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1411
+					NOT = { is_year = 1416 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 11 } } }
+					set_key = { lhs = Prov_BUPow value = 11 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1416
+					NOT = { is_year = 1421 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 12 } } }
+					set_key = { lhs = Prov_BUPow value = 12 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1421
+					NOT = { is_year = 1426 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 13 } } }
+					set_key = { lhs = Prov_BUPow value = 13 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1426
+					NOT = { is_year = 1431 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 14 } } }
+					set_key = { lhs = Prov_BUPow value = 14 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1431
+					NOT = { is_year = 1436 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 15 } } }
+					set_key = { lhs = Prov_BUPow value = 15 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1436
+					NOT = { is_year = 1441 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 16 } } }
+					set_key = { lhs = Prov_BUPow value = 16 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1441
+					NOT = { is_year = 1446 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 17 } } }
+					set_key = { lhs = Prov_BUPow value = 17 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1446
+					NOT = { is_year = 1451 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 18 } } }
+					set_key = { lhs = Prov_BUPow value = 18 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1451
+					NOT = { is_year = 1456 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 19 } } }
+					set_key = { lhs = Prov_BUPow value = 19 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1456
+					NOT = { is_year = 1461 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 20 } } }
+					set_key = { lhs = Prov_BUPow value = 20 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1461
+					NOT = { is_year = 1466 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 21 } } }
+					set_key = { lhs = Prov_BUPow value = 21 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1466
+					NOT = { is_year = 1471 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 22 } } }
+					set_key = { lhs = Prov_BUPow value = 22 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1471
+					NOT = { is_year = 1476 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 23 } } }
+					set_key = { lhs = Prov_BUPow value = 23 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1476
+					NOT = { is_year = 1481 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 24 } } }
+					set_key = { lhs = Prov_BUPow value = 24 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1481
+					NOT = { is_year = 1486 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 25 } } }
+					set_key = { lhs = Prov_BUPow value = 25 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1486
+					NOT = { is_year = 1491 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 26 } } }
+					set_key = { lhs = Prov_BUPow value = 26 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1491
+					NOT = { is_year = 1496 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 27 } } }
+					set_key = { lhs = Prov_BUPow value = 27 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1496
+					NOT = { is_year = 1501 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 28 } } }
+					set_key = { lhs = Prov_BUPow value = 28 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1501
+					NOT = { is_year = 1506 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 29 } } }
+					set_key = { lhs = Prov_BUPow value = 29 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1506
+					NOT = { is_year = 1511 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 30 } } }
+					set_key = { lhs = Prov_BUPow value = 30 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1511
+					NOT = { is_year = 1516 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 31 } } }
+					set_key = { lhs = Prov_BUPow value = 31 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1516
+					NOT = { is_year = 1521 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 32 } } }
+					set_key = { lhs = Prov_BUPow value = 32 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1521
+					NOT = { is_year = 1526 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 33 } } }
+					set_key = { lhs = Prov_BUPow value = 33 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1526
+					NOT = { is_year = 1531 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 34 } } }
+					set_key = { lhs = Prov_BUPow value = 34 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1531
+					NOT = { is_year = 1536 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 35 } } }
+					set_key = { lhs = Prov_BUPow value = 35 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1536
+					NOT = { is_year = 1541 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 36 } } }
+					set_key = { lhs = Prov_BUPow value = 36 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1541
+					NOT = { is_year = 1546 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 37 } } }
+					set_key = { lhs = Prov_BUPow value = 37 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1546
+					NOT = { is_year = 1551 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 38 } } }
+					set_key = { lhs = Prov_BUPow value = 38 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1551
+					NOT = { is_year = 1556 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 39 } } }
+					set_key = { lhs = Prov_BUPow value = 39 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1556
+					NOT = { is_year = 1561 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 40 } } }
+					set_key = { lhs = Prov_BUPow value = 40 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1561
+					NOT = { is_year = 1566 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 41 } } }
+					set_key = { lhs = Prov_BUPow value = 41 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1566
+					NOT = { is_year = 1571 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 42 } } }
+					set_key = { lhs = Prov_BUPow value = 42 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1571
+					NOT = { is_year = 1576 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 43 } } }
+					set_key = { lhs = Prov_BUPow value = 43 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1576
+					NOT = { is_year = 1581 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 44 } } }
+					set_key = { lhs = Prov_BUPow value = 44 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1581
+					NOT = { is_year = 1586 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 45 } } }
+					set_key = { lhs = Prov_BUPow value = 45 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1586
+					NOT = { is_year = 1591 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 46 } } }
+					set_key = { lhs = Prov_BUPow value = 46 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1591
+					NOT = { is_year = 1596 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 47 } } }
+					set_key = { lhs = Prov_BUPow value = 47 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1596
+					NOT = { is_year = 1601 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 48 } } }
+					set_key = { lhs = Prov_BUPow value = 48 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1601
+					NOT = { is_year = 1606 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 49 } } }
+					set_key = { lhs = Prov_BUPow value = 49 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1606
+					NOT = { is_year = 1611 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 50 } } }
+					set_key = { lhs = Prov_BUPow value = 50 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1611
+					NOT = { is_year = 1616 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 51 } } }
+					set_key = { lhs = Prov_BUPow value = 51 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1616
+					NOT = { is_year = 1621 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 52 } } }
+					set_key = { lhs = Prov_BUPow value = 52 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1621
+					NOT = { is_year = 1626 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 53 } } }
+					set_key = { lhs = Prov_BUPow value = 53 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1626
+					NOT = { is_year = 1631 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 54 } } }
+					set_key = { lhs = Prov_BUPow value = 54 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1631
+					NOT = { is_year = 1636 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 55 } } }
+					set_key = { lhs = Prov_BUPow value = 55 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1636
+					NOT = { is_year = 1641 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 56 } } }
+					set_key = { lhs = Prov_BUPow value = 56 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1641
+					NOT = { is_year = 1646 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 57 } } }
+					set_key = { lhs = Prov_BUPow value = 57 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1646
+					NOT = { is_year = 1651 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 58 } } }
+					set_key = { lhs = Prov_BUPow value = 58 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1651
+					NOT = { is_year = 1656 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 59 } } }
+					set_key = { lhs = Prov_BUPow value = 59 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1656
+					NOT = { is_year = 1661 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 60 } } }
+					set_key = { lhs = Prov_BUPow value = 60 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1661
+					NOT = { is_year = 1666 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 61 } } }
+					set_key = { lhs = Prov_BUPow value = 61 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1666
+					NOT = { is_year = 1671 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 62 } } }
+					set_key = { lhs = Prov_BUPow value = 62 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1671
+					NOT = { is_year = 1676 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 63 } } }
+					set_key = { lhs = Prov_BUPow value = 63 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1676
+					NOT = { is_year = 1681 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 64 } } }
+					set_key = { lhs = Prov_BUPow value = 64 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1681
+					NOT = { is_year = 1686 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 65 } } }
+					set_key = { lhs = Prov_BUPow value = 65 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1686
+					NOT = { is_year = 1691 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 66 } } }
+					set_key = { lhs = Prov_BUPow value = 66 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1691
+					NOT = { is_year = 1696 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 67 } } }
+					set_key = { lhs = Prov_BUPow value = 67 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1696
+					NOT = { is_year = 1701 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 68 } } }
+					set_key = { lhs = Prov_BUPow value = 68 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1701
+					NOT = { is_year = 1706 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 69 } } }
+					set_key = { lhs = Prov_BUPow value = 69 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1706
+					NOT = { is_year = 1711 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 70 } } }
+					set_key = { lhs = Prov_BUPow value = 70 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1711
+					NOT = { is_year = 1716 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 71 } } }
+					set_key = { lhs = Prov_BUPow value = 71 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1716
+					NOT = { is_year = 1721 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 72 } } }
+					set_key = { lhs = Prov_BUPow value = 72 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1721
+					NOT = { is_year = 1726 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 73 } } }
+					set_key = { lhs = Prov_BUPow value = 73 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1726
+					NOT = { is_year = 1731 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 74 } } }
+					set_key = { lhs = Prov_BUPow value = 74 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1731
+					NOT = { is_year = 1736 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 75 } } }
+					set_key = { lhs = Prov_BUPow value = 75 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1736
+					NOT = { is_year = 1741 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 76 } } }
+					set_key = { lhs = Prov_BUPow value = 76 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1741
+					NOT = { is_year = 1746 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 77 } } }
+					set_key = { lhs = Prov_BUPow value = 77 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1746
+					NOT = { is_year = 1751 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 78 } } }
+					set_key = { lhs = Prov_BUPow value = 78 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1751
+					NOT = { is_year = 1756 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 79 } } }
+					set_key = { lhs = Prov_BUPow value = 79 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1756
+					NOT = { is_year = 1761 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 80 } } }
+					set_key = { lhs = Prov_BUPow value = 80 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1761
+					NOT = { is_year = 1766 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 81 } } }
+					set_key = { lhs = Prov_BUPow value = 81 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1766
+					NOT = { is_year = 1771 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 82 } } }
+					set_key = { lhs = Prov_BUPow value = 82 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1771
+					NOT = { is_year = 1776 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 83 } } }
+					set_key = { lhs = Prov_BUPow value = 83 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1776
+					NOT = { is_year = 1781 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 84 } } }
+					set_key = { lhs = Prov_BUPow value = 84 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1781
+					NOT = { is_year = 1786 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 85 } } }
+					set_key = { lhs = Prov_BUPow value = 85 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1786
+					NOT = { is_year = 1791 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 86 } } }
+					set_key = { lhs = Prov_BUPow value = 86 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1791
+					NOT = { is_year = 1796 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 87 } } }
+					set_key = { lhs = Prov_BUPow value = 87 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1796
+					NOT = { is_year = 1801 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 88 } } }
+					set_key = { lhs = Prov_BUPow value = 88 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1801
+					NOT = { is_year = 1806 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 89 } } }
+					set_key = { lhs = Prov_BUPow value = 89 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1806
+					NOT = { is_year = 1811 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 90 } } }
+					set_key = { lhs = Prov_BUPow value = 90 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1811
+					NOT = { is_year = 1816 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 91 } } }
+					set_key = { lhs = Prov_BUPow value = 91 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1816
+					NOT = { is_year = 1821 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 92 } } }
+					set_key = { lhs = Prov_BUPow value = 92 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1821
+					NOT = { is_year = 1826 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 93 } } }
+					set_key = { lhs = Prov_BUPow value = 93 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1826
+					NOT = { is_year = 1831 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 94 } } }
+					set_key = { lhs = Prov_BUPow value = 94 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1831
+					NOT = { is_year = 1836 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 95 } } }
+					set_key = { lhs = Prov_BUPow value = 95 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1836
+					NOT = { is_year = 1841 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 96 } } }
+					set_key = { lhs = Prov_BUPow value = 96 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1841
+					NOT = { is_year = 1846 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 97 } } }
+					set_key = { lhs = Prov_BUPow value = 97 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1846
+					NOT = { is_year = 1851 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 98 } } }
+					set_key = { lhs = Prov_BUPow value = 98 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1851
+					NOT = { is_year = 1856 }
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 99 } } }
+					set_key = { lhs = Prov_BUPow value = 99 }
+				}
+			}
+			else_if = { 
+				limit = { 
+					is_year = 1856
+				}
+				every_owned_province = {
+					limit = { NOT = { check_key = { lhs = Prov_BUPow value = 100 } } }
+					set_key = { lhs = Prov_BUPow value = 100 }
+				}
+			}
+		}
+	}
+}
+on_five_year_pulse = {
+		##ADD4 AI nations will automatically recieve major reforms when it reaches a specific technology level linked to it (Tribals and Natives won't be given this feature)
+# Seigneury => Rural Governance
+	if = {
+		limit = {
+			adm_tech = 23
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 	    }
+						 }
+			     }
+			NOT = { Rights_NOGov2Has = yes }
+			NOT = { Rights_NOGov3Has = yes }
+			NOT = { Rights_NOGov4Has = yes }
+			NOT = { Rights_NOGov5Has = yes }
+			NOT = { Rights_NOGov6Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_NOGov2Apply = yes
+	}
+	
+# Nobility => Rural Governance
+	if = {
+		limit = {
+			adm_tech = 37
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_NOGov3Has = yes }
+			NOT = { Rights_NOGov4Has = yes }
+			NOT = { Rights_NOGov5Has = yes }
+			NOT = { Rights_NOGov6Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_NOGov3Apply = yes
+	}
+
+# Aristocracy => Rural Governance
+	if = {
+		limit = {
+			adm_tech = 50
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_NOGov4Has = yes }
+			NOT = { Rights_NOGov5Has = yes }
+			NOT = { Rights_NOGov6Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_NOGov4Apply = yes
+	}
+	
+# Cash Dues => Noble Obligations
+	if = {
+		limit = {
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_NOObl2Has = yes }
+			NOT = { Rights_NOObl3Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_NOObl2Apply = yes
+	}
+	
+# Noble Administration => Noble Obligations
+	if = {
+		limit = {
+			dip_tech = 44
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_NOObl3Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_NOObl3Apply = yes
+	}
+	
+# Extended Levies => Military Organization
+	if = {
+		limit = {
+			mil_tech = 32
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_NOSer2Has = yes }
+			NOT = { Rights_NOSer3Has = yes }
+			NOT = { Rights_NOSer4Has = yes }
+			NOT = { Rights_NOSer5Has = yes }
+			NOT = { Rights_NOSer6Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_NOSer2Apply = yes
+	}
+	
+# Hybrid Military => Military Organization
+	if = {
+		limit = {
+			mil_tech = 36
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_NOSer3Has = yes }
+			NOT = { Rights_NOSer4Has = yes }
+			NOT = { Rights_NOSer5Has = yes }
+			NOT = { Rights_NOSer6Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_NOSer3Apply = yes
+	}
+
+# Career Soldiery => Military Organization
+	if = {
+		limit = {
+			mil_tech = 43
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_NOSer4Has = yes }
+			NOT = { Rights_NOSer5Has = yes }
+			NOT = { Rights_NOSer6Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_NOSer4Apply = yes
+	}
+	
+# Bureaucratic Administration => Military Organization
+	if = {
+		limit = {
+			mil_tech = 48
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_NOSer5Has = yes }
+			NOT = { Rights_NOSer6Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_NOSer5Apply = yes
+	}
+
+# Meritocratic Bureaucracy => Military Organization
+	if = {
+		limit = {
+			has_institution = Meritocracy_Inst
+			mil_tech = 54
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_NOSer6Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_NOSer6Apply = yes
+	}
+	
+# Right of Commerce => Commerce
+	if = {
+		limit = {
+			NOT = { has_institution = Banking }
+			dip_tech = 30
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_BGCom7Has = yes }
+			NOT = { Rights_BGCom8Has = yes }
+			NOT = { Rights_BGCom9Has = yes }
+			NOT = { Rights_BGCom10Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_BGCom7Apply = yes
+	}
+
+# State Tax Farming => Tax Collection
+	if = {
+		limit = {
+			adm_tech = 24
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_BUTax2Has = yes }
+			NOT = { Rights_BUTax3Has = yes }
+			NOT = { Rights_BUTax4Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_BUTax2Apply = yes
+	}
+	
+# Tax Service => Tax Collection
+	if = {
+		limit = {
+			adm_tech = 46
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_BUTax3Has = yes }
+			NOT = { Rights_BUTax4Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_BUTax3Apply = yes
+	}
+	
+# Rational Taxation => Tax Collection
+	if = {
+		limit = {
+			has_institution = Academia
+			adm_tech = 61
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_BUTax4Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_BUTax4Apply = yes
+	}
+	
+# Tax Officials => Direct Taxation
+	if = {
+		limit = {
+			adm_tech = 42
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_BUDir2Has = yes }
+			NOT = { Rights_BUDir3Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_BUDir2Apply = yes
+	}
+	
+# Tax Service => Direct Taxation
+	if = {
+		limit = {
+			adm_tech = 44
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_BUDir3Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_BUDir3Apply = yes
+	}
+
+# Tax Officials => Indirect Taxation
+	if = {
+		limit = {
+			adm_tech = 32
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_BUInd2Has = yes }
+			NOT = { Rights_BUInd3Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_BUInd2Apply = yes
+	}
+	
+# Tax Service => Indirect Taxation
+	if = {
+		limit = {
+			adm_tech = 34
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_BUInd3Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_BUInd3Apply = yes
+	}
+	
+# Volunteers  => Military Service
+	if = {
+		limit = {
+			mil_tech = 33
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_BUSer2Has = yes }
+			NOT = { Rights_BUSer3Has = yes }
+			NOT = { Rights_BUSer4Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_BUSer2Apply = yes
+	}
+	
+# Enlistment  => Military Service
+	if = {
+		limit = {
+			mil_tech = 42
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_BUSer3Has = yes }
+			NOT = { Rights_BUSer4Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_BUSer3Apply = yes
+	}
+	
+# General Conscription  => Military Service
+	if = {
+		limit = {
+			has_institution = Nationalism
+			has_institution = Meritocracy_Inst
+			mil_tech = 59
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Rights_BUSer4Has = yes }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Rights_BUSer4Apply = yes
+	}
+	
+# Restricted Sale => Sale of Office
+	if = {
+		limit = {
+			adm_tech = 20
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUOffice Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUOffice Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUOffice1Apply = yes
+	} 
+	
+# Banned => Sale of Office
+	if = {
+		limit = {
+			adm_tech = 24
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUOffice Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUOffice2Apply = yes
+	} 
+	
+# Formal Contracts => Tax Farming
+	if = {
+		limit = {
+			adm_tech = 19
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUFarm Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUFarm Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUFarm1Apply = yes
+	}
+	
+# Regulated Leases => Tax Farming
+	if = {
+		limit = {
+			adm_tech = 21
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUFarm Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUFarm2Apply = yes
+	}
+	
+# Reversions => Term of Office
+	if = {
+		limit = {
+			adm_tech = 30
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUTenure Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUTenure Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUTenure1Apply = yes
+	}
+	
+# Limited Tenure => Term of Office
+	if = {
+		limit = {
+			adm_tech = 36
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUTenure Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUTenure2Apply = yes
+	}
+	
+# Fees as Income => Official Wages
+	if = {
+		limit = {
+			adm_tech = 16
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUWages Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUWages Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUWages Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUWages1Apply = yes
+	}
+	
+# Living Wage => Official Wages
+	if = {
+		limit = {
+			adm_tech = 38
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUWages Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUWages Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUWages2Apply = yes
+	}
+	
+# Rewards and Incentives => Official Wages
+	if = {
+		limit = {
+			adm_tech = 49
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUWages Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUWages3Apply = yes
+	}
+	
+# Organized Bureaucracy => Bureaucractic Hierarchy
+	if = {
+		limit = {
+			adm_tech = 29
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUHierarchy Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUHierarchy Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUHierarchy1Apply = yes
+	}
+	
+# Advanced Hierarchy => Bureaucractic Hierarchy
+	if = {
+		limit = {
+			adm_tech = 56
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUHierarchy Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUHierarchy2Apply = yes
+	}
+
+# Hire through Reccommendations => Means of Recruitment
+	if = {
+		limit = {
+			adm_tech = 26
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUHire Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUHire Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUHire Lvl=3 } }
+			NOT = { Privilege_Has = { Privilege=BUHire Lvl=4 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUHire1Apply = yes
+	}
+
+# Recommendation for Examinations => Means of Recruitment
+	if = {
+		limit = {
+			adm_tech = 53
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUHire Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUHire Lvl=3 } }
+			NOT = { Privilege_Has = { Privilege=BUHire Lvl=4 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUHire2Apply = yes
+	}
+	
+# Hire through Examinations => Means of Recruitment
+	if = {
+		limit = {
+			adm_tech = 54
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUHire Lvl=3 } }
+			NOT = { Privilege_Has = { Privilege=BUHire Lvl=4 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUHire3Apply = yes
+	}
+	
+# Hire with Review => Means of Recruitment
+	if = {
+		limit = {
+			adm_tech = 59
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUHire Lvl=4 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUHire4Apply = yes
+	}
+	
+# Informal Tests => Civil Examinations
+	if = {
+		limit = {
+			adm_tech = 22
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUExams Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUExams Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUExams Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUExams1Apply = yes
+	}
+	
+# Irregular Examniations => Civil Examinations
+	if = {
+		limit = {
+			adm_tech = 52
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUExams Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUExams Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUExams2Apply = yes
+	}
+	
+# Standardized Exams => Civil Examinations
+	if = {
+		limit = {
+			adm_tech = 58
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUExams Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUExams3Apply = yes
+	}
+	
+# Intermittent Oversight => Institutional Oversight
+	if = {
+		limit = {
+			adm_tech = 42
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUOversight Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUOversight Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUOversight1Apply = yes
+	}
+	
+# Institutional Oversight => Institutional Oversight
+	if = {
+		limit = {
+			adm_tech = 61
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUOversight Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUOversight2Apply = yes
+	}
+	
+# Basic Education => Entry Requirements
+	if = {
+		limit = {
+			adm_tech = 27
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUEnlist Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUEnlist Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUEnlist1Apply = yes
+	}
+	
+# Higher Education => Entry Requirements
+	if = {
+		limit = {
+			adm_tech = 33
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUEnlist Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUEnlist2Apply = yes
+	}
+
+# Adhoc Divisions => Provincial Administration
+	if = {
+		limit = {
+			adm_tech = 31
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUStructure Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUStructure Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUStructure Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUStructure1Apply = yes
+	}
+	
+# Formal Structure => Provincial Administration
+	if = {
+		limit = {
+			adm_tech = 41
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUStructure Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUStructure Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUStructure2Apply = yes
+	}
+	
+# Rational Divisions => Provincial Administration
+	if = {
+		limit = {
+			adm_tech = 57
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUStructure Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUStructure3Apply = yes
+	}
+	
+# Appointed Magistrates => Sovereign Courts
+	if = {
+		limit = {
+			adm_tech = 24
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUCourts Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUCourts Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUCourts Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUCourts1Apply = yes
+	}
+
+# Sovereign Courts and Justice => Sovereign Courts
+	if = {
+		limit = {
+			adm_tech = 31
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUCourts Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUCourts Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUCourts2Apply = yes
+	}
+
+# Universal Law => Sovereign Courts
+	if = {
+		limit = {
+			adm_tech = 60
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUCourts Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUCourts3Apply = yes
+	}
+	
+# Politicised Hire => Bureaucratic Politicisation
+	if = {
+		limit = {
+			adm_tech = 32
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUPolitics Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=BUPolitics Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUPolitics Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUPolitics1Apply = yes
+	}
+	
+# Spoils System => Bureaucratic Politicisation
+	if = {
+		limit = {
+			adm_tech = 37
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUPolitics Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=BUPolitics Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUPolitics2Apply = yes
+	}
+	
+# Independent Service => Bureaucratic Politicisation
+	if = {
+		limit = {
+			adm_tech = 55
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BUPolitics Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BUPolitics3Apply = yes
+	}
+	
+# Systematic Rotation => Regional Tenure
+	if = {
+		limit = {
+			adm_tech = 43
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=BURotate Lvl=1 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_BURotate1Apply = yes
+	}
+	
+# Partial Monopoly => Processing Monopoly
+	if = {
+		limit = {
+			adm_tech = 36
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=NOProcessing Lvl=0 } }
+			NOT = { Privilege_Has = { Privilege=NOProcessing Lvl=1 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_NOProcessing1Apply = yes
+	}
+	
+# Partial Monopoly => Game Monopoly
+	if = {
+		limit = {
+			adm_tech = 36
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=NOGame Lvl=0 } }
+			NOT = { Privilege_Has = { Privilege=NOGame Lvl=1 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_NOGame1Apply = yes
+	}
+	
+# Partial Monopoly => Forestry Monopoly
+	if = {
+		limit = {
+			adm_tech = 36
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=NOForestry Lvl=0 } }
+			NOT = { Privilege_Has = { Privilege=NOForestry Lvl=1 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_NOForestry1Apply = yes
+	}
+	
+# Noble Courts => Seigneurial Courts
+	if = {
+		limit = {
+			adm_tech = 19
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=NOSeigneurial Lvl=0 } }
+			NOT = { Privilege_Has = { Privilege=NOSeigneurial Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=NOSeigneurial Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_NOSeigneurial2Apply = yes
+	}
+	
+# Favoured Outcome => Seigneurial Courts
+	if = {
+		limit = {
+			adm_tech = 23
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=NOSeigneurial Lvl=0 } }
+			NOT = { Privilege_Has = { Privilege=NOSeigneurial Lvl=1 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_NOSeigneurial1Apply = yes
+	}
+	
+# Common Justice => Seigneurial Courts
+	if = {
+		limit = {
+			adm_tech = 30
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=NOSeigneurial Lvl=0 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_NOSeigneurial0Apply = yes
+	}
+	
+# Sovereign Estates => Rural Autonomy
+	if = {
+		limit = {
+			adm_tech = 23
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=0 } }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=3 } }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=4 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_NOAutonomy4Apply = yes
+	}
+	
+# Autonomous Holdings => Rural Autonomy
+	if = {
+		limit = {
+			adm_tech = 45
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=0 } }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=2 } }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=3 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_NOAutonomy3Apply = yes
+	}
+	
+# Empowered Autonomy => Rural Autonomy
+	if = {
+		limit = {
+			adm_tech = 60
+			OR = { has_global_flag = pif_reforms_global
+				   AND = { has_global_flag = pif_reforms_western
+				           OR = {
+									technology_group = western
+									technology_group = eastern
+						 		}
+						 }
+			     }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=0 } }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=1 } }
+			NOT = { Privilege_Has = { Privilege=NOAutonomy Lvl=2 } }
+			NOT = { government = tribal }
+			NOT = { government = native }
+			ai = yes
+			is_emperor_of_china = no
+		}
+		Privilege_NOAutonomy2Apply = yes
+	}
+}
+
+##### added by lug ####
+on_startup = {
+    events = {
+        PIF_Difficulty.1000 # menu
+    }
+}
+on_diplomatic_annex = {
+	events = {
+        PIF_Difficulty.13 # menu
+    }
+}

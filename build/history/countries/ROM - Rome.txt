@@ -1,0 +1,45 @@
+# ROM - Rome
+
+government = republic
+add_government_reform = Pol_Mandate1
+add_government_reform = Pol_Stylings1
+add_government_reform = Pol_ExtraPowers1
+add_government_reform = Pol_Assembly2
+add_government_reform = Pol_TermOfOffice5
+add_government_reform = Pol_Nobility2
+add_government_reform = Pol_Centralisation2
+government_rank = 2
+mercantilism = 0.0
+primary_culture = latin
+religion = orthodox
+technology_group = western
+capital = 2530
+#fixed_capital = 2530 # Roma
+
+historical_rival = MLO
+historical_rival = FIR
+historical_rival = EPI
+historical_rival = CEP
+historical_rival = GEN
+historical_rival = VEN
+historical_rival = PEA
+historical_rival = URB
+
+historical_friend = PRO
+historical_friend = ATH
+
+1000.1.1 = {
+	add_country_modifier = { name = title_5 duration = -1 }
+	add_absolutism = -100
+	add_absolutism = 20
+}
+
+1356.11.22 = {
+	monarch = {
+		name = "Marcus Cassius"
+		culture = latin
+		ADM = 5
+		DIP = 3
+		MIL = 6
+	}
+}

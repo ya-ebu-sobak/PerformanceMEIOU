@@ -1,0 +1,1 @@
+capital="Guanahatabe" trade_goods=unknown culture=arawak religion=iocauna hre=no base_tax=1 base_production=0 base_manpower=0 native_size=35 native_ferocity=1 native_hostileness=5 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=1.5 }}

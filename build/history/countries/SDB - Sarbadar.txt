@@ -1,0 +1,86 @@
+# SDB - Sardabar
+
+government = monarchy
+add_government_reform = Pol_Succession5
+
+add_government_reform = Pol_Assembly1
+add_government_reform = Pol_Nobility3
+add_government_reform = Pol_Centralisation2
+government_rank = 1 #AMIRATE?
+mercantilism = 0.0
+technology_group = muslim
+primary_culture = parthian
+religion = zoroastrian
+capital = 2220
+historical_rival = MZA
+historical_rival = MUZ
+historical_rival = QAR
+
+1000.1.1 = {
+	add_country_modifier = { name = title_2 duration = -1 }
+	set_country_flag = title_2
+	#set_key = { lhs = centralization_decentralization value = 5 }
+	add_absolutism = -100
+	add_absolutism = 0
+}
+
+1356.1.1 = {
+	monarch = {
+		name = "Arsaces"
+		ADM = 5
+		DIP = 3
+		MIL = 6
+		dynasty = "Arsacid"
+	}
+	define_ruler_to_general = {
+		fire = 3
+		shock = 6
+		manuever = 4
+		siege = 6
+	}
+	add_ruler_personality = great_conqueror_personality
+}
+
+#1362.1.1 = {
+#	monarch = {
+#		name = "'Ali-yi" #Forced to seek Timur's help against a Dervish rebellion
+#		ADM = 3
+#		DIP = 4
+#		MIL = 3
+#		dynasty = "Mu'ayyad"
+#	}
+#	add_legitimacy = 20
+#	clr_country_flag = was_shiite
+#	set_country_flag = was_sunni
+#	religion = shiite #Agreed to convert as part of deal with Dervishes who fought for him
+#	clr_country_flag = sufi_influence #Turned against the Dervishes soon after
+#}
+
+#1376.1.1 = { #The Dervishes threw off the Sarbardars with Shah Shuja's support and established their own government
+#	government = theocracy
+#	add_government_reform = Pol_Mediumship1
+#	add_government_reform = Pol_Organisation4
+#	add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation2
+#	add_government_reform = Pol_Assembly1
+#	monarch = {
+#		name = "Rukn al-Din" #Dervish leader
+#		ADM = 2
+#		DIP = 2
+#		MIL = 2
+#	}
+#}
+
+#1377.1.1 = {
+#	government = monarchy
+#	add_government_reform = Pol_Succession1
+#	monarch = {
+#		name = "'Ali-yi" #Returns to power
+#		ADM = 3
+#		DIP = 4
+#		MIL = 3
+#		dynasty = "Mu'ayyad"
+#	}
+#}
+#
+## 1381 - Subjected to Tamerlane

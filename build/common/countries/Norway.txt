@@ -1,0 +1,95 @@
+#Norway
+
+graphical_culture = westerngfx
+
+color = { 53 83 95 }
+
+historical_idea_groups = {
+	naval_ideas
+	trade_ideas
+}
+
+historical_units = { #Scandinavian Group
+	western_halberd_infantry
+	western_hobelar_cavalry
+	western_manatarms_infantry
+	unique_DAN_obudshaer_infantry
+	western_mountedarcher_cavalry
+	western_pike_infantry
+	western_gendarme_cavalry
+	western_charge_infantry
+	western_freeshooter_infantry
+	western_cuirassier_cavalry
+	western_tercio_infantry
+	western_soldaty_infantry
+	western_gallop_cavalry
+	unique_SWE_hakkapeliitta_cavalry
+	western_countermarch_infantry
+	western_volley_infantry
+	unique_SWE_gustavian_infantry
+	western_platoon_infantry
+	western_bayonet_infantry
+	unique_SWE_carolean_infantry
+	western_armeblanche_cavalry
+	western_drill_infantry
+	western_uhlan_cavalry
+	western_impulse_infantry
+	western_lancer_cavalry
+	western_breech_infantry
+}
+
+monarch_names = {
+	"Hardeknud" = 20
+	"Knud" = 20
+	"Gnupa" = 20
+	"Sweyn" = 20
+	"Sigurd" = 20
+	"Horik" = 20
+	"Dan" = 20
+	"Frodi" = 20
+	"Halfdan" = 20
+	"Hrodgar" = 20
+	"Halga" = 20
+	"Hrolfr" = 20
+	"Njord" = 20
+	"Fj?lnir" = 20
+	"Sveigder" = 20
+	"Vanlade" = 20
+	"Visburr" = 20
+	"Domalde" = 20
+	"Domarr" = 20
+	"Dyggve" = 20
+	"Agne" = 20
+	"Aart" = 1
+	"Abbe" = 1
+	"Ade" = 1
+	"Adelmar" = 1
+	"Baldrick" = 1
+
+	"Adel" = -1
+	"Alida" = -1
+	"Sigfreda" = -1
+	"Walkiria" = -1
+	"Rella" = -1
+	"Gundula" = -1
+	"Hilda" = -1
+	"Jutte" = -1
+	"Odilla" = -1
+}
+
+leader_names = {
+	"the Dane" "the Sailor" "" "" "" "" "" "" "" "" "" "" "the Wise" "the Ferocious" "the Strong" "the Wolf" "the Older" "the Younger" "the Good"
+}
+
+ship_names = {
+	Odin Freya Tyr Loki	Thor Heimdahl Beowulf Balder Gungir Slaipnyr Midgard Asgard Frigg Urd Balderus Bous Frigga Fro Gevarus Hotherus Horvendillus Mimingus
+	Satyrus Mithothyn Nanna Ollerus Othinus Rinda Thoro
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

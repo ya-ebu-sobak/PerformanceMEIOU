@@ -1,0 +1,1 @@
+FC_golden_bull_id={monarch_power=ADM always=yes modifier={}}

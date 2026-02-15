@@ -1,0 +1,123 @@
+# 432 - Bandar Abbad
+
+owner = MIH
+controller = MIH
+add_core = MIH
+
+capital = "Qaen"
+trade_goods = palm_date
+culture = hyrcanian
+
+religion = zoroastrian
+
+hre = no
+
+base_tax = 2
+base_production = 0
+base_manpower = 0
+
+is_city = yes
+
+discovered_by = muslim
+discovered_by = indian
+discovered_by = ottoman
+discovered_by = steppestech
+discovered_by = YUA
+
+200.1.1 = {
+    add_province_triggered_modifier = land2x
+	set_key = { lhs = NM_Ratio value = 25.000 }
+	set_key = { lhs = Prov_TRPow value = 35.000 }
+}
+450.1.1 = {
+	set_key = { lhs = pop_level value = 2 }
+	set_province_flag = copper
+	set_province_flag = coal
+	set_province_flag = spices
+	set_province_flag = qanat
+}
+1356.1.1 = {
+	add_core = MIH
+}
+#1393.5.22 = {
+#	owner = MIH
+#	controller = MIH
+#}
+#1444.1.1 = {
+#	owner = MIH
+#	controller = MIH
+#	remove_core = TIM
+#} # Shaybanids break free from the Timurids
+#1458.1.1 = {
+#	controller = MIH
+#	revolt = { }
+#} #Conquered by Black Sheep
+#1459.1.1 = {
+#	controller = MIH
+#} #Civil War
+#1501.1.1 = {
+#	base_tax = 3
+#}
+#1505.1.1 = {
+#	controller = MIH
+#}
+#1507.7.1 = {
+#	owner = MIH
+#	#add_core = MIH
+#} # Conquered by Muhammad Shaybani
+#1510.1.1 = {
+#	controller = MIH
+#}
+#1511.1.1 = {
+#	owner = MIH
+#}
+#1512.1.1 = {
+#	owner = MIH
+#	controller = MIH
+#	add_core = MIH
+#	religion = shiite
+#} # Safawids "form persia"
+##1524.1.1 = {
+##	controller = MIH
+##	revolt = {
+##		type = pretender_rebels
+##		size = 1
+##	}
+##} #Qizilbash Civil War
+#1530.1.1 = {
+#	#add_claim = BUK
+#}
+#1533.1.1 = {
+#	controller = MIH
+#	revolt = { }
+#} #Shah triumphs
+#1585.1.1 = {
+#	controller = MIH
+#} #Uzbeks
+#1590.1.1 = {
+#	controller = MIH
+#} #Returned
+#1677.1.1 = {
+#	discovered_by = FRA
+#}
+#1715.1.1 = {
+#	controller = MIH
+#	revolt = {
+#		type = pretender_rebels
+#	}
+#} # Tribal Uprising
+#1722.1.1 = {
+#	controller = MIH
+#	revolt = { }
+#}
+#1760.1.1 = {
+#	owner = MIH
+#	controller = MIH
+#} #Karim Khan
+#1795.1.1 = {
+#	controller = MIH
+#}
+#1796.1.1 = {
+#	owner = MIH
+#	controller = MIH
+#}

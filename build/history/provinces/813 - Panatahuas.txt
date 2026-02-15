@@ -1,0 +1,1 @@
+owner=CJM controller=CJM add_core=CJM capital="Panatahuas" trade_goods=maize culture=culle religion=inti hre=no base_tax=13 base_production=0 base_manpower=1 is_city=yes set_variable={which=gch value=2 }discovered_by=south_american 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=3.5 }set_province_flag=coal }

@@ -1,0 +1,1 @@
+owner=ACO controller=ACO add_core=ACO capital="Atotonilco" trade_goods=cotton culture=otomi religion=cocijo hre=no base_tax=11 base_production=0 base_manpower=0 is_city=yes discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=6.5 }set_province_flag=mined_goods set_province_flag=obsidian }

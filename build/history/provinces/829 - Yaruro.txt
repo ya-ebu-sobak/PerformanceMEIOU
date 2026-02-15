@@ -1,0 +1,1 @@
+capital="Yaruro" trade_goods=unknown culture=guajiro religion=chiminigagua hre=no base_tax=10 base_production=0 base_manpower=0 native_size=55 native_ferocity=1 native_hostileness=7 450.1.1={add_province_triggered_modifier=land2x set_province_flag=TN_Harbour_Important set_province_flag=TN_Natural_Important set_variable={which=acp value=2 }set_province_flag=coal }

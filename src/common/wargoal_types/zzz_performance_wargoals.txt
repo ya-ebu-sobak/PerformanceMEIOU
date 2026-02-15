@@ -1,0 +1,25 @@
+empire_wargoal = {
+	type = superiority
+	
+	attacker = {
+		badboy_factor = 0.4
+		prestige_factor = 0.5
+		peace_cost_factor = 0.6
+
+		peace_options = {
+			po_demand_provinces
+		}
+	}
+	
+	defender = {
+		badboy_factor = 0.4
+		prestige_factor = 0.5
+		peace_cost_factor = 0.6
+
+		peace_options = {
+			po_demand_provinces
+		}
+	}
+	
+	war_name = PRIMITIVE_WAR_NAME
+}

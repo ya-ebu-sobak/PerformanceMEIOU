@@ -1,0 +1,83 @@
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+# NRM - Alen�on
+
+government_rank = 1
+mercantilism = 0.0
+technology_group = western
+primary_culture = gaul
+religion = theravada
+capital = 168	# Alen�on
+
+1000.1.1 = {
+	add_country_modifier = { name = title_1 duration = -1 }
+	set_country_flag = title_1
+	#set_key = { lhs = centralization_decentralization value = 2 }
+	add_absolutism = -100
+	add_absolutism = 0
+}
+
+
+#1367.1.1 = {
+#}
+
+#1404.1.1 = {
+#}
+
+#1414.1.1 = {
+#	remove_country_modifier = title_1
+#	clr_country_flag = title_1
+#	add_country_modifier = { name = title_3 duration = -1 }
+#	set_country_flag = title_3
+#}
+
+#1415.10.25 = {
+#}
+#
+##1439.1.1 = {
+##	remove_country_modifier = "feudal_structure"
+##	add_country_modifier = {
+##		name = "feudal_army_organisation"
+##		duration = -1
+##	}
+##} # The Birth of a Permanent Taxation System
+#
+##1445.1.1 = {
+##	remove_country_modifier = "feudal_army_organisation"
+##} # The Creation of the First Permanent Army
+
+#1476.1.1 = {
+#}
+
+#1492.1.1 = {
+#}
+
+#1515.1.1 = {
+#	remove_country_modifier = title_3 clr_country_flag = title_3 add_country_modifier = { name = title_3 duration = -1 }
+#	set_country_flag = title_3
+#}
+
+#1525.1.1 = {
+#	clr_country_flag = appanage_subj
+#}
+
+#1589.8.3 = {
+#	government = monarchy
+#	add_government_reform = Pol_Succession1
+#	add_government_reform = Pol_Assembly1
+#	add_government_reform = Pol_Nobility1
+#	remove_country_modifier = title_3 clr_country_flag = title_3 add_country_modifier = { name = title_3 duration = -1 }
+#	set_country_flag = title_3
+#}
+
+#1661.3.9 = {
+#	government = monarchy
+#	add_absolutism = -100
+#	add_absolutism = 70
+#	remove_country_modifier = title_3 clr_country_flag = title_3 add_country_modifier = { name = title_3 duration = -1 }
+#	set_country_flag = title_3
+#}

@@ -1,0 +1,168 @@
+#Country Name: Please see filename.
+
+graphical_culture = muslimgfx
+
+color = { 226 226 192 }
+
+historical_idea_groups = {
+	fortification_ideas
+	diplomacy_ideas
+}
+
+historical_units = {
+#Arab Group
+	muslim_halqa_irregular_infantry
+	muslim_arab_horseman
+	muslim_halqa_regular_infantry
+	muslim_mongol_cavalry
+	muslim_rammaha_lancer_cavalry
+	muslim_ghulam_infantry
+	muslim_arquebusier
+	muslim_qoorchilar_cavalry
+	muslim_reformed_qizilbash_cavalry
+	muslim_jazayerchi_musketeer_infantry
+	muslim_zanbourak_camel_cavalry
+	muslim_piyadegan_infantry
+	muslim_savaran_saltani_cavalry
+	muslim_taifat_al_rusa_infantry
+	muslim_uhlan_cavalry
+	muslim_rifled_infantry
+	muslim_impulse_infantry
+	muslim_lancer_cavalry
+	muslim_breech_infantry
+}
+
+monarch_names = {
+	"Abimelek #1" = 1
+	"Achazyahu" = 20
+	"Adalya'" = 1
+	"Adlai" = 1
+	"Adoniram" = 1
+	"Adoniyah" = 1
+	"Adriel" = 1
+	"Ah'ab" = 1
+	"Aharon" = 1
+	"Anaiah" = 1
+	"Avishay" = 1
+	"Aviyam" = 1
+	"Avshalom" = 1
+	"Achiyah" = 1
+	"Azaryah" = 1
+	"Bet'uel" = 1
+	"Chavaqquq" = 1
+	"Dani'el" = 1
+	"Dawid #1" = 1
+	"Efrayim" = 1
+	"El'azar" = 1
+	"Eli'ezer" = 1
+	"Elnatan" = 1
+	"Enosh" = 1
+	"Eshbaal" = 1
+	"Ezra'" = 1
+	"Gid'on" = 1
+	"Iddo" = 1
+	"Ittay" = 1
+	"Iyyov" = 1
+	"Kalev" = 1
+	"Mal'aki" = 1
+	"Mikha'el" = 1
+	"Nebat" = 1
+	"Netan'el" = 1
+	"Ofrah" = 1
+	"Ovadyah" = 1
+	"Rechav'am" = 1
+	"Remalyahu" = 1
+	"Shaul #1" = 1
+	"Shlomo #1" = 1
+	"Shemu'el" = 1
+	"Tobiyyahu" = 1
+	"Uri'el" = 1
+	"Yavez" = 1
+	"Yedidiyah" = 1
+	"Yeho'achaz" = 20
+	"Yehoram #1" = 20
+	"Yeki'el" = 1
+	"Yishai" = 1
+	"Yisra'el" = 1
+
+	#Rulers of Samaria
+	"Ach'av" = 1
+	"Ba'sha" = 1
+	"Ela" = 1
+	"Hoshea" = 1
+	"Menachem" = 1
+	"Nadav" = 1
+	"Omri" = 1
+	"Peqach" = 1
+	"Peqachya" = 1
+	"Shallum" = 1
+	"Tibni" = 1
+	"Yarob'am" = 1
+	"Yehu" = 1
+	"Yo'ash" = 1
+	"Zekharyah" = 1
+	"Zimri" = 1
+
+	#Rulers of Judah
+	"Achaz #1" = 20
+	"Amatzyah #1" = 20
+	"Amon #1" = 20
+	"Asa #1" = 20
+	"Aviyam #1" = 20
+	"El'azar" = 20
+	"Ezra" = 20
+	"Hizzqiyyahu" = 20
+	"Matityahu" = 20
+	"Mattanyahu" = 20
+	"Menasheh #1" = 20
+	"Nechemyah" = 20
+	"Shimon" = 20
+	"Sheshbazzar" = 20
+	"Sidqiyahu" = 20
+	"Uzziyahu #1" = 20
+	"Yeho'ash #1" = 20
+	"Yehoezer" = 20
+	"Yehokhonyahu" = 20
+	"Yehonatan" = 20
+	"Yehoshafat #1" = 20
+	"Yehoyaqim" = 20
+	"Yehuda" = 20
+	"Yohanan" = 20
+	"Yo'shiyahu #1" = 20
+	"Yotam #1" = 20
+	"Zerubbabel" = 20
+
+	"Atalyah" = -1
+	"Bilhah" = -1
+	"Hannah" = -1
+	"Le'ah" = -1
+	"Miriam" = -1
+	"Rahel" = -1
+	"Rivkah" = -1
+	"Sarah" = -1
+	"Shalom" = -1
+	"Zilpah" = -1
+}
+
+leader_names = {
+	"ben Yishai" "ben 'Ach'av" "ben Aharon" "ben David" "ben Rechav'am" "ben 'Amatzyah" "ben 'Ahazyahu" "ben Yehoram" "ben Yehoshafat" "ben 'Asa" "ben 'Aviyam"
+	"ben Netan'el" "ben Yeki'el" "ben 'Adalya'" "Bet'uel" "ben 'Atalyah" "ben Yehoyaqim" "ben Yo'shiyahu" "ben 'Amon" "ben Menasheh" "ben Hizqiyah" "ben 'Ahaz"
+	"ben 'Uziyah" "ben Rahab'am" "ben Yo'shiyah" "ben 'Azaryah" "ben Zimri" "ben Tibni" "ben Yehoram" "ben Omri" "ben Re'uven" "ben Shimon" "ben Levi"
+	"ben Yehuda" "ben Yissakar" "ben Zebulun" "ben Dan" "ben Naftali" "ben Gad" "ben Asher" "ben Binyamin" "ben Yosef" "ben Efrayim" "ben Menashsheh"
+}
+
+ship_names = {
+	Aglibol Anat Arsay Arsu "Ashtar-Chemosh" Asherah Ashima Atargatis Attar Athirat Azizos Baalah "Ba'alat Gebal" "Ba'al Hadad" "Ba'al Hermon" "Baal Hammon" Baalshamin
+	"Baal-Zephon" Bel Bol Chemosh Dagon Dagon El Elohim Elyon Eshmun Baal Malakbel Yagribol Elkunirsa Amurru Anu "'Amm" Belili Gad Horon Bethoron Melqart Ishara
+	Ishat Kotharat "Kothar-wa-Khasis" Yagrush Aymur Liluri Lotan Yam Manuzi Milcom Misor Moloch Sydyk Mot Mawat "Nikkal-wa-Ib" Pidray Qadesthu Resheph Shadrafa Shachar
+	Shalim Salam Salem Shamamyim Eretz Shapash Shapsh Shemesh Shapshu Shamash Tallai Nahar Iarhibol Yarikh Napash Mot Malik "Yam-Qart" Ilhm Targhizizi Tharumagi
+	"El Shaddai" Shadu Amurru Luhuti Pattani Aram Hammath "Bit Adini" Gurgum Syria Canaan Phoenicia Tyre Sidon Beirot Byblos Alepo Arpad Hadad Shad Nimrod
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Ships of $PROVINCE$"
+}
