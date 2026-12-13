@@ -9,6 +9,12 @@ py_string3 = re.compile('(\\[\\[[\\w&$]*\\]|\\^\\^[\\w&$]*\\^|[\\>\\<\\!\\=]+|[\
 
 script_build_path = 'build_workspace'
 
+# Compile these effects once for EU4. Inlining slot moves into every caller
+# would duplicate hundreds of variable assignments at each insertion.
+noinline = {
+	os.path.join('src', 'common', 'scripted_effects', 'SYS-ProdSort.txt'),
+}
+
 
 def log(*args, **kwargs):
 	"""Печать с гарантированным flush, чтобы лог не терялся при падении/мультипроцессе."""
@@ -351,6 +357,8 @@ def load_scripts(quiet=False):
 		tmp = dict()
 
 		for path in glob.iglob(os.path.join('src', 'common', 'scripted_effects', '*.txt')):
+			if path in noinline:
+				continue
 			parsed = parse_file(path)
 			for script in parsed:
 				tmp[script[0]] = script[2]
@@ -489,6 +497,8 @@ def compile(compress=False, parse_init=True, debug=False):
 	link = [ os.path.join( *p ) if type( p ) is list else p for p in link ]
 
 	def check_path_link ( path ):
+		if os.path.join('src', path) in noinline:
+			return False
 		for p in link:
 			if path.startswith( p ):
 				return True
