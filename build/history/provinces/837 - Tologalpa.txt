@@ -1,1 +1,1 @@
-capital="Matagalpa" trade_goods=unknown culture=misumalpan religion=chiminigagua hre=no base_tax=5 base_production=0 base_manpower=0 native_size=35 native_ferocity=4 native_hostileness=8 discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=2.5 }}
+trade_goods=unknown culture=misumalpan religion=chiminigagua hre=no base_tax=5 base_production=0 base_manpower=0 native_size=35 native_ferocity=4 native_hostileness=8 discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acq value=2.5 }}

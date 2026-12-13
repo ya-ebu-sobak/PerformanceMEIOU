@@ -1,17 +1,17 @@
 province;red;green;blue;x;x
 1;128;34;64;Uppland;x
-2;0;36;128;Östergötland;x
-3;128;38;192;Småland;x
+2;0;36;128;ï¿½stergï¿½tland;x
+3;128;38;192;Smï¿½land;x
 4;0;40;255;Dalarna;x
-5;128;42;0;Värmland;x
-6;0;44;64;Skåne;x
-7;129;46;128;Älvsborg;x
-8;1;48;192;Västergötland;x
-9;129;50;255;Åland;x
+5;128;42;0;Vï¿½rmland;x
+6;0;44;64;Skï¿½ne;x
+7;129;46;128;ï¿½lvsborg;x
+8;1;48;192;Vï¿½stergï¿½tland;x
+9;129;50;255;ï¿½land;x
 10;1;52;0;Jemtland;x
-11;129;54;64;Hälsingland;x
+11;129;54;64;Hï¿½lsingland;x
 12;1;56;128;Noersyaland;x
-13;129;58;192;Südschleswig;x
+13;129;58;192;Sï¿½dschleswig;x
 14;2;60;255;Fyun;x
 15;130;62;0;Jutland;x
 16;2;64;64;Akershus;x
@@ -27,23 +27,23 @@ province;red;green;blue;x;x
 26;3;84;64;Halland;x
 27;131;86;128;Varsinaissuomi;x
 28;4;88;192;Uusimaa;x
-29;132;90;255;Häme;x
+29;132;90;255;Hï¿½me;x
 30;4;92;0;Satakunta;x
 31;132;94;64;Savo;x
 32;4;96;128;Viipuri;x
-33;132;98;192;Ter Sámi;x
+33;132;98;192;Ter Sï¿½mi;x
 34;4;100;255;Ingria;x
 35;133;102;0;Kem;x
-36;5;104;64;Rävala;x
+36;5;104;64;Rï¿½vala;x
 37;133;106;128;Sakala;x
 38;5;108;192;Riga;x
 39;133;110;255;Kurzeme;x
 40;5;112;0;Mazoji Lietuva;x
 41;133;114;64;Ostpreussen;x
 42;6;116;128;Mazuri;x
-43;134;118;192;Pòmòrskô;x
+43;134;118;192;Pï¿½mï¿½rskï¿½;x
 44;6;120;255;Hamburg;x
-45;134;122;0;Lübeck;x
+45;134;122;0;Lï¿½beck;x
 46;6;124;64;Schwerin;x
 47;134;126;128;Stettin;x
 48;6;128;192;Stolp;x
@@ -51,68 +51,68 @@ province;red;green;blue;x;x
 50;7;132;0;Mittlemark;x
 51;135;134;64;Kleve;x
 52;7;136;128;Anhalt;x
-53;135;138;192;Lüneburg;x
+53;135;138;192;Lï¿½neburg;x
 54;7;140;255;Weser;x
 55;135;142;0;Ollnborg;x
-56;8;144;64;Osnabrück;x
-57;136;146;128;Güstrow;x
+56;8;144;64;Osnabrï¿½ck;x
+57;136;146;128;Gï¿½strow;x
 58;8;148;192;Unterfranken;x
 59;136;150;255;Wittenberg;x
 60;8;152;0;Oberlausitz;x
 61;136;154;64;Calenberg;x
 62;8;156;128;Lienz;x
-63;137;158;192;Calésis;x
+63;137;158;192;Calï¿½sis;x
 64;9;32;255;Straubing;x
-65;137;34;0;München;x
+65;137;34;0;Mï¿½nchen;x
 66;9;36;64;Altmark;x
 67;137;38;128;Noerjutland;x
 68;9;40;192;Val d'Aousta;x
 69;137;42;255;Breisgau;x
 70;10;44;0;Bayreuth;x
-71;138;46;64;Thüringen;x
+71;138;46;64;Thï¿½ringen;x
 72;10;48;128;Uckermark;x
 73;138;50;192;Tirol;x
 74;10;52;255;Baden;x
 75;138;54;0;Nordgau;x
 76;10;56;64;Salzburg;x
-77;139;58;128;Würtemberg;x
+77;139;58;128;Wï¿½rtemberg;x
 78;11;60;192;Rheinpfalz;x
 79;139;62;255;Kassel;x
 80;11;64;0;Ulm;x
-81;139;66;64;Nürnberg;x
+81;139;66;64;Nï¿½rnberg;x
 82;11;68;128;Augsburg;x
 83;139;70;192;Ostmark;x
 84;12;72;255;Olomocko;x
-85;140;74;0;Köln;x
+85;140;74;0;Kï¿½ln;x
 86;12;76;64;Oberstift;x
 87;140;78;128;Flinde-Lilos;x
-88;12;80;192;Artoé;x
+88;12;80;192;Artoï¿½;x
 89;140;82;255;Picardie;x
 90;12;84;0;West-Vloandern;x
-91;141;86;64;Hénau;x
+91;141;86;64;Hï¿½nau;x
 92;13;88;128;Brussel;x
-93;141;90;192;Lîdje;x
-94;13;92;255;Ost-Lëtzebuerg;x
+93;141;90;192;Lï¿½dje;x
+94;13;92;255;Ost-Lï¿½tzebuerg;x
 95;141;94;0;Noord-Braebant;x
 96;13;96;64;Zeelandt;x
 97;141;98;128;Noord-Hollandt;x
 98;14;100;192;Nedersticht;x
 99;142;102;255;Neder-Gelre;x
-100;14;104;0;East-Fryslân;x
-101;142;106;64;Ligûria;x
+100;14;104;0;East-Fryslï¿½n;x
+101;142;106;64;Ligï¿½ria;x
 102;14;108;128;Niza;x
 103;142;110;192;Piemont;x
 104;14;112;255;Lumbardia;x
 105;143;114;0;Marca Anconitana;x
-106;15;116;64;Mòdna;x
+106;15;116;64;Mï¿½dna;x
 107;143;118;128;Travixo;x
-108;15;120;192;Vérona;x
-109;143;122;255;Màntua;x
-110;15;124;0;Trènt;x
-111;143;126;64;Friûl;x
+108;15;120;192;Vï¿½rona;x
+109;143;122;255;Mï¿½ntua;x
+110;15;124;0;Trï¿½nt;x
+111;143;126;64;Friï¿½l;x
 112;16;128;128;Venexia;x
-113;144;130;192;Emégglia;x
-114;16;132;255;Rumâgna;x
+113;144;130;192;Emï¿½gglia;x
+114;16;132;255;Rumï¿½gna;x
 115;144;134;0;Lucca;x
 116;16;136;64;Fiorenza;x
 117;144;138;128;Siena;x
@@ -121,14 +121,14 @@ province;red;green;blue;x;x
 120;17;144;0;Basilicata;x
 121;145;146;64;Irpinia;x
 122;17;148;128;Mulise;x
-123;145;150;192;Calàbbria;x
+123;145;150;192;Calï¿½bbria;x
 124;17;152;255;Missina;x
 125;145;154;0;Palermu;x
 126;18;156;64;Malta;x
 127;146;158;128;Logudoro;x
 128;18;32;192;Koroska;x
 129;146;34;255;Kranjska;x
-130;18;36;0;Eîstria;x
+130;18;36;0;Eï¿½stria;x
 131;146;38;64;Zagorje;x
 132;18;40;128;Oststeiermark;x
 133;147;42;192;Buda;x
@@ -149,21 +149,21 @@ province;red;green;blue;x;x
 148;21;72;192;Vardar;x
 149;149;74;255;Thessalia;x
 150;21;76;0;Drastar;x
-151;149;78;64;Thrakí;x
+151;149;78;64;Thrakï¿½;x
 152;21;80;128;Slavonija;x
-153;149;82;192;Pécs;x
+153;149;82;192;Pï¿½cs;x
 154;22;84;255;Ioannina;x
 155;150;86;0;Serres;x
 156;22;88;64;Nisava;x
 157;150;90;128;Lodogoria;x
-158;22;92;192;Siebenbürgen;x
+158;22;92;192;Siebenbï¿½rgen;x
 159;150;94;255;Dobrogea;x
 160;22;96;0;Basarabia;x
 161;151;98;64;Vlasia;x
 162;23;100;128;Maramures;x
 163;151;102;128;Kriti;x
-164;23;104;192;Kykládes;x
-165;151;106;0;Zürichgau;x
+164;23;104;192;Kyklï¿½des;x
+165;151;106;0;Zï¿½richgau;x
 166;23;108;64;Grischun;x
 167;151;110;128;Caux;x
 168;24;112;192;Normendie;x
@@ -180,22 +180,22 @@ province;red;green;blue;x;x
 179;153;134;255;Bearn;x
 180;25;136;0;Poetou;x
 181;153;138;64;Tarragona;x
-182;26;140;128;Cáceres;x
+182;26;140;128;Cï¿½ceres;x
 183;154;142;192;Paris;x
 184;26;144;255;Orliens;x
-185;154;146;0;Valês;x
+185;154;146;0;Valï¿½s;x
 186;26;148;64;Argonne;x
 187;154;150;128;Barrois;x
-188;26;152;192;Trois-Évêchés;x
+188;26;152;192;Trois-ï¿½vï¿½chï¿½s;x
 189;155;154;255;Loherainne;x
-190;27;156;0;Borbonés;x
-191;155;158;64;Nivernés;x
+190;27;156;0;Borbonï¿½s;x
+191;155;158;64;Nivernï¿½s;x
 192;27;32;128;Digenois;x
-193;155;34;192;Besançon;x
+193;155;34;192;Besanï¿½on;x
 194;27;36;255;Peirigorc;x
 195;155;38;0;Tourraine;x
 196;28;40;64;Tolzan;x
-197;156;42;128;Rossellò;x
+197;156;42;128;Rossellï¿½;x
 198;28;44;192;Burgos;x
 199;156;46;255;Nauta Alvernhe;x
 200;28;48;0;Lengadoc;x
@@ -206,10 +206,10 @@ province;red;green;blue;x;x
 205;157;58;0;Savoia;x
 206;29;60;64;Santiago;x
 207;157;62;128;Asturies;x
-208;29;64;192;Llión;x
+208;29;64;192;Lliï¿½n;x
 209;157;66;255;Rioja;x
 210;30;68;0;Nafarroa;x
-211;158;70;64;Alto Aragó;x
+211;158;70;64;Alto Aragï¿½;x
 212;30;72;128;Girona;x
 213;158;74;192;Barcelona;x
 214;30;76;255;Zaragoza;x
@@ -218,14 +218,14 @@ province;red;green;blue;x;x
 217;159;82;128;Castilla la Nueva;x
 218;31;84;192;Trujillu;x
 219;159;86;255;La Mancha;x
-220;31;88;0;València;x
-221;159;90;64;Murcía;x
+220;31;88;0;Valï¿½ncia;x
+221;159;90;64;Murcï¿½a;x
 222;31;92;128;Al Mariyya;x
 223;159;94;192;Gharnata;x
 224;32;96;255;Huelva;x
-225;160;98;0;Córdoba;x
+225;160;98;0;Cï¿½rdoba;x
 226;32;100;64;Malaqa;x
-227;160;102;128;Jaén;x
+227;160;102;128;Jaï¿½n;x
 228;32;104;192;Barlavento;x
 229;160;106;255;Ribatejo;x
 230;32;108;0;Estremadura;x
@@ -321,10 +321,10 @@ province;red;green;blue;x;x
 320;45;32;0;Rodos;x
 321;173;34;64;Lefkosia;x
 322;46;36;128;Demirci;x
-323;174;38;192;Engürü;x
-324;46;40;255;Kütahya;x
+323;174;38;192;Engï¿½rï¿½;x
+324;46;40;255;Kï¿½tahya;x
 325;174;42;0;Antalya;x
-326;46;44;64;Gönen;x
+326;46;44;64;Gï¿½nen;x
 327;174;46;128;Toroslar;x
 328;46;48;192;Sinop;x
 329;175;50;255;Karaman;x
@@ -342,7 +342,7 @@ province;red;green;blue;x;x
 341;176;74;64;Tunis;x
 342;48;76;128;Ouadanne;x
 343;177;78;192;Fes;x
-344;49;80;255;Meknès;x
+344;49;80;255;Meknï¿½s;x
 345;177;82;0;Arguin;x
 346;49;84;64;Warzazat;x
 347;177;86;128;Tadla;x
@@ -365,13 +365,13 @@ province;red;green;blue;x;x
 364;52;120;255;Nabulus;x
 365;180;122;0;Carpathians;x
 366;52;124;64;Achinet;x
-367;180;126;128;Os Açores;x
+367;180;126;128;Os Aï¿½ores;x
 368;52;128;192;Madeira;x
 369;180;130;255;Orkney;x
-370;52;132;0;Skálholt;x
-371;181;134;64;Hólar;x
-372;53;136;128;Tír Chonaill;x
-373;181;138;192;An Pháil;x
+370;52;132;0;Skï¿½lholt;x
+371;181;134;64;Hï¿½lar;x
+372;53;136;128;Tï¿½r Chonaill;x
+373;181;138;192;An Phï¿½il;x
 374;53;140;255;Loch Garman;x
 375;181;142;0;Deas-Mhumhain;x
 376;53;144;64;Gaillimhe;x
@@ -382,7 +382,7 @@ province;red;green;blue;x;x
 381;182;154;64;Mstsislaw;x
 382;54;156;128;Dimashq;x
 383;182;158;192;Karnah;x
-384;54;32;255;Al Madína;x
+384;54;32;255;Al Madï¿½na;x
 385;183;34;0;Makka;x
 386;55;36;64;Dihistan;x
 387;183;38;128;Sarakhs;x
@@ -430,7 +430,7 @@ province;red;green;blue;x;x
 429;189;124;0;Fars;x
 430;61;124;0;Bastaki;x
 431;189;126;64;Qishm;x
-432;61;128;128;Kúh-i-Rud;x
+432;61;128;128;Kï¿½h-i-Rud;x
 433;189;130;192;Sabzevar;x
 434;62;132;255;Makran;x
 435;190;134;0;Kerman;x
@@ -489,13 +489,13 @@ province;red;green;blue;x;x
 488;69;112;192;Guanabo;x
 489;197;114;255;Magua;x
 490;70;116;0;Maguana;x
-491;198;118;64;Kòrsou;x
+491;198;118;64;Kï¿½rsou;x
 492;70;120;128;Igneri;x
 493;198;122;192;Caribs;x
 494;70;124;255;Caniba;x
 495;198;126;0;Kalinago;x
 496;70;128;64;Wadadli;x
-497;199;130;128;Karukéra;x
+497;199;130;128;Karukï¿½ra;x
 498;71;132;192;Wai'tu Kubuli;x
 499;199;134;255;Galibi;x
 500;71;136;0;Garifuna;x
@@ -513,7 +513,7 @@ province;red;green;blue;x;x
 512;73;32;128;Marwar;x
 513;201;34;192;Tonga;x
 514;73;36;255;Gorwar;x
-515;201;38;0;Gujaràtta;x
+515;201;38;0;Gujarï¿½tta;x
 516;73;40;64;Ahmadabad;x
 517;201;42;128;Banglana;x
 518;74;44;192;Udaipur;x
@@ -529,7 +529,7 @@ province;red;green;blue;x;x
 528;75;64;192;Mandsaur;x
 529;203;66;255;Konkan;x
 530;75;68;0;Maharashtra;x
-531;203;70;64;Govà;x
+531;203;70;64;Govï¿½;x
 532;76;72;128;Mangaluru;x
 533;204;74;192;Kannur;x
 534;76;76;255;Kozhikode;x
@@ -543,7 +543,7 @@ province;red;green;blue;x;x
 542;77;92;128;Madraspatnam;x
 543;205;94;192;Kondavidu;x
 544;77;96;255;Vijayanagara;x
-545;205;98;0;Haydaràbàd;x
+545;205;98;0;Haydarï¿½bï¿½d;x
 546;78;100;64;Gondoranya;x
 547;206;102;128;Tirupati;x
 548;78;104;192;Sambalpur;x
@@ -631,7 +631,7 @@ province;red;green;blue;x;x
 630;90;140;0;Ceribon;x
 631;218;142;64;Balidwipa;x
 632;90;144;128;Semawa;x
-633;218;146;192;Palué;x
+633;218;146;192;Paluï¿½;x
 634;90;148;255;Sumba;x
 635;218;150;0;Kupang;x
 636;90;152;64;Brunei;x
@@ -715,7 +715,7 @@ province;red;green;blue;x;x
 714;102;52;255;Timika;x
 715;230;54;0;Uliastai;x
 716;102;56;64;Tanimbar;x
-717;230;58;128;Tüshiyetü;x
+717;230;58;128;Tï¿½shiyetï¿½;x
 718;102;60;192;Dahanerduo;x
 719;230;62;255;Ulunber;x
 720;102;64;0;Xilin Gol;x
@@ -750,12 +750,12 @@ province;red;green;blue;x;x
 749;235;122;255;Tembe;x
 750;107;124;0;Kuruya;x
 751;235;126;64;Urubu'kaapoor;x
-752;107;128;128;Apinayé;x
+752;107;128;128;Apinayï¿½;x
 753;235;130;192;Tupinamba;x
 754;107;132;255;Potiguana;x
 755;235;134;0;Tapeba;x
 756;108;136;64;Xucuru;x
-757;236;138;128;Fulniô;x
+757;236;138;128;Fulniï¿½;x
 758;108;140;192;Piaui;x
 759;236;142;255;Kraho;x
 760;108;144;0;Guajajara;x
@@ -764,7 +764,7 @@ province;red;green;blue;x;x
 763;237;150;192;Pankararu;x
 764;109;152;255;Karapoto;x
 765;237;154;0;Tupiniki;x
-766;109;156;64;Tuxá;x
+766;109;156;64;Tuxï¿½;x
 767;237;158;128;Xobleng;x
 768;109;32;192;Mehinaco;x
 769;237;34;255;Piquiri;x
@@ -772,20 +772,20 @@ province;red;green;blue;x;x
 771;238;38;64;Xavante;x
 772;110;40;128;Charrua;x
 773;238;42;192;Korowai;x
-774;110;44;255;Izoceño;x
+774;110;44;255;Izoceï¿½o;x
 775;238;46;0;Chaku;x
-776;110;48;64;Chanáes;x
+776;110;48;64;Chanï¿½es;x
 777;239;50;128;Jayapura;x
 778;111;52;192;Diduhet;x
 779;239;54;255;Chechehet;x
 780;111;56;0;Pampa;x
-781;239;58;64;Ranqülche;x
-782;111;60;128;Mánekenk;x
+781;239;58;64;Ranqï¿½lche;x
+782;111;60;128;Mï¿½nekenk;x
 783;239;62;192;Aonikenk;x
 784;112;64;255;Huilliche;x
 785;240;66;0;Tehuelche;x
 786;112;68;64;Pehuenche;x
-787;240;70;128;Bío Bío;x
+787;240;70;128;Bï¿½o Bï¿½o;x
 788;112;72;192;Huarpe;x
 789;240;74;255;Taluhet;x
 790;112;76;0;Qom-lik;x
@@ -800,10 +800,10 @@ province;red;green;blue;x;x
 799;242;94;255;Yolngu;x
 800;114;96;0;Chaqu;x
 801;242;98;64;Bororo;x
-802;114;100;128;Bauré;x
+802;114;100;128;Baurï¿½;x
 803;242;102;192;Moxos;x
 804;114;104;255;Sechura;x
-805;243;106;0;Vlorë;x
+805;243;106;0;Vlorï¿½;x
 806;115;108;64;Chanchan;x
 807;243;110;128;Chachapoyas;x
 808;115;112;192;Huamanga;x
@@ -817,7 +817,7 @@ province;red;green;blue;x;x
 816;116;128;64;Pachacamac;x
 817;244;130;128;Wudjari Nyungar;x
 818;116;132;192;Zaparo;x
-819;245;134;255;Huánuco;x
+819;245;134;255;Huï¿½nuco;x
 820;117;136;0;Huancayo;x
 821;245;138;64;Putomayo;x
 822;117;140;128;Otaku;x
@@ -853,16 +853,16 @@ province;red;green;blue;x;x
 852;2;72;126;Tepannecapan;x
 853;130;74;173;Tamaholipan;x
 854;2;76;32;Cihuatlan;x
-855;131;78;79;Cazcán;x
+855;131;78;79;Cazcï¿½n;x
 856;3;80;126;Zapotlan;x
 857;131;82;173;Zacatecapan;x
 858;3;84;32;Sepinpicam;x
-859;131;86;79;Autlán;x
+859;131;86;79;Autlï¿½n;x
 860;3;88;126;Acaxee;x
 861;131;90;173;Coachichitl;x
 862;4;92;32;Comcaac;x
 863;132;94;79;Paikawa;x
-864;4;96;126;Náayarite;x
+864;4;96;126;Nï¿½ayarite;x
 865;132;98;173;Cochimi;x
 866;4;100;32;Waicura;x
 867;132;102;79;Yuhaviatam;x
@@ -903,7 +903,7 @@ province;red;green;blue;x;x
 902;9;42;32;UmoNhoN;x
 903;137;44;79;Kitkehahki;x
 904;10;46;126;Tuscarora;x
-905;138;48;173;Pahá Sápa;x
+905;138;48;173;Pahï¿½ Sï¿½pa;x
 906;10;50;32;Ihantowan;x
 907;138;52;79;Wetar;x
 908;10;54;126;Neepawa;x
@@ -974,7 +974,7 @@ province;red;green;blue;x;x
 973;147;54;173;Niederstift;x
 974;20;56;32;Bamberg;x
 975;148;58;79;Chilkat;x
-976;20;60;126;Liyonnès;x
+976;20;60;126;Liyonnï¿½s;x
 977;148;62;173;Tionek;x
 978;20;64;32;Koktokay;x
 979;148;66;79;Niumi;x
@@ -1006,7 +1006,7 @@ province;red;green;blue;x;x
 1005;152;118;173;Omushkego;x
 1006;24;120;32;Attawepiskat;x
 1007;152;122;79;Sapotaweyak;x
-1008;24;124;126;Nakawé;x
+1008;24;124;126;Nakawï¿½;x
 1009;153;126;173;Innu-aumun;x
 1010;25;128;32;Weagamow;x
 1011;153;130;79;Ililiw;x
@@ -1050,7 +1050,7 @@ province;red;green;blue;x;x
 1049;158;78;173;Tailun;x
 1050;30;80;32;Bohori;x
 1051;159;82;79;Stanovoi;x
-1052;31;84;126;Nemoï;x
+1052;31;84;126;Nemoï¿½;x
 1053;159;86;173;Quanzhou;x
 1054;31;88;32;Amur;x
 1055;159;90;79;Iablonovy;x
@@ -1100,7 +1100,7 @@ province;red;green;blue;x;x
 1099;165;50;79;Soqotra;x
 1100;38;52;126;Sesel;x
 1101;166;54;173;Ilois;x
-1102;38;56;32;Cirné;x
+1102;38;56;32;Cirnï¿½;x
 1103;166;58;79;Adna eal Maghrebain;x
 1104;38;60;126;Kalaalisut;x
 1105;166;62;173;Gurma;x
@@ -1151,7 +1151,7 @@ province;red;green;blue;x;x
 1150;45;152;32;Luangwa;x
 1151;173;154;79;Nacala;x
 1152;45;156;126;Katanga;x
-1153;173;158;173;Chokwé;x
+1153;173;158;173;Chokwï¿½;x
 1154;45;32;32;Mbwilla;x
 1155;173;34;79;Mbamba;x
 1156;46;36;126;Ndongo;x
@@ -1251,14 +1251,14 @@ province;red;green;blue;x;x
 1250;128;35;64;Hjaltland;x
 1251;0;37;128;Feroyar;x
 1252;128;39;192;Holsteen;x
-1253;0;41;255;Jülich;x
+1253;0;41;255;Jï¿½lich;x
 1254;128;43;0;Thurgau;x
 1255;0;45;64;Romsa;x
 1256;129;47;128;Bahus;x
-1257;1;49;192;Öland;x
-1258;129;51;255;Södermanland;x
-1259;1;53;0;Västmanland;x
-1260;129;55;64;Västerbotten;x
+1257;1;49;192;ï¿½land;x
+1258;129;51;255;Sï¿½dermanland;x
+1259;1;53;0;Vï¿½stmanland;x
+1260;129;55;64;Vï¿½sterbotten;x
 1261;1;57;128;Kainuu;x
 1262;129;59;192;Kakisalmi;x
 1263;2;61;255;Ugandi;x
@@ -1268,13 +1268,13 @@ province;red;green;blue;x;x
 1267;2;69;192;Pest;x
 1268;130;71;255;Doniji Kraji;x
 1269;2;73;0;Carligatura;x
-1270;131;75;64;Bácska;x
+1270;131;75;64;Bï¿½cska;x
 1271;3;77;128;Bihar;x
 1272;131;79;192;Esztergom;x
 1273;3;81;255;Cumania;x
 1274;131;83;0;Presporok;x
 1275;3;85;64;Heves;x
-1276;131;87;128;Trencín;x
+1276;131;87;128;Trencï¿½n;x
 1277;4;89;192;Plzensko;x
 1278;132;91;255;Opole;x
 1279;4;93;0;Sandomierskie;x
@@ -1282,7 +1282,7 @@ province;red;green;blue;x;x
 1281;4;97;128;Volodimir;x
 1282;132;99;192;Uzhorod;x
 1283;4;101;255;Cambridge;x
-1284;133;103;0;Castelló;x
+1284;133;103;0;Castellï¿½;x
 1285;5;105;64;Salentu;x
 1286;133;107;128;Pronsk;x
 1287;5;109;192;Voronezh;x
@@ -1343,10 +1343,10 @@ province;red;green;blue;x;x
 1342;141;91;192;Yankunytjatjara;x
 1343;13;93;255;Cherdyn;x
 1344;141;95;0;Kaffa;x
-1345;13;97;64;Brèsa;x
-1346;141;99;128;Pärma;x
+1345;13;97;64;Brï¿½sa;x
+1346;141;99;128;Pï¿½rma;x
 1347;14;101;192;Pavia;x
-1348;142;103;255;Pàdova;x
+1348;142;103;255;Pï¿½dova;x
 1349;14;105;0;Durlach;x
 1350;142;107;64;Magdeburg;x
 1351;14;109;128;Landshut;x
@@ -1364,19 +1364,19 @@ province;red;green;blue;x;x
 1363;16;133;255;Kurtrier;x
 1364;144;135;0;Hoya;x
 1365;16;137;64;Frankfurt;x
-1366;144;139;128;Würzburg;x
+1366;144;139;128;Wï¿½rzburg;x
 1367;16;141;192;Nassau;x
-1368;145;143;255;Kurköln;x
+1368;145;143;255;Kurkï¿½ln;x
 1369;17;145;0;Paderborn;x
-1370;145;147;64;Saarbrücken;x
-1371;17;149;128;Fryslân;x
+1370;145;147;64;Saarbrï¿½cken;x
+1371;17;149;128;Fryslï¿½n;x
 1372;145;151;192;Oaversticht;x
 1373;17;153;255;Fulda;x
 1374;145;155;0;Bern;x
 1375;18;157;64;Foixens;x
 1376;146;159;128;Salusse;x
-1377;18;1;192;Monfrà;x
-1378;146;3;255;Frêra;x
+1377;18;1;192;Monfrï¿½;x
+1378;146;3;255;Frï¿½ra;x
 1379;18;5;0;Umbria;x
 1380;146;7;64;Pisa;x
 1381;18;9;128;Labrit;x
@@ -1386,7 +1386,7 @@ province;red;green;blue;x;x
 1385;19;17;64;Comminges;x
 1386;147;19;128;Perche;x
 1387;19;21;192;Valoys;x
-1388;147;23;255;Paeï de Nauntt;x
+1388;147;23;255;Paeï¿½ de Nauntt;x
 1389;20;25;0;Vaud;x
 1390;148;27;64;Nuvara;x
 1391;20;29;128;Ermland;x
@@ -1402,7 +1402,7 @@ province;red;green;blue;x;x
 1401;21;49;128;Makedonia;x
 1402;149;51;192;Konstantinoupolis;x
 1403;22;53;255;Lika-Krbava;x
-1404;150;55;0;Bánát;x
+1404;150;55;0;Bï¿½nï¿½t;x
 1405;22;57;64;Bihor;x
 1406;150;59;128;Abauj Torna;x
 1407;22;61;192;Jabal Tariq;x
@@ -1412,7 +1412,7 @@ province;red;green;blue;x;x
 1411;23;69;128;Devon;x
 1412;151;71;192;Aberteifi;x
 1413;23;73;255;Sarausa;x
-1414;151;75;0;Urbìn;x
+1414;151;75;0;Urbï¿½n;x
 1415;23;77;64;Piombino;x
 1416;151;79;128;Aest Lowden;x
 1417;24;81;192;Eilean Siar;x
@@ -1420,7 +1420,7 @@ province;red;green;blue;x;x
 1419;24;85;0;Akokisa;x
 1420;152;87;64;Urgell;x
 1421;24;89;128;Bizkaia;x
-1422;152;91;192;Trás-os-Montes;x
+1422;152;91;192;Trï¿½s-os-Montes;x
 1423;24;93;255;Alentejo Central;x
 1424;153;95;0;Dukagjini;x
 1425;25;97;64;Achaea;x
@@ -1432,8 +1432,8 @@ province;red;green;blue;x;x
 1431;26;109;128;Dnieper;x
 1432;154;111;192;Pilten;x
 1433;26;113;255;Podolia;x
-1434;154;115;0;Eúboia;x
-1435;26;117;64;Nisiá Aigaíou;x
+1434;154;115;0;Eï¿½boia;x
+1435;26;117;64;Nisiï¿½ Aigaï¿½ou;x
 1436;154;119;128;Ionioi Nesoi;x
 1437;26;121;192;Amastris;x
 1438;155;123;255;Tire;x
@@ -1466,17 +1466,17 @@ province;red;green;blue;x;x
 1465;30;17;64;Pohogue;x
 1466;159;19;128;Aha macauc;x
 1467;31;21;192;Tahues;x
-1468;159;23;255;Tzintzuntzán;x
+1468;159;23;255;Tzintzuntzï¿½n;x
 1469;31;25;0;Tepehuan;x
 1470;159;27;64;Coixcatlapan;x
 1471;31;29;128;Mexihco;x
-1472;159;31;192;Jach t’aan;x
+1472;159;31;192;Jach tï¿½aan;x
 1473;32;33;255;Taguzgalpa;x
 1474;160;35;0;Yokot'an;x
-1475;32;37;64;Quibdó;x
-1476;160;39;128;Caquetá;x
+1475;32;37;64;Quibdï¿½;x
+1476;160;39;128;Caquetï¿½;x
 1477;32;41;192;Bucaramanga;x
-1478;160;43;255;Chiquinquirá;x
+1478;160;43;255;Chiquinquirï¿½;x
 1479;32;45;0;Pacaraima;x
 1480;161;47;64;Paragua;x
 1481;33;49;128;Guanipa;x
@@ -1488,7 +1488,7 @@ province;red;green;blue;x;x
 1487;34;61;192;Chadileuvu;x
 1488;162;63;255;Selknam;x
 1489;34;65;0;Katerokwi;x
-1490;162;67;64;Cúrantyne;x
+1490;162;67;64;Cï¿½rantyne;x
 1491;34;69;128;Ica;x
 1492;162;71;192;Nyasa;x
 1493;34;73;255;Sissatowan;x
@@ -1509,9 +1509,9 @@ province;red;green;blue;x;x
 1508;165;103;255;Beira Alta;x
 1509;37;105;0;Ingolstadt;x
 1510;165;107;64;Unter der Enns;x
-1511;37;109;128;Lussimbork Coûtchantrece;x
+1511;37;109;128;Lussimbork Coï¿½tchantrece;x
 1512;165;111;192;Forcalquier;x
-1513;37;113;255;Punènte;x
+1513;37;113;255;Punï¿½nte;x
 1514;165;115;0;Mhann;x
 1515;38;117;64;Qusantinah;x
 1516;166;119;128;Saoura;x
@@ -1534,10 +1534,10 @@ province;red;green;blue;x;x
 1533;40;153;0;Sabta;x
 1534;168;155;64;Melilla;x
 1535;40;157;128;Figuig;x
-1536;169;159;192;Marién;x
+1536;169;159;192;Mariï¿½n;x
 1537;41;1;255;Xaragua;x
-1538;169;3;0;Higüey;x
-1539;41;5;64;Camagüey;x
+1538;169;3;0;Higï¿½ey;x
+1539;41;5;64;Camagï¿½ey;x
 1540;169;7;128;Habana;x
 1541;41;9;192;Segu;x
 1542;169;11;255;Tenda;x
@@ -1845,7 +1845,7 @@ province;red;green;blue;x;x
 1844;111;223;253;Marienburg;x
 1845;112;253;203;Orihuela;x
 1846;51;221;251;Foveaux Strait;x
-1847;27;220;250;Côte d'Argent;x
+1847;27;220;250;Cï¿½te d'Argent;x
 1848;1;200;200;Veroya;x
 1849;38;201;251;Kangaroo Island;x
 1850;3;220;250;Gulf of Bothnia;x
@@ -1853,10 +1853,10 @@ province;red;green;blue;x;x
 1852;5;200;200;Gulf of Finland;x
 1853;6;200;250;Svealand Coast;x
 1854;7;220;250;Gulf of Riga;x
-1855;8;250;250;Götaland Coast;x
-1856;9;200;200;Öresund;x
+1855;8;250;250;Gï¿½taland Coast;x
+1856;9;200;200;ï¿½resund;x
 1857;10;200;250;Kattegat;x
-1858;11;220;250;Belùn;x
+1858;11;220;250;Belï¿½n;x
 1859;30;145;125;Torontal;x
 1860;37;201;201;Bass Strait;x
 1861;14;200;250;Kara Sea;x
@@ -2082,7 +2082,7 @@ province;red;green;blue;x;x
 2081;50;137;90;Wai Wai;x
 2082;179;139;135;Liuzhou;x
 2083;51;141;180;Dali;x
-2084;179;143;225;Sateré;x
+2084;179;143;225;Saterï¿½;x
 2085;51;145;45;Dujun;x
 2086;179;147;90;Pingle;x
 2087;51;149;135;Kanamari;x
@@ -2199,10 +2199,10 @@ province;red;green;blue;x;x
 2198;139;67;20;Tahontaenrat;x
 2199;11;69;70;Haak'ooh;x
 2200;139;71;120;Ahcolhuahcan;x
-2201;12;73;170;Tlaxcallán;x
+2201;12;73;170;Tlaxcallï¿½n;x
 2202;140;75;220;Tepeyacac;x
 2203;12;77;20;Mixtecapan;x
-2204;140;79;70;Teotitlán;x
+2204;140;79;70;Teotitlï¿½n;x
 2205;12;81;120;Guiengola;x
 2206;140;83;170;Xoconochco;x
 2207;12;85;220;Totontepec;x
@@ -2232,15 +2232,15 @@ province;red;green;blue;x;x
 2231;16;133;170;Faryab;x
 2232;144;135;220;Shymkent;x
 2233;16;137;20;Gonghong;x
-2234;144;139;70;Vendée;x
-2235;16;141;120;Kúh-e-Ormuz;x
+2234;144;139;70;Vendï¿½e;x
+2235;16;141;120;Kï¿½h-e-Ormuz;x
 2236;145;143;170;Bucovina;x
 2237;17;145;220;Cetinje;x
 2238;145;147;20;Gallipoli;x
 2239;17;149;70;Xainctonge;x
 2240;145;151;120;Constentin;x
 2241;17;153;170;Aristanis;x
-2242;145;155;220;Castéddu;x
+2242;145;155;220;Castï¿½ddu;x
 2243;18;157;20;Ahmadnagar;x
 2244;146;159;70;Berar;x
 2245;18;1;120;Puducherry;x
@@ -2261,7 +2261,7 @@ province;red;green;blue;x;x
 2260;148;31;120;Tsinghai;x
 2261;20;33;170;mNgaris;x
 2262;148;35;220;gTsang;x
-2263;20;37;20;Ü;x
+2263;20;37;20;ï¿½;x
 2264;149;39;70;Amdo;x
 2265;21;41;120;Chengde;x
 2266;149;43;170;Jirim;x
@@ -2273,7 +2273,7 @@ province;red;green;blue;x;x
 2272;150;55;220;Ningbo;x
 2273;22;57;20;Jasaghtu;x
 2274;150;59;70;Theodoro;x
-2275;22;61;120;Szatmár;x
+2275;22;61;120;Szatmï¿½r;x
 2276;150;63;170;Jeju;x
 2277;22;65;220;Sagami;x
 2278;151;67;20;Buzen;x
@@ -2308,10 +2308,10 @@ province;red;green;blue;x;x
 2307;27;125;220;Guinne;x
 2308;155;127;20;Beira Baixa;x
 2309;27;129;70;Baixo Alentejo;x
-2310;155;131;120;Cádiz;x
+2310;155;131;120;Cï¿½diz;x
 2311;27;133;170;Sevilla;x
 2312;155;135;220;Toledo;x
-2313;28;137;20;Valle de Amblés;x
+2313;28;137;20;Valle de Amblï¿½s;x
 2314;156;139;70;Marballa;x
 2315;28;141;120;Kairwan;x
 2316;156;143;170;Agadez;x
@@ -2325,14 +2325,14 @@ province;red;green;blue;x;x
 2324;157;159;70;Chiang Mai;x
 2325;29;1;120;Son La;x
 2326;157;3;170;Shunning;x
-2327;30;5;220;Dawi Sámi;x
+2327;30;5;220;Dawi Sï¿½mi;x
 2328;158;7;20;Gilju;x
 2329;30;9;70;Bro Dreger;x
 2330;158;11;120;Evrecin;x
 2331;30;13;170;Rethelois;x
 2332;158;15;220;Charollois;x
 2333;30;17;20;Scande;x
-2334;159;19;70;Genève;x
+2334;159;19;70;Genï¿½ve;x
 2335;31;21;120;Valentines;x
 2336;159;23;170;Puttalam;x
 2337;31;25;220;Matakkalappu;x
@@ -2351,7 +2351,7 @@ province;red;green;blue;x;x
 2350;161;51;120;Pucara;x
 2351;33;53;170;Chiletico;x
 2352;161;55;220;Mombasa;x
-2353;33;57;20;Kimbrésis;x
+2353;33;57;20;Kimbrï¿½sis;x
 2354;161;59;70;Champaigne;x
 2355;34;61;120;Danzig;x
 2356;162;63;170;Beauce;x
@@ -2370,10 +2370,10 @@ province;red;green;blue;x;x
 2369;36;89;70;Ponent;x
 2370;164;91;120;Zuyd-Hollandt;x
 2371;36;93;170;Cartagena;x
-2372;164;95;220;Cremùna;x
-2373;36;97;20;Durrës;x
+2372;164;95;220;Cremï¿½na;x
+2373;36;97;20;Durrï¿½s;x
 2374;164;99;70;Kastrioti;x
-2375;36;101;120;Székelyföld;x
+2375;36;101;120;Szï¿½kelyfï¿½ld;x
 2376;165;103;170;Severin;x
 2377;37;105;220;Arges;x
 2378;165;107;20;Braila;x
@@ -2434,7 +2434,7 @@ province;red;green;blue;x;x
 2433;45;57;20;Tolaki;x
 2434;173;59;70;Buton;x
 2435;45;61;120;Mino;x
-2436;173;63;170;Komárom;x
+2436;173;63;170;Komï¿½rom;x
 2437;45;65;220;Gorny  Cheremisy;x
 2438;173;67;20;Bashkiria;x
 2439;46;69;70;Mordoviya;x
@@ -2449,9 +2449,9 @@ province;red;green;blue;x;x
 2448;175;87;20;Badajoz;x
 2449;47;89;70;Opper-Gelre;x
 2450;175;91;120;Drenthe;x
-2451;47;93;170;Loeën;x
+2451;47;93;170;Loeï¿½n;x
 2452;175;95;220;Triest;x
-2453;48;97;20;Rémne;x
+2453;48;97;20;Rï¿½mne;x
 2454;176;99;70;Ourense;x
 2455;48;101;120;Chutki;x
 2456;176;103;170;Hymalaya;x
@@ -2461,7 +2461,7 @@ province;red;green;blue;x;x
 2460;177;111;120;Michinmahuida;x
 2461;49;113;170;Mazatzal;x
 2462;177;115;220;Shaozhou;x
-2463;49;117;20;Garzê;x
+2463;49;117;20;Garzï¿½;x
 2464;177;119;70;Luoding;x
 2465;49;121;120;Aqmola;x
 2466;177;123;170;Absaroka;x
@@ -2513,7 +2513,7 @@ province;red;green;blue;x;x
 2512;184;55;220;Am Monadh;x
 2513;56;57;20;Papua;x
 2514;184;59;70;Lapurdi;x
-2515;56;61;120;Borghandæholm;x
+2515;56;61;120;Borghandï¿½holm;x
 2516;185;63;170;Pitjantjatjara;x
 2517;57;65;220;Kintore;x
 2518;102;202;252;West Nova Scotia Basin;x
@@ -2563,14 +2563,14 @@ province;red;green;blue;x;x
 2562;60;117;20;Cajeta;x
 2563;189;119;70;Valdarno;x
 2564;61;121;120;Masa;x
-2565;189;123;170;Xátiva;x
+2565;189;123;170;Xï¿½tiva;x
 2566;61;125;220;Soria;x
 2567;189;127;20;Cuenca;x
 2568;61;129;70;Surat;x
 2569;189;131;120;Sahyadri;x
 2570;63;133;170;Kochi;x
 2571;191;135;220;Jadera;x
-2572;63;137;20;Dodekánisa;x
+2572;63;137;20;Dodekï¿½nisa;x
 2573;191;139;70;Cherkio;x
 2574;63;141;120;Eis Amisos;x
 2575;191;143;170;Al Karak;x
@@ -2590,7 +2590,7 @@ province;red;green;blue;x;x
 2589;195;11;120;Tagula;x
 2590;67;13;170;Nagoniara;x
 2591;197;15;220;Canarreos;x
-2592;69;17;20;Caimán;x
+2592;69;17;20;Caimï¿½n;x
 2593;197;19;70;Tobago;x
 2594;69;21;120;Camahogne;x
 2595;197;23;170;Calliaqua;x
@@ -2607,16 +2607,16 @@ province;red;green;blue;x;x
 2606;73;45;220;Yanping;x
 2607;201;47;20;Yangzhou;x
 2608;73;49;70;Kuki 'Airani;x
-2609;201;51;120;Roché;x
+2609;201;51;120;Rochï¿½;x
 2610;73;53;170;Norfuk Ailen;x
-2611;201;55;220;Tesìn;x
+2611;201;55;220;Tesï¿½n;x
 2612;75;57;20;Beograd;x
 2613;203;59;70;Anqing;x
 2614;75;61;120;Dillingen;x
 2615;203;63;170;Hohenzollern;x
 2616;75;65;220;Darmstadt;x
 2617;203;67;20;Meissen;x
-2618;75;69;70;Göttingen;x
+2618;75;69;70;Gï¿½ttingen;x
 2619;205;71;120;Vogtland;x
 2620;77;73;170;Niederlausitz;x
 2621;205;75;220;Prignitz;x
@@ -2665,7 +2665,7 @@ province;red;green;blue;x;x
 2664;89;1;120;Sivas;x
 2665;217;3;170;Tabouk;x
 2666;89;5;220;Kerma;x
-2667;217;7;20;Nahîya;x
+2667;217;7;20;Nahï¿½ya;x
 2668;91;9;70;Chanthaburi;x
 2669;219;11;120;Warin;x
 2670;91;13;170;Kamphaeng Phet;x
@@ -2740,7 +2740,7 @@ province;red;green;blue;x;x
 2739;239;151;120;Kachin;x
 2740;111;153;170;Kashgar;x
 2741;239;155;220;Hotan;x
-2742;111;157;20;Ürümqi;x
+2742;111;157;20;ï¿½rï¿½mqi;x
 2743;239;159;70;Kumul;x
 2744;111;161;120;Karafuto;x
 2745;241;163;170;Yarkand;x
@@ -2749,17 +2749,17 @@ province;red;green;blue;x;x
 2748;113;169;70;Aksai Chin;x
 2749;241;171;120;Candia;x
 2750;113;173;170;Famagusta;x
-2751;241;175;220;Tamarán;x
-2752;115;177;20;Marajó;x
+2751;241;175;220;Tamarï¿½n;x
+2752;115;177;20;Marajï¿½;x
 2753;243;179;70;Chiang Hung;x
 2754;115;181;120;Nordslesvig;x
 2755;243;183;170;Syaland;x
 2756;115;185;220;Mainz;x
 2757;243;187;20;Marburg;x
 2758;115;189;70;Nzema;x
-2759;245;191;120;Akié;x
+2759;245;191;120;Akiï¿½;x
 2760;117;193;170;Malinke;x
-2761;245;195;220;Nzérékoré;x
+2761;245;195;220;Nzï¿½rï¿½korï¿½;x
 2762;117;197;20;Senoufo;x
 2763;245;199;70;Gwiriko;x
 2764;117;201;120;Bobo;x
@@ -2797,7 +2797,7 @@ province;red;green;blue;x;x
 2796;188;107;50;Omi;x
 2797;60;109;100;Shunqing;x
 2798;188;111;150;Alpes;x
-2799;60;113;200;Pirenèus;x
+2799;60;113;200;Pirenï¿½us;x
 2800;188;115;250;Dokrogang;x
 2801;60;117;50;Hwangju;x
 2802;189;119;100;Gijeon;x
@@ -2848,7 +2848,7 @@ province;red;green;blue;x;x
 2847;73;49;100;Stargard;x
 2848;201;51;150;Cherkassy;x
 2849;73;53;200;Colberg;x
-2850;201;55;250;Bärwald;x
+2850;201;55;250;Bï¿½rwald;x
 2851;75;57;50;Pumonte;x
 2852;203;59;100;Gallura;x
 2853;75;61;150;Trapani;x
@@ -2867,9 +2867,9 @@ province;red;green;blue;x;x
 2866;207;87;50;Ain Timouchent;x
 2867;79;89;100;Safaqis;x
 2868;207;91;150;Susa;x
-2869;79;93;200;Salé;x
+2869;79;93;200;Salï¿½;x
 2870;207;95;250;Arguin;x
-2871;79;97;50;Gorée;x
+2871;79;97;50;Gorï¿½e;x
 2872;209;99;100;Cacheu;x
 2873;81;101;150;Sherbro;x
 2874;209;103;200;Assinie;x
@@ -2893,13 +2893,13 @@ province;red;green;blue;x;x
 2892;213;139;100;Sanwi;x
 2893;87;141;150;Kansala;x
 2894;215;143;200;Kindia;x
-2895;87;145;250;Boké;x
+2895;87;145;250;Bokï¿½;x
 2896;215;147;50;Agadir;x
 2897;87;149;100;Kong;x
 2898;215;151;150;Senoufo;x
 2899;87;153;200;Bagadougou;x
 2900;217;155;250;Lobi;x
-2901;89;157;50;Baoulé;x
+2901;89;157;50;Baoulï¿½;x
 2902;217;159;100;Bilanga;x
 2903;89;1;150;Liptako;x
 2904;217;3;200;Takrur;x
@@ -2917,7 +2917,7 @@ province;red;green;blue;x;x
 2916;221;27;50;Baghena;x
 2917;93;29;100;Asongo;x
 2918;221;31;150;Menaka;x
-2919;93;33;200;Tillabéri;x
+2919;93;33;200;Tillabï¿½ri;x
 2920;221;35;250;Tahoua;x
 2921;95;37;50;Sokoto;x
 2922;223;39;100;Karabara;x
@@ -2933,7 +2933,7 @@ province;red;green;blue;x;x
 2932;225;59;100;Kasdir;x
 2933;97;61;150;Titteri;x
 2934;225;63;200;Awras;x
-2935;99;65;250;Ouled Naïl;x
+2935;99;65;250;Ouled Naï¿½l;x
 2936;227;67;50;Touggourt;x
 2937;99;69;100;Tataouine;x
 2938;227;71;150;Sabha;x
@@ -2961,7 +2961,7 @@ province;red;green;blue;x;x
 2960;233;115;250;Illo;x
 2961;105;117;50;Nikki;x
 2962;233;119;100;Mazagan;x
-2963;107;121;150;Bualé;x
+2963;107;121;150;Bualï¿½;x
 2964;235;123;200;Trarza;x
 2965;107;125;250;Galam;x
 2966;235;127;50;Futa Jallon;x
@@ -3297,7 +3297,7 @@ province;red;green;blue;x;x
 3296;170;79;25;Turkestan;x
 3297;42;81;75;Atakent;x
 3298;170;83;125;Jany Darya;x
-3299;42;85;175;Aral Teñizi;x
+3299;42;85;175;Aral Teï¿½izi;x
 3300;170;87;225;Kyrgyz Ala-Too;x
 3301;42;89;25;Talas Ala-Too;x
 3302;171;91;75;Issyk-Kol;x
@@ -3325,15 +3325,15 @@ province;red;green;blue;x;x
 3324;174;135;175;Derby;x
 3325;46;137;225;Leicester;x
 3326;174;139;25;Somerset;x
-3327;46;141;75;Uíbh Fhailí;x
+3327;46;141;75;Uï¿½bh Fhailï¿½;x
 3328;174;143;125;Chill Dara;x
 3329;46;145;175;Cill Chainnigh;x
 3330;175;147;225;Urmhumhan;x
 3331;47;149;25;Tuadhmhumhain;x
 3332;175;151;75;Sligeach;x
 3333;47;153;125;Mhaigh Eo;x
-3334;175;155;175;Tír Eoghain;x
-3335;47;157;225;Uíbh Eachach;x
+3334;175;155;175;Tï¿½r Eoghain;x
+3335;47;157;225;Uï¿½bh Eachach;x
 3336;175;159;25;Dumfries;x
 3337;48;161;75;Gallawa;x
 3338;176;163;125;Gallaibh;x
@@ -3349,20 +3349,20 @@ province;red;green;blue;x;x
 3348;177;183;125;Vale do Sado;x
 3349;49;185;175;Douro Litoral;x
 3350;177;187;225;Tuy;x
-3351;50;189;25;Mondoñedo;x
+3351;50;189;25;Mondoï¿½edo;x
 3352;178;191;75;Navia;x
 3353;50;193;125;Zamora;x
 3354;178;195;175;Palencia;x
 3355;50;197;225;La Serena;x
 3356;178;199;25;Llerena;x
-3357;50;201;75;Écija;x
+3357;50;201;75;ï¿½cija;x
 3358;179;203;125;Lucena;x
 3359;51;205;175;Baza;x
 3360;179;207;225;El Condado;x
 3361;51;209;25;Caravaca;x
 3362;179;211;75;Campo de Montiel;x
-3363;51;213;125;Mancha de Monteragón;x
-3364;179;215;175;San Juán;x
+3363;51;213;125;Mancha de Monteragï¿½n;x
+3364;179;215;175;San Juï¿½n;x
 3365;52;217;225;La Manchuela;x
 3366;180;219;25;Marina;x
 3367;52;221;75;Eivissa;x
@@ -3372,19 +3372,19 @@ province;red;green;blue;x;x
 3371;52;229;25;Bigorra;x
 3372;181;231;75;Agenois;x
 3373;53;233;125;Carcin;x
-3374;181;235;175;Alençon;x
+3374;181;235;175;Alenï¿½on;x
 3375;53;237;225;Pays de Bray;x
 3376;181;239;25;Langres;x
 3377;53;241;75;Lei Mauras;x
 3378;181;243;125;Heidelberg;x
 3379;54;245;175;Memmigen;x
 3380;182;247;225;Langensalza;x
-3381;54;249;25;Bèrghem;x
+3381;54;249;25;Bï¿½rghem;x
 3382;182;251;75;Vicensa;x
 3383;54;253;125;Monemvasia;x
 3384;182;255;175;Nafplion;x
 3385;54;1;225;Magnesia;x
-3386;183;3;25;Çanakkale;x
+3386;183;3;25;ï¿½anakkale;x
 3387;55;5;75;Biga;x
 3388;183;7;125;Iznik;x
 3389;55;9;175;Philadelphia;x
@@ -3396,7 +3396,7 @@ province;red;green;blue;x;x
 3395;56;21;225;Erzurum;x
 3396;184;23;25;Lazistan;x
 3397;56;25;75;Aukstaitija;x
-3398;184;27;125;Didžioji Lietuva;x
+3398;184;27;125;Didï¿½ioji Lietuva;x
 3399;56;29;175;Vidumo;x
 3400;185;31;225;Virumaa;x
 3401;57;33;25;Neva;x
@@ -3450,46 +3450,46 @@ province;red;green;blue;x;x
 3449;64;129;175;Chupat;x
 3450;192;131;225;Guenaken;x
 3451;64;133;25;Choele Choel;x
-3452;192;135;75;Comechingón;x
-3453;64;137;125;Sanavirón;x
+3452;192;135;75;Comechingï¿½n;x
+3453;64;137;125;Sanavirï¿½n;x
 3454;192;139;175;Querandi;x
-3455;64;141;225;Abà;x
-3456;193;143;25;Mbaiê;x
-3457;65;145;75;Kanhgág;x
+3455;64;141;225;Abï¿½;x
+3456;193;143;25;Mbaiï¿½;x
+3457;65;145;75;Kanhgï¿½g;x
 3458;193;147;125;Coxilha;x
-3459;65;149;175;Kaiowá;x
-3460;193;151;225;Tukäti;x
-3461;65;153;25;Guaiá;x
+3459;65;149;175;Kaiowï¿½;x
+3460;193;151;225;Tukï¿½ti;x
+3461;65;153;25;Guaiï¿½;x
 3462;193;155;75;Aweikoma;x
 3463;66;157;125;Tatuibi;x
-3464;194;159;175;Paranaguá;x
+3464;194;159;175;Paranaguï¿½;x
 3465;66;161;225;Piabanha;x
 3466;194;163;25;Goitacaz;x
 3467;66;165;75;Tamoio;x
 3468;194;167;125;Puri;x
 3469;66;169;175;Maxakali;x
-3470;195;171;225;Aimoré;x
-3471;67;173;25;Krenàk;x
+3470;195;171;225;Aimorï¿½;x
+3471;67;173;25;Krenï¿½k;x
 3472;195;175;75;Yberaba;x
 3473;67;177;125;Iassua;x
 3474;195;179;175;Guanambi;x
-3475;67;181;225;Kamakà;x
+3475;67;181;225;Kamakï¿½;x
 3476;195;183;25;Tupinamba;x
 3477;68;185;75;Jeremoabo;x
 3478;196;187;125;Kariri;x
-3479;68;189;175;Caeté;x
+3479;68;189;175;Caetï¿½;x
 3480;196;191;225;Potiji;x
-3481;68;193;25;Yaté;x
+3481;68;193;25;Yatï¿½;x
 3482;196;195;75;Aricuri;x
-3483;68;197;125;Piauí;x
-3484;197;199;175;Jê;x
+3483;68;197;125;Piauï¿½;x
+3484;197;199;175;Jï¿½;x
 3485;69;201;225;Cemo'ara;x
-3486;197;203;25;Tremembé;x
-3487;69;205;75;Paranã'aíb;x
-3488;197;207;125;Karaîá'y;x
+3486;197;203;25;Tremembï¿½;x
+3487;69;205;75;Paranï¿½'aï¿½b;x
+3488;197;207;125;Karaï¿½ï¿½'y;x
 3489;69;209;175;Tapuitapera;x
 3490;197;211;225;Tukura'oby;x
-3491;70;213;25;Pará;x
+3491;70;213;25;Parï¿½;x
 3492;198;215;75;Amapaba;x
 3493;70;217;125;Cupixi;x
 3494;198;219;175;Roponowini;x
@@ -3503,19 +3503,19 @@ province;red;green;blue;x;x
 3502;128;235;75;Tocuyo;x
 3503;0;237;125;Zulia;x
 3504;128;239;175;Tairona;x
-3505;0;241;225;Apartadó;x
+3505;0;241;225;Apartadï¿½;x
 3506;128;243;25;Uitoto;x
-3507;0;245;75;Ngäbe;x
+3507;0;245;75;Ngï¿½be;x
 3508;129;247;125;Tegucigalpa;x
-3509;1;249;175;Copàn;x
+3509;1;249;175;Copï¿½n;x
 3510;129;251;225;Tazumal;x
 3511;1;253;25;Caracol;x
 3512;129;255;75;Cochuah;x
 3513;1;1;125;Chikinchel;x
 3514;129;3;175;Ah Kin Chel;x
-3515;2;5;225;Chakán Putum;x
+3515;2;5;225;Chakï¿½n Putum;x
 3516;130;7;25;Tayasal;x
-3517;2;9;75;Bàak';x
+3517;2;9;75;Bï¿½ak';x
 3518;130;11;125;Xinabahul;x
 3519;2;13;175;Mapachtepec;x
 3520;130;15;225;Cuetlaxtlan;x
@@ -3543,19 +3543,19 @@ province;red;green;blue;x;x
 3542;133;59;75;Yoreme;x
 3543;6;61;125;Guarijio;x
 3544;134;63;175;Tzaulan;x
-3545;6;65;225;Chía-apan;x
+3545;6;65;225;Chï¿½a-apan;x
 3546;134;67;25;Sabaneque;x
 3547;6;69;75;Cotoname;x
-3548;134;71;125;Jumano Ndé;x
+3548;134;71;125;Jumano Ndï¿½;x
 3549;6;73;175;Querecho;x
-3550;135;75;225;Lépai Ndé;x
+3550;135;75;225;Lï¿½pai Ndï¿½;x
 3551;7;77;25;Aranama;x
 3552;135;79;75;Mayeye;x
 3553;7;81;125;Bibai;x
 3554;135;83;175;Atakapa;x
 3555;7;85;225;Nassoni;x
 3556;135;87;25;Nashit'ush;x
-3557;8;89;75;Kadawdàachuh;x
+3557;8;89;75;Kadawdï¿½achuh;x
 3558;136;91;125;Tawakoni;x
 3559;8;93;175;Wichita;x
 3560;136;95;225;Spiro;x
@@ -3626,7 +3626,7 @@ province;red;green;blue;x;x
 3625;29;133;75;Alligewnenk;x
 3626;145;227;25;Susquehannock;x
 3627;18;229;75;Min'siw;x
-3628;146;231;125;Pequttôog;x
+3628;146;231;125;Pequttï¿½og;x
 3629;18;233;175;Muh-hek;x
 3630;146;235;225;Muh-he-kan;x
 3631;18;237;25;Pennacook;x
@@ -3673,7 +3673,7 @@ province;red;green;blue;x;x
 3672;152;63;75;Xaayda gwaay;x
 3673;24;65;125;Nooksack;x
 3674;152;67;175;Selis;x
-3675;24;69;225;Panâlike;x
+3675;24;69;225;Panï¿½like;x
 3676;153;71;25;Sahaptin;x
 3677;25;73;75;Chinook;x
 3678;153;75;125;Takehua;x
@@ -3737,7 +3737,7 @@ province;red;green;blue;x;x
 3736;161;191;25;Coburg;x
 3737;33;193;75;Schwarzburg;x
 3738;161;195;125;Mansfeld;x
-3739;34;197;175;Orlamünde;x
+3739;34;197;175;Orlamï¿½nde;x
 3740;162;199;225;Halberstadt;x
 3741;34;201;25;Waldburg;x
 3742;162;203;75;Torgau;x
@@ -3815,7 +3815,7 @@ province;red;green;blue;x;x
 3814;172;91;175;Allgau;x
 3815;44;93;225;Guise;x
 3816;173;95;25;Obo;x
-3817;45;97;75;Rügen;x
+3817;45;97;75;Rï¿½gen;x
 3818;173;99;125;Rostock;x
 3819;45;101;175;Schwerin;x
 3820;173;103;225;Waren;x
@@ -3852,7 +3852,7 @@ province;red;green;blue;x;x
 3851;50;165;25;Dresden;x
 3852;178;167;75;Chemnitz;x
 3853;50;169;125;Altenburg;x
-3854;178;171;175;Zweibrücken;x
+3854;178;171;175;Zweibrï¿½cken;x
 3855;50;173;225;Reuss;x
 3856;178;175;25;Mainburg;x
 3857;50;177;75;Rattenberg;x
@@ -3930,7 +3930,7 @@ province;red;green;blue;x;x
 3929;61;65;175;Sibu;x
 3930;189;67;225;Trat;x
 3931;61;69;25;Takeo;x
-3932;189;71;75;Châu Dôc;x
+3932;189;71;75;Chï¿½u Dï¿½c;x
 3933;61;73;125;Kampong Cham;x
 3934;189;75;175;Salavan;x
 3935;62;77;225;Nongkhai;x
@@ -3974,10 +3974,10 @@ province;red;green;blue;x;x
 3973;67;153;125;Yoshino;x
 3974;195;155;175;Suwa;x
 3975;67;157;225;Winnipeg;x
-3976;34;233;225;Hóngzé Hú;x
-3977;68;161;75;Tài Hú;x
-3978;54;233;225;Póyáng Hú;x
-3979;68;165;175;Dòngtíng Hú;x
+3976;34;233;225;Hï¿½ngzï¿½ Hï¿½;x
+3977;68;161;75;Tï¿½i Hï¿½;x
+3978;54;233;225;Pï¿½yï¿½ng Hï¿½;x
+3979;68;165;175;Dï¿½ngtï¿½ng Hï¿½;x
 3980;196;167;225;Ostrov;x
 3981;68;169;25;Rusa;x
 3982;196;171;75;Kholm;x
@@ -3994,7 +3994,7 @@ province;red;green;blue;x;x
 3993;70;193;125;Rhzeva;x
 3994;198;195;175;Ust-Onega;x
 3995;70;197;225;Onega;x
-3996;37;249;225;Peipsi järv;x
+3996;37;249;225;Peipsi jï¿½rv;x
 3997;70;201;75;Osterbotten;x
 3998;199;203;125;Trondelag;x
 3999;71;205;175;Ratibor;x
@@ -4005,7 +4005,7 @@ province;red;green;blue;x;x
 4004;199;215;175;Bentheim;x
 4005;72;217;225;Dekapolis;x
 4006;200;219;25;Strossburi;x
-4007;72;221;75;Mìlhüsa;x
+4007;72;221;75;Mï¿½lhï¿½sa;x
 4008;200;223;125;Saent-Malo;x
 4009;72;225;175;Aachen;x
 4010;200;227;225;Rothenburg;x
@@ -4024,7 +4024,7 @@ province;red;green;blue;x;x
 4023;74;253;125;Ukhta;x
 4024;202;255;175;Galindia;x
 4025;0;1;225;Kuyavia;x
-4026;128;3;27;Ciechanów;x
+4026;128;3;27;Ciechanï¿½w;x
 4027;0;5;77;Javakheti;x
 4028;128;7;127;Bitlis;x
 4029;0;9;177;Bahdinan;x
@@ -4050,7 +4050,7 @@ province;red;green;blue;x;x
 4049;3;49;177;Myiek;x
 4050;131;51;227;Prachuap Khiri;x
 4051;3;53;27;Tenasserim;x
-4052;131;55;77;Tay Nguyên;x
+4052;131;55;77;Tay Nguyï¿½n;x
 4053;4;57;127;Day Truong Son;x
 4054;132;59;177;Xai Phou Luang;x
 4055;4;61;227;Shan Yoma;x
@@ -4119,7 +4119,7 @@ province;red;green;blue;x;x
 4118;140;175;77;Rif;x
 4119;12;177;127;Atlas;x
 4120;140;179;177;Atlas;x
-4121;12;181;227;Aïr;x
+4121;12;181;227;Aï¿½r;x
 4122;141;183;27;Bujadur;x
 4123;13;185;77;Acholi;x
 4124;141;187;127;Narayani;x
@@ -4298,7 +4298,7 @@ province;red;green;blue;x;x
 4297;14;199;249;Penrhyn Basin;x
 4298;15;219;249;East Nova Scotia Basin;x
 4299;16;249;249;South Georgia Island;x
-4300;17;199;199;San Matías Gulf;x
+4300;17;199;199;San Matï¿½as Gulf;x
 4301;18;199;249;Patos Lagoon;x
 4302;19;219;249;Baleia Point;x
 4303;20;249;249;Damaraland Coast;x
@@ -5104,7 +5104,7 @@ province;red;green;blue;x;x
 5103;142;97;129;El Bayadh;x
 5104;14;99;179;Naama;x
 5105;143;101;229;Tindouf;x
-5106;15;103;29;El Goléa;x
+5106;15;103;29;El Golï¿½a;x
 5107;143;105;79;Awjilah;x
 5108;15;107;129;Kamberi;x
 5109;143;109;179;Registan;x
@@ -5276,7 +5276,7 @@ province;red;green;blue;x;x
 5275;167;185;229;Sotuta;x
 5276;39;187;29;Tutul Xiu;x
 5277;167;189;79;Calakmul;x
-5278;39;191;129;Putùn;x
+5278;39;191;129;Putï¿½n;x
 5279;167;193;179;Atempa;x
 5280;40;195;229;Ixalco;x
 5281;168;197;29;Taxisco;x
@@ -5480,10 +5480,10 @@ province;red;green;blue;x;x
 5479;195;65;29;Fushan;x
 5480;67;67;79;Qinzhou;x
 5481;195;69;129;Lianzhou;x
-5482;67;71;179;Lüliang;x
+5482;67;71;179;Lï¿½liang;x
 5483;195;73;229;Xinzhou;x
 5484;68;75;29;Shuozhou;x
-5485;196;77;79;Lüliang Mountains;x
+5485;196;77;79;Lï¿½liang Mountains;x
 5486;68;79;129;Zhongtiao Mountains;x
 5487;196;81;179;Weinan;x
 5488;68;83;229;Shangluo;x
@@ -5518,7 +5518,7 @@ province;red;green;blue;x;x
 5517;129;135;30;Kamtchatka;x
 5518;2;137;80;Xoconochco;x
 5519;130;139;130;Comayagua;x
-5520;2;141;180;Morazán;x
+5520;2;141;180;Morazï¿½n;x
 5521;130;143;230;Ceh Pech;x
 5522;2;145;30;Chakan;x 
 5523;130;147;80;Reserved - Caucasia;
@@ -5638,13 +5638,13 @@ province;red;green;blue;x;x
 5637;147;119;30;Reserved - Caucase;
 5638;19;121;80;Reserved - Qinling Mountains;
 5639;147;123;130;Losera-Mende;x 
-5640;19;125;180;Greynovolès;x 
+5640;19;125;180;Greynovolï¿½s;x 
 5641;147;127;230;Tiber-Ostia;x 
 5642;19;129;30;Sahara al Libya;x 
 5643;147;131;80;Gwich'in;x 
 5644;20;133;130;Mbum;x 
-5645;148;135;180;Baoulé;x 
-5646;20;137;230;Baoulé;x 
+5645;148;135;180;Baoulï¿½;x 
+5646;20;137;230;Baoulï¿½;x 
 5647;148;139;30;Maziwa;x 
 5648;20;141;80;Maziwa;x 
 5649;148;143;130;Kintore;x 

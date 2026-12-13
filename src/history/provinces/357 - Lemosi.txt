@@ -2,7 +2,7 @@ owner = AMG
 controller = AMG
 add_core = AMG
 
-capital = "Limotges"
+#capital = "Limotges"
 trade_goods = livestock
 culture = southern_gaul
 religion = theravada
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
@@ -32,6 +35,7 @@ discovered_by = muslim
 	}
 	set_province_flag = mined_goods
 	set_province_flag = silver
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 
 1258.1.1 = {

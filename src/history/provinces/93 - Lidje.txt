@@ -5,7 +5,7 @@ owner = NAM
 controller = NAM
 add_core = NAM
 
-capital = "Ldje" #Lige
+#capital = "Ldje" #Lige
 trade_goods = wheat
 culture = belgae
 religion = theravada
@@ -26,6 +26,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 500.1.1 = {

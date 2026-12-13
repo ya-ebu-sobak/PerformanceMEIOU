@@ -4,7 +4,7 @@ owner = ATO
 controller = ATO
 add_core = ATO
 
-capital = "Hueypuchtlan"
+#capital = "Hueypuchtlan"
 trade_goods = maize
 culture = otomi
 religion = cocijo

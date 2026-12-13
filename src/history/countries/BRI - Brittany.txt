@@ -10,7 +10,7 @@ mercantilism = 0.0
 primary_culture = breton
 add_accepted_culture = galo
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 1388	# Nantes
 
 1000.1.1 = {

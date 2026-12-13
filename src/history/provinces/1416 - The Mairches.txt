@@ -3,7 +3,7 @@ owner = SCO
 controller = SCO
 add_core = SCO
 
-capital = "Roxburgh"
+#capital = "Roxburgh"
 trade_goods = wool
 culture = caledonian
 religion = theravada
@@ -19,6 +19,9 @@ fort_14th = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -38,6 +41,7 @@ discovered_by = byzantine
 	}
 	set_province_flag = alum
 	set_province_flag = no_mines
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1482.8.1 = {
 #	controller = ENG
@@ -50,7 +54,7 @@ discovered_by = byzantine
 #} #Rough Wooing
 #1550.1.1 = {
 #	controller = SCO
-#	capital = "Newton St. Boswells"
+#	#capital = "Newton St. Boswells"
 #	#Scots Evict English with French Aid
 #
 #}

@@ -4,7 +4,7 @@ owner = ABK
 controller = ABK
 add_core = ABK
 
-capital = "Anacopia"
+#capital = "Anacopia"
 trade_goods = wine
 culture = pontic_greek
 
@@ -23,6 +23,9 @@ discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = ottoman
 discovered_by = steppestech
 discovered_by = YUA
@@ -48,7 +51,7 @@ discovered_by = YUA
 #	controller = ABK
 #	add_core = ABK
 #	remove_core = GEO
-#	capital = "Tuapse"
+#	#capital = "Tuapse"
 #}
 #1520.1.1 = {
 ##	owner = ABK

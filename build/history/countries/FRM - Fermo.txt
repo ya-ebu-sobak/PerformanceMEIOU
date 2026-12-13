@@ -12,7 +12,7 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = umbrian
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 3702
 
 1000.1.1 = {

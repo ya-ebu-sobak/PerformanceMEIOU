@@ -4,7 +4,7 @@ owner = BHA
 controller = BHA
 add_core = BHA
 
-capital = "Tabariyya"
+#capital = "Tabariyya"
 trade_goods = sugar
 culture = hebrew
 religion = jewish
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -30,7 +33,7 @@ discovered_by = ottoman
     add_province_triggered_modifier = land2x
 	set_key = { lhs = NM_Ratio value = 30.000 }
 	set_key = { lhs = Prov_TRPow value = 40.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 180.912 }
+	set_key = { lhs = starting_rural_pop_1350 value = 119.912 }
 }
 450.1.1 = {
 	# Commercial

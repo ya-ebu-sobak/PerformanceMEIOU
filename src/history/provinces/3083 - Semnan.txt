@@ -4,7 +4,7 @@ owner = SDB
 controller = SDB
 add_core = SDB
 
-capital = "Semnan"
+#capital = "Semnan"
 trade_goods = wool
 culture = parthian
 religion = zoroastrian
@@ -22,6 +22,9 @@ discovered_by = muslim
 discovered_by = ottoman
 discovered_by = steppestech
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 
 450.1.1 = {
     add_province_triggered_modifier = land3x

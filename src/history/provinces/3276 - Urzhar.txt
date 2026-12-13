@@ -4,7 +4,7 @@ owner = KAB
 controller = KAB
 add_core = KAB
 
-capital = "Arg"
+#capital = "Arg"
 trade_goods = wool
 culture = pashtuns
 

@@ -5,7 +5,7 @@ owner = TLP
 controller = TLP
 add_core = TLP
 
-capital = "Cihuatlan"
+#capital = "Cihuatlan"
 trade_goods = cacao
 culture = cuitlatec
 religion = nahuatl
@@ -64,7 +64,7 @@ discovered_by = mesoamerican
 #1533.5.19 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Guadalajara"
+#	#capital = "Guadalajara"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic

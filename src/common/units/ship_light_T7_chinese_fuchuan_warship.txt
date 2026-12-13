@@ -13,7 +13,7 @@ sprite_level = 1
 
 trigger = {
 	OR = {
-		technology_group = chinese
+		#technology_group = chinese
 		technology_group = japanese
 		technology_group = southeast_asian
 		technology_group = tibetan

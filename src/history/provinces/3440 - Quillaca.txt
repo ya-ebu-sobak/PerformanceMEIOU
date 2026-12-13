@@ -4,7 +4,7 @@ owner = AYG
 controller = AYG
 add_core = AYG
 
-capital = "Quillaca"
+#capital = "Quillaca"
 trade_goods = wool
 culture = aimara
 religion = inti

@@ -4,7 +4,7 @@ owner = GHD
 controller = GHD
 add_core = GHD
 
-capital = "Setif"
+#capital = "Setif"
 trade_goods = wheat
 culture = numidian
 religion = shiite
@@ -17,6 +17,9 @@ is_city = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -40,9 +43,6 @@ discovered_by = MAL
 	#set_key = { lhs = settlement_score_progress_preset value = 70 }
 	set_province_flag = mined_goods
 	set_province_flag = iron
-}
-1356.1.1 = {
-	add_core = KBA
 }
 #1500.3.3 = {
 #	base_tax = 18

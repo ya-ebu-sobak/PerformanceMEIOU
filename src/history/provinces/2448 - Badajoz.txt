@@ -4,7 +4,7 @@ owner = CAS #Juan II of Castille
 controller = CAS
 add_core = CAS
 
-capital = "Badajoz"
+#capital = "Badajoz"
 trade_goods = livestock
 culture = carpetani
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -38,7 +41,7 @@ discovered_by = ottoman
 	set_province_flag = silver
 }
 1356.1.1 = {
-	add_core = ENR
+	
 	add_permanent_province_modifier = {
 		name = "kingdom_of_leon"
 		duration = -1

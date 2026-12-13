@@ -4,7 +4,7 @@ owner = MIH
 controller = MIH
 add_core = MIH
 
-capital = "Zaranje"
+#capital = "Zaranje"
 trade_goods = wheat
 culture = arian
 

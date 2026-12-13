@@ -1,10 +1,10 @@
 # 508 - Charsadda
 
-owner = MUL
-controller = MUL
-add_core = MUL
+oowner = KSH
+controller = KSH
+add_core = KSH
 
-capital = "Charsadda"
+#capital = "Charsadda"
 trade_goods = wheat
 culture = multani
 religion = hinduism
@@ -41,26 +41,21 @@ discovered_by = ottoman
 	set_province_flag = gold
 	set_province_flag = spices
 }
-1356.1.1 = {
-	owner = DLH
-	controller = DLH
-	add_core = DLH
-}
 #1398.8.1 = {
 #	owner = MUL
 #	controller = MUL
 #}
 #1414.1.1 = {
-#	owner = DLH
-#	controller = DLH
+#	owner = MUL
+#	controller = MUL
 #	remove_core = MUL
 #}
 #1437.1.1 = {
 #	owner = MUL
 #	controller = MUL
-#	add_core = MUL
+#	#add_core = MUL
 #	remove_core = PUN
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Captured by Langas and separated from Sultanate
 #1444.1.1 = {
 #	owner = KTD

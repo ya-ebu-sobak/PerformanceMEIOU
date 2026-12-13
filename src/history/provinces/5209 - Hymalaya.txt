@@ -5,7 +5,7 @@ culture = tibetan
 religion = vajrayana
 
 discovered_by = indian
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian

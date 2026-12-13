@@ -1,10 +1,10 @@
 # 2070 - Llanquihue
 
-owner = MAP
-controller = MAP
-add_core = MAP
+# owner = MAP
+# controller = MAP
+# add_core = MAP
 
-capital = "Llanquihue"
+#capital = "Llanquihue"
 trade_goods = unknown
 culture = mapuche
 religion = ngenechen

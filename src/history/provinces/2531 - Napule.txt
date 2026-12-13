@@ -4,7 +4,7 @@ owner = KNP
 controller = KNP
 add_core = KNP
 
-capital = "Napule"
+#capital = "Napule"
 trade_goods = olive #leather
 culture = italiote
 
@@ -31,6 +31,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 AddCardinal = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

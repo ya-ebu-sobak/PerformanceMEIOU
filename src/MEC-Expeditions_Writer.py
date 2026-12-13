@@ -1,3 +1,12 @@
+import sys
+
+# ---- ПЕРВОЕ ДЕЙСТВИЕ: проверка запуска ----
+print("Скрипт запущен, начало выполнения")
+sys.stdout.flush()
+input("Нажмите Enter, чтобы продолжить...")
+
+# ---- Остальной код ----
+
 # This generates the code for expedition related files
 
 # Python 3.6 or later
@@ -7,6 +16,7 @@ import sys
 import codecs
 import pprint
 import re
+import traceback
 
 expedition_duration = 242  # normal 242 (arbitrary but want within same year yet not too close to end), change to 3 for testing
 
@@ -35,119 +45,189 @@ class Expedition:
         assert len(self.node_tech_reqs) == 0, "Should only done once, setting to an empty list."
         self.node_tech_reqs = node_tech_reqs
 
-trade_nodes = {'Gulf of Tehuantepec': 1, 'Western Valley': 2, 'Gulf of Mexico': 3, 'Mexico': 4, 'Northern Andes': 5, 'Chile': 6, 'Lima': 7, 'Colombia': 8, 
-                'Lahore': 9, 'Central Asia': 10, 'Khorasan': 11, 'Sindh': 12, 'Persia': 13, 'Arabia': 14, 'Mexican Gulf': 15, 'Panama': 16, 
-                'Caribbean': 17, 'Caspian': 18, 'Middle East': 19, 'Algeria': 20, 'Dnieper': 21, 'Caucasus': 22, 'Northern Caucasus': 23, 'Lviv': 24, 
-                'Crimea': 25, 'Anatolia': 26, 'Pontus': 27, 'North Sea': 28, 'Northern Britannia': 29, 'Channel': 30, 'Levant': 31, 'Cairo': 32, 
-                'Gallic Coast': 33, 'France': 34, 'West France': 35, 'South France': 36, 'Coastal Morocco': 37, 'Iberia': 38, 'Strait of Gibraltar': 39, 'Grenada': 40, 
-                'Tunis': 41, 'Aegean': 42, 'Lower Danube': 43, 'Illyrian Coast': 44, 'East Spain': 45, 'West Med': 46, 'Venezia': 47, 'South Italy': 48 }
+trade_nodes = {
+    'Gulf of Tehuantepec': 1,      # texas_node
+    'Western Valley': 2,           # west_mexico_node
+    'Gulf of Mexico': 3,           # guatemala_node
+    'Mexico': 4,                   # mexico_node
+    'Northern Andes': 5,           # andes_node
+    'Chile': 6,                    # chile_node
+    'Lima': 7,                     # lima_node
+    'Colombia': 8,                 # colombia_node
+    'Taxila': 9,                   # lahore_node
+    'Baktria': 10,                 # central_asia_node
+    'Aria': 11,                    # khorasan_node
+    'Indus': 12,                   # sindh_node
+    'Persis': 13,                  # persia_node
+    'Media': 14,                   # media_node
+    'Caspium Mare': 15,            # caspian_node
+    'Sarmatia': 16,                # northern_caucasus_node
+    'Colchis': 17,                 # caucasus_node
+    'Armenia Minor': 18,           # east_anatolia_node
+    'Mesopotamia': 19,             # arabia_node
+    'Syria': 20,                   # middle_east_node
+    'Asia Minor': 21,              # anatolia_node
+    'Scythia': 22,                 # kyiv_node
+    'Danubia': 23,                 # lviv_node
+    'Taurica': 24,                 # crimea_node
+    'Pontus': 25,                  # pontus_node
+    'Mexican Gulf': 26,            # mexican_gulf_node
+    'Panama': 27,                  # panama_node
+    'Caribbean': 28,               # caribbean_node
+    'Numidia': 29,                 # algeria_node
+    'Mare Germanicum': 30,         # dutch_node
+    'Mare Hibernicum': 31,         # norway_node
+    'Mare Britannicum': 32,        # channel_node
+    'Phoenicia': 33,               # levant_node
+    'Aegyptus': 34,                # cairo_node
+    'Litus Gallicum': 35,          # gallic_coast_node
+    'Gallia Lugdunensis': 36,      # france_node
+    'Armorica': 37,                # west_france_node
+    'Gallia Narbonensis': 38,      # south_france_node
+    'Mauretania': 39,              # coastal_morocco_node
+    'Hispania': 40,                # iberia_node
+    'Baetica': 41,                 # maghrib_node
+    'Mare Numidicum': 42,          # grenada_node
+    'Lybia': 43,                   # tunis_node
+    'Aegeum Mare': 44,             # aegean_node
+    'Moesia': 45,                  # lower_danube_node
+    'Illyricum': 46,               # illyrian_coast_node
+    'Hispania Tarraconensis': 47,  # east_spain_node
+    'Massalia': 48,                # west_med_node
+    'Gallia Cisalpina': 49,        # venezia_node
+    'Magna Graecia': 50,           # south_italy_node
+}
 
 # Balancing notes: 13 for your own area, 15 for directly next to, 16 for if have coast to go along, 17 if need north/south accuracy
 expeditions_list = []  # Expeditions must have appropriately named province groups in in map/provincegroup.txt
+
 # the British Isles
-expeditions_list.append(Expedition('british_isles', 'the British Isles', 0, 'Jumping Node', ['Channel', 'Northern Britannia']))
+expeditions_list.append(Expedition('british_isles', 'Brittannia', 0, 'Jumping Node', ['Mare Britannicum', 'Mare Hibernicum']))
 expeditions_list[-1].set_node_tech_reqs(
-    [('South Italy', 23), ('Venezia', 23), ('West Med', 23), ('East Spain', 23), ('Illyrian Coast', 24), ('Lower Danube', 24), ('Aegean', 24), 
-    ('Tunis', 23), ('Grenada', 23), ('Strait of Gibraltar', 23), ('Iberia', 23), ('Coastal Morocco', 23), ('South France', 23), ('West France', 23), 
-    ('France', 23), ('Gallic Coast', 23), ('Cairo', 24), ('Levant', 24), ('Channel', 23), ('Northern Britannia', 23), ('North Sea', 23), ('Pontus', 25), 
-    ('Anatolia', 25), ('Crimea', 25), ('Lviv', 25), ('Northern Caucasus', 26), ('Caucasus', 26), ('Dnieper', 26), ('Algeria', 23), ('Middle East', 26), 
-    ('Caspian', 26), ('Caribbean', 26), ('Panama', 26), ('Mexican Gulf', 26), ('Arabia', 26), ('Persia', 27), ('Sindh', 28), ('Khorasan', 28), ('Central Asia', 28), ('Lahore', 28), ('Colombia', 26), 
-    ('Lima', 28), ('Chile', 28), ('Northern Andes', 28), ('Mexico', 28), ('Western Valley', 28), ('Gulf of Mexico', 28), ('Gulf of Tehuantepec', 28)])
-# France
-expeditions_list.append(Expedition('france', 'France', 0, 'Jumping Node', ['West France', 'Gallic Coast']))
+    [('Magna Graecia', 23), ('Gallia Cisalpina', 23), ('Massalia', 23), ('Hispania Tarraconensis', 23), ('Illyricum', 24), ('Moesia', 24), ('Aegeum Mare', 24),
+    ('Lybia', 23), ('Mare Numidicum', 23), ('Hispania', 23), ('Mauretania', 23), ('Gallia Narbonensis', 23), ('Armorica', 23),
+    ('Gallia Lugdunensis', 23), ('Litus Gallicum', 23), ('Aegyptus', 24), ('Phoenicia', 24), ('Mare Britannicum', 23), ('Mare Hibernicum', 27), ('Mare Germanicum', 23), ('Pontus', 25),
+    ('Asia Minor', 25), ('Taurica', 25), ('Danubia', 25), ('Sarmatia', 26), ('Colchis', 26), ('Numidia', 23), ('Syria', 26),
+    ('Caspium Mare', 26), ('Caribbean', 26), ('Panama', 26), ('Mexican Gulf', 26), ('Mesopotamia', 26), ('Persis', 27), ('Media', 27), ('Armenia Minor', 27),
+    ('Indus', 28), ('Aria', 28), ('Baktria', 28), ('Taxila', 28), ('Colombia', 26),
+    ('Lima', 28), ('Chile', 28), ('Northern Andes', 28), ('Mexico', 28), ('Western Valley', 28), ('Gulf of Mexico', 28), ('Gulf of Tehuantepec', 28),
+    ('Scythia', 26), ('Baetica', 23)])
+
+# Gallia
+expeditions_list.append(Expedition('france', 'Gallia', 0, 'Jumping Node', ['Armorica', 'Litus Gallicum']))
 expeditions_list[-1].set_node_tech_reqs(
-    [('South Italy', 23), ('Venezia', 23), ('West Med', 23), ('East Spain', 23), ('Illyrian Coast', 24), ('Lower Danube', 24), ('Aegean', 24), 
-    ('Tunis', 23), ('Grenada', 23), ('Strait of Gibraltar', 23), ('Iberia', 23), ('Coastal Morocco', 23), ('South France', 23), ('West France', 23), 
-    ('France', 23), ('Gallic Coast', 23), ('Cairo', 24), ('Levant', 24), ('Channel', 23), ('Northern Britannia', 23), ('North Sea', 23), ('Pontus', 25), 
-    ('Anatolia', 25), ('Crimea', 25), ('Lviv', 25), ('Northern Caucasus', 26), ('Caucasus', 26), ('Dnieper', 26), ('Algeria', 23), ('Middle East', 26), 
-    ('Caspian', 26), ('Caribbean', 26), ('Panama', 26), ('Mexican Gulf', 26), ('Arabia', 26), ('Persia', 27), ('Sindh', 28), ('Khorasan', 28), ('Central Asia', 28), ('Lahore', 28), ('Colombia', 26), 
-    ('Lima', 28), ('Chile', 28), ('Northern Andes', 28), ('Mexico', 28), ('Western Valley', 28),  ('Gulf of Mexico', 28),('Gulf of Tehuantepec', 28)])
+    [('Magna Graecia', 23), ('Gallia Cisalpina', 23), ('Massalia', 23), ('Hispania Tarraconensis', 23), ('Illyricum', 24), ('Moesia', 24), ('Aegeum Mare', 24),
+    ('Lybia', 23), ('Mare Numidicum', 23), ('Hispania', 23), ('Mauretania', 23), ('Gallia Narbonensis', 23), ('Armorica', 23),
+    ('Gallia Lugdunensis', 23), ('Litus Gallicum', 23), ('Aegyptus', 24), ('Phoenicia', 24), ('Mare Britannicum', 23), ('Mare Hibernicum', 27), ('Mare Germanicum', 23), ('Pontus', 25),
+    ('Asia Minor', 25), ('Taurica', 25), ('Danubia', 25), ('Sarmatia', 26), ('Colchis', 26), ('Numidia', 23), ('Syria', 26),
+    ('Caspium Mare', 26), ('Caribbean', 26), ('Panama', 26), ('Mexican Gulf', 26), ('Mesopotamia', 26), ('Persis', 27), ('Media', 27), ('Armenia Minor', 27),
+    ('Indus', 28), ('Aria', 28), ('Baktria', 28), ('Taxila', 28), ('Colombia', 26),
+    ('Lima', 28), ('Chile', 28), ('Northern Andes', 28), ('Mexico', 28), ('Western Valley', 28), ('Gulf of Mexico', 28), ('Gulf of Tehuantepec', 28),
+    ('Scythia', 26), ('Baetica', 23)])
+
 # Iberia
-expeditions_list.append(Expedition('iberia', 'Iberia', 0, 'Jumping Node', ['Gallic Coast', 'Strait of Gibraltar']))
+expeditions_list.append(Expedition('iberia', 'Iberia', 0, 'Jumping Node', ['Litus Gallicum', 'Mare Numidicum']))
 expeditions_list[-1].set_node_tech_reqs(
-    [('South Italy', 23), ('Venezia', 23), ('West Med', 23), ('East Spain', 23), ('Illyrian Coast', 24), ('Lower Danube', 24), ('Aegean', 24), 
-    ('Tunis', 23), ('Grenada', 23), ('Strait of Gibraltar', 23), ('Iberia', 23), ('Coastal Morocco', 23), ('South France', 23), ('West France', 23), 
-    ('France', 23), ('Gallic Coast', 23), ('Cairo', 24), ('Levant', 24), ('Channel', 23), ('Northern Britannia', 23), ('North Sea', 23), ('Pontus', 25), 
-    ('Anatolia', 25), ('Crimea', 25), ('Lviv', 25), ('Northern Caucasus', 26), ('Caucasus', 26), ('Dnieper', 26), ('Algeria', 23), ('Middle East', 26), 
-    ('Caspian', 26), ('Caribbean', 26), ('Panama', 26), ('Mexican Gulf', 26), ('Arabia', 26), ('Persia', 27), ('Sindh', 28), ('Khorasan', 28), ('Central Asia', 28), ('Lahore', 28), ('Colombia', 26), 
-    ('Lima', 28), ('Chile', 28), ('Northern Andes', 28), ('Mexico', 28), ('Western Valley', 28),  ('Gulf of Mexico', 28),('Gulf of Tehuantepec', 28)])
+    [('Magna Graecia', 23), ('Gallia Cisalpina', 23), ('Massalia', 23), ('Hispania Tarraconensis', 23), ('Illyricum', 24), ('Moesia', 24), ('Aegeum Mare', 24),
+    ('Lybia', 23), ('Mare Numidicum', 23), ('Hispania', 23), ('Mauretania', 23), ('Gallia Narbonensis', 23), ('Armorica', 23),
+    ('Gallia Lugdunensis', 23), ('Litus Gallicum', 23), ('Aegyptus', 24), ('Phoenicia', 24), ('Mare Britannicum', 23), ('Mare Hibernicum', 27), ('Mare Germanicum', 23), ('Pontus', 25),
+    ('Asia Minor', 25), ('Taurica', 25), ('Danubia', 25), ('Sarmatia', 26), ('Colchis', 26), ('Numidia', 23), ('Syria', 26),
+    ('Caspium Mare', 26), ('Caribbean', 26), ('Panama', 26), ('Mexican Gulf', 26), ('Mesopotamia', 26), ('Persis', 27), ('Media', 27), ('Armenia Minor', 27),
+    ('Indus', 28), ('Aria', 28), ('Baktria', 28), ('Taxila', 28), ('Colombia', 26),
+    ('Lima', 28), ('Chile', 28), ('Northern Andes', 28), ('Mexico', 28), ('Western Valley', 28), ('Gulf of Mexico', 28), ('Gulf of Tehuantepec', 28),
+    ('Scythia', 26), ('Baetica', 23)])
+
 # the Iberian Islands
-expeditions_list.append(Expedition('iberian_islands', 'the Iberian Islands', 200, 'Jumping Node', ['Strait of Gibraltar']))
+expeditions_list.append(Expedition('iberian_islands', 'the Iberian Islands', 200, 'Jumping Node', ['Mare Numidicum']))
 expeditions_list[-1].set_node_tech_reqs(
-    [('South Italy', 23), ('Venezia', 23), ('West Med', 23), ('East Spain', 23), ('Illyrian Coast', 24), ('Lower Danube', 24), ('Aegean', 24), 
-    ('Tunis', 23), ('Grenada', 23), ('Strait of Gibraltar', 23), ('Iberia', 23), ('Coastal Morocco', 23), ('South France', 23), ('West France', 23), 
-    ('France', 23), ('Gallic Coast', 23), ('Cairo', 24), ('Levant', 24), ('Channel', 23), ('Northern Britannia', 23), ('North Sea', 23), ('Pontus', 25), 
-    ('Anatolia', 25), ('Crimea', 25), ('Lviv', 25), ('Northern Caucasus', 26), ('Caucasus', 26), ('Dnieper', 26), ('Algeria', 23), ('Middle East', 26), 
-    ('Caspian', 26), ('Caribbean', 26), ('Panama', 26), ('Mexican Gulf', 26), ('Arabia', 26), ('Persia', 27), ('Sindh', 28), ('Khorasan', 28), ('Central Asia', 28), ('Lahore', 28), ('Colombia', 26), 
-    ('Lima', 28), ('Chile', 28), ('Northern Andes', 28), ('Mexico', 28), ('Western Valley', 28),  ('Gulf of Mexico', 28),('Gulf of Tehuantepec', 28)])
+    [('Magna Graecia', 23), ('Gallia Cisalpina', 23), ('Massalia', 23), ('Hispania Tarraconensis', 23), ('Illyricum', 24), ('Moesia', 24), ('Aegeum Mare', 24),
+    ('Lybia', 23), ('Mare Numidicum', 23), ('Hispania', 23), ('Mauretania', 23), ('Gallia Narbonensis', 23), ('Armorica', 23),
+    ('Gallia Lugdunensis', 23), ('Litus Gallicum', 23), ('Aegyptus', 24), ('Phoenicia', 24), ('Mare Britannicum', 23), ('Mare Hibernicum', 27), ('Mare Germanicum', 23), ('Pontus', 25),
+    ('Asia Minor', 25), ('Taurica', 25), ('Danubia', 25), ('Sarmatia', 26), ('Colchis', 26), ('Numidia', 23), ('Syria', 26),
+    ('Caspium Mare', 26), ('Caribbean', 26), ('Panama', 26), ('Mexican Gulf', 26), ('Mesopotamia', 26), ('Persis', 27), ('Media', 27), ('Armenia Minor', 27),
+    ('Indus', 28), ('Aria', 28), ('Baktria', 28), ('Taxila', 28), ('Colombia', 26),
+    ('Lima', 28), ('Chile', 28), ('Northern Andes', 28), ('Mexico', 28), ('Western Valley', 28), ('Gulf of Mexico', 28), ('Gulf of Tehuantepec', 28),
+    ('Scythia', 26), ('Baetica', 23)])
+
 # Northwest Africa
-expeditions_list.append(Expedition('northwest_africa', 'Northwest Africa', 100, 'Jumping Node', ['Strait of Gibraltar']))
+expeditions_list.append(Expedition('northwest_africa', 'Northwest Lybia', 100, 'Jumping Node', ['Mare Numidicum']))
 expeditions_list[-1].set_node_tech_reqs(
-    [('South Italy', 23), ('Venezia', 23), ('West Med', 23), ('East Spain', 23), ('Illyrian Coast', 24), ('Lower Danube', 24), ('Aegean', 24), 
-    ('Tunis', 23), ('Grenada', 23), ('Strait of Gibraltar', 23), ('Iberia', 23), ('Coastal Morocco', 23), ('South France', 23), ('West France', 23), 
-    ('France', 23), ('Gallic Coast', 23), ('Cairo', 24), ('Levant', 24), ('Channel', 23), ('Northern Britannia', 23), ('North Sea', 23), ('Pontus', 25), 
-    ('Anatolia', 25), ('Crimea', 25), ('Lviv', 25), ('Northern Caucasus', 26), ('Caucasus', 26), ('Dnieper', 26), ('Algeria', 23), ('Middle East', 26), 
-    ('Caspian', 26), ('Caribbean', 26), ('Panama', 26), ('Mexican Gulf', 26), ('Arabia', 26), ('Persia', 27), ('Sindh', 28), ('Khorasan', 28), ('Central Asia', 28), ('Lahore', 28), ('Colombia', 26), 
-    ('Lima', 28), ('Chile', 28), ('Northern Andes', 28), ('Mexico', 28), ('Western Valley', 28),  ('Gulf of Mexico', 28),('Gulf of Tehuantepec', 28)])
+    [('Magna Graecia', 23), ('Gallia Cisalpina', 23), ('Massalia', 23), ('Hispania Tarraconensis', 23), ('Illyricum', 24), ('Moesia', 24), ('Aegeum Mare', 24),
+    ('Lybia', 23), ('Mare Numidicum', 23), ('Hispania', 23), ('Mauretania', 23), ('Gallia Narbonensis', 23), ('Armorica', 23),
+    ('Gallia Lugdunensis', 23), ('Litus Gallicum', 23), ('Aegyptus', 24), ('Phoenicia', 24), ('Mare Britannicum', 23), ('Mare Hibernicum', 27), ('Mare Germanicum', 23), ('Pontus', 25),
+    ('Asia Minor', 25), ('Taurica', 25), ('Danubia', 25), ('Sarmatia', 26), ('Colchis', 26), ('Numidia', 23), ('Syria', 26),
+    ('Caspium Mare', 26), ('Caribbean', 26), ('Panama', 26), ('Mexican Gulf', 26), ('Mesopotamia', 26), ('Persis', 27), ('Media', 27), ('Armenia Minor', 27),
+    ('Indus', 28), ('Aria', 28), ('Baktria', 28), ('Taxila', 28), ('Colombia', 26),
+    ('Lima', 28), ('Chile', 28), ('Northern Andes', 28), ('Mexico', 28), ('Western Valley', 28), ('Gulf of Mexico', 28), ('Gulf of Tehuantepec', 28),
+    ('Scythia', 26), ('Baetica', 23)])
+
 # Cuba
-expeditions_list.append(Expedition('cuba', 'Cuba', 800, 'Colonial Node', ['Caribbean']))
+expeditions_list.append(Expedition('cuba', 'Insula Longa', 800, 'Colonial Node', ['Caribbean']))
 expeditions_list[-1].set_node_tech_reqs(
     [('Gulf of Tehuantepec', 23), ('Western Valley', 23), ('Gulf of Mexico', 23), ('Mexico', 23), ('Northern Andes', 23), ('Chile', 23), ('Lima', 23), ('Colombia', 23),
     ('Mexican Gulf', 24), ('Panama', 24), ('Caribbean', 20),
-    ('North Sea', 29), ('Northern Britannia', 19), ('Channel', 29),
-    ('Gallic Coast', 29), ('France', 29), ('West France', 29), ('South France', 29), ('Coastal Morocco', 29), ('Iberia', 29), ('Strait of Gibraltar', 29), ('Grenada', 29),
-    ('Tunis', 28), ('Aegean', 29), ('Lower Danube', 29), ('Illyrian Coast', 30), ('East Spain', 29), ('West Med', 29), ('Venezia', 30), ('South Italy', 29),
-    ('Caspian', 32), ('Middle East', 32), ('Algeria', 32), ('Dnieper', 32), ('Caucasus', 32), ('Northern Caucasus', 32), ('Lviv', 32),
-    ('Crimea', 32), ('Anatolia', 32), ('Pontus', 32), ('Levant', 32), ('Cairo', 32),
-    ('Lahore', 35), ('Central Asia', 35), ('Khorasan', 35), ('Sindh', 35), ('Persia', 35), ('Arabia', 35)])
+    ('Mare Germanicum', 29), ('Mare Hibernicum', 29), ('Mare Britannicum', 29),
+    ('Litus Gallicum', 29), ('Gallia Lugdunensis', 29), ('Armorica', 29), ('Gallia Narbonensis', 29), ('Mauretania', 29), ('Hispania', 29), ('Mare Numidicum', 29),
+    ('Lybia', 28), ('Aegeum Mare', 29), ('Moesia', 29), ('Illyricum', 30), ('Hispania Tarraconensis', 29), ('Massalia', 29), ('Gallia Cisalpina', 30), ('Magna Graecia', 29),
+    ('Caspium Mare', 32), ('Syria', 32), ('Numidia', 32), ('Scythia', 32), ('Colchis', 32), ('Sarmatia', 32), ('Danubia', 32),
+    ('Taurica', 32), ('Asia Minor', 32), ('Pontus', 32), ('Phoenicia', 32), ('Aegyptus', 32),
+    ('Taxila', 35), ('Baktria', 35), ('Aria', 35), ('Indus', 35), ('Persis', 35), ('Media', 35), ('Armenia Minor', 35), ('Mesopotamia', 35),
+    ('Baetica', 23)])
+
 # Hispaniola
-expeditions_list.append(Expedition('hispaniola', 'Hispaniola', 800, 'Colonial Node', ['Caribbean']))
+expeditions_list.append(Expedition('hispaniola', 'Antilia', 800, 'Colonial Node', ['Caribbean']))
 expeditions_list[-1].set_node_tech_reqs(
     [('Gulf of Tehuantepec', 23), ('Western Valley', 23), ('Gulf of Mexico', 23), ('Mexico', 23), ('Northern Andes', 23), ('Chile', 23), ('Lima', 23), ('Colombia', 23),
     ('Mexican Gulf', 24), ('Panama', 24), ('Caribbean', 20),
-    ('North Sea', 29), ('Northern Britannia', 19), ('Channel', 29),
-    ('Gallic Coast', 29), ('France', 29), ('West France', 29), ('South France', 29), ('Coastal Morocco', 29), ('Iberia', 29), ('Strait of Gibraltar', 29), ('Grenada', 29),
-    ('Tunis', 28), ('Aegean', 29), ('Lower Danube', 29), ('Illyrian Coast', 30), ('East Spain', 29), ('West Med', 29), ('Venezia', 30), ('South Italy', 29),
-    ('Caspian', 32), ('Middle East', 32), ('Algeria', 32), ('Dnieper', 32), ('Caucasus', 32), ('Northern Caucasus', 32), ('Lviv', 32),
-    ('Crimea', 32), ('Anatolia', 32), ('Pontus', 32), ('Levant', 32), ('Cairo', 32),
-    ('Lahore', 35), ('Central Asia', 35), ('Khorasan', 35), ('Sindh', 35), ('Persia', 35), ('Arabia', 35)])
+    ('Mare Germanicum', 29), ('Mare Hibernicum', 29), ('Mare Britannicum', 29),
+    ('Litus Gallicum', 29), ('Gallia Lugdunensis', 29), ('Armorica', 29), ('Gallia Narbonensis', 29), ('Mauretania', 29), ('Hispania', 29), ('Mare Numidicum', 29),
+    ('Lybia', 28), ('Aegeum Mare', 29), ('Moesia', 29), ('Illyricum', 30), ('Hispania Tarraconensis', 29), ('Massalia', 29), ('Gallia Cisalpina', 30), ('Magna Graecia', 29),
+    ('Caspium Mare', 32), ('Syria', 32), ('Numidia', 32), ('Scythia', 32), ('Colchis', 32), ('Sarmatia', 32), ('Danubia', 32),
+    ('Taurica', 32), ('Asia Minor', 32), ('Pontus', 32), ('Phoenicia', 32), ('Aegyptus', 32),
+    ('Taxila', 35), ('Baktria', 35), ('Aria', 35), ('Indus', 35), ('Persis', 35), ('Media', 35), ('Armenia Minor', 35), ('Mesopotamia', 35),
+    ('Baetica', 23)])
+
 # Caribbean
 expeditions_list.append(Expedition('caribbean', 'Caribbean', 800, 'Jumping Node', ['Caribbean']))
 expeditions_list[-1].set_node_tech_reqs(
     [('Gulf of Tehuantepec', 23), ('Western Valley', 23), ('Gulf of Mexico', 23), ('Mexico', 23), ('Northern Andes', 23), ('Chile', 23), ('Lima', 23), ('Colombia', 23),
     ('Mexican Gulf', 24), ('Panama', 24), ('Caribbean', 20),
-    ('North Sea', 29), ('Northern Britannia', 19), ('Channel', 29),
-    ('Gallic Coast', 29), ('France', 29), ('West France', 29), ('South France', 29), ('Coastal Morocco', 29), ('Iberia', 29), ('Strait of Gibraltar', 29), ('Grenada', 29),
-    ('Tunis', 28), ('Aegean', 29), ('Lower Danube', 29), ('Illyrian Coast', 30), ('East Spain', 29), ('West Med', 29), ('Venezia', 30), ('South Italy', 29),
-    ('Caspian', 32), ('Middle East', 32), ('Algeria', 32), ('Dnieper', 32), ('Caucasus', 32), ('Northern Caucasus', 32), ('Lviv', 32),
-    ('Crimea', 32), ('Anatolia', 32), ('Pontus', 32), ('Levant', 32), ('Cairo', 32),
-    ('Lahore', 35), ('Central Asia', 35), ('Khorasan', 35), ('Sindh', 35), ('Persia', 35), ('Arabia', 35)])
+    ('Mare Germanicum', 29), ('Mare Hibernicum', 29), ('Mare Britannicum', 29),
+    ('Litus Gallicum', 29), ('Gallia Lugdunensis', 29), ('Armorica', 29), ('Gallia Narbonensis', 29), ('Mauretania', 29), ('Hispania', 29), ('Mare Numidicum', 29),
+    ('Lybia', 28), ('Aegeum Mare', 29), ('Moesia', 29), ('Illyricum', 30), ('Hispania Tarraconensis', 29), ('Massalia', 29), ('Gallia Cisalpina', 30), ('Magna Graecia', 29),
+    ('Caspium Mare', 32), ('Syria', 32), ('Numidia', 32), ('Scythia', 32), ('Colchis', 32), ('Sarmatia', 32), ('Danubia', 32),
+    ('Taurica', 32), ('Asia Minor', 32), ('Pontus', 32), ('Phoenicia', 32), ('Aegyptus', 32),
+    ('Taxila', 35), ('Baktria', 35), ('Aria', 35), ('Indus', 35), ('Persis', 35), ('Media', 35), ('Armenia Minor', 35), ('Mesopotamia', 35),
+    ('Baetica', 23)])
+
 # Atlantic Colombia
 expeditions_list.append(Expedition('atlantic_colombia', 'Atlantic Colombia', 300, 'Colonial Node', ['Northern Andes']))
 expeditions_list[-1].set_node_tech_reqs(
     [('Gulf of Tehuantepec', 23), ('Western Valley', 23), ('Gulf of Mexico', 23), ('Mexico', 23), ('Northern Andes', 23), ('Chile', 23), ('Lima', 23), ('Colombia', 23),
     ('Mexican Gulf', 24), ('Panama', 24), ('Caribbean', 20),
-    ('North Sea', 30), ('Northern Britannia', 23), ('Channel', 30),
-    ('Gallic Coast', 30), ('France', 30), ('West France', 30), ('South France', 30), ('Coastal Morocco', 30), ('Iberia', 30), ('Strait of Gibraltar', 32), ('Grenada', 30),
-    ('Tunis', 29), ('Aegean', 30), ('Lower Danube', 30), ('Illyrian Coast', 30), ('East Spain', 30), ('West Med', 30), ('Venezia', 30), ('South Italy', 29),
-    ('Caspian', 32), ('Middle East', 32), ('Algeria', 32), ('Dnieper', 32), ('Caucasus', 32), ('Northern Caucasus', 32), ('Lviv', 32),
-    ('Crimea', 32), ('Anatolia', 32), ('Pontus', 32), ('Levant', 32), ('Cairo', 32),
-    ('Lahore', 35), ('Central Asia', 35), ('Khorasan', 35), ('Sindh', 35), ('Persia', 35), ('Arabia', 35)])
+    ('Mare Germanicum', 30), ('Mare Hibernicum', 27), ('Mare Britannicum', 30),
+    ('Litus Gallicum', 30), ('Gallia Lugdunensis', 30), ('Armorica', 30), ('Gallia Narbonensis', 30), ('Mauretania', 30), ('Hispania', 30), ('Mare Numidicum', 32),
+    ('Lybia', 29), ('Aegeum Mare', 30), ('Moesia', 30), ('Illyricum', 30), ('Hispania Tarraconensis', 30), ('Massalia', 30), ('Gallia Cisalpina', 30), ('Magna Graecia', 29),
+    ('Caspium Mare', 32), ('Syria', 32), ('Numidia', 32), ('Scythia', 32), ('Colchis', 32), ('Sarmatia', 32), ('Danubia', 32),
+    ('Taurica', 32), ('Asia Minor', 32), ('Pontus', 32), ('Phoenicia', 32), ('Aegyptus', 32),
+    ('Taxila', 35), ('Baktria', 35), ('Aria', 35), ('Indus', 35), ('Persis', 35), ('Media', 35), ('Armenia Minor', 35), ('Mesopotamia', 35),
+    ('Baetica', 23)])
+
 # Atlantic Mexico
 expeditions_list.append(Expedition('atlantic_mexico', 'Atlantic Mexico', 1600, 'Colonial Node', ['Gulf of Mexico', 'Panama']))
 expeditions_list[-1].set_node_tech_reqs(
-    [('Gulf of Tehuantepec', 20), ('Western Valley', 20), ('Gulf of Mexico', 20), ('Mexico', 20), ('Northern Andes', 23), ('Chile', 23), ('Lima', 23), ('Colombia', 23),
-    ('Mexican Gulf', 20), ('Panama', 20), ('Caribbean', 20),
-    ('North Sea', 30), ('Northern Britannia', 23), ('Channel', 30),
-    ('Gallic Coast', 30), ('France', 30), ('West France', 30), ('South France', 30), ('Coastal Morocco', 30), ('Iberia', 30), ('Strait of Gibraltar', 32), ('Grenada', 30),
-    ('Tunis', 30), ('Aegean', 31), ('Lower Danube', 31), ('Illyrian Coast', 31), ('East Spain', 31), ('West Med', 31), ('Venezia', 31), ('South Italy', 30),
-    ('Caspian', 31), ('Middle East', 31), ('Algeria', 31), ('Dnieper', 31), ('Caucasus', 31), ('Northern Caucasus', 31), ('Lviv', 31),
-    ('Crimea', 31), ('Anatolia', 31), ('Pontus', 31), ('Levant', 31), ('Cairo', 31),
-    ('Lahore', 35), ('Central Asia', 35), ('Khorasan', 35), ('Sindh', 35), ('Persia', 35), ('Arabia', 35)])
-
-# Jiangxi, Volga, Jazira, Lower Danube
+    [('Gulf of Tehuantepec', 23), ('Western Valley', 23), ('Gulf of Mexico', 23), ('Mexico', 23), ('Northern Andes', 23), ('Chile', 23), ('Lima', 23), ('Colombia', 23),
+    ('Mexican Gulf', 24), ('Panama', 24), ('Caribbean', 20),
+    ('Mare Germanicum', 30), ('Mare Hibernicum', 27), ('Mare Britannicum', 30),
+    ('Litus Gallicum', 30), ('Gallia Lugdunensis', 30), ('Armorica', 30), ('Gallia Narbonensis', 30), ('Mauretania', 30), ('Hispania', 30), ('Mare Numidicum', 32),
+    ('Lybia', 30), ('Aegeum Mare', 31), ('Moesia', 31), ('Illyricum', 31), ('Hispania Tarraconensis', 31), ('Massalia', 31), ('Gallia Cisalpina', 31), ('Magna Graecia', 30),
+    ('Caspium Mare', 32), ('Syria', 32), ('Numidia', 32), ('Scythia', 32), ('Colchis', 32), ('Sarmatia', 32), ('Danubia', 32),
+    ('Taurica', 32), ('Asia Minor', 32), ('Pontus', 32), ('Phoenicia', 32), ('Aegyptus', 32),
+    ('Taxila', 35), ('Baktria', 35), ('Aria', 35), ('Indus', 35), ('Persis', 35), ('Media', 35), ('Armenia Minor', 35), ('Mesopotamia', 35),
+    ('Baetica', 23)])
 
 can_trigger_MAM_event_15 = ['east_africa', 'indian_ocean', 'arabia', 'indian_ocean', 'western_india', 'southern_india']
+american_expeditions = ['cuba', 'hispaniola', 'caribbean', 'atlantic_colombia', 'atlantic_mexico']
 
 # Setup expeditions unlocks dict with keys for each tradenode holding an empty list
 expedition_unlocks = {}
@@ -362,8 +442,8 @@ select_expedition_option_frame_bottom_chinese_mainland = """\
 # Has variables: expedition_name, event_num_arrival, event_num_total_failure, event_num_map_failure, event_num_trade_failure, expedition_duration, ai_base_chance, clr_all_sent_flags
 select_expedition_option_frame_TN_link_check_top = """\
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 """
 select_expedition_option_frame_TN_link_check_inside = """\
 				NOT = {{
@@ -431,13 +511,13 @@ select_expedition_option_frame_bottom = """\
 				has_idea = colonialism_ideas_1
 			}}
 			random_list = {{
-				80 = {{
+				60 = {{
 					country_event = {{
 						id = MEC_Expeditions.{event_num_arrival}
 						days = {expedition_duration} random = 25
 					}}
 				}}
-				10 = {{
+				20 = {{
 					country_event = {{
 						id = MEC_Expeditions.{event_num_trade_failure}
 						days = {expedition_duration} random = 25
@@ -890,6 +970,15 @@ MEC_Expeditions_defence_calc_effect = {
                 lhs = Tmp_4
                 value = 1
             }
+        }
+        if = {
+            limit = {
+                superregion = north_africa_superregion
+                }
+            set_key = {
+                lhs = Tmp_4
+                value = 8
+            }    
         }
         # Sum all values into Tmp_9 for total defence value
         set_key = {
@@ -1752,486 +1841,454 @@ python_generated_file_warning = """\
 ############################################################################################################
 """
 
-# Get the province ids from the province groups
-provincegroups = Path('map/provincegroup.txt').read_text(encoding='cp1252')
-no_comments_pgs = re.sub('#.*', '', provincegroups)  # Get rid of comments
-split_pgs = re.split(r'\n\s*expedition_provs.', no_comments_pgs)[1:]  # Split on the expedition province groups
 
-for pg in split_pgs:
-    name = re.findall(r'^(.*?)(?:[\s*=#])', pg)[0]  # Get the expedition name
-    pg = re.sub(r'.*\{', '', re.sub(r'}.*', '', pg, flags=re.DOTALL), flags=re.DOTALL)  # Get string between brackets
-    ids = re.findall(r'\d+', pg, flags=re.DOTALL)  # Pull out the province ids and put in list
+def main():
+    print("=" * 60)
+    print("Запуск генерации файлов экспедиций...")
+    print(f"Текущая рабочая папка: {os.getcwd()}")
+    print(f"Найдено экспедиций: {len(expeditions_list)}")
+    print("-" * 60)
 
-    ids = [int(i) for i in ids]  # Convert strings to ints
-    for id in ids:
-        assert 0 <= id <= 10000, "Must be valid province id"
-    assert len(set(ids)) == len(ids), f"Shouldn't have duplicate ids in {name}"
+    # Проверяем наличие файла map/provincegroup.txt
+    if not Path('map/provincegroup.txt').exists():
+        print("ОШИБКА: файл map/provincegroup.txt не найден!")
+        print("Убедитесь, что скрипт запускается из корневой папки мода, где есть папка map/.")
+        print("Текущая рабочая папка:", os.getcwd())
+        print("Файл должен лежать по пути:", Path('map/provincegroup.txt').absolute())
+        return
 
-    for expedition in expeditions_list:
-        if name == expedition.name:
-            assert len(expedition.target_provinces) == 0, "Should only be added once"
-            expedition.target_provinces += ids
+    # Get the province ids from the province groups
+    provincegroups = Path('map/provincegroup.txt').read_text(encoding='cp1252')
+    no_comments_pgs = re.sub('#.*', '', provincegroups)  # Get rid of comments
+    split_pgs = re.split(r'\n\s*expedition_provs.', no_comments_pgs)[1:]  # Split on the expedition province groups
 
-# Check expeditions have target provinces
-for expedition in expeditions_list:
-    assert len(expedition.target_provinces) != 0, "Every expedition should have some target provinces"
+    for pg in split_pgs:
+        name = re.findall(r'^(.*?)(?:[\s*=#])', pg)[0]  # Get the expedition name
+        pg = re.sub(r'.*\{', '', re.sub(r'}.*', '', pg, flags=re.DOTALL), flags=re.DOTALL)  # Get string between brackets
+        ids = re.findall(r'\d+', pg, flags=re.DOTALL)  # Pull out the province ids and put in list
 
-# Overwrite the modifier file
-with open(Path('common/event_modifiers/MEC-Expeditions_modifiers.txt'), 'w', encoding='cp1252') as modifiers:
-    modifiers.write(python_generated_file_warning + '\n')
-    for expedition in expeditions_list:
-        modifiers.write(f'\nMEC_Modifier_Expedition_{expedition.name} = {{\n}}\n')
-        modifiers.write(f'\nMEC_Modifier_Expedition_Failed_{expedition.name} = {{\n}}\n')
+        ids = [int(i) for i in ids]  # Convert strings to ints
+        for id in ids:
+            assert 0 <= id <= 10000, "Must be valid province id"
+        assert len(set(ids)) == len(ids), f"Shouldn't have duplicate ids in {name}"
 
-# Overwrite the decision file
-with open(Path('decisions/MEC-Expeditions_decisions.txt'), 'w', encoding='cp1252') as decisions:
-    decisions.write(python_generated_file_warning + '\n')
-
-    # Main decision that highlights all provinces and toggles other decisions
-    decisions.write(decisions_frame_top)
-    for expedition in expeditions_list:
-        decisions.write(f'\t\t\t\tprovince_group = expedition_provs.{expedition.name}\n')
-    decisions.write(decisions_frame_bottom)
-
-    decisions.write(decision_toggle_expeditions)
-    decisions.write(decision_toggle_always_fight)
-
-    # Decisions for each expedition to highlight their provinces
-    for index, expedition in enumerate(expeditions_list):
-        decisions.write(f"\tMEC_Expeditions_Decision_{expedition.name} = {{\n\t\tmajor = yes\n\t\tpotential = {{\n\t\t\thas_country_flag = MEC_Expeditions_Show_Decisions\n\t\t}}\n")
-        decisions.write(f"\t\tprovinces_to_highlight = {{\n\t\t\tprovince_group = expedition_provs.{expedition.name}\n\t\t}}\n")
-        decisions.write("\t\tallow = {\n\t\t\talways = yes\n\t\t}\n")
-        decisions.write(f"\t\teffect = {{\n\t\t\tcountry_event = {{\n\t\t\t\tid = MEC_Expeditions.{str(expedition_decision_events_start_number + index).zfill(3)}\n\t\t\t}}\n\t\t}}\n")
-        decisions.write("\t\tai_will_do = {\n\t\t\tfactor = 0\n\t\t}\n\t}\n")
-
-    decisions.write('}\n')
-
-# Overwrite the scripted effects file
-with open(Path('common/scripted_effects/MEC-Expeditions_effects.txt'), 'w', encoding='cp1252') as effects:
-    effects.write(python_generated_file_warning + '\n')
-
-    effects.write(province_defence_calculation + '\n')
-
-# Overwrite the scripted triggers file
-with open(Path('common/scripted_triggers/MEC-Expeditions_triggers.txt'), 'w', encoding='cp1252') as triggers:
-    triggers.write(python_generated_file_warning + '\n')
-
-    triggers.write("# Provinces are eligible expedition targets if neither you nor your subjects own them, and you don't have a truce or alliance with the owner.\n")
-    triggers.write("MEC_Expeditions_eligible_province_trigger = {\n\tAND = {\n")
-    triggers.write("\t\tNOT = {\n\t\t\tcountry_or_vassal_holds = ROOT\n\t\t}\n\t\tNOT = {\n\t\t\towner = {\n\t\t\t\tROOT = {\n\t\t\t\t\ttruce_with = PREV\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tNOT = {\n\t\t\towner = {\n\t\t\t\toverlord_of = ROOT\n\t\t\t}\n\t\t}\n")
-    triggers.write("\t\tNOT = {\n\t\t\towner = {\n\t\t\t\tOR = {\n\t\t\t\t\talliance_with = ROOT\n\t\t\t\t\toverlord = {\n\t\t\t\t\t\talliance_with = ROOT\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n}\n\n")
-
-    for expedition in expeditions_list:
-        triggers.write(f"MEC_Expeditions_available_{expedition.name}_trigger = {{ # {expedition.localized_name} Expedition Availability Conditions\n\tAND = {{\n")
-        triggers.write(f"\t\texpedition_provs.{expedition.name} = {{\n\t\t\tMEC_Expeditions_eligible_province_trigger = yes\n\t\t}}\n")
-        triggers.write(f"\t\tOR = {{ # Dip tech requirements based on capital location in trade node\n")
-        current_nodes = [False]
-        for (node, tech) in sorted(expedition.node_tech_reqs, key=lambda x: x[1], reverse=True):
-            if tech == current_nodes[0]:
-                current_nodes.append(node)
-            elif current_nodes[0] == False:  # First time through don't print
-                current_nodes.clear()
-                current_nodes.append(tech)
-                current_nodes.append(node)
-            else:
-                triggers.write(f"\t\t\tAND = {{\n\t\t\t\tdip_tech = {current_nodes[0]}\n\t\t\t\tcapital_scope = {{\n\t\t\t\t\tOR = {{\n")
-                for trade_node in current_nodes[1:]:
-                    triggers.write(f"\t\t\t\t\t\tprovince_group = tradenode_{trade_nodes[trade_node]} # {trade_node}\n")
-                current_nodes.clear()
-                current_nodes.append(tech)
-                current_nodes.append(node)
-                triggers.write(f"\t\t\t\t\t}}\n\t\t\t\t}}\n\t\t\t}}\n")
-        triggers.write(f"\t\t\tAND = {{\n\t\t\t\tdip_tech = {current_nodes[0]}\n\t\t\t\tcapital_scope = {{\n\t\t\t\t\tOR = {{\n")
-        for trade_node in current_nodes[1:]:
-            triggers.write(f"\t\t\t\t\t\tprovince_group = tradenode_{trade_nodes[trade_node]} # {trade_node}\n")
-        triggers.write("\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n}\n\n")
-
-# Overwrite the custom localization file
-with open(Path('customizable_localization/MEC-Expeditions_customloc.txt'), 'w', encoding='cp1252') as custom_loc:
-    custom_loc.write(python_generated_file_warning + '\n\n')
-    custom_loc.write('defined_text = {\n\tname = MEC_Expeditions_Decision_tradenode\n\n')
-
-    # Custom trigger for every trade node describing when you unlock expeditions
-    for trade_node in expedition_unlocks:
-        custom_loc.write(f'\ttext = {{\n\t\tlocalisation_key = MEC_Expeditions_Decision_{str(trade_node).replace(" ", "_")}\n')
-        custom_loc.write("\t\ttrigger = {\n")
-        custom_loc.write(f'\t\t\tcapital_scope = {{\n\t\t\t\tprovince_group = tradenode_{trade_nodes[trade_node]} # {trade_node}\n\t\t\t}}\n\t\t}}\n\t}}\n')
-    custom_loc.write("}\n")
-
-    # Custom loc for info events from decisions
-    custom_loc.write('defined_text = {\n\tname = MEC_Expeditions_Decision_Event_Info\n\trandom = no\n\n')  # random = no makes it stop at first valid one
-    custom_loc.write('\ttext = {\n\t\tlocalisation_key = MEC_Expeditions_Decision_Event_Info_undiscovered\n\t\ttrigger = {\n\t\t\tNOT = {\n\t\t\t\thas_discovered = FROM\n\t\t\t}\n\t\t}\n\t}\n')
-    custom_loc.write('\ttext = {\n\t\tlocalisation_key = MEC_Expeditions_Decision_Event_Info_uncolonized\n\t\ttrigger = {\n\t\t\tis_empty = yes\n\t\t}\n\t}\n')
-    custom_loc.write('\ttext = {\n\t\tlocalisation_key = MEC_Expeditions_Decision_Event_Info_colony\n\t\ttrigger = {\n\t\t\tis_colony = yes\n\t\t}\n\t}\n')
-    custom_loc.write('\ttext = {\n\t\tlocalisation_key = MEC_Expeditions_Decision_Event_Info_owned\n\t\ttrigger = {\n\t\t\talways = yes\n\t\t}\n\t}\n')
-    custom_loc.write("}\n")
-
-# Overwrite the event file
-with open(Path('events/MEC-Expeditions.txt'), 'w', encoding='cp1252') as events:
-    with open(Path('localisation/MEC-Expeditions_l_english.yml'), 'w', encoding='utf-8-sig') as loc:
-        loc.write("l_english:\n\n")
-        loc.write(python_generated_file_warning + '\n')
-
-        # Province groups localization
-        loc.write(' # Province Group Localizations\n')
         for expedition in expeditions_list:
-            loc.write(f' expedition_provs.{expedition.name}: "{expedition.localized_name} Expedition Target"\n')
-            loc.write(f' expedition_provs.{expedition.name}_vision: "{expedition.localized_name} Expedition Gives Vision"\n')
-        loc.write('\n')
+            if name == expedition.name:
+                assert len(expedition.target_provinces) == 0, "Should only be added once"
+                expedition.target_provinces += ids
 
-        # Opinion modifier localization
-        loc.write(' # Opinion Modifier\n')
-        loc.write(' MEC_Expeditions_taken_province: "Took Province by Expedition"\n\n')
+    # Check expeditions have target provinces
+    for expedition in expeditions_list:
+        assert len(expedition.target_provinces) != 0, "Every expedition should have some target provinces"
 
-        # Write the decision localizations
-        # Main decision localization
-        loc.write(' # Expedition Decision\n')
-        loc.write(' MEC_Expeditions_Decision_desc: "[Root.MEC_Expeditions_Decision_tradenode]"\n')
-        loc.write(' MEC_Expeditions_Decision_Effect: "Toggle showing decisions for every expedition which allow province highlighting of only their provinces and tell when each trade node unlocks that expedition."\n')
-        loc.write(' MEC_Expeditions_Decision_Highlight_All: "Click to highlight all provinces that are targeted by any expedition."\n')
-        level_locations = {}  # Used for alphabetizing locations per level
+    print("Чтение provincegroup.txt успешно.")
+
+    # Overwrite the modifier file
+    print("Запись файла common/event_modifiers/MEC-Expeditions_modifiers.txt ...")
+    with open(Path('common/event_modifiers/MEC-Expeditions_modifiers.txt'), 'w', encoding='cp1252') as modifiers:
+        modifiers.write(python_generated_file_warning + '\n')
+        for expedition in expeditions_list:
+            modifiers.write(f'\nMEC_Modifier_Expedition_{expedition.name} = {{\n}}\n')
+            modifiers.write(f'\nMEC_Modifier_Expedition_Failed_{expedition.name} = {{\n}}\n')
+
+    # Overwrite the decision file
+    print("Запись файла decisions/MEC-Expeditions_decisions.txt ...")
+    with open(Path('decisions/MEC-Expeditions_decisions.txt'), 'w', encoding='cp1252') as decisions:
+        decisions.write(python_generated_file_warning + '\n')
+
+        # Main decision that highlights all provinces and toggles other decisions
+        decisions.write(decisions_frame_top)
+        for expedition in expeditions_list:
+            decisions.write(f'\t\t\t\tprovince_group = expedition_provs.{expedition.name}\n')
+        decisions.write(decisions_frame_bottom)
+
+        decisions.write(decision_toggle_expeditions)
+        decisions.write(decision_toggle_always_fight)
+
+        # Decisions for each expedition to highlight their provinces
+        for index, expedition in enumerate(expeditions_list):
+            decisions.write(f"\tMEC_Expeditions_Decision_{expedition.name} = {{\n\t\tmajor = yes\n\t\tpotential = {{\n\t\t\thas_country_flag = MEC_Expeditions_Show_Decisions\n\t\t}}\n")
+            decisions.write(f"\t\tprovinces_to_highlight = {{\n\t\t\tprovince_group = expedition_provs.{expedition.name}\n\t\t}}\n")
+            decisions.write("\t\tallow = {\n\t\t\talways = yes\n\t\t}\n")
+            decisions.write(f"\t\teffect = {{\n\t\t\tcountry_event = {{\n\t\t\t\tid = MEC_Expeditions.{str(expedition_decision_events_start_number + index).zfill(3)}\n\t\t\t}}\n\t\t}}\n")
+            decisions.write("\t\tai_will_do = {\n\t\t\tfactor = 0\n\t\t}\n\t}\n")
+
+        decisions.write('}\n')
+
+    # Overwrite the scripted effects file
+    print("Запись файла common/scripted_effects/MEC-Expeditions_effects.txt ...")
+    with open(Path('common/scripted_effects/MEC-Expeditions_effects.txt'), 'w', encoding='cp1252') as effects:
+        effects.write(python_generated_file_warning + '\n')
+        effects.write(province_defence_calculation + '\n')
+
+    # Overwrite the scripted triggers file
+    with open(Path('common/scripted_triggers/MEC-Expeditions_triggers.txt'), 'w', encoding='cp1252') as triggers:
+        triggers.write(python_generated_file_warning + '\n')
+        triggers.write("# Provinces are eligible expedition targets if neither you nor your subjects own them, and you don't have a truce or alliance with the owner.\n")
+        triggers.write("MEC_Expeditions_eligible_province_trigger = {\n\tAND = {\n")
+        triggers.write("\t\tNOT = {\n\t\t\tcountry_or_vassal_holds = ROOT\n\t\t}\n\t\tNOT = {\n\t\t\towner = {\n\t\t\t\tROOT = {\n\t\t\t\t\ttruce_with = PREV\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tNOT = {\n\t\t\towner = {\n\t\t\t\toverlord_of = ROOT\n\t\t\t}\n\t\t}\n")
+        triggers.write("\t\tNOT = {\n\t\t\towner = {\n\t\t\t\tOR = {\n\t\t\t\t\talliance_with = ROOT\n\t\t\t\t\toverlord = {\n\t\t\t\t\t\talliance_with = ROOT\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n}\n\n")
+
+        for expedition in expeditions_list:
+            triggers.write(f"MEC_Expeditions_available_{expedition.name}_trigger = {{ # {expedition.localized_name} Expedition Availability Conditions\n\tAND = {{\n")
+            triggers.write(f"\t\texpedition_provs.{expedition.name} = {{\n\t\t\tMEC_Expeditions_eligible_province_trigger = yes\n\t\t}}\n")
+            
+            # ---- Добавлено: специальное условие для американских экспедиций ----
+            if expedition.name in american_expeditions:
+                triggers.write(f"\t\tOR = {{ # Dip tech requirements OR special flag for American expeditions\n")
+                triggers.write("\t\t\tAND = { has_country_flag = nords_settlers }\n")
+            else:
+                triggers.write(f"\t\tOR = {{ # Dip tech requirements based on capital location in trade node\n")
+            # ----------------------------------------------------------------
+
+            current_nodes = [False]
+            for (node, tech) in sorted(expedition.node_tech_reqs, key=lambda x: x[1], reverse=True):
+                if tech == current_nodes[0]:
+                    current_nodes.append(node)
+                elif current_nodes[0] == False:
+                    current_nodes.clear()
+                    current_nodes.append(tech)
+                    current_nodes.append(node)
+                else:
+                    triggers.write(f"\t\t\tAND = {{\n\t\t\t\tdip_tech = {current_nodes[0]}\n\t\t\t\tcapital_scope = {{\n\t\t\t\t\tOR = {{\n")
+                    for trade_node in current_nodes[1:]:
+                        triggers.write(f"\t\t\t\t\t\tprovince_group = tradenode_{trade_nodes[trade_node]} # {trade_node}\n")
+                    current_nodes.clear()
+                    current_nodes.append(tech)
+                    current_nodes.append(node)
+                    triggers.write(f"\t\t\t\t\t}}\n\t\t\t\t}}\n\t\t\t}}\n")
+            triggers.write(f"\t\t\tAND = {{\n\t\t\t\tdip_tech = {current_nodes[0]}\n\t\t\t\tcapital_scope = {{\n\t\t\t\t\tOR = {{\n")
+            for trade_node in current_nodes[1:]:
+                triggers.write(f"\t\t\t\t\t\tprovince_group = tradenode_{trade_nodes[trade_node]} # {trade_node}\n")
+            triggers.write("\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n}\n\n")
+
+    # Overwrite the custom localization file
+    print("Запись файла customizable_localization/MEC-Expeditions_customloc.txt ...")
+    with open(Path('customizable_localization/MEC-Expeditions_customloc.txt'), 'w', encoding='cp1252') as custom_loc:
+        custom_loc.write(python_generated_file_warning + '\n\n')
+        custom_loc.write('defined_text = {\n\tname = MEC_Expeditions_Decision_tradenode\n\n')
+
         for trade_node in expedition_unlocks:
-            loc.write(f' MEC_Expeditions_Decision_{str(trade_node).replace(" ", "_")}: "Based on our capital location in {trade_node} trade node, we will be able to send expeditions to these locations when we reach the corresponding §Ydiplomatic technology§! levels:')
-            for (location, level) in expedition_unlocks[trade_node]:
-                level_locations.setdefault(level, [])
-                level_locations.get(level).append(location)
-            for level in sorted(level_locations.keys()):
-                loc.write(f'\\n§Y{level}§!: ' + ', '.join(sorted(level_locations.get(level))))
-            level_locations.clear()
-            loc.write('"\n')
-        # Expedition specific decision localizations
-        for expedition in expeditions_list:
-            loc.write(f' MEC_Expeditions_Decision_{expedition.name}_desc: "This expedition can be unlocked by countries with capitals in the following trade nodes at the corresponding §Ydiplomatic technology§! levels:')
-            current_level = 0
-            for (location, level) in expedition.node_tech_reqs:
-                level_locations.setdefault(level, [])
-                level_locations.get(level).append(location)
-            for level in sorted(level_locations.keys()):
-                loc.write(f'\\n§Y{level}§!: ' + ', '.join(sorted(level_locations.get(level))))
-            level_locations.clear()
-            loc.write('"\n')
-        loc.write('\n')
+            custom_loc.write(f'\ttext = {{\n\t\tlocalisation_key = MEC_Expeditions_Decision_{str(trade_node).replace(" ", "_")}\n')
+            custom_loc.write("\t\ttrigger = {\n")
+            custom_loc.write(f'\t\t\tcapital_scope = {{\n\t\t\t\tprovince_group = tradenode_{trade_nodes[trade_node]} # {trade_node}\n\t\t\t}}\n\t\t}}\n\t}}\n')
+        custom_loc.write("}\n")
 
-        # Pause Expeditions Toggle Decision Localizations
-        loc.write(' MEC_Expeditions_Decision_toggle_expeditions_desc: "Enable or disable your country getting the event for sending expeditions."\n')
-        loc.write(' MEC_Expeditions_Decision_toggle_expeditions_stop: "Stop getting the event for sending expeditions."\n')
-        loc.write(' MEC_Expeditions_Decision_toggle_expeditions_restart: "Restart getting the event for sending expeditions."\n')
+        custom_loc.write('defined_text = {\n\tname = MEC_Expeditions_Decision_Event_Info\n\trandom = no\n\n')
+        custom_loc.write('\ttext = {\n\t\tlocalisation_key = MEC_Expeditions_Decision_Event_Info_undiscovered\n\t\ttrigger = {\n\t\t\tNOT = {\n\t\t\t\thas_discovered = FROM\n\t\t\t}\n\t\t}\n\t}\n')
+        custom_loc.write('\ttext = {\n\t\tlocalisation_key = MEC_Expeditions_Decision_Event_Info_uncolonized\n\t\ttrigger = {\n\t\t\tis_empty = yes\n\t\t}\n\t}\n')
+        custom_loc.write('\ttext = {\n\t\tlocalisation_key = MEC_Expeditions_Decision_Event_Info_colony\n\t\ttrigger = {\n\t\t\tis_colony = yes\n\t\t}\n\t}\n')
+        custom_loc.write('\ttext = {\n\t\tlocalisation_key = MEC_Expeditions_Decision_Event_Info_owned\n\t\ttrigger = {\n\t\t\talways = yes\n\t\t}\n\t}\n')
+        custom_loc.write("}\n")
 
-        # Always Fight Expeditions Toggle Decision Localizations
-        loc.write(' MEC_Expeditions_Decision_toggle_always_fight_desc: "Set response to expeditions landing in your provinces."\n')
-        loc.write(' MEC_Expeditions_Decision_toggle_always_fight_no: "Have a choice in responding to expeditions. Expedition landing event will show."\n')
-        loc.write(' MEC_Expeditions_Decision_toggle_always_fight_yes: "Always fight off expeditions. Expedition landing event will be skipped."\n')
+    # Overwrite the event file
+    print("Запись файла events/MEC-Expeditions.txt и localisation/MEC-Expeditions_l_english.yml ...")
+    with open(Path('events/MEC-Expeditions.txt'), 'w', encoding='cp1252') as events:
+        with open(Path('localisation/MEC-Expeditions_l_english.yml'), 'w', encoding='utf-8-sig') as loc:
+            loc.write("l_english:\n\n")
+            loc.write(python_generated_file_warning + '\n')
 
-        # Write the modifier localizations
-        loc.write("\n # Expedition Country Modifiers\n")
-        for expedition in expeditions_list:
-            loc.write(
-                f' MEC_Modifier_Expedition_{expedition.name}: "Ongoing expedition to {expedition.localized_name}"\n')
+            loc.write(' # Province Group Localizations\n')
+            for expedition in expeditions_list:
+                loc.write(f' expedition_provs.{expedition.name}: "{expedition.localized_name} Expedition Target"\n')
+                loc.write(f' expedition_provs.{expedition.name}_vision: "{expedition.localized_name} Expedition Gives Vision"\n')
+            loc.write('\n')
 
-        events.write("namespace = MEC_Expeditions\n\n")
-        events.write(python_generated_file_warning + '\n\n')
+            loc.write(' # Opinion Modifier\n')
+            loc.write(' MEC_Expeditions_taken_province: "Took Province by Expedition"\n\n')
 
-        # Write the Neighboring Colonization event
-        events.write(neighboring_colonization_event + '\n')
-        loc.write('\n # Neighboring Colonization event\n')
-        loc.write(' MEC_Expeditions.002.name: "Expansion into [neighbor_province.GetName]"\n')
-        loc.write(' MEC_Expeditions.002.desc: "Some of our countrymen have long ventured into the uncolonized borderland of [neighbor_province.GetName]. Recently they made an organized effort to become permanently established there and properly integrate it into our country."\n')
-        loc.write(' MEC_Expeditions.002.opt: "We shall now call it one of our provinces."\n')
+            loc.write(' # Expedition Decision\n')
+            loc.write(' MEC_Expeditions_Decision_desc: "[Root.MEC_Expeditions_Decision_tradenode]"\n')
+            loc.write(' MEC_Expeditions_Decision_Effect: "Toggle showing decisions for every expedition which allow province highlighting of only their provinces and tell when each trade node unlocks that expedition."\n')
+            loc.write(' MEC_Expeditions_Decision_Highlight_All: "Click to highlight all provinces that are targeted by any expedition."\n')
+            level_locations = {}
+            for trade_node in expedition_unlocks:
+                loc.write(f' MEC_Expeditions_Decision_{str(trade_node).replace(" ", "_")}: "Based on our capital location in {trade_node} trade node, we will be able to send expeditions to these locations when we reach the corresponding §Ydiplomatic technology§! levels:')
+                for (location, level) in expedition_unlocks[trade_node]:
+                    level_locations.setdefault(level, [])
+                    level_locations.get(level).append(location)
+                for level in sorted(level_locations.keys()):
+                    loc.write(f'\\n§Y{level}§!: ' + ', '.join(sorted(level_locations.get(level))))
+                level_locations.clear()
+                loc.write('"\n')
+            for expedition in expeditions_list:
+                loc.write(f' MEC_Expeditions_Decision_{expedition.name}_desc: "This expedition can be unlocked by countries with capitals in the following trade nodes at the corresponding §Ydiplomatic technology§! levels:')
+                for (location, level) in expedition.node_tech_reqs:
+                    level_locations.setdefault(level, [])
+                    level_locations.get(level).append(location)
+                for level in sorted(level_locations.keys()):
+                    loc.write(f'\\n§Y{level}§!: ' + ', '.join(sorted(level_locations.get(level))))
+                level_locations.clear()
+                loc.write('"\n')
+            loc.write('\n')
 
-        # Write the Select Expedition section header
-        events.write(hash_line)
-        events.write(
-            "#####################################      Select Expedition       #########################################\n")
-        events.write(hash_line + '\n')
+            loc.write(' MEC_Expeditions_Decision_toggle_expeditions_desc: "Enable or disable your country getting the event for sending expeditions."\n')
+            loc.write(' MEC_Expeditions_Decision_toggle_expeditions_stop: "Stop getting the event for sending expeditions."\n')
+            loc.write(' MEC_Expeditions_Decision_toggle_expeditions_restart: "Restart getting the event for sending expeditions."\n')
+            loc.write(' MEC_Expeditions_Decision_toggle_always_fight_desc: "Set response to expeditions landing in your provinces."\n')
+            loc.write(' MEC_Expeditions_Decision_toggle_always_fight_no: "Have a choice in responding to expeditions. Expedition landing event will show."\n')
+            loc.write(' MEC_Expeditions_Decision_toggle_always_fight_yes: "Always fight off expeditions. Expedition landing event will be skipped."\n')
 
-        # Write the select expedition event
-        # Loops through every expedition writing an option for it and localization
-        events.write(select_expedition_frame_top.format(event_num=str(menu_event_number).zfill(3)))
-        loc.write('\n # Select Expedition Menu Event')
-        loc.write(
-            '\n MEC_Expeditions.{event_num}.name: "Select Expedition"\n'.format(event_num=str(menu_event_number).zfill(3)))
-        loc.write(
-            f' MEC_Expeditions.{str(menu_event_number).zfill(3)}.desc: "We are able to send expeditions to establish our nation far from our capital. This enables us to expand our colonization and trade efforts. While we can make estimates for our chances of success to uncolonized territory, '
-            f'if our expeditions arrive at already owned land their success will depend on if our military technology is superior enough against the locals as well as what defenses they have, how many trained men they have, and the size of the province. We would expect to hear back from our expedition within a year."\n')
-        loc.write(f' MEC_Expeditions.{str(menu_event_number).zfill(3)}.dont: "Don\'t send an expedition."\n')
+            loc.write("\n # Expedition Country Modifiers\n")
+            for expedition in expeditions_list:
+                loc.write(f' MEC_Modifier_Expedition_{expedition.name}: "Ongoing expedition to {expedition.localized_name}"\n')
 
-        events.write(
-            "\ttrigger = {\n\t\tOR = {\n\t\t\thas_idea = exploration_ideas_3\n\t\t\thas_country_modifier = can_colonize_country_modifier\n\t\t}\n\t\tmax_sailors = 1500\n\t\tNOT = {\n\t\t\thas_country_flag = MEC_Expeditions_paused\n\t\t}\n\t\tnum_of_ports = 1\n\t\tOR = { # Has an expedition available\n")
-        for expedition in expeditions_list:
-            events.write(f"\t\t\tMEC_Expeditions_available_{expedition.name}_trigger = yes\n")
-        events.write("\t\t}\n\t}\n\n")
-        events.write('\timmediate = {\n\t\thidden_effect = {\n\t\t\tROOT = {\n\t\t\t\tsubtract_key = { lhs = tech_mil value = 5 }\n\t\t\t}\n\t\t}\n\t}\n\n')
-        events.write(f"\toption = {{ # AI should take when no expedition available\n\t\tname = MEC_Expeditions.{str(menu_event_number).zfill(3)}.dont\n\t\tai_chance = {{\n\t\t\tfactor = 0.1\n\t\t}}\n\t}}\n\n")
+            events.write("namespace = MEC_Expeditions\n\n")
+            events.write(python_generated_file_warning + '\n\n')
 
-        clr_all_sent_flags = ''
-        for expedition in expeditions_list:
-            clr_all_sent_flags += f"\t\t\tclr_country_flag = MEC_Expeditions_sent_{expedition.name}\n"
+            # Write the Select Expedition event
+            events.write(hash_line)
+            events.write("#####################################      Select Expedition       #########################################\n")
+            events.write(hash_line + '\n')
 
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f"\t# Option for repeating sending Expedition to {expedition.localized_name}\n")
-            events.write(select_expedition_option_repeat_frame_top.format(event_num=str(menu_event_number).zfill(3), expedition_name=expedition.name, ai_base_chance=expedition.ai_preference))
+            events.write(select_expedition_frame_top.format(event_num=str(menu_event_number).zfill(3)))
+            loc.write('\n # Select Expedition Menu Event')
+            loc.write('\n MEC_Expeditions.{event_num}.name: "Select Expedition"\n'.format(event_num=str(menu_event_number).zfill(3)))
+            loc.write(f' MEC_Expeditions.{str(menu_event_number).zfill(3)}.desc: "We are able to send expeditions to establish our nation far from our capital. This enables us to expand our colonization and trade efforts. While we can make estimates for our chances of success to uncolonized territory, if our expeditions arrive at already owned land their success will depend on if our military technology is superior enough against the locals as well as what defenses they have, how many trained men they have, and the size of the province. We would expect to hear back from our expedition within a year."\n')
+            loc.write(f' MEC_Expeditions.{str(menu_event_number).zfill(3)}.dont: "Don\'t send an expedition."\n')
 
-            if expedition.target_type == 'Jumping Node':
-                events.write(select_expedition_option_frame_bottom_jumping_node.format(expedition_name=expedition.name))
-            if expedition.target_type == 'Colonial Node':
-                events.write(select_expedition_option_frame_bottom_colonial_node.format(expedition_name=expedition.name))
-            if expedition.target_type == 'Chinese Mainland':
-                events.write(select_expedition_option_frame_bottom_chinese_mainland.format(expedition_name=expedition.name))
-            events.write(select_expedition_option_frame_TN_link_check_top)
-            for i, node_name in enumerate(expedition.associated_TN):
-                node_number = trade_nodes[node_name]
-                events.write(select_expedition_option_frame_TN_link_check_inside.format(TN=node_number))
-            events.write("\t\t\t}\n")
+            events.write("\ttrigger = {\n\t\tOR = {\n\t\t\thas_idea = exploration_ideas_3\n\t\t\thas_country_modifier = can_colonize_country_modifier\n\t\t}\n\t\tmax_sailors = 1500\n\t\tNOT = {\n\t\t\thas_country_flag = MEC_Expeditions_paused\n\t\t}\n\t\tnum_of_ports = 1\n\t\tOR = { # Has an expedition available\n")
+            for expedition in expeditions_list:
+                events.write(f"\t\t\tMEC_Expeditions_available_{expedition.name}_trigger = yes\n")
+            events.write("\t\t}\n\t}\n\n")
+            events.write('\timmediate = {\n\t\thidden_effect = {\n\t\t\tROOT = {\n\t\t\t\tsubtract_key = { lhs = tech_mil value = 5 }\n\t\t\t}\n\t\t}\n\t}\n\n')
+            events.write(f"\toption = {{ # AI should take when no expedition available\n\t\tname = MEC_Expeditions.{str(menu_event_number).zfill(3)}.dont\n\t\tai_chance = {{\n\t\t\tfactor = 0.1\n\t\t}}\n\t}}\n\n")
 
-            events.write(select_expedition_option_frame_bottom.format(expedition_name=expedition.name,
-                                                                      event_num_arrival=str(expedition_arrival_start_number + index).zfill(3), event_num_total_failure=str(expedition_total_failure_start_number + index).zfill(3),
-                                                                      event_num_map_failure=str(expedition_map_failure_start_number + index).zfill(3),
-                                                                      event_num_trade_failure=str(expedition_trade_failure_start_number + index).zfill(3), expedition_duration=expedition_duration, clr_all_sent_flags=''))  # Repeat 0 AI chance
-            loc.write(f' MEC_Expeditions.{str(menu_event_number).zfill(3)}.{expedition.name}_repeat: "Send another expedition to {expedition.localized_name}"\n')
+            clr_all_sent_flags = ''
+            for expedition in expeditions_list:
+                clr_all_sent_flags += f"\t\t\tclr_country_flag = MEC_Expeditions_sent_{expedition.name}\n"
 
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f"\t# Option for sending Expedition to {expedition.localized_name}\n")
-            events.write(select_expedition_option_regular_frame_top.format(event_num=str(menu_event_number).zfill(3), expedition_name=expedition.name, ai_base_chance=expedition.ai_preference))
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f"\t# Option for repeating sending Expedition to {expedition.localized_name}\n")
+                events.write(select_expedition_option_repeat_frame_top.format(event_num=str(menu_event_number).zfill(3), expedition_name=expedition.name, ai_base_chance=expedition.ai_preference))
+                if expedition.target_type == 'Jumping Node':
+                    events.write(select_expedition_option_frame_bottom_jumping_node.format(expedition_name=expedition.name))
+                if expedition.target_type == 'Colonial Node':
+                    events.write(select_expedition_option_frame_bottom_colonial_node.format(expedition_name=expedition.name))
+                if expedition.target_type == 'Chinese Mainland':
+                    events.write(select_expedition_option_frame_bottom_chinese_mainland.format(expedition_name=expedition.name))
+                events.write(select_expedition_option_frame_TN_link_check_top)
+                for i, node_name in enumerate(expedition.associated_TN):
+                    node_number = trade_nodes[node_name]
+                    events.write(select_expedition_option_frame_TN_link_check_inside.format(TN=node_number))
+                events.write("\t\t\t}\n")
+                events.write(select_expedition_option_frame_bottom.format(expedition_name=expedition.name,
+                                                                          event_num_arrival=str(expedition_arrival_start_number + index).zfill(3),
+                                                                          event_num_total_failure=str(expedition_total_failure_start_number + index).zfill(3),
+                                                                          event_num_map_failure=str(expedition_map_failure_start_number + index).zfill(3),
+                                                                          event_num_trade_failure=str(expedition_trade_failure_start_number + index).zfill(3),
+                                                                          expedition_duration=expedition_duration,
+                                                                          clr_all_sent_flags=''))
+                loc.write(f' MEC_Expeditions.{str(menu_event_number).zfill(3)}.{expedition.name}_repeat: "Send another expedition to {expedition.localized_name}"\n')
 
-            if expedition.target_type == 'Jumping Node':
-                events.write(select_expedition_option_frame_bottom_jumping_node.format(expedition_name=expedition.name))
-            if expedition.target_type == 'Colonial Node':
-                events.write(select_expedition_option_frame_bottom_colonial_node.format(expedition_name=expedition.name))
-            if expedition.target_type == 'Chinese Mainland':
-                events.write(select_expedition_option_frame_bottom_chinese_mainland.format(expedition_name=expedition.name))
-            events.write(select_expedition_option_frame_TN_link_check_top)
-            for i, node_name in enumerate(expedition.associated_TN):
-                node_number = trade_nodes[node_name]
-                events.write(select_expedition_option_frame_TN_link_check_inside.format(TN=node_number))
-            events.write("\t\t\t}\n")
-            if expedition.target_type == 'Colonial Node':
-                events.write(select_expedition_option_claim_frame.format(expedition_name=expedition.name))
-            events.write(select_expedition_option_frame_bottom.format(expedition_name=expedition.name,
-                                                                      event_num_arrival=str(expedition_arrival_start_number + index).zfill(3), event_num_total_failure=str(expedition_total_failure_start_number + index).zfill(3),
-                                                                      event_num_map_failure=str(expedition_map_failure_start_number + index).zfill(3),
-                                                                      event_num_trade_failure=str(expedition_trade_failure_start_number + index).zfill(3), expedition_duration=expedition_duration, ai_base_chance=expedition.ai_preference, clr_all_sent_flags=clr_all_sent_flags))
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f"\t# Option for sending Expedition to {expedition.localized_name}\n")
+                events.write(select_expedition_option_regular_frame_top.format(event_num=str(menu_event_number).zfill(3), expedition_name=expedition.name, ai_base_chance=expedition.ai_preference))
+                if expedition.target_type == 'Jumping Node':
+                    events.write(select_expedition_option_frame_bottom_jumping_node.format(expedition_name=expedition.name))
+                if expedition.target_type == 'Colonial Node':
+                    events.write(select_expedition_option_frame_bottom_colonial_node.format(expedition_name=expedition.name))
+                if expedition.target_type == 'Chinese Mainland':
+                    events.write(select_expedition_option_frame_bottom_chinese_mainland.format(expedition_name=expedition.name))
+                events.write(select_expedition_option_frame_TN_link_check_top)
+                for i, node_name in enumerate(expedition.associated_TN):
+                    node_number = trade_nodes[node_name]
+                    events.write(select_expedition_option_frame_TN_link_check_inside.format(TN=node_number))
+                events.write("\t\t\t}\n")
+                if expedition.target_type == 'Colonial Node':
+                    events.write(select_expedition_option_claim_frame.format(expedition_name=expedition.name))
+                events.write(select_expedition_option_frame_bottom.format(expedition_name=expedition.name,
+                                                                          event_num_arrival=str(expedition_arrival_start_number + index).zfill(3),
+                                                                          event_num_total_failure=str(expedition_total_failure_start_number + index).zfill(3),
+                                                                          event_num_map_failure=str(expedition_map_failure_start_number + index).zfill(3),
+                                                                          event_num_trade_failure=str(expedition_trade_failure_start_number + index).zfill(3),
+                                                                          expedition_duration=expedition_duration,
+                                                                          ai_base_chance=expedition.ai_preference,
+                                                                          clr_all_sent_flags=clr_all_sent_flags))
+                loc.write(f' MEC_Expeditions.{str(menu_event_number).zfill(3)}.{expedition.name}: "Send the expedition to {expedition.localized_name}"\n')
 
-            loc.write(f' MEC_Expeditions.{str(menu_event_number).zfill(3)}.{expedition.name}: "Send the expedition to {expedition.localized_name}"\n')
+            events.write('\tafter = {set_country_flag = MEC_Expeditions_skip_year\n\t\t\n')
+            events.write('\t\tROOT = {change_key = { lhs = tech_mil value = 5 }}\n\t}\n}\n')
 
-        events.write('\tafter = {\n\t\tif = {\n\t\t\tlimit = {\n\t\t\t\tNOT = {\n\t\t\t\t\thas_idea = colonialism_ideas_1\n\t\t\t\t}\n\t\t\t}\n\t\t\tset_country_flag = MEC_Expeditions_skip_year\n\t\t}\n')
-        events.write('\t\tROOT = {change_key = { lhs = tech_mil value = 5 }}\n\t}\n}\n')
-        # Write the Expedition Arrival section header
-        events.write(hash_line)
-        events.write(
-            "##################################        Expedition Arrival       #########################################\n")
-        events.write(hash_line + '\n')
+            # Expedition Arrival events
+            events.write(hash_line)
+            events.write("##################################        Expedition Arrival       #########################################\n")
+            events.write(hash_line + '\n')
+            loc.write("\n # Expedition Arrivals\n")
+            loc.write(' MEC_Expeditions.arrival: "Okay."\n')
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f"# Arrivals of Expedition to {expedition.localized_name}\n")
+                events.write(expedition_arrival_frame.format(event_num=str(expedition_arrival_start_number + index).zfill(3),
+                                                             event_num_landing=str(expedition_landing_start_number + index).zfill(3),
+                                                             expedition_name=expedition.name,
+                                                             event_num_total_failure=str(expedition_total_failure_start_number + index).zfill(3),
+                                                             landing_success='\t\t\t\t\t'.join(landing_success.format(
+                                                                 event_num_success=str(expedition_success_start_number + index).zfill(3),
+                                                                 event_num_total_failure=str(expedition_total_failure_start_number + index).zfill(3),
+                                                                 expedition_name=expedition.name,
+                                                                 event_num_no_attack_failure=str(expedition_no_attack_failure_start_number + index).zfill(3)).splitlines(True))))
+                loc.write(f' MEC_Expeditions.{str(expedition_arrival_start_number + index).zfill(3)}.title: "Expedition from [From.GetName]"\n')
+                loc.write(f' MEC_Expeditions.{str(expedition_arrival_start_number + index).zfill(3)}.desc: "This event is supposed to be hidden. If you are seeing it please report this bug."\n')
 
-        # Loop through every expedition and write arrival events for each
-        loc.write("\n # Expedition Arrivals\n")
-        loc.write(' MEC_Expeditions.arrival: "Okay."\n')
+            # Expedition Landing events
+            events.write(hash_line)
+            events.write("##################################        Expedition Landings       #########################################\n")
+            events.write(hash_line + '\n')
+            loc.write("\n # Expedition Landings\n")
+            loc.write(' MEC_Expeditions.accept_trade_fort: "We shall sell them the province."\n')
+            loc.write(' MEC_Expeditions.reject_trade_fort: "Try to fight them off! We don\'t accept."\n')
+            loc.write(' MEC_Expeditions.always_reject_trade_fort: "Try to fight them off, this time and always! (Can change via decision)"\n')
+            loc.write(' MEC_Expeditions.colony: "You shouldn\'t be seeing this option. Please report the bug."\n')
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f"# Landings of Expedition to {expedition.localized_name}\n")
+                events.write(expedition_landing_frame.format(event_num=str(expedition_landing_start_number + index).zfill(3),
+                                                             event_num_success=str(expedition_success_start_number + index).zfill(3),
+                                                             expedition_name=expedition.name,
+                                                             landing_success='\t\t'.join(landing_success.format(
+                                                                 event_num_success=str(expedition_success_start_number + index).zfill(3),
+                                                                 event_num_total_failure=str(expedition_total_failure_start_number + index).zfill(3),
+                                                                 expedition_name=expedition.name,
+                                                                 event_num_no_attack_failure=str(expedition_no_attack_failure_start_number + index).zfill(3)).splitlines(True))))
+                loc.write(f' MEC_Expeditions.{str(expedition_landing_start_number + index).zfill(3)}.title: "Expedition from [From.GetName]"\n')
+                loc.write(f' MEC_Expeditions.{str(expedition_landing_start_number + index).zfill(3)}.desc: "Foreigners have arrived wanting to setup a trading fort on our our province of [Root.GetName]. This would effectively give them control of the province. They offer to pay for the province, but our diplomatic advisor suspects that if we don\'t accept, they will try to take it by force anyway. Our military advisor estimates that if it comes down to a fight, we have a [GV_MEC_Expeditions_Comparison] out of 10 chance of losing the province."\n')
 
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f"# Arrivals of Expedition to {expedition.localized_name}\n")
-            events.write(expedition_arrival_frame.format(event_num=str(expedition_arrival_start_number + index).zfill(3), event_num_landing=str(expedition_landing_start_number + index).zfill(3), expedition_name=expedition.name, event_num_total_failure=str(expedition_total_failure_start_number +
-                                                                                                                                                                                                                                                                index).zfill(3),
-                                                         landing_success='\t\t\t\t\t'.join(landing_success.format(
-                                                             event_num_success=str(
-                                                                 expedition_success_start_number + index).zfill(3), event_num_total_failure=str(expedition_total_failure_start_number + index).zfill(3),
-                                                             expedition_name=expedition.name, event_num_no_attack_failure=str(expedition_no_attack_failure_start_number + index).zfill(3)).splitlines(True))))
-            loc.write(f' MEC_Expeditions.{str(expedition_arrival_start_number + index).zfill(3)}.title: "Expedition from [From.GetName]"\n')
-            loc.write(f' MEC_Expeditions.{str(expedition_arrival_start_number + index).zfill(3)}.desc: "This event is supposed to be hidden. If you are seeing it please report this bug."\n')
-
-        # Write the Expedition Landing section header
-        events.write(hash_line)
-        events.write(
-            "##################################        Expedition Landings       #########################################\n")
-        events.write(hash_line + '\n')
-
-        # Loop through every expedition and write landing events for each
-        loc.write("\n # Expedition Landings\n")
-        loc.write(' MEC_Expeditions.accept_trade_fort: "We shall sell them the province."\n')
-        loc.write(' MEC_Expeditions.reject_trade_fort: "Try to fight them off! We don\'t accept."\n')
-        loc.write(' MEC_Expeditions.always_reject_trade_fort: "Try to fight them off, this time and always! (Can change via decision)"\n')
-        loc.write(' MEC_Expeditions.colony: "You shouldn\'t be seeing this option. Please report the bug."\n')
-
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f"# Landings of Expedition to {expedition.localized_name}\n")
-            events.write(expedition_landing_frame.format(event_num=str(expedition_landing_start_number + index).zfill(3), event_num_success=str(expedition_success_start_number + index).zfill(3), expedition_name=expedition.name, landing_success='\t\t'.join(landing_success.format(
-                event_num_success=str(
-                    expedition_success_start_number + index).zfill(3), event_num_total_failure=str(expedition_total_failure_start_number + index).zfill(3),
-                expedition_name=expedition.name, event_num_no_attack_failure=str(expedition_no_attack_failure_start_number + index).zfill(3)).splitlines(True))))
-            loc.write(f' MEC_Expeditions.{str(expedition_landing_start_number + index).zfill(3)}.title: "Expedition from [From.GetName]"\n')
-            loc.write(f' MEC_Expeditions.{str(expedition_landing_start_number + index).zfill(3)}.desc: "Foreigners have arrived wanting to setup a trading fort on our our province of [Root.GetName]. This would effectively give them control of the province. They offer to pay for the province, '
-                      f'but our diplomatic advisor suspects that if we don\'t accept, they will try to take it by force anyway. Our military advisor estimates that if it comes down to a fight, we have a [GV_MEC_Expeditions_Comparison] out of 10 chance of losing the province."\n')
-
-        # Write the Expedition Success section header
-        events.write(hash_line)
-        events.write(
-            "##################################        Expedition Success       #########################################\n")
-        events.write(hash_line + '\n')
-
-        # Loop through every expedition writing expedition success events for each
-        loc.write("\n # Successful Expeditions\n")
-        loc.write(' MEC_Expeditions.expedition_success: "Great. We have a new province."\n')
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f"# Success of Expedition to {expedition.localized_name}\n")
-            events.write(expedition_success_frame.format(event_num=str(expedition_success_start_number + index).zfill(3),
-                                                         expedition_name=expedition.name))
-            if expedition.name in can_trigger_MAM_event_15:
-                events.write(expedition_success_confirmation_MAM_event_15.format(expedition_name=expedition.name))
-            else:
-                events.write(expedition_success_confirmation.format(expedition_name=expedition.name))
-            loc.write(
-                f' MEC_Expeditions.{str(expedition_success_start_number + index).zfill(3)}.title: "Expedition to {expedition.localized_name} Successful at [MEC_Expedition_Target_Province.GetName]"\n')
-            loc.write(
-                f' MEC_Expeditions.{str(expedition_success_start_number + index).zfill(3)}.desc: "We have heard back from the expedition to {expedition.localized_name}. They have established a settlement at [MEC_Expedition_Target_Province.GetName]. Since they also control the surrounding area they are '
-                f'asking for recognition as a province."\n')
-
-        # Write the Expedition Failure section header
-        events.write(hash_line)
-        events.write(
-            "################################        Expedition Total Failure       #######################################\n")
-        events.write(hash_line + '\n')
-
-        # Loop through every expedition writing expedition failure events for each
-        loc.write("\n # Expedition Total Failure\n")
-        loc.write(' MEC_Expeditions.total_failure: "This reflects poorly on us."\n')
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f"# Failure of Expedition to {expedition.localized_name}\n")
-            events.write(expedition_total_failure_frame.format(event_num=str(expedition_total_failure_start_number + index).zfill(3),
-                                                               expedition_name=expedition.name))
-            loc.write(
-                f' MEC_Expeditions.{str(expedition_total_failure_start_number + index).zfill(3)}.title: "Expedition to {expedition.localized_name} Lost at Sea"\n')
-            loc.write(
-                f' MEC_Expeditions.{str(expedition_total_failure_start_number + index).zfill(3)}.desc: "A prominent trader has been spreading word that since we haven\'t heard back from our expedition to {expedition.localized_name} for so long that we can only assume it has failed '
-                f'completely."\n')
-
-        # Write the Expedition Failure section header
-        events.write(hash_line)
-        events.write(
-            "################################        Expedition Map Failure       #######################################\n")
-        events.write(hash_line + '\n')
-
-        # Loop through every expedition writing expedition failure events for each
-        loc.write("\n # Expedition Map Failure\n")
-        loc.write(' MEC_Expeditions.map_failure: "That\'s better than nothing."\n')
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f"# Failure of Expedition to {expedition.localized_name}\n")
-            events.write(expedition_map_failure_frame.format(event_num=str(expedition_map_failure_start_number + index).zfill(3),
+            # Expedition Success events
+            events.write(hash_line)
+            events.write("##################################        Expedition Success       #########################################\n")
+            events.write(hash_line + '\n')
+            loc.write("\n # Successful Expeditions\n")
+            loc.write(' MEC_Expeditions.expedition_success: "Great. We have a new province."\n')
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f"# Success of Expedition to {expedition.localized_name}\n")
+                events.write(expedition_success_frame.format(event_num=str(expedition_success_start_number + index).zfill(3),
                                                              expedition_name=expedition.name))
-            loc.write(
-                f' MEC_Expeditions.{str(expedition_map_failure_start_number + index).zfill(3)}.title: "Expedition to {expedition.localized_name} Only Got Maps"\n')
-            loc.write(
-                f' MEC_Expeditions.{str(expedition_map_failure_start_number + index).zfill(3)}.desc: "A ship returned from our expedition to {expedition.localized_name}! However, they reported they were unsuccessful in establishing a settlement and barely made it back. Though they did bring '
-                f'back maps of the region."\n')
+                if expedition.name in can_trigger_MAM_event_15:
+                    events.write(expedition_success_confirmation_MAM_event_15.format(expedition_name=expedition.name))
+                else:
+                    events.write(expedition_success_confirmation.format(expedition_name=expedition.name))
+                loc.write(f' MEC_Expeditions.{str(expedition_success_start_number + index).zfill(3)}.title: "Expedition to {expedition.localized_name} Successful at [MEC_Expedition_Target_Province.GetName]"\n')
+                loc.write(f' MEC_Expeditions.{str(expedition_success_start_number + index).zfill(3)}.desc: "We have heard back from the expedition to {expedition.localized_name}. They have established a settlement at [MEC_Expedition_Target_Province.GetName]. Since they also control the surrounding area they are asking for recognition as a province."\n')
 
-        # Write the Expedition Failure section header
-        events.write(hash_line)
-        events.write(
-            "################################        Expedition Trade Failure       #######################################\n")
-        events.write(hash_line + '\n')
-
-        # Loop through every expedition writing expedition failure events for each
-        loc.write("\n # Expedition Trade Failure\n")
-        loc.write(' MEC_Expeditions.trade_failure: "Well at least they got something."\n')
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f"# Failure of Expedition to {expedition.localized_name}\n")
-            events.write(expedition_trade_failure_frame.format(event_num=str(expedition_trade_failure_start_number + index).zfill(3),
-                                                               expedition_name=expedition.name))
-            loc.write(
-                f' MEC_Expeditions.{str(expedition_trade_failure_start_number + index).zfill(3)}.title: "Expedition to {expedition.localized_name} Got Maps and Goods"\n')
-            loc.write(
-                f' MEC_Expeditions.{str(expedition_trade_failure_start_number + index).zfill(3)}.desc: "A ship returned from our expedition to {expedition.localized_name}! However, they reported they were unsuccessful in establishing a settlement. Though they did bring back a small amount from '
-                f'trading and maps of the region."\n')
-
-        # Write the Expedition Failure section header
-        events.write(hash_line)
-        events.write(
-            "################################        Expedition No Attack Failure       #######################################\n")
-        events.write(hash_line + '\n')
-
-        # Loop through every expedition writing expedition failure events for each
-        loc.write("\n # Expedition No Attack Failure\n")
-        loc.write(' MEC_Expeditions.no_attack_failure: "That is unfortunate."\n')
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f"# Failure of Expedition to {expedition.localized_name}\n")
-            events.write(expedition_no_attack_failure_frame.format(event_num=str(expedition_no_attack_failure_start_number + index).zfill(3),
+            # Expedition Total Failure events
+            events.write(hash_line)
+            events.write("################################        Expedition Total Failure       #######################################\n")
+            events.write(hash_line + '\n')
+            loc.write("\n # Expedition Total Failure\n")
+            loc.write(' MEC_Expeditions.total_failure: "This reflects poorly on us."\n')
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f"# Failure of Expedition to {expedition.localized_name}\n")
+                events.write(expedition_total_failure_frame.format(event_num=str(expedition_total_failure_start_number + index).zfill(3),
                                                                    expedition_name=expedition.name))
+                loc.write(f' MEC_Expeditions.{str(expedition_total_failure_start_number + index).zfill(3)}.title: "Expedition to {expedition.localized_name} Lost at Sea"\n')
+                loc.write(f' MEC_Expeditions.{str(expedition_total_failure_start_number + index).zfill(3)}.desc: "A prominent trader has been spreading word that since we haven\'t heard back from our expedition to {expedition.localized_name} for so long that we can only assume it has failed completely."\n')
+
+            # Expedition Map Failure events
+            events.write(hash_line)
+            events.write("################################        Expedition Map Failure       #######################################\n")
+            events.write(hash_line + '\n')
+            loc.write("\n # Expedition Map Failure\n")
+            loc.write(' MEC_Expeditions.map_failure: "That\'s better than nothing."\n')
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f"# Failure of Expedition to {expedition.localized_name}\n")
+                events.write(expedition_map_failure_frame.format(event_num=str(expedition_map_failure_start_number + index).zfill(3),
+                                                                 expedition_name=expedition.name))
+                loc.write(f' MEC_Expeditions.{str(expedition_map_failure_start_number + index).zfill(3)}.title: "Expedition to {expedition.localized_name} Only Got Maps"\n')
+                loc.write(f' MEC_Expeditions.{str(expedition_map_failure_start_number + index).zfill(3)}.desc: "A ship returned from our expedition to {expedition.localized_name}! However, they reported they were unsuccessful in establishing a settlement and barely made it back. Though they did bring back maps of the region."\n')
+
+            # Expedition Trade Failure events
+            events.write(hash_line)
+            events.write("################################        Expedition Trade Failure       #######################################\n")
+            events.write(hash_line + '\n')
+            loc.write("\n # Expedition Trade Failure\n")
+            loc.write(' MEC_Expeditions.trade_failure: "Well at least they got something."\n')
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f"# Failure of Expedition to {expedition.localized_name}\n")
+                events.write(expedition_trade_failure_frame.format(event_num=str(expedition_trade_failure_start_number + index).zfill(3),
+                                                                   expedition_name=expedition.name))
+                loc.write(f' MEC_Expeditions.{str(expedition_trade_failure_start_number + index).zfill(3)}.title: "Expedition to {expedition.localized_name} Got Maps and Goods"\n')
+                loc.write(f' MEC_Expeditions.{str(expedition_trade_failure_start_number + index).zfill(3)}.desc: "A ship returned from our expedition to {expedition.localized_name}! However, they reported they were unsuccessful in establishing a settlement. Though they did bring back a small amount from trading and maps of the region."\n')
+
+            # Expedition No Attack Failure events
+            events.write(hash_line)
+            events.write("################################        Expedition No Attack Failure       #######################################\n")
+            events.write(hash_line + '\n')
+            loc.write("\n # Expedition No Attack Failure\n")
+            loc.write(' MEC_Expeditions.no_attack_failure: "That is unfortunate."\n')
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f"# Failure of Expedition to {expedition.localized_name}\n")
+                events.write(expedition_no_attack_failure_frame.format(event_num=str(expedition_no_attack_failure_start_number + index).zfill(3),
+                                                                       expedition_name=expedition.name))
+                loc.write(f' MEC_Expeditions.{str(expedition_no_attack_failure_start_number + index).zfill(3)}.title: "Expedition to {expedition.localized_name} Didn\'t Find Opportunity"\n')
+                loc.write(f' MEC_Expeditions.{str(expedition_no_attack_failure_start_number + index).zfill(3)}.desc: "A ship returned from our expedition to {expedition.localized_name}! However, they reported they were unsuccessful in establishing a settlement. They found people settled in each province they checked who seemed too strong for us to be able to grab our own foothold. Though they did bring back maps of the region."\n')
+
+            # Expedition Decision Events
+            events.write(hash_line)
+            events.write("################################        Expedition Decision Events      #######################################\n")
+            events.write(hash_line + '\n')
+            loc.write("\n # Expedition Decision Events\n")
+            loc.write(' MEC_Expeditions.more_info: "What does this mean?"\n')
+            loc.write(' MEC_Expeditions.report: "Thanks for the report."\n')
+            loc.write(' MEC_Expeditions.back: "Back."\n')
+            loc.write(' MEC_Expeditions.close: "Close."\n')
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f"# Info on Expeditions to {expedition.localized_name}\n")
+                events.write(expedition_decision_events_frame.format(event_num=str(expedition_decision_events_start_number + index).zfill(3),
+                                                                     expedition_name=expedition.name,
+                                                                     more_info_event_num=str(expedition_decision_events_start_number + len(expeditions_list)).zfill(3)))
+                loc.write(f' MEC_Expeditions.{str(expedition_decision_events_start_number + index).zfill(3)}.title: "Info for Expeditions to {expedition.localized_name}"\n')
+                loc.write(f' MEC_Expeditions.{str(expedition_decision_events_start_number + index).zfill(3)}.desc: "')
+                for id in expedition.target_provinces:
+                    loc.write(f'[{id}.MEC_Expeditions_Decision_Event_Info]\\n')
+                loc.write('"\n')
+            events.write(expedition_decision_info_event_frame_top.format(event_num=str(expedition_decision_events_start_number + len(expeditions_list)).zfill(3)))
+            events.write('\t\ttrigger_switch = {\n\t\t\ton_trigger = has_country_flag\n')
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f'\t\t\tMEC_Expeditions_decision_event_{str(expedition_decision_events_start_number + index).zfill(3)} = {{\n\t\t\t\tclr_country_flag = MEC_Expeditions_decision_event_'
+                             f'{str(expedition_decision_events_start_number + index).zfill(3)}\n\t\t\t\tcountry_event = {{\n\t\t\t\t\tid = MEC_Expeditions.{str(expedition_decision_events_start_number + index).zfill(3)}\n\t\t\t\t}}\n\t\t\t}}\n')
+            events.write('\t\t}\n')
+            events.write(expedition_decision_info_event_frame_bottom)
+            for index, expedition in enumerate(expeditions_list):
+                events.write(f'\t\tclr_country_flag = MEC_Expeditions_decision_event_{str(expedition_decision_events_start_number + index).zfill(3)}\n')
+            events.write('\t}\n}\n\n')
+            loc.write(' MEC_Expeditions_Decision_Event_Info_undiscovered: "Undiscovered province"\n')
+            loc.write(' MEC_Expeditions_Decision_Event_Info_uncolonized: "[This.GetName] (Uncolonized) Harbour [GV_Tmp_0] Natural Feature [GV_Tmp_1] Total [GV_Tmp_9]"\n')
+            loc.write(' MEC_Expeditions_Decision_Event_Info_colony: "[This.GetName] ([This.Owner.GetName]) Mil Tech [GV_Tmp_0] Def [GV_Tmp_1] Colony [GV_Tmp_2] MP [GV_Tmp_3] Size [GV_Tmp_4] Total [GV_Tmp_9]"\n')
+            loc.write(' MEC_Expeditions_Decision_Event_Info_owned: "[This.GetName] ([This.Owner.GetName]) Mil Tech [GV_Tmp_0] Def [GV_Tmp_1] MP [GV_Tmp_3] Size [GV_Tmp_4] Total [GV_Tmp_9]"\n')
+            loc.write(f' MEC_Expeditions.{str(expedition_decision_events_start_number + len(expeditions_list)).zfill(3)}.title: "Expeditions Detailed Info"\n')
             loc.write(
-                f' MEC_Expeditions.{str(expedition_no_attack_failure_start_number + index).zfill(3)}.title: "Expedition to {expedition.localized_name} Didn\'t Find Opportunity"\n')
-            loc.write(
-                f' MEC_Expeditions.{str(expedition_no_attack_failure_start_number + index).zfill(3)}.desc: "A ship returned from our expedition to {expedition.localized_name}! However, they reported they were unsuccessful in establishing a settlement. They found people settled in each '
-                f'province they checked who seemed too strong for us to be able to grab our own foothold. Though they did bring back maps of the region."\n')
+                f' MEC_Expeditions.{str(expedition_decision_events_start_number + len(expeditions_list)).zfill(3)}.desc: "'
+                'When expeditions are sent they have a 40% chance of successful landing at their target area, '
+                'which can be increased to 80% with the first colonialism idea. Otherwise they get one of the '
+                'failure options which brings back nothing, maps, or maps and some ducats.\\n'
+                'Once it is determined an expedition successfully landed there is a calculation for which '
+                'province it landed at, which randomly loops through a bunch of provinces in the target area '
+                'to evaluate their score and picks the one with the lowest score.\\n'
+                'Uncolonized provinces will be picked before owned provinces, with their scores determined by '
+                'their rank of harbour and natural feature. If all the provinces are owned then the owner of '
+                'the province with the lowest score will get an event with the option to sell the province or '
+                'defend it. If they choose to defend it then the chance of the expedition sender taking the '
+                "province is their military tech level minus the province's defensive score divided by 10.\\n"
+                "The province's defensive score is calculated by mil tech, plus defensive bonus which consists "
+                'of 2 + 2 * fort level, minus 5 if colony, plus bonus depending on sum of taxed manpower in '
+                'province by the state and all of the elites, plus bonus based on size of the province.\\n'
+                'If the expedition sender has mil tech 20 and the province defensive score is 15, and the owner '
+                'decides to defend, the sender would have 50% chance of taking the province after landing. It '
+                'is not directly 50% after landing because at worst odds owners are more likely to choose to '
+                'sell the province than try to defend. Thus a 5 point advantage actually gives the sender '
+                'approximately 64% chance of gaining a province after successfully landing."\n'
+            )
+    print("-" * 60)
+    print("Генерация завершена успешно! Все файлы обновлены.")
+    print("=" * 60)
 
-        # Write the Expedition Decision Events section header
-        events.write(hash_line)
-        events.write(
-            "################################        Expedition Decision Events      #######################################\n")
-        events.write(hash_line + '\n')
 
-        # Localization for options for these events
-        loc.write("\n # Expedition Decision Events\n")
-        loc.write(' MEC_Expeditions.more_info: "What does this mean?"\n')
-        loc.write(' MEC_Expeditions.report: "Thanks for the report."\n')
-        loc.write(' MEC_Expeditions.back: "Back."\n')
-        loc.write(' MEC_Expeditions.close: "Close."\n')
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as e:
+        traceback.print_exc()
+        input("\nНажмите Enter для выхода...")
+        sys.exit(1)
 
-        # Loop through every expedition writing expedition decision events for each
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f"# Info on Expeditions to {expedition.localized_name}\n")
-            events.write(expedition_decision_events_frame.format(event_num=str(expedition_decision_events_start_number + index).zfill(3),
-                                                                 expedition_name=expedition.name, more_info_event_num=str(expedition_decision_events_start_number + len(expeditions_list)).zfill(3)))
-            loc.write(
-                f' MEC_Expeditions.{str(expedition_decision_events_start_number + index).zfill(3)}.title: "Info for Expeditions to {expedition.localized_name}"\n')
-            loc.write(
-                f' MEC_Expeditions.{str(expedition_decision_events_start_number + index).zfill(3)}.desc: "')
-            for id in expedition.target_provinces:
-                loc.write(f'[{id}.MEC_Expeditions_Decision_Event_Info]\\n')
-            loc.write('"\n')
-        events.write(expedition_decision_info_event_frame_top.format(event_num=str(expedition_decision_events_start_number + len(expeditions_list)).zfill(3)))
-        events.write('\t\ttrigger_switch = {\n\t\t\ton_trigger = has_country_flag\n')
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f'\t\t\tMEC_Expeditions_decision_event_{str(expedition_decision_events_start_number + index).zfill(3)} = {{\n\t\t\t\tclr_country_flag = MEC_Expeditions_decision_event_'
-                         f'{str(expedition_decision_events_start_number + index).zfill(3)}\n\t\t\t\tcountry_event = {{\n\t\t\t\t\tid = MEC_Expeditions.{str(expedition_decision_events_start_number + index).zfill(3)}\n\t\t\t\t}}\n\t\t\t}}\n')
-        events.write('\t\t}\n')
-        events.write(expedition_decision_info_event_frame_bottom)
-
-        for index, expedition in enumerate(expeditions_list):
-            events.write(f'\t\tclr_country_flag = MEC_Expeditions_decision_event_{str(expedition_decision_events_start_number + index).zfill(3)}\n')
-        events.write('\t}\n}\n\n')
-        loc.write(' MEC_Expeditions_Decision_Event_Info_undiscovered: "Undiscovered province"\n')
-        loc.write(' MEC_Expeditions_Decision_Event_Info_uncolonized: "[This.GetName] (Uncolonized) Harbour [GV_Tmp_0] Natural Feature [GV_Tmp_1] Total [GV_Tmp_9]"\n')
-        loc.write(' MEC_Expeditions_Decision_Event_Info_colony: "[This.GetName] ([This.Owner.GetName]) Mil Tech [GV_Tmp_0] Def [GV_Tmp_1] Colony [GV_Tmp_2] MP [GV_Tmp_3] Size [GV_Tmp_4] Total [GV_Tmp_9]"\n')
-        loc.write(' MEC_Expeditions_Decision_Event_Info_owned: "[This.GetName] ([This.Owner.GetName]) Mil Tech [GV_Tmp_0] Def [GV_Tmp_1] MP [GV_Tmp_3] Size [GV_Tmp_4] Total [GV_Tmp_9]"\n')
-
-        loc.write(f' MEC_Expeditions.{str(expedition_decision_events_start_number + len(expeditions_list)).zfill(3)}.title: "Expeditions Detailed Info"\n')
-        loc.write(f' MEC_Expeditions.{str(expedition_decision_events_start_number + len(expeditions_list)).zfill(3)}.desc:')
-        loc.write(""""\
-When expeditions are sent they have a 40% chance of successful landing at their target area, which can be increased to 80% with the first colonialism idea. Otherwise they \
-get one of the failure options which brings back nothing, maps, or maps and some ducats.\\nOnce it is determined an expedition successfully landed there is a calculation for which province it landed at, which randomly loops through a bunch of provinces in the target area to evaluate their \
-score and picks the one with the lowest score.\\nUncolonized provinces will be picked before owned provinces, with their scores determined by their rank of habour and natural feature. If all the provinces are owned then the owner of the province with the lowest score will get an event with the \
-option \
-to \
-sell the province or defend it. If they choose to defend it then the chance of the expedition sender taking the province is their military tech level minus the province's defensive score divided by 10.\\nThe province's defensive score is calculated by mil tech, plus defensive bonus which \
-consists of 2 + 2 * fort level, \
-minus 5 if colony, plus bonus depending on sum of taxed manpower in province by the state and all of the elites, plus bonus based on size of the province.\\nIf the expedition sender has mil tech 20 and the province defensive score is 15, and the owner decides to defend, \
-the sender would have 50% chance of taking \
-the province after landing. It is not directly 50% after landing because at worse odds owners are more likely to choose to sell the province than try to defend. Thus a 5 point advantage actually gives the sender approximately 64% chance of gaining a province after successfully landing."\n""")
-
-# file = open('wiki.txt', 'w+')
-#
-# for expedition in expeditions_list:
-#     tabletext = """
-# ==={}===
-# {| class="mildtable sortable" style="width:100%"
-# ! style="width:150px" class="unsortable" | Trade Node
-# ! style="width:50px" | Tech Requirement
-# """.format(expedition.expedition_name)
-#     for (trade_node,tech) in expedition.node_tech_reqs:
-#         tabletext += """
-# |-
-#
-# |
-# {}
-# |
-# {}
-# |
-# """.format(trade_node, tech)
-#     tabletext += "}\n"
-#     file.write(tabletext)
-# file.close()
+    # Дополнительная пауза, чтобы пользователь увидел результат даже при успешном выполнении
+    input("\nНажмите Enter для выхода...")

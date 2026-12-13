@@ -4,7 +4,7 @@ owner = SYR
 controller = SYR
 add_core = SYR
 
-capital = "Tadmur"
+#capital = "Tadmur"
 trade_goods = wheat
 culture = syriac
 
@@ -21,6 +21,9 @@ is_city = yes
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 

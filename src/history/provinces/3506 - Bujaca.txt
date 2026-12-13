@@ -4,7 +4,7 @@ owner = CBS
 controller = CBS
 add_core = CBS
 
-capital = "Uitoto"
+#capital = "Uitoto"
 trade_goods = maize
 culture = muisca
 religion = chiminigagua
@@ -21,7 +21,7 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = south_american
 
 450.1.1 = {
-    add_province_triggered_modifier = land2x
+    #add_province_triggered_modifier = land2x
 	# Commercial
 	set_province_flag = TN_Important
 	# Features
@@ -56,7 +56,7 @@ discovered_by = south_american
 #	is_city = yes
 #	base_tax = 7
 #	trade_goods = cacao
-#	rename_capital = "Santa Fé de Bogotà"
+#	rename_#capital = "Santa Fé de Bogotà"
 #}
 #1750.1.1 = {
 #	add_core = COL

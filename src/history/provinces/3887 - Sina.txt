@@ -4,7 +4,7 @@ owner = MAM
 controller = MAM
 add_core = MAM
 
-capital = "Al Arish"
+#capital = "Al Arish"
 trade_goods = livestock
 culture = egyptian
 
@@ -21,6 +21,9 @@ is_city = yes
 
 discovered_by = east_african
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -43,7 +46,6 @@ discovered_by = indian
 		duration = -1
 	}
 	set_province_flag = gems
-	set_province_flag = salt
 }
 #1356.1.1 = {
 #	add_core = EGY

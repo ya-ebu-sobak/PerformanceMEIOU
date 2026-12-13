@@ -1,0 +1,29 @@
+form_sassanids_branch = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		tag = MUZ
+	} 
+
+	form_sassanid_empire = {
+		icon = mission_persia
+		position = 1
+		provinces_to_highlight = { 
+			OR = {
+				province_id = 2220
+				province_id = 416
+				province_id = 410
+			}
+		} 
+
+		trigger = { 
+			owns_or_non_sovereign_subject_of = 2220
+			owns_or_non_sovereign_subject_of = 416
+			owns_or_non_sovereign_subject_of = 410
+		} 
+
+		effect = { country_event = { id = form_persia.2 }  } 
+	}
+}

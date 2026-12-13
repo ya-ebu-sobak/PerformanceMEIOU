@@ -2,7 +2,7 @@
 
 graphical_culture = muslimgfx
 
-color = { 249 198 82 }
+color = { 255 221 150 }
 
 historical_idea_groups = {
 	leadership_ideas

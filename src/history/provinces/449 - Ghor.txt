@@ -4,7 +4,7 @@ owner = MIH
 controller = MIH
 add_core = MIH
 
-capital = "Chakhcheran"
+#capital = "Chakhcheran"
 trade_goods = wheat
 culture = drangian
 religion = zoroastrian
@@ -37,9 +37,6 @@ discovered_by = ottoman
 		name = "ivory_large"
 		duration = -1
 	}
-}
-1356.1.1 = {
-	add_core = KAB
 }
 #1369.1.1 = {
 #	owner = TIM

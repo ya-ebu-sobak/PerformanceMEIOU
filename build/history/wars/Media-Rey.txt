@@ -1,0 +1,1 @@
+name="War for Media" war_goal={type=empire_wargoal casus_belli=cb_empire }1356.7.1={add_attacker=QAR add_defender=MZA }1356.10.1={rem_attacker=QAR rem_defender=MZA }

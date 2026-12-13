@@ -4,7 +4,7 @@ owner = MZA
 controller = MZA
 add_core = MZA
 
-capital = "Qom"
+#capital = "Qom"
 trade_goods = hemp
 culture = medians
 religion = zoroastrian
@@ -23,6 +23,9 @@ fort_14th = yes
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

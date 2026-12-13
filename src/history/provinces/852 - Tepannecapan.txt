@@ -6,7 +6,7 @@ owner = TEP
 controller = TEP
 add_core = TEP
 
-capital = "Azcaptzalco"
+#capital = "Azcaptzalco"
 trade_goods = maize
 culture = matlatzinca
 religion = nahuatl

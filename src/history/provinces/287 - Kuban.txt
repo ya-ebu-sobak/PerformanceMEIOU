@@ -5,7 +5,7 @@ owner = CIR
 controller = CIR
 add_core = CIR
 
-capital = "Kuban"
+#capital = "Kuban"
 trade_goods = wool
 culture = sarmatian
 religion = tengri_pagan
@@ -22,6 +22,9 @@ discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = steppestech
 discovered_by = YUA
 discovered_by = ottoman
@@ -30,6 +33,7 @@ discovered_by = ottoman
     add_province_triggered_modifier = land2x
 	set_key = { lhs = NM_Ratio value = 90.000 }
 	set_key = { lhs = Prov_TRPow value = 100.000 }
+	set_key = { lhs = starting_rural_pop_1350 value = 45.751 }
 }
 450.1.1 = {
 	# Features

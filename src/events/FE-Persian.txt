@@ -1,0 +1,364 @@
+namespace = fepers
+
+country_event = {
+    id = fepers.1 # liberation of mesopotamia
+    title = fepers.1.t
+    desc = fepers.1.d
+    picture = conquest
+    is_triggered_only = yes
+    major = yes
+
+    trigger = {
+        OR = {
+            culture_group = western_iranian
+            culture_group = eastern_iranian_group
+        }
+        total_development = 600
+    }
+
+    option = {
+        name = fepers.1.a
+        add_prestige = 25
+        add_stability = 1
+    }
+}
+
+country_event = {
+    id = fepers.2 # new capital
+    title = fepers.2.t
+    desc = fepers.2.d
+    picture = CONSTANTINOPLE_eventPicture
+    is_triggered_only = yes
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        OR = {
+            culture_group = western_iranian
+            culture_group = eastern_iranian_group
+        }
+        total_development = 600
+        owns = 1313
+        owns = 410
+        owns = 2220
+        owns = 416
+        is_at_war = no
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_country_flag = chosen_capital
+        }
+    }
+
+    option = { # rey 1313 
+        name = fepers.2.a
+        set_capital = 1313
+        1313 = {
+            add_province_modifier = {
+                name = persian_capital
+                duration = -1
+            }
+            set_province_flag = TN_Natural_Major
+            clr_province_flag = TN_Natural_Minor
+            clr_province_flag = TN_Natural_Important
+            NaturalFeaturesHelper = yes
+            custom_tooltip = gain_natural_features_major_tt
+        }
+        goto = 1313
+    }
+    option = { # tisfun 410
+        name = fepers.2.b
+        set_capital = 410
+        410 = {
+            add_province_modifier = {
+                name = persian_capital
+                duration = -1
+            }
+        }
+        goto = 410
+        ai_chance = {
+            factor = 0
+        }
+    }
+    option = { # masada 2220
+        name = fepers.2.c
+        set_capital = 2220
+        2220 = {
+            add_province_modifier = {
+                name = persian_capital
+                duration = -1
+            }
+        }
+        goto = 2220
+    }
+    option = { # tawris 416
+        name = fepers.2.e
+        set_capital = 416
+        416 = {
+            add_province_modifier = {
+                name = persian_capital
+                duration = -1
+            }
+            set_province_flag = TN_Natural_Major
+            clr_province_flag = TN_Natural_Minor
+            clr_province_flag = TN_Natural_Important
+            NaturalFeaturesHelper = yes
+            custom_tooltip = gain_natural_features_major_tt
+        }
+        goto = 416
+        ai_chance = {
+            factor = 0
+        }
+    }
+    option = { # kabura(kabul)
+        name = fepers.2.f
+        trigger = {
+            owns = 451
+        }
+        set_capital = 451
+        451 = {
+            add_province_modifier = {
+                name = persian_capital
+                duration = -1
+            }
+            set_province_flag = TN_Natural_Major
+            clr_province_flag = TN_Natural_Minor
+            clr_province_flag = TN_Natural_Important
+            NaturalFeaturesHelper = yes
+            custom_tooltip = gain_natural_features_major_tt
+        }
+        goto = 451
+        ai_chance = {
+            factor = 0
+        }
+    }
+    option = { # haraiva(herat)
+        name = fepers.2.g
+        trigger = {
+            owns = 447
+        }
+        set_capital = 447
+        custom_tooltip = gain_natural_features_major_tt
+        447 = {
+            add_province_modifier = {
+                name = persian_capital
+                duration = -1
+            }
+            set_province_flag = TN_Natural_Major
+            clr_province_flag = TN_Natural_Minor
+            clr_province_flag = TN_Natural_Important
+            NaturalFeaturesHelper = yes
+            custom_tooltip = gain_natural_features_major_tt
+        }
+        goto = 447
+        ai_chance = {
+            factor = 0
+        }
+    }
+    option = { # aspadana
+        name = fepers.2.h
+        trigger = {
+            owns = 414
+        }
+        set_capital = 414
+        414 = {
+            add_province_modifier = {
+                name = persian_capital
+                duration = -1
+            }
+        }
+        goto = 414
+    }
+    option = { # parsapura
+        name = fepers.2.j
+        trigger = {
+            owns = 429
+        }
+        set_capital = 429
+        429 = {
+            add_province_modifier = {
+                name = persian_capital
+                duration = -1
+            }
+        }
+        goto = 429
+    }
+    option = {
+        name = fepers.2.k
+        capital_scope = {
+            add_province_modifier = {
+                name = persian_capital
+                duration = -1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = fepers.3 # modern persia (commerce and stuff)
+    title = fepers.3.t
+    desc = fepers.3.d
+    picture = GOOD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        OR = {
+            culture_group = western_iranian
+            culture_group = eastern_iranian_group
+        }
+        total_development = 800
+        has_institution = Banking
+        has_institution = Casual_Literacy
+        stability = 1
+    }
+
+    option = {
+        name = fepers.3.a # some epic persian slogan
+        add_legitimacy = 25
+        add_republican_tradition = 25
+        add_prestige = 50
+        add_adm_power = 100
+        add_dip_power = 100
+        add_mil_power = 100
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=CL Amount=25 }
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=25 }
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=25 }
+    }
+}
+
+country_event = {
+    id = fepers.4 # masters of silk road
+    title = fepers.4.t
+    desc = fepers.4.d
+    picture = ROAD_eventPicture
+    is_triggered_only = yes
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        OR = {
+            culture_group = western_iranian
+            culture_group = eastern_iranian_group
+        }
+        total_development = 600
+        owns_or_non_sovereign_subject_of = 410
+        owns_or_non_sovereign_subject_of = 416
+        owns_or_non_sovereign_subject_of = 429
+        owns_or_non_sovereign_subject_of = 2220
+        owns_or_non_sovereign_subject_of = 1320
+        owns_or_non_sovereign_subject_of = 447
+        owns_or_non_sovereign_subject_of = 457
+    }
+
+    option = {
+        name = fepers.4.a # some epic persian slogan about silk road
+        add_legitimacy = 10
+        add_republican_tradition = 10
+        add_prestige = 25
+        add_dip_power = 200
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=25 }
+    }
+}
+
+country_event = {
+    id = fepers.5 # timber for persia
+    title = fepers.5.t
+    desc = fepers.5.d
+    picture = conquest
+    is_triggered_only = yes
+
+    trigger = {
+        OR = {
+            culture_group = western_iranian
+            culture_group = eastern_iranian_group
+        }
+        total_development = 600
+        owns = 417
+        owns = 3823
+        owns = 426
+    }
+
+    option = { # balanced approach, both agriculture and timber
+        name = fepers.5.a
+
+    }
+    option = { # focus everything on timber
+        name = fepers.5.b
+
+    }
+}
+
+country_event = {
+    id = fepers.6 # relations with india
+    title = fepers.6.t
+    desc = fepers.6.d
+    picture = conquest
+    is_triggered_only = yes
+}
+
+province_event = {
+    id = fepers.7 # rise of 551 as a silk road hub
+    title = fepers.7.t
+    desc = fepers.7.d
+    picture = arab_caravan
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        province_id = 551
+        owner = {
+            OR = {
+                culture_group = western_iranian
+                culture_group = eastern_iranian_group
+            }
+        }
+        OR = {
+            has_province_modifier = TN_Major
+            has_province_modifier = TN_Dominant
+        }
+        check_key = { lhs = RE_Total value = 10}
+    }
+
+    option = {
+        name = fepers.7.a
+        551 = {
+            set_province_flag = TN_Natural_Major
+            NaturalFeaturesHelper = yes
+            custom_tooltip = gain_natural_features_major_tt
+        }
+    }
+}
+
+country_event = {
+	id = fepers.8 # first heavy ship
+    title = fepers.8.t
+    desc = fepers.8.d
+    is_triggered_only = yes
+    picture = NAVAL_MILITARY_eventPicture
+    fire_only_once = yes
+    major = yes
+	
+	trigger = {
+		num_of_heavy_ship = 1
+        OR = {
+            culture_group = western_iranian
+            culture_group = eastern_iranian_group
+        }
+	}
+
+	option = { # some persian slogan
+        name = fepers.8.a
+		add_navy_tradition = 25
+		add_prestige_or_monarch_power = {
+            amount = 25
+        }
+        add_country_modifier = {
+            name = iranian_shipbuilding
+            duration = -1
+        }
+	}
+
+}

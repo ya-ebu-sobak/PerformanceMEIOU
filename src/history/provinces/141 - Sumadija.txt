@@ -4,7 +4,7 @@ owner = SER
 controller = SER
 add_core = SER
 
-capital = "Kragujevas"
+#capital = "Kragujevas"
 trade_goods = lumber
 culture = illyrian
 religion = theravada
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Pathing value = 1 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -34,6 +37,7 @@ discovered_by = YUA
 	set_province_flag = mined_goods
 	set_province_flag = iron
 	set_province_flag = coal
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	#set_province_flag = add_local_autonomy_15
@@ -102,7 +106,7 @@ discovered_by = YUA
 #	controller = SER
 #} # Serbia released as a vassal
 #1818.1.1 = {
-#	capital = "Kragujevac"
+#	#capital = "Kragujevac"
 #}
 
 100.1.1 = {

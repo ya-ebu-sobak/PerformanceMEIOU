@@ -6,7 +6,7 @@ owner = MAA
 controller = MAA
 add_core = MAA
 
-capital = "Tak'alik A'baj'"
+#capital = "Tak'alik A'baj'"
 trade_goods = cotton
 culture = mamean
 religion = mayan
@@ -61,7 +61,7 @@ discovered_by = mesoamerican
 #1571.1.1 = {
 #	culture = castillian
 #	religion = catholic
-#	capital = "Retalhuleu"
+#	#capital = "Retalhuleu"
 #}
 #1750.1.1 = {
 #	add_core = MEX

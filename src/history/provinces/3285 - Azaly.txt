@@ -4,7 +4,7 @@ owner = BLU
 controller = BLU
 add_core = BLU
 
-capital = "Aiteke Bi"
+#capital = "Aiteke Bi"
 trade_goods = wool
 culture = east_scythian
 religion = tengri_pagan

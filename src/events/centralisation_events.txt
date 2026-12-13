@@ -1,0 +1,87 @@
+namespace = centralisation
+
+
+country_event = {
+    id = centralisation.1 # bloated bureaucracy
+    title = perflavour.138.t
+    desc = perflavour.138.d
+    picture = CORRUPTION_eventPicture
+
+    is_triggered_only = yes
+
+    trigger = {
+        absolutism = 50
+    }
+
+    option = {
+        name = perflavour.138.a # let our advisors interfere directly
+        ai_chance = { factor = 60 }
+        add_adm_power = -50
+        add_dip_power = -50
+        add_legitimacy = -10
+    }
+    option = {
+        name = perflavour.138.b # it is what it is
+        ai_chance = { factor = 40 }
+        add_corruption = 10
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BU Amount=5 }
+        Stab_Subtract25Percent = yes
+    }
+}
+
+country_event = {
+    id = centralisation.2 # corrupted officials
+    title = perflavour.139.t
+    desc = perflavour.139.d
+    picture = CORRUPTION_eventPicture
+
+    is_triggered_only = yes
+
+    trigger = {
+        absolutism = 50
+    }
+
+    option = {
+        name = perflavour.139.a # we cant disturb status quo
+        ai_chance = { factor = 50 }
+        add_legitimacy = -10
+        add_republican_tradition = -10
+        add_corruption = 5
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BU Amount=15 }
+    }
+    option = {
+        name = perflavour.139.b # fix it but anger the elites
+        ai_chance = { factor = 50 }
+        Stab_Subtract25Percent = yes
+        add_corruption = -10
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=-10 }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=-10 }
+    }
+}
+
+country_event = {
+    id = centralisation.3 # nobles are unhappy with despotism
+    title = perflavour.140.t
+    desc = perflavour.140.d
+    picture = CIVIL_WAR_eventPicture
+
+    is_triggered_only = yes
+
+    trigger = {
+        absolutism = 60
+    }
+
+    option = {
+        name = perflavour.140.a # crush the opposition
+        ai_chance = { factor = 55 }
+        add_stability = -1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=-25 }
+    }
+    option = {
+        name = perflavour.140.b # make concessions
+        ai_chance = { factor = 45 }
+        add_absolutism = -15
+        add_legitimacy = 10
+        add_prestige = -15
+    }
+}

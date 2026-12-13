@@ -4,7 +4,7 @@ owner = MUZ
 controller = MUZ
 add_core = MUZ
 
-capital = "Zahedan"
+#capital = "Zahedan"
 trade_goods = wheat
 culture = arian
 

@@ -12,11 +12,12 @@ mercantilism = 0.0
 primary_culture = scythian
 religion = tengri_pagan
 technology_group = steppestech
-capital = 300
+capital = 4019
 
 1000.1.1 = {
 	add_country_modifier = { name = title_5 duration = -1 }
 	set_country_flag = title_5
 	add_absolutism = -100
 	add_absolutism = 0
+	add_mil_tech = 3
 }

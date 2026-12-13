@@ -4,10 +4,10 @@ owner = HAF
 controller = HAF
 add_core = HAF
 
-capital = "Trapani"
+#capital = "Trapani"
 trade_goods = fish
 culture = sicels
-religion = lollard
+religion = orthodox
 
 hre = no
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Amenities value = 3 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -36,10 +39,6 @@ discovered_by = ottoman
 	set_province_flag = mined_goods
 	set_province_flag = saltmarsh #West Coast Salt Pans (one at Nubia, just south of Trapani, and one at Lo Stagnone, the largest lagoon in Italy, a few miles north of Marsala)
 	set_province_flag = cotton
-}
-1356.1.1 = {
-	add_core = HAF
-	add_core = HAF
 }
 #1409.1.1 = {
 #	owner = HAF

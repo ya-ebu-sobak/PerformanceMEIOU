@@ -11,7 +11,7 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = southern_gaul
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 2335
 
 # historical_friend = FRA

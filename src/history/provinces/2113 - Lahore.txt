@@ -5,9 +5,9 @@
 
 owner = MUL
 controller = MUL
-add_core = MUL
+#add_core = MUL
 
-capital = "Lavkot"
+#capital = "Lavkot"
 trade_goods = indigo
 culture = multani
 religion = hinduism
@@ -29,7 +29,7 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 set_province_flag = small_university
 set_key = { lhs = Infra_Irrigation value = 3 }
 
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian
@@ -37,6 +37,9 @@ discovered_by = indian
 discovered_by = muslim
 discovered_by = steppestech
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = ottoman
 
 450.1.1 = {
@@ -56,25 +59,25 @@ discovered_by = ottoman
 	set_province_flag = TN_RiverJump
 }
 1356.1.1 = {
-	owner = DLH
-	controller = DLH
-	add_core = DLH
+	owner = MUL
+	controller = MUL
+	add_core = MUL
 }
 #1398.8.1 = {
 #	owner = MUL
 #	controller = MUL
 #}
 #1414.1.1 = {
-#	owner = DLH
-#	controller = DLH
+#	owner = MUL
+#	controller = MUL
 #	remove_core = MUL
 #}
 #1437.1.1 = {
 #	owner = MUL
 #	controller = MUL
-#	add_core = MUL
+#	#add_core = MUL
 #	remove_core = PUN
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Captured by Langas and separated from Sultanate
 ##1443.1.1 = {
 ##	revolt = {
@@ -84,7 +87,7 @@ discovered_by = ottoman
 ##	controller = REB
 ##} # First revolt of Bahlul Lodi
 ##1445.1.1 = {
-##	controller = DLH
+##	controller = MUL
 ##	revolt = { }
 ##} # Bahlul Lodi returns to the Punjab
 ##1447.1.1 = {
@@ -95,12 +98,12 @@ discovered_by = ottoman
 ##	controller = REB
 ##} # Second revolt of Bahlul Lodi
 ##1448.1.1 = {
-##	controller = DLH
+##	controller = MUL
 ##	revolt = { }
 ##} # Bahlul Lodi returns to the Punjab
 #1451.4.20 = {
-#	controller = DLH
-#	owner = DLH
+#	controller = MUL
+#	owner = MUL
 #	#remove_core = PTA
 #	revolt = { }
 #} # Final triumph of the Lodi
@@ -116,7 +119,7 @@ discovered_by = ottoman
 #	controller = REB
 #} # Daulat Kahn Lodi revolt
 #1524.1.1 = {
-#	controller = DLH
+#	controller = MUL
 #	revolt = { }
 #}
 #1525.1.1 = {
@@ -125,14 +128,14 @@ discovered_by = ottoman
 #	owner = TIM
 #	add_core = TIM
 #	revolt = { }
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Defects to Babur
 #1526.4.21 = {
 #	owner = MUG
 #	controller = MUG
 #	add_core = MUG
 #	remove_core = TIM
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Battle of Panipat & Tag Change
 #1530.1.1 = {
 #	add_core = TRT

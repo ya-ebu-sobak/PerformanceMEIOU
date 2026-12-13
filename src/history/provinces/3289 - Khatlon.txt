@@ -4,7 +4,7 @@ owner = CHG
 controller = CHG
 add_core = CHG
 
-capital = "Khatlan"
+#capital = "Khatlan"
 trade_goods = wool
 culture = bactrian
 religion = zoroastrian
@@ -17,13 +17,16 @@ is_city = yes
 set_key = { lhs = Infra_Irrigation value = 1 }
 set_key = { lhs = Infra_Pathing value = 1 }
 
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian
 discovered_by = ottoman
 discovered_by = steppestech
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 200.1.1 = {

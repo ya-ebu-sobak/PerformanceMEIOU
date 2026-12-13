@@ -8,7 +8,7 @@ controller = MUZ
 add_core = MUZ
 
 
-capital = "Bela"
+#capital = "Bela"
 trade_goods = wool
 culture = baloch
 

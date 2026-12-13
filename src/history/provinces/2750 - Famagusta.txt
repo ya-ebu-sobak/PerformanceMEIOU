@@ -4,7 +4,7 @@ owner = CYP
 controller = CYP
 add_core = CYP
 
-capital = "Famagusta"
+#capital = "Famagusta"
 trade_goods = olive
 culture = cypriot
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Harbourage value = 2 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

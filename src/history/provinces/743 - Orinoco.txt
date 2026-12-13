@@ -1,6 +1,6 @@
 # 743 - Orinoco
 
-capital = "Orinoco"
+#capital = "Orinoco"
 trade_goods = unknown
 culture = guajiro
 religion = iocauna
@@ -41,7 +41,7 @@ native_hostileness = 6
 #	trade_goods = coffee
 #	citysize = 480
 #	change_province_name = "Guayana"
-#	rename_capital = "Curiapo"
+#	rename_#capital = "Curiapo"
 #	set_province_flag = trade_good_set
 #} # First settlements, weakly controlled by Spain. Century of continual low-intensity warfare.
 #1575.1.1 = {
@@ -53,7 +53,7 @@ native_hostileness = 6
 #	culture = colombian
 #}
 #1764.1.1 = {
-#	rename_capital = "Angostura"
+#	rename_#capital = "Angostura"
 #}
 #1811.7.5 = {
 #	owner = VNZ

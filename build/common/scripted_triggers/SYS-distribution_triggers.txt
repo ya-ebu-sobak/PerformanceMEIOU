@@ -89,7 +89,6 @@ venezuela_distrib = {
 		province_id = 825
 	}
 	NOT = {
-		province_id = 1479
 		province_id = 825
 		province_id = 833
 		province_id = 1478
@@ -198,7 +197,6 @@ amazonia_distrib = {
 		area = amapa_area
 		area = guapore_area
 		area = beni_area
-		province_id = 1479
 		province_id = 825
 		province_id = 833
 		province_id = 1478

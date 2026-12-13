@@ -1,0 +1,207 @@
+# tribe_collapse = {
+# 	potential = {
+# 		NOT = {
+# 			has_institution = Legalism
+# 		}
+# 		any_country = {
+# 			is_subject_of = ROOT
+# 		}
+# 	}
+# 	can_start = {
+# 		NOT = {
+# 			has_institution = Legalism
+# 		}
+# 		has_any_disaster = no
+# 		OR = {
+# 			NOT = {
+# 				stability = -1
+# 			}
+# 			war_exhaustion = 8
+# 			has_female_heir = yes
+# 			has_regency = yes
+# 			is_in_war = {
+# 				attacker_leader = ROOT
+# 				war_score = -75
+# 			}
+# 			NOT = {
+# 				mil = 3
+# 				dip = 5
+# 			}
+# 		}
+# 	}
+# 	can_stop = {
+# 		OR = {
+# 			stability = 2
+# 			has_any_disaster = yes
+# 		}
+# 	}
+# 	progress = {
+# 		modifier = {
+# 			factor = 1
+# 			NOT = {
+# 				stability = 0
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = 2
+# 			NOT = {
+# 				stability = -1
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = 5
+# 			NOT = {
+# 				stability = -2
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = 1
+# 			NOT = {
+# 				legitimacy = 80
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = 3
+# 			NOT = {
+# 				legitimacy = 60
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = 5
+# 			NOT = {
+# 				legitimacy = 30
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = 1
+# 			NOT = {
+# 				mil = 3
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = -2
+# 			dip = 4
+# 		}
+# 		modifier = {
+# 			factor = 3
+# 			NOT = {
+# 				months_of_ruling = 60
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = -10
+# 			is_in_war = {
+# 				defenders = ROOT
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = -1
+# 			has_heir = yes
+# 		}
+# 		modifier = {
+# 			factor = 2
+# 			NOT = {
+# 				heir_mil = 2
+# 			}
+# 		}
+# 	}
+# 	can_end = {
+# 		stability = 2
+# 	}
+	
+# 	modifier = {
+# 		global_unrest = 15
+# 		stability_cost_modifier = -0.30
+# 		discipline = -0.025
+# 		land_morale = -0.05
+# 		defensiveness = -0.25
+# 		can_not_declare_war = yes
+# 		global_autonomy = 0.05
+# 	}
+# 	on_start = tribe_collapse.1
+# 	on_end = tribe_collapse.2
+# }
+
+# total_collapse = {
+# 	potential = {
+# 		has_institution = Legalism
+# 	}
+# 	can_start = {
+# 		has_institution = Legalism
+# 		has_any_disaster = no
+# 		total_development = 400
+# 		AND = {
+# 			NOT = {
+# 				stability = -2
+# 			}
+# 			NOT = {
+# 				legitimacy_equivalent = 60
+# 			}
+# 		}
+# 	}
+# 	can_stop = {
+# 		stability = 2
+# 		has_any_disaster = yes
+# 	}
+# 	progress = {
+# 		modifier = {
+# 			factor = 1
+# 			NOT = {
+# 				stability = 0
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = 2
+# 			NOT = {
+# 				stability = -1
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = 3
+# 			NOT = {
+# 				stability = -2
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = 1
+# 			NOT = {
+# 				legitimacy_equivalent = 80
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = 3
+# 			NOT = {
+# 				legitimacy_equivalent = 60
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = 5
+# 			NOT = {
+# 				legitimacy_equivalent = 30
+# 			}
+# 		}
+# 		modifier = {
+# 			factor = -3
+# 			has_heir = yes
+# 		}
+# 		modifier = {
+# 			factor = -2
+# 			government = republic
+# 		}
+# 	}
+# 	can_end = {
+# 		stability = 1
+# 	}
+	
+# 	modifier = {
+# 		global_unrest = 25
+# 		stability_cost_modifier = -0.25
+# 		discipline = -0.025
+# 		land_morale = -0.05
+# 		defensiveness = -0.25
+# 		can_not_declare_war = yes
+# 		global_autonomy = 0.05
+# 	}
+# 	on_start = total_collapse.1
+# 	on_end = total_collapse.2
+# }

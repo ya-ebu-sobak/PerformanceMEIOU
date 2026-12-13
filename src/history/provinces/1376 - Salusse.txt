@@ -1,124 +1,132 @@
-# 1376 - Salusse
+# 2534 - Cusenza
 
-owner = MLO
-controller = MLO
-add_core = MLO
+owner = CEP
+controller = CEP
+add_core = CEP
 
-capital = "Salusse"
-trade_goods = livestock
-culture = ligures
+#capital = "Cusenza"
+trade_goods = fish
+culture = italiote
 
-religion = theravada
+religion = lollard
 
-#hre = yes
+hre = no
 
-base_tax = 5
+base_tax = 19
 base_production = 0
-base_manpower = 0
+base_manpower = 1
 
 is_city = yes
+set_key = { lhs = Infra_Amenities value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
+set_key = { lhs = Infra_Harbourage value = 1 }
+set_key = { lhs = Infra_Pathing value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
-
-450.1.1 = {
-    add_province_triggered_modifier = land3x
-	set_province_flag = mined_goods
-	set_province_flag = iron
+discovered_by = ottoman
+1356.1.1 = {
+    add_province_triggered_modifier = land2x
+	#add_permanent_claim = ANJ
 }
-#1501.1.1 = {
-#	#temple = yes
-#	set_key = { lhs = Infra_Amenities value = 1 }
-#	fort_14th = yes
+#1442.1.1 = {
+#	add_core = CEP
 #}
+#1495.2.22 = {
+#	controller = CEP
+#} # Charles VIII invades Naples
+#1495.7.7 = {
+#	controller = CEP
+#} # Charles VIII leaves Italy
+#1502.1.1 = {
+#	owner = CEP
+#	controller = CEP
+#	add_core = CEP
+#} # France and Aragon partitions Naples
+#1503.6.1 = {
+#	owner = CEP
+#	controller = CEP
+#	add_core = CEP
+#	remove_core = FRA
+#	remove_claim = ANJ
+#} # France forced to withdraw
+#1504.1.31 = {
+#	remove_core = FRA
+#} # Treaty of Lyon
+#1516.1.23 = {
+#	owner = CEP
+#	controller = CEP
+#	add_core = CEP
+#	remove_core = ARA
+#	set_key = { lhs = Infra_Pathing value = 0.000 }
+#	set_key = { lhs = Infra_Pathing value = 1.500 }
+#} # Unification of Spain
 #1520.5.5 = {
-#	base_tax = 12
-#	base_production = 0
-#	base_manpower = 0
+#	base_tax = 17
+#	base_production = 1
+#	base_manpower = 1
 #}
-#1530.2.27 = {
-#	hre = no
+#1530.1.1 = {
+#	owner = CEP
+#	controller = CEP
+#	remove_core = SPA
 #}
-#1548.1.1 = {
-#	owner = MLO
-#	controller = MLO
-#	add_core = MLO
-#	add_core = MLO
+#1531.1.1 = {
+#	owner = CEP
+#	controller = CEP
+#	add_core = CEP
 #}
-#1588.1.1 = {
-#	controller = MLO
+#1714.3.7 = {
+#	owner = CEP
+#	controller = CEP
+#	add_core = CEP
+#	remove_core = SPA
 #}
-#1600.1.1 = {
-#	fort_14th = no
-#	fort_15th = yes
+#1734.6.2 = {
+#	owner = CEP
+#	controller = CEP
+#	add_core = CEP
+#	remove_core = HAB
 #}
-#1601.1.1 = {
-#	owner = MLO
-#	remove_core = FRA
-#	remove_core = SAL
-#}
-#1618.1.1 = {
-#	hre = no
-#}
-#1700.1.1 = {
-#	fort_15th = no
-#	fort_16th = yes
-#}
-#1713.4.11 = {
-#	owner = MLO
-#	controller = MLO
-#	add_core = MLO
-#} # Treaty of Utrecht(2) gave Sicily to House of Savoy
-#1718.8.2 = {
-#	owner = MLO
-#	controller = MLO
-#	add_core = MLO
-#	remove_core = SIC
-#} # Kingdom of Piedmont-Sardinia
-#1792.9.21 = {
-#	controller = MLO
-#} # Conquered by the French
-#1796.4.25 = {
-#	owner = MLO
-#	add_core = MLO
-#} # The Republic of Alba
-#1814.4.11 = {
-#	owner = MLO
-#	controller = MLO
-#	remove_core = FRA
-#} # Treaty of Fontainebleau, Napoleon abdicates unconditionally
+##1815.5.3 = {
+##	owner = CEP
+##	controller = CEP
+##	remove_core = NAP
+##}
 #1861.2.18 = {
-#	owner = MLO
-#	controller = MLO
-#	add_core = MLO
+#	owner = CEP
+#	controller = CEP
+#	add_core = CEP
 #}
 
 100.1.1 = {
-	set_key = { lhs = starting_rural_pop_1300 value = 52.727 }
-	set_key = { lhs = starting_urban_pop_1300 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 52.346 }
-	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1400 value = 36.354 }
-	set_key = { lhs = starting_urban_pop_1400 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1450 value = 43.835 }
-	set_key = { lhs = starting_urban_pop_1450 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1500 value = 51.201 }
-	set_key = { lhs = starting_urban_pop_1500 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1550 value = 55.942 }
-	set_key = { lhs = starting_urban_pop_1550 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1600 value = 57.591 }
-	set_key = { lhs = starting_urban_pop_1600 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1650 value = 52.833 }
-	set_key = { lhs = starting_urban_pop_1650 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1700 value = 72.326 }
-	set_key = { lhs = starting_urban_pop_1700 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1750 value = 84.204 }
-	set_key = { lhs = starting_urban_pop_1750 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1800 value = 99.776 }
-	set_key = { lhs = starting_urban_pop_1800 value = 13.000 }
-	set_key = { lhs = starting_rural_pop_1850 value = 134.810 }
-	set_key = { lhs = starting_urban_pop_1850 value = 17.000 }
+	set_key = { lhs = starting_rural_pop_1300 value = 93.447 }
+	set_key = { lhs = starting_urban_pop_1300 value = 5.000 }
+	set_key = { lhs = starting_rural_pop_1350 value = 95.159 }
+	set_key = { lhs = starting_urban_pop_1350 value = 32.500 }
+	set_key = { lhs = starting_rural_pop_1400 value = 66.570 }
+	set_key = { lhs = starting_urban_pop_1400 value = 4.000 }
+	set_key = { lhs = starting_rural_pop_1450 value = 82.252 }
+	set_key = { lhs = starting_urban_pop_1450 value = 4.500 }
+	set_key = { lhs = starting_rural_pop_1500 value = 95.797 }
+	set_key = { lhs = starting_urban_pop_1500 value = 7.500 }
+	set_key = { lhs = starting_rural_pop_1550 value = 105.294 }
+	set_key = { lhs = starting_urban_pop_1550 value = 9.750 }
+	set_key = { lhs = starting_rural_pop_1600 value = 102.732 }
+	set_key = { lhs = starting_urban_pop_1600 value = 15.000 }
+	set_key = { lhs = starting_rural_pop_1650 value = 92.465 }
+	set_key = { lhs = starting_urban_pop_1650 value = 15.720 }
+	set_key = { lhs = starting_rural_pop_1700 value = 93.812 }
+	set_key = { lhs = starting_urban_pop_1700 value = 13.500 }
+	set_key = { lhs = starting_rural_pop_1750 value = 130.225 }
+	set_key = { lhs = starting_urban_pop_1750 value = 12.750 }
+	set_key = { lhs = starting_rural_pop_1800 value = 155.649 }
+	set_key = { lhs = starting_urban_pop_1800 value = 26.500 }
+	set_key = { lhs = starting_rural_pop_1850 value = 158.502 }
+	set_key = { lhs = starting_urban_pop_1850 value = 52.500 }
 }

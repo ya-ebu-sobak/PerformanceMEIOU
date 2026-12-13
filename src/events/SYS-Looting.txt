@@ -54,9 +54,12 @@ country_event = {
     option = {
         name = POP_Looting.001.a
 		trigger = {
-			OR = {
+            AND = {
+                OR = {
+                    has_country_flag = ongoing_civil_war
+                    army_professionalism = 0.15
+                }
                 steppe_trigger = no
-                has_country_flag = ongoing_civil_war
             }
 		}
 		
@@ -82,8 +85,12 @@ country_event = {
 		}
 
         hidden_effect = {
-            set_key = { lhs = Loot_Rate value = 0.05 }
+            set_key = { lhs = Loot_Rate value = 0.15 }
             set_key = { lhs = Loot_Effic value = 0.8 }
+        }
+        add_country_modifier = {
+            name = light_looting
+            duration = -1
         }
     }
     option = {
@@ -130,9 +137,10 @@ country_event = {
 		}
 
         hidden_effect = {
-            set_key = { lhs = Loot_Rate value = 0.1 }
+            set_key = { lhs = Loot_Rate value = 0.4 }
             set_key = { lhs = Loot_Effic value = 0.6 }
         }
+        custom_tooltip = light_looting_allowed_at_15_prof
     }
     option = {
         name = POP_Looting.001.c
@@ -171,17 +179,28 @@ country_event = {
             }
 		}
 
+        add_country_modifier = {
+            name = heavy_looting
+            duration = -1
+        }
+
         hidden_effect = {
-            set_key = { lhs = Loot_Rate value = 0.2 }
-            set_key = { lhs = Loot_Effic value = 0.4 }
+            set_key = { lhs = Loot_Rate value = 0.8 }
+            set_key = { lhs = Loot_Effic value = 0.2 }
         }
     }
     option = {
         name = POP_Looting.001.d
 		trigger = {
-            has_reform = Pol_Tradition4
-            #is_key_equal = { lhs = Pol_Tradition value = 3 }	
-            check_key = { lhs = Ruler_SkillMIL value = 5 }
+            OR = {
+                AND = {
+                    has_reform = Pol_Tradition4
+                    #is_key_equal = { lhs = Pol_Tradition value = 3 }	
+                    check_key = { lhs = Ruler_SkillMIL value = 5 }
+                }
+                has_country_modifier = invasion
+                has_ruler_personality = cruel_personality
+            }
 		}
 		
 		ai_chance = {
@@ -226,8 +245,13 @@ country_event = {
             }
 		}
 
+        add_country_modifier = {
+            name = heavy_looting
+            duration = -1
+        }
+
         hidden_effect = {
-            set_key = { lhs = Loot_Rate value = 0.3 }
+            set_key = { lhs = Loot_Rate value = 0.6 }
             set_key = { lhs = Loot_Effic value = 0.334 }
         }
     }
@@ -235,13 +259,9 @@ country_event = {
         name = POP_Looting.001.e
 		trigger = {
 			OR = {
-                has_reform = Pol_Tradition4
-                #is_key_equal = { lhs = Pol_Tradition value = 3 }	
-                Timur_Has = yes
-			}
-			check_key = { lhs = Ruler_SkillADM value = 5 }
-			check_key = { lhs = Ruler_SkillDIP value = 5 }
-			check_key = { lhs = Ruler_SkillMIL value = 6 }
+                has_country_modifier = invasion
+                has_ruler_personality = great_conqueror_personality
+            }
 		}
 		
 		ai_chance = {
@@ -295,10 +315,19 @@ country_event = {
                 factor = 0
                 has_country_flag = ongoing_civil_war
             }
+            modifier = {
+                factor = 100
+                has_country_modifier = invasion
+            }
 		}
 
+        add_country_modifier = {
+            name = heavy_looting
+            duration = -1
+        }
+
         hidden_effect = {
-            set_key = { lhs = Loot_Rate value = 0.5 }
+            set_key = { lhs = Loot_Rate value = 0.8 }
             set_key = { lhs = Loot_Effic value = 0.22 }
         }
     }
@@ -441,11 +470,20 @@ country_event = {
             }
 
 			change_key = { lhs = Loot_Pool which = Loot_StateGain }
+            remove_country_modifier = light_looting
+            remove_country_modifier = heavy_looting
         }
     }
 
     option = {
         name = POP_Looting.003.a
+        remove_country_modifier = protect_the_republic
+        hidden_effect = {
+            country_event = {
+                id = fe_rom.18
+                days = 3
+            }
+        }
     }
 
     after = {
@@ -887,6 +925,7 @@ country_event = {
             set_key = { lhs = Loot_Effic value = 0.35 }
         }
 		add_horde_unity = 5
+        add_war_exhaustion = -0.5
 		FROM = { owner = { add_country_modifier = { name = looter_fear_minor duration = 180 } } }
     }
     option = {
@@ -937,12 +976,33 @@ country_event = {
 		}
 
         hidden_effect = {
-			set_key = { lhs = Tmp_8 which = Loot_Rate }
-            set_key = { lhs = Tmp_9 which = Loot_Effic }
-            set_key = { lhs = Loot_Rate value = 0.3 }
-            set_key = { lhs = Loot_Effic value = 0.4 }
+            if = {
+                limit = {
+                    has_country_modifier = heavy_looting
+                }
+                set_key = { lhs = Tmp_8 which = Loot_Rate }
+                set_key = { lhs = Tmp_9 which = Loot_Effic }
+                set_key = { lhs = Loot_Rate value = 0.9 }
+                set_key = { lhs = Loot_Effic value = 0.2 }
+            }
+            else_if = {
+                limit = {
+                    has_country_modifier = light_looting
+                }
+                set_key = { lhs = Tmp_8 which = Loot_Rate }
+                set_key = { lhs = Tmp_9 which = Loot_Effic }
+                set_key = { lhs = Loot_Rate value = 0.2 }
+                set_key = { lhs = Loot_Effic value = 0.6 }
+            }
+            else = {
+                set_key = { lhs = Tmp_8 which = Loot_Rate }
+                set_key = { lhs = Tmp_9 which = Loot_Effic }
+                set_key = { lhs = Loot_Rate value = 0.6 }
+                set_key = { lhs = Loot_Effic value = 0.4 }
+            }
 		}
 		add_horde_unity = 2
+        add_war_exhaustion = -0.5
     }
     option = {
 		name = POP_Looting.005.c
@@ -950,15 +1010,64 @@ country_event = {
 		ai_chance = {
 			factor = 10
 		}
+        trigger = {
+            NOT = {
+                has_country_modifier = invasion
+            }
+        }
 
         hidden_effect = {
 			set_key = { lhs = Tmp_8 which = Loot_Rate }
             set_key = { lhs = Tmp_9 which = Loot_Effic }			
-            set_key = { lhs = Loot_Rate value = 0 }
-            set_key = { lhs = Loot_Effic value = 0.9 }
-			
+            set_key = { lhs = Loot_Rate value = 0.05 }
+            set_key = { lhs = Loot_Effic value = 0.8 }
         }
 		add_horde_unity = -5
+        add_war_exhaustion = 0.25
+    }
+    option = {
+		name = POP_Looting.005.d
+		goto = FROM
+        trigger = {
+            FROM = {
+                province_id = 341
+                owned_by = HAF
+            }
+            tag = ROM
+        }
+		ai_chance = {
+			factor = 10
+		}
+
+        hidden_effect = {
+			set_key = { lhs = Tmp_8 which = Loot_Rate }
+            set_key = { lhs = Tmp_9 which = Loot_Effic }			
+            set_key = { lhs = Loot_Rate value = 1 }
+            set_key = { lhs = Loot_Effic value = 0.1 }
+        }
+        add_war_exhaustion = -0.5
+    }
+    option = {
+		name = POP_Looting.005.e
+		goto = FROM
+        trigger = {
+            FROM = {
+                province_id = 2530
+                owned_by = ROM
+            }
+            tag = HAF
+        }
+		ai_chance = {
+			factor = 10
+		}
+        add_war_exhaustion = -0.5
+
+        hidden_effect = {
+			set_key = { lhs = Tmp_8 which = Loot_Rate }
+            set_key = { lhs = Tmp_9 which = Loot_Effic }			
+            set_key = { lhs = Loot_Rate value = 1 }
+            set_key = { lhs = Loot_Effic value = 0.1 }
+        }
     }
 
     after = {

@@ -4,7 +4,7 @@ owner = AYC
 controller = AYC
 add_core = AYC
 
-capital = "Charca"
+#capital = "Charca"
 trade_goods = livestock
 culture = aimara
 religion = inti

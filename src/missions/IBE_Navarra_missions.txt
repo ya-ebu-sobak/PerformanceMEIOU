@@ -4,7 +4,7 @@ nav_navarra_one = {
 	generic = no
 	ai = yes
 	potential = {
-		has_country_flag = k_of_nav
+		has_country_flag = 1
 	}
 	has_country_shield = yes
 	

@@ -11,6 +11,7 @@ mil_edict_recruitment_effort = {
 		local_manpower_modifier = 0.001 # Icon purpose only
 		# 3.0 API - Manpower training cost
 		# 3.0 API - Manpower recruitment cost
+		local_gold_depletion_chance_modifier = 0.3
 	}
 
 	color = { 73 68 60 } 	#Brown
@@ -65,6 +66,7 @@ mil_edict_police_communities = {
 		local_unrest = -5
 		local_autonomy = -0.05
 		local_monthly_devastation = -0.05
+		local_gold_depletion_chance_modifier = 0.3
 	}
 
 	color = { 0 0 129 }		#Police Blue from Dutch Police
@@ -148,6 +150,7 @@ mil_edict_tribal_resettlement = {
 		local_unrest = 5
 		# V3.0 API: -1 Yearly Clan Power
 		# V3.0 API: -1 Yearly Clan Loyalty
+		local_gold_depletion_chance_modifier = 0.3
 	}
 
 	color = { 120 133 54 }	#Green from Steppe Picture

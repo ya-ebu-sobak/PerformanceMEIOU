@@ -4,7 +4,7 @@ owner = PUR
 controller = PUR
 add_core = PUR
 
-capital = "Patzcuaro"
+#capital = "Patzcuaro"
 trade_goods = maize
 culture = purepechan
 religion = kurikaweri
@@ -40,7 +40,7 @@ discovered_by = mesoamerican
 	set_province_flag = copper
 }
 #1450.1.1 = {
-#	capital = "Tzintzuntzan"
+#	#capital = "Tzintzuntzan"
 #}
 #1530.1.1 = {
 #	# owner = PUR
@@ -59,7 +59,7 @@ discovered_by = mesoamerican
 #1576.1.20 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Valladolid"
+#	#capital = "Valladolid"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic

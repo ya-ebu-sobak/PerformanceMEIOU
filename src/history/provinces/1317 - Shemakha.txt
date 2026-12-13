@@ -4,7 +4,7 @@ owner = SHI
 controller = SHI
 add_core = SHI
 
-capital = "Shamaki"
+#capital = "Shamaki"
 trade_goods = wool #silk
 culture = albanian
 religion = khabzeism
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 set_key = { lhs = Infra_Pathing value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -47,7 +50,7 @@ discovered_by = ottoman
 		name = urban_goods_carpet
 		duration = -1
 	}
-	set_key = { lhs = NM_Ratio value = 7.000 }
+	set_key = { lhs = NM_Ratio value = 60.000 }
 	set_key = { lhs = Prov_TRPow value = 20.000 }
 }
 #1467.1.1 = {

@@ -240,7 +240,7 @@ Rights_SeverityTREcstatic = {
 }
 Rights_SeverityBUCivilWar = {
 	custom_tooltip = BUMoodCivilWar
-	add_corruption = 40
+	#add_corruption = 40
 	Pol_ChangeRelationsStateTooltip = { BU=yes type=value val=-100 }
 	Pol_ChangeMoodState = { BU=yes type=value val=-5 }
 	set_country_flag = BU_ThreatCivilWar_$cw_type$
@@ -248,21 +248,21 @@ Rights_SeverityBUCivilWar = {
 }
 Rights_SeverityBUFurious = {
 	custom_tooltip = BUMoodFurious
-	add_corruption = 30
+	#add_corruption = 30
 	Pol_ChangeRelationsStateTooltip = { BU=yes type=value val=-40 }
 	Pol_ChangeMoodState = { BU=yes type=value val=-3 }
 	custom_tooltip = Rights_LB
 }
 Rights_SeverityBUAngry = {
 	custom_tooltip = BUMoodAngry
-	add_corruption = 20
+	#add_corruption = 20
 	Pol_ChangeRelationsStateTooltip = { BU=yes type=value val=-30 }
 	Pol_ChangeMoodState = { BU=yes type=value val=-2 }
 	custom_tooltip = Rights_LB
 }
 Rights_SeverityBUDispleased = {
 	custom_tooltip = BUMoodDispleased
-	add_corruption = 10
+	#add_corruption = 10
 	Pol_ChangeRelationsStateTooltip = { BU=yes type=value val=-20 }
 	Pol_ChangeMoodState = { BU=yes type=value val=-1 }
 	custom_tooltip = Rights_LB
@@ -272,21 +272,21 @@ Rights_SeverityBUNeutral = {
 }
 Rights_SeverityBUPleased = {
 	custom_tooltip = BUMoodPleased
-	add_corruption = -5
+	#add_corruption = -5
 	Pol_ChangeRelationsStateTooltip = { BU=yes type=value val=20 }
 	Pol_ChangeMoodState = { BU=yes type=value val=1 }
 	custom_tooltip = Rights_LB
 }
 Rights_SeverityBUHappy = {
 	custom_tooltip = BUMoodHappy
-	add_corruption = -15
+	#add_corruption = -15
 	Pol_ChangeRelationsStateTooltip = { BU=yes type=value val=30 }
 	Pol_ChangeMoodState = { BU=yes type=value val=2 }
 	custom_tooltip = Rights_LB
 }
 Rights_SeverityBUEcstatic = {
 	custom_tooltip = BUMoodEcstatic
-	add_corruption = -30
+	#add_corruption = -30
 	Pol_ChangeRelationsStateTooltip = { BU=yes type=value val=40 }
 	Pol_ChangeMoodState = { BU=yes type=value val=3 }
 	custom_tooltip = Rights_LB

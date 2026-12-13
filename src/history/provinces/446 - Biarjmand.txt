@@ -4,7 +4,7 @@ owner = MUZ
 controller = MUZ
 add_core = MUZ
 
-capital = "Golpayegan"
+#capital = "Golpayegan"
 trade_goods = cotton
 culture = persian
 religion = zoroastrian
@@ -32,10 +32,9 @@ discovered_by = steppestech
 discovered_by = YUA
 
 200.1.1 = {
-    add_province_triggered_modifier = land2x
 	set_key = { lhs = NM_Ratio value = 10.000 }
 	set_key = { lhs = Prov_TRPow value = 15.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 205.000 }
+	set_key = { lhs = starting_rural_pop_1350 value = 165.000 }
 }
 450.1.1 = {
 	# Commercial

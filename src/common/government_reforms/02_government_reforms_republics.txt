@@ -24,16 +24,30 @@ Pol_Mandate1 = {			#Oligarchic; The government is composed of or legally account
 	}
 	valid_for_nation_designer = yes
 	nation_designer_cost = 0
+	lock_level_when_selected = yes
 	modifiers = {
+		stability_cost_modifier = -0.05
+		all_power_cost = -0.025
+		global_autonomy = 0.01
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Mandate value = 0 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_stability = -2
+			add_corruption = 25
+		}
 	}
 }
 Pol_Mandate2 = {				#Democratic; A constitutional basis in the consent of the governed or at least popular elections are a signature feature of the republic.
 	icon = "parliament_hall"
 	allow_normal_conversion = yes
 	legacy_equivalent = Republic_Democratic
+	lock_level_when_selected = yes
 	potential = {
 		always = yes
 	}
@@ -48,17 +62,29 @@ Pol_Mandate2 = {				#Democratic; A constitutional basis in the consent of the go
 	}
 	
 	modifiers = {
+		republican_tradition = 0.25
+		prestige = -0.25
+		global_unrest = -2.5
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Mandate value = 1 } }
 		add_government_reform = Pol_Assembly3
 		add_government_reform = Pol_Stylings1
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_stability = -2
+		}
 	}
 }
 Pol_Mandate3 = {  					#Plutocratic; It is strict political convention if not law that candidates for office possess significant wealth or similar holdings.
 	icon = "merchant_ship"
 	allow_normal_conversion = yes
 	legacy_equivalent = Republic_Plutocratic
+	lock_level_when_selected = yes
 	potential = {
 		always = yes
 	}
@@ -102,9 +128,19 @@ Pol_Mandate3 = {  					#Plutocratic; It is strict political convention if not la
 	}
 	
 	modifiers = {
+		center_of_trade_upgrade_cost = 0.05
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Mandate value = 2 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_stability = -2
+			add_corruption = 30
+		}
 	}
 	custom_attributes = {
 		is_merchant_republic = yes
@@ -114,6 +150,7 @@ Pol_Mandate4 = {				#Aristocratic; A republic where the franchise or candidacy f
 	icon = "russian_principality"
 	allow_normal_conversion = yes
 	legacy_equivalent = Republic_Aristocratic
+	lock_level_when_selected = yes
 	potential = {
 		always = yes
 	}
@@ -126,9 +163,19 @@ Pol_Mandate4 = {				#Aristocratic; A republic where the franchise or candidacy f
 	royal_marriage = yes
 	
 	modifiers = {
+		diplomatic_reputation = 0.5
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Mandate value = 3 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_stability = -2
+			add_corruption = 25
+		}
 	}
 	custom_attributes = {
 		enables_nepotism = yes
@@ -146,6 +193,8 @@ Pol_Stylings1 = {				#Republican; A fully fledged republic, where the chief offi
 	valid_for_nation_designer = yes
 	nation_designer_cost = 0
 	modifiers = {
+		republican_tradition = 0.15
+		all_power_cost = 0.025
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Stylings value = 0 } }
@@ -167,6 +216,8 @@ Pol_Stylings2 = {				#Crowned; A republic for most purposes, but nominally a mon
 	republican_name = no
 	
 	modifiers = {
+		republican_tradition = -0.25
+		prestige = 0.25
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Stylings value = 1 } }
@@ -208,10 +259,21 @@ Pol_ExtraPowers2 = {				#Legal Dictatorship; The legislature has conferred signi
 	has_term_election = no
 	
 	modifiers = {
+		global_unrest = 3
+		global_autonomy = -0.01
+		all_power_cost = -0.025
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_ExtraPowers value = 1 } }
 		dissolve_parliament = yes
+		if = {
+			limit = {
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_stability = -6
+			add_corruption = 50
+		}
 	}
 	custom_attributes = {
 		election_on_death = no
@@ -235,6 +297,16 @@ Pol_TermOfOffice1 = {			#Life; Elections only occur on the death or resignation 
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_TermOfOffice value = 0 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_stability = -2
+			add_corruption = 50
+			add_republican_tradition = -50
+		}
 	}
 	custom_attributes = {
 		election_on_death = yes
@@ -258,6 +330,15 @@ Pol_TermOfOffice2 = {			#Ten Years; Elections for the realm's highest offices ar
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_TermOfOffice value = 1 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_stability = -1
+			add_corruption = 25
+		}
 	}
 }
 Pol_TermOfOffice3 = {			#Seven Years; Elections for the realm's highest offices are held every seven years.
@@ -278,6 +359,15 @@ Pol_TermOfOffice3 = {			#Seven Years; Elections for the realm's highest offices 
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_TermOfOffice value = 2 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_stability = -1
+			add_corruption = 15
+		}
 	}
 }
 Pol_TermOfOffice4 = {			#Five Years; Elections for the realm's highest offices are held every five years.
@@ -298,6 +388,15 @@ Pol_TermOfOffice4 = {			#Five Years; Elections for the realm's highest offices a
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_TermOfOffice value = 3 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_stability = -1
+			add_corruption = 10
+		}
 	}
 }
 Pol_TermOfOffice5 = {				#Four Years; Elections for the realm's highest offices are held every four years.
@@ -318,6 +417,14 @@ Pol_TermOfOffice5 = {				#Four Years; Elections for the realm's highest offices 
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_TermOfOffice value = 4 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 5
+		}
 	}
 }
 #Pol_TermOfOffice6 = { #ultimately unnecessary		#Three Years; Elections for the realm's highest offices are held every three years.

@@ -4,7 +4,7 @@
 # controller = MAY
 # add_core = MAY
 
-capital = "Tzintla"
+#capital = "Tzintla"
 trade_goods = fish
 culture = nawa
 religion = mayan
@@ -35,13 +35,13 @@ discovered_by = mesoamerican
 #	controller = SPA
 #	add_core = SPA
 #	is_city = yes
-#	# capital = "Centla"
+#	# #capital = "Centla"
 #	#naval_arsenal = yes
 #	#marketplace = yes
 #} # Hernan Cortes leads the battle of centla
 #1519.3.25 = {
 #	add_core = SPA
-#	capital = "Santa Maria de la Victoria"
+#	#capital = "Santa Maria de la Victoria"
 #	#citysize = 500
 #}
 #1750.1.1 = {

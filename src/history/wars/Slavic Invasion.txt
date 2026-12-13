@@ -1,0 +1,10 @@
+name = "Slavic Invasion"
+war_goal = {
+	type = invader_wargoal
+	casus_belli = cb_invader
+}
+
+1356.7.1 = {
+	add_attacker = SER
+	add_defender = HUM
+}

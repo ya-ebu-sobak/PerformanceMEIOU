@@ -1,6 +1,6 @@
 # 2339 - Arequipa
 
-capital = "Arequipa"
+#capital = "Arequipa"
 trade_goods = wool
 culture = chiribaya
 religion = inti

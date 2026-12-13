@@ -13,7 +13,7 @@ mercantilism = 0.10
 # isolationist_expansionist = -1	##0
 primary_culture = tuscan
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 116	# Firenze
 
 #For much of the time between 1115 and 1537 Florence was a republic dominanted

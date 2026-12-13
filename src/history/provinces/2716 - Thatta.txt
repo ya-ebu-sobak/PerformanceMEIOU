@@ -4,7 +4,7 @@ owner = SND
 controller = SND
 add_core = SND
 
-capital = "Thatto"
+#capital = "Thatto"
 trade_goods = cotton
 culture = sindhi
 religion = hinduism
@@ -27,6 +27,7 @@ discovered_by = muslim
 discovered_by = steppestech
 discovered_by = YUA
 discovered_by = ottoman
+discovered_by = SYR
 
 450.1.1 = {
     add_province_triggered_modifier = land2x

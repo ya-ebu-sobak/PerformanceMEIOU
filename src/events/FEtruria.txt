@@ -1,0 +1,36 @@
+namespace = fetruria
+
+country_event = {
+	id = fetruria.1 # militarisation of etruria
+	desc = fetruria.1.d
+	title = fetruria.1.t
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+
+	trigger = {
+		owns = 118
+		owns = 116
+		is_subject = no
+		is_at_war = no
+		tag = FIR
+	}
+
+	option = { # militarise
+		name = fetruria.1.a
+		add_stability = -3
+		Rights_NOSer3Apply = yes
+		Rights_BUSer3Apply = yes
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=-50 }
+		italy_superregion = {
+			add_premanent_claim = FROM
+		}
+	}
+
+	option = { # dont
+		name = fetruria.1.b
+		add_stability = 1
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=10 }
+	}
+}

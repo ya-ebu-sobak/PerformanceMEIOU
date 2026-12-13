@@ -30,6 +30,33 @@ test_modifier = {
 	}
 }
 
+palmyrene_damascus = {
+	potential = {
+		owner = {
+			tag = FAD
+		}
+	}
+	trigger = {
+		owner = {
+			tag = FAD
+		}
+	}
+
+	local_build_cost = -0.1
+	local_defensiveness = 0.25
+	local_production_efficiency = 0.1
+	local_hostile_attrition = 2
+	fort_level = 1
+	local_gold_depletion_chance_modifier = -0.25
+	local_institution_spread = 0.5
+
+	on_activation = {
+	}
+
+	on_deactivation = {
+	}
+}
+
 colonia_trigmod = {
 	potential = {
 		always = yes
@@ -49,16 +76,23 @@ colonia_trigmod = {
 	local_defensiveness = 0.20
 	expand_administration_cost = 0.01
 	local_monthly_devastation = 0.1
+	trade_goods_size = 1
 	# local build cost -10%
 	# local industrial district cost = -10%
 	# +10% migration attraction
+	picture = fort_good
 
 	on_activation = {
 	}
 
 	on_deactivation = {
 		remove_province_triggered_modifier = colonia_trigmod
-		add_province_triggered_modifier = colonia_legacy
+		if = {
+			limit = {
+				controlled_by = OWNER
+			}
+			add_province_triggered_modifier = colonia_legacy
+		}
 	}
 }
 
@@ -480,6 +514,210 @@ expansion_idea_overland_colonization_bonus = {
 	}
 }
 
+deforested_jungle_flats = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = yes
+	}
+	hidden = yes
+
+	local_friendly_movement_speed = 0.25
+	local_hostile_movement_speed = 0.25
+	attrition = -0.5
+	local_defensiveness = -0.05
+	#combat_width = 0.20
+	local_core_creation = -0.05
+	local_years_of_nationalism = -2.5
+	local_culture_conversion_cost = -0.125
+	supply_limit = 2.5
+
+	on_activation = {
+	}
+
+	on_deactivation = {
+	}
+}
+
+deforested_forest_flats = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = yes
+	}
+	hidden = yes
+
+	local_friendly_movement_speed = 0.25
+	local_hostile_movement_speed = 0.25
+	local_defensiveness = -0.05
+	#combat_width = 0.10
+	attrition = -0.5
+	supply_limit = 4
+	local_core_creation = -0.025
+
+	on_activation = {
+	}
+
+	on_deactivation = {
+	}
+}
+
+deforested_wood_flats = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = yes
+	}
+	hidden = yes
+
+	local_friendly_movement_speed = 0.25
+	local_hostile_movement_speed = 0.25
+	local_defensiveness = -0.025
+	#combat_width = 0.05
+	supply_limit = 4.25
+
+	on_activation = {
+	}
+
+	on_deactivation = {
+	}
+}
+
+deforested_jungle_hills = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = yes
+	}
+	hidden = yes
+
+	local_friendly_movement_speed = 0.25
+	local_hostile_movement_speed = 0.25
+	attrition = -0.5
+	local_defensiveness = -0.15
+	#combat_width = 0.275
+	local_core_creation = -0.05
+	local_years_of_nationalism = -5
+	local_culture_conversion_cost = -0.25
+	local_missionary_strength = 0.005
+	supply_limit = 2.5
+
+	on_activation = {
+	}
+
+	on_deactivation = {
+	}
+}
+
+deforested_forest_hills = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = yes
+	}
+	hidden = yes
+
+	local_friendly_movement_speed = 0.25
+	local_hostile_movement_speed = 0.25
+	local_defensiveness = -0.15
+	#combat_width = 0.175
+	local_core_creation = -0.05
+	local_years_of_nationalism = -2.5
+	local_culture_conversion_cost = -0.075
+	local_missionary_strength = 0.005
+	attrition = -0.5
+	supply_limit = 3.5
+
+	on_activation = {
+	}
+
+	on_deactivation = {
+	}
+}
+
+deforested_wood_hills = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = yes
+	}
+	hidden = yes
+
+	local_friendly_movement_speed = 0.25
+	local_hostile_movement_speed = 0.25
+	local_defensiveness = -0.125
+	#combat_width = 0.125
+	local_core_creation = -0.05
+	local_culture_conversion_cost = -0.05
+	supply_limit = 3.75
+
+	on_activation = {
+	}
+
+	on_deactivation = {
+	}
+}
+
+deforested_forest_mountains = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = yes
+	}
+	hidden = yes
+
+	local_friendly_movement_speed = 0.25
+	local_hostile_movement_speed = 0.25
+	local_defensiveness = -0.20
+	#combat_width = 0.275
+	local_core_creation = -0.15
+	local_years_of_nationalism = -7.5
+	local_culture_conversion_cost = -0.25
+	local_missionary_strength = 0.01
+	attrition = -0.5
+	supply_limit = 3
+
+	on_activation = {
+	}
+
+	on_deactivation = {
+	}
+}
+
+deforested_wood_mountains = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = yes
+	}
+	hidden = yes
+
+	local_friendly_movement_speed = 0.25
+	local_hostile_movement_speed = 0.25
+	local_defensiveness = -0.175
+	#combat_width = 0.175
+	local_core_creation = -0.125
+	local_years_of_nationalism = -7.5
+	local_culture_conversion_cost = -0.25
+	local_missionary_strength = 0.01
+	attrition = -0.5
+	supply_limit = 3.25
+
+	on_activation = {
+	}
+
+	on_deactivation = {
+	}
+}
+
 ned_sound_toll_ties = {
 	potential = {
 		always = yes
@@ -513,7 +751,7 @@ land2x = {
 	potential = {
 		always = yes 
 	}
-	local_development_cost = -1
+	local_development_cost = -0.4
 	hidden = yes
 }
 

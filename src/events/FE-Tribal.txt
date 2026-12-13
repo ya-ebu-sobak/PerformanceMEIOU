@@ -1,0 +1,7 @@
+namespace = fetribe
+
+# iberian coalition
+# gaulish coalition
+# galatian mercs
+# tribal raid
+# centralisation event if we have a lot of subjects

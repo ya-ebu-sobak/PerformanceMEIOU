@@ -4,7 +4,7 @@ owner = NAM
 controller = NAM
 add_core = NAM
 
-capital = "Reims"
+#capital = "Reims"
 trade_goods = wine
 culture = belgae
 religion = theravada
@@ -27,6 +27,9 @@ set_key = { lhs = Infra_Irrigation value = 2 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 500.1.1 = {
@@ -41,12 +44,7 @@ discovered_by = muslim
 		name = urban_goods_linen
 		duration = -1
 	}
-}
-1343.1.1 = {
-	add_core = NAM
-}
-1356.1.1 = {
-	add_core = NAM
+	set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1378.1.1 = {
 #	remove_core = NAV

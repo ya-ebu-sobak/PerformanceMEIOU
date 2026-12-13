@@ -4,7 +4,7 @@ owner = TOT
 controller = TOT
 add_core = TOT
 
-capital = "Cuetlaxtlan"
+#capital = "Cuetlaxtlan"
 trade_goods = maize
 culture = totonac
 religion = cocijo
@@ -47,7 +47,7 @@ discovered_by = mesoamerican
 #	owner = SPA
 #	controller = SPA
 #	add_core = SPA
-#	# capital = "Veracruz"
+#	# #capital = "Veracruz"
 #	#citysize = 200
 #	culture = castillian
 #	religion = catholic

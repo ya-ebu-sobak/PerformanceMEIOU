@@ -1,0 +1,88 @@
+﻿l_english:
+
+ close_edicts_tt: "Close Edicts"
+
+ 
+  agri_edict_reqs_tt: "Requires §YAgricultural Districts§! size 100\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+  mining_edict_reqs_tt: "Requires §YExtraction Districts§! size 30\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+  fishing_edict_reqs_tt: "Requires §YFishery Districts§! size 50\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+  forestry_edict_reqs_tt: "Requires §YForestry Districts§! size 100\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+  rural_infra_corvee_edict_reqs_tt: "Requires 100k §YPeasants§!\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+  land_reclamation_reqs_tt: "Requires §YAgricultural Districts§! size 100\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+  metalworking_edict_reqs_tt: "Requires §YIndustrial Districts§! size 50\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+  textile_edict_reqs_tt: "Requires §YIndustrial Districts§! size 50\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+  luxury_edict_reqs_tt: "Requires §YIndustrial Districts§! size 50\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+  shipbuilding_edict_reqs_tt: "Requires §YIndustrial Districts§! size 50\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+  urban_infra_corvee_edict_reqs_tt: "Requires a §YCity§!\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+  trade_privileges_edict_reqs_tt: "Requires §YCommercial Districts§! size 50\n§YState Reach§! at least 30%\n§YLocal Autonomy§! less than 50%"
+
+ 
+  agricultural_edict: "Agricultural Edict"
+  agricultural_edict_desc: "§G+10%§! Farm Output\n§G+15%§! Agricultural Skill\n§R-25%§! Timber Output\n§R-25%§! Woodworking Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  mining_edict: "Mining Edict"
+  mining_edict_desc: "§G+25%§! Mining Skill\n§G+25%§! Raw Production\n§G+25%§! Salt Production\n§R-10%§! Farm Output\n§R-15%§! Agricultural Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  fishing_edict: "Fishing Edict"
+  fishing_edict_desc: "§G+25%§! Fishing Output\n§G+25%§! Fishing Skill\n§R-10%§! Farm Output\n§R-15%§! Agricultural Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  forestry_edict: "Forestry Edict"
+  forestry_edict_desc: "§G+25%§! Timber Output\n§G+25%§! Woodworking Skill\n§R-10%§! Farm Output\n§R-15%§! Agricultural Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  metalworking_edict: "Metalworking Edict"
+  metalworking_edict_desc: "§G+35%§! Metalworking Skill\n§R-10%§! Urban Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  textile_edict: "Textile Edict"
+  textile_edict_desc: "§G+35%§! Weaving Skill\n§R-10%§! Urban Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  luxury_edict: "Luxury Edict"
+  luxury_edict_desc: "§G+35%§! Fashion Skill\n§R-10%§! Urban Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  shipbuilding_edict: "Shipbuilding Edict"
+  shipbuilding_edict_desc: "§G+35%§! Shipbuilding Skill\n§R-5%§! Urban Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  rural_infra_corvee_edict: "Rural Infrastructure Corvee"
+  rural_infra_corvee_edict_desc: "Rural Infrastructure Cost §G-20%§!\n§R-25%§! Rural Skill\n§R30%§! Skill Bonus Reduction\n§R+0.05% Local Monthly Autonomy§!"
+
+  urban_infra_corvee_edict: "Urban Infrastructure Corvee"
+  urban_infra_corvee_edict_desc: "Urban Infrastructure Cost §G-20%§!\n§R-25%§! Urban Skill\n§R30%§! Skill Bonus Reduction\n§R+0.05% Local Monthly Autonomy§!"
+
+  trade_privileges_edict: "Trade Privileges Edict"
+  trade_privileges_edict_desc: "§G+40%§! Trade Skill\n§G+20%§! Commerce Production\n§R-10%§! Urban Skill\n§R30%§! Skill Bonus Reduction\n§R+0.05% Local Monthly Autonomy§!"
+
+ open_edicts_tt: "Open Edicts Panel\nOpens the panel to select and activate provincial edicts. Province can have ONE rural edict and ONE urban edict.\n\nClicking on a different edict within the same type removes all other edicts of the same type and applies the new one. Clicking on the applied edict removes it."
+
+  agri_edict_tt: "Agricultural Edict\n§G+10%§! Farm Output\n§G+15%§! Agricultural Skill\n§R-25%§! Timber Output\n§R-25%§! Woodworking Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  mining_edict_tt: "Mining Edict\n§G+25%§! Mining Skill\n§G+25%§! Raw Production\n§G+25%§! Salt Production\n§R-10%§! Farm Output\n§R-15%§! Agricultural Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  fishing_edict_tt: "Fishing Edict\n§G+25%§! Fishing Output\n§G+25%§! Fishing Skill\n§R-10%§! Farm Output\n§R-15%§! Agricultural Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  forestry_edict_tt: "Forestry Edict\n§G+25%§! Timber Output\n§G+25%§! Woodworking Skill\n§R-10%§! Farm Output\n§R-15%§! Agricultural Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  rural_infra_corvee_edict_tt: "Rural Infrastructure Corvee\nRural Infrastructure Cost §G-20%§!\n§R-25%§! Rural Skill\n§R30%§! Skill Bonus Reduction\n§R+0.05% Local Monthly Autonomy§!"
+
+  land_reclamation_tt: "Land Reclamation\n§G+15%§! Farm Output\n§G+10%§! Agricultural Skill\n§R-10%§! Timber Output\n§R-10%§! Woodworking Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  metalworking_edict_tt: "Metalworking Edict\n§G+35%§! Metalworking Skill\n§R-10%§! Urban Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  textile_edict_tt: "Textile Edict\n§G+35%§! Weaving Skill\n§R-10%§! Urban Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  luxury_edict_tt: "Luxury Edict\n§G+35%§! Fashion Skill\n§R-10%§! Urban Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  shipbuilding_edict_tt: "Shipbuilding Edict\n§G+35%§! Shipbuilding Skill\n§R-5%§! Urban Skill\n§R+0.05% Local Monthly Autonomy§!"
+
+  urban_infra_corvee_edict_tt: "Urban Infrastructure Corvee\nUrban Infrastructure Cost §G-20%§!\n§R-25%§! Urban Skill\n§R30%§! Skill Bonus Reduction\n§R+0.05% Local Monthly Autonomy§!"
+
+  trade_privileges_edict_tt: "Trade Privileges Edict\n§G+40%§! Trade Skill\n§G+20%§! Commerce Production\n§R-10%§! Urban Skill\n§R30%§! Skill Bonus Reduction\n§R+0.05% Local Monthly Autonomy§!"

@@ -4,7 +4,7 @@
 #controller = QUM
 #add_core = QUM
 
-capital = "Quiriguá"
+#capital = "Quiriguá"
 trade_goods = cacao
 culture = quichean
 religion = mayan
@@ -39,7 +39,7 @@ discovered_by = mesoamerican
 #1546.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "San Gil de Buena Vista"
+#	#capital = "San Gil de Buena Vista"
 #	citysize = 1000
 #} #Pedro de Alvanado
 #1571.1.1 = {

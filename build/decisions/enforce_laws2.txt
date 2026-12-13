@@ -1,1 +1,0 @@
-country_decisions={enforce_laws2={potential={AND={is_variable_equal={which=bbi value=4 }}}allow={ai=no AND={is_variable_equal={which=bbi value=4 }}}effect={every_subject_country={Rights_BGCom9Apply}}}}

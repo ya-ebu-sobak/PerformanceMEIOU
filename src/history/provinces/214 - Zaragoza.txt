@@ -4,7 +4,7 @@ owner = ARA #Alfons V of Aragon
 controller = ARA
 add_core = ARA
 
-capital = "Zaragoza"
+#capital = "Zaragoza"
 trade_goods = wheat
 culture = edetanian
 
@@ -26,6 +26,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -49,6 +52,7 @@ discovered_by = ottoman
 		name = Knights_Commandery_Low
 		duration = -1
 	}
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1474.1.1 = {
 #	set_province_flag = small_university

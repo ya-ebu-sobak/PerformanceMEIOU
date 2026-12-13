@@ -96,7 +96,7 @@ categories = {
 			#POLAND
 			4024 4025 254 2834 2814 4026 4003
 			#UKRAINE
-			34 381 312 306 288 292 
+			34 381 312 306 288 292
 			2547 4017 2841 2583 3984 3988 1217 3990 2546 
 			2440 1865 1291 291 3992 3989 
 			#SIBERIA
@@ -131,6 +131,7 @@ categories = {
 		local_core_creation = 0.10
 		local_years_of_nationalism = 5
 		local_culture_conversion_cost = 0.15
+		local_missionary_strength = -0.01
 		
 		defence = 1
 		attrition = 1
@@ -189,7 +190,7 @@ categories = {
 			#CENTRAL AMERICA
 			853
 			#NORTH AMERICA
-			922 984 982 986 971 970 968 969 966 939 955 959 
+			922 984 982 986 971 970 968 969 966 955 959 
 			960 916 953 930 937 
 			3625 1454 3603 3602 3633 2182 3635 2183 1458 3691 
 			3628 2197 2177 1452 2671 1459 3622 3604 3587 3617 
@@ -207,6 +208,7 @@ categories = {
 		local_core_creation = 0.3
 		local_years_of_nationalism = 15
 		local_culture_conversion_cost = 0.5
+		local_missionary_strength = -0.02
 		
 		defence = 2
 		attrition = 1
@@ -282,6 +284,7 @@ categories = {
 		local_core_creation = 0.15
 		local_years_of_nationalism = 10
 		local_culture_conversion_cost = 0.25
+		local_missionary_strength = -0.01
 		
 		defence = 1
 		attrition = 1
@@ -397,7 +400,7 @@ categories = {
 			#POLAND
 			41 42 2398 2401 2399 1278 2835 264 2535 3760 261 289 299 311 259 2816 
 			#UKRAINE
-			284 285 282 287 303 475 300 727 4111 2437 1307 3981 309 297 293 1289 298 301 1286 3983 294 295 2582 1288 1290 307 1070 1080 3254 4201 3761 275 1393 3398 2838 1429 308 2580 290 3993 3982 4944 4943 
+			284 285 2839 282 287 303 475 300 727 4111 2437 1307 3981 309 297 293 1289 298 301 1286 3983 294 295 2582 1288 1290 307 1070 1080 3254 4201 3761 275 1393 3398 2838 1429 308 2580 290 3993 3982 4944 4943 
 			#SIBERIA
 			1071 4753 1077 4964 4965 4966 1529
 			#CHINA
@@ -411,7 +414,7 @@ categories = {
 			#CHINA
 			703 5384 
 			#NORTH AMERICA
-			919 897 884 3553 1663 1419 893 1457 3555 3556 3562 3563 3565 918 917 3577 941 949 3585 1493 944 943 3551 888 858 1418 914 915 
+			919 897 884 3553 1663 1419 893 1457 3555 3556 3562 3563 3565 918 917 3577 941 949 3585 1493 944 943 3551 888 858 914 915 
 			#CENTRAL AMERICA
 			848 3539
 			#SOUTH AMERICA
@@ -515,9 +518,9 @@ categories = {
 			#Madagascar
 			3893 1228 5049 
 			#NORTH AMERICA
-			3558 3560 3557 3561 934 3564
+			3558 3560 3557 3561 934 3564 1418 1537
 			#CENTRAL AMERICA
-			3542 2604 1463
+			3542 2604 1463 747
 			#SOUTH AMERICA
 			3404 752 3484 3483 3473 753 754 3480 1485 3477 3472 3460 3461 3462 2075 3459 3456 3458 1486 791 829
 			#AUSTRANESIA
@@ -538,6 +541,7 @@ categories = {
 		local_core_creation = 0.25
 		local_years_of_nationalism = 15
 		local_culture_conversion_cost = 0.5
+		local_missionary_strength = -0.02
 		
 		defence = 1
 		attrition = 1
@@ -614,6 +618,7 @@ categories = {
 		local_core_creation = 0.10
 		local_years_of_nationalism = 10
 		local_culture_conversion_cost = 0.25
+		local_missionary_strength = -0.01
 		
 		defence = 1
 		supply_limit = 7.5
@@ -651,7 +656,7 @@ categories = {
 			#TURKEY
 			1446 4065 317 3386 4067 2553 1326 1441 3882 1444 321 3388 3803 4066 5074 3392 
 			#MIDDLE EAST
-			378 1334 3088
+			378 1334 3088 2665
 			#UKRAINE
 			1344
 			##AFRICA
@@ -800,7 +805,7 @@ categories = {
 			#TURKEY
 			3387 318 1325 322 
 			#MIDDLE EAST
-			4057 411 377 2224 1320 1328 1327 2635 2634
+			4057 411 377 2224 1320 1328 1327 2635 2634 1332
 			#ARABIA
 			4095 474 3028 2666 400 3068 4609 2651 
 			#PAKISTAN
@@ -829,6 +834,7 @@ categories = {
 		local_core_creation = 0.25
 		local_years_of_nationalism = 15
 		local_culture_conversion_cost = 0.50
+		local_missionary_strength = -0.025
 		
 		defence = 1
 		attrition = 1
@@ -873,6 +879,7 @@ categories = {
 		local_core_creation = 0.10
 		local_years_of_nationalism = 10
 		local_culture_conversion_cost = 0.25
+		local_missionary_strength = -0.01
 		
 		defence = 1
 		supply_limit = 7.5
@@ -940,7 +947,7 @@ categories = {
 			#BALKANS
 			160 1273 3771 1267 1270 1859 3901 3772
 			#UKRAINE
-			4019 1431 4018 1304 1310 2443 1081 4941 302 
+			4019 1431 4018 1304 1310 2443 1081 4941 302 1394 2837
 			#CENTRAL ASIA
 			3306 477 3312 471 1309 3287 1083 3285 3296 3297 2540 436 5046 2232 3847 476 1312 2745 739 3210 3211 461 457 1076 2444 3304 
 			2742 4958
@@ -1253,6 +1260,7 @@ categories = {
 		local_core_creation = 0.3
 		local_years_of_nationalism = 15
 		local_culture_conversion_cost = 0.50
+		local_missionary_strength = -0.02
 		
 		defence = 1
 		attrition = 2
@@ -1305,7 +1313,7 @@ categories = {
 			#MIDDLE EAST
 			2575 1331 576 4058
 			#ARABIA
-			389 465 402 404 3073 470 1332 2665 
+			389 465 402 404 3073 470 
 			#NORTH AMERICA
 			2199 1823 885 886
 			#CENTRAL AMERICA
@@ -1374,6 +1382,7 @@ categories = {
 		local_core_creation = 0.10
 		local_years_of_nationalism = 10
 		local_culture_conversion_cost = 0.50
+		local_missionary_strength = -0.01
 		
 		supply_limit = 5
 		type = jungle
@@ -1399,11 +1408,11 @@ categories = {
 			923
 			#SOUTH AMERICA
 			502 826 1475 823 3402 3505 827 3504 3406 808 2338 814 2341 3443 3502 1478
-			3500 3501 741 1481 3499 825 1480 1479 3496 828 3495 3494 746 747 3493 2074 742 3479 3487
+			3500 3501 741 1481 3499 825 1480 1479 3496 828 3495 3494 746 3493 2074 742 3479 3487
 			3465 762 761 3466 3467 757 3470 756 3476 755 3475 760 3468 3469
 			#CENTRAL AMERICA
 			2599 2602 2646 3516 842 1472 2416 1473 837 2209 
-			836 3507 835 3546 486 487 1537 488 1536 490 489 1538 492 2596 497 498 499 500 501 2593 2594 5240 2644 2643 2598 
+			836 3507 835 3546 486 487 488 1536 490 489 1538 492 2596 497 498 499 500 501 2593 2594 5240 2644 2643 2598 939
 			#INDIA
 			5292 573 533 532 3152 3151 3150 3145 2569 529 2698 3192 5296
 			#AUSTRANESIA
@@ -1472,6 +1481,7 @@ categories = {
 		local_core_creation = 0.15
 		local_years_of_nationalism = 10
 		local_culture_conversion_cost = 0.50
+		local_missionary_strength = -0.02
 		
 		supply_limit = 6
 		type = mountain
@@ -1531,7 +1541,7 @@ categories = {
 			#ANCIENT#
 			5389 5388 5434 5466 5394 5462 5396 #China
 			1176 315 3597 3721 3722 200 399 40 5325 5349 1293
-			2840 2839 1394 2837 1395 #Pinsk
+			2840 1395 #Pinsk
 			2380 2668 2089 2090 3401
 			1120 1123 1560 2894 #West Africa
 			921 927 928 1455 3593 3594 3696 963 3492 2752 

@@ -6,7 +6,7 @@ add_core = EPI
 #add_claim = SER
 add_core = EPI
 
-capital = "Durrs"
+#capital = "Durrs"
 trade_goods = lumber
 culture = epirot
 
@@ -31,6 +31,9 @@ discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = ottoman
 #add_permanent_claim = BYZ
 

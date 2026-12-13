@@ -4,7 +4,7 @@ owner = GCC
 controller = GCC
 add_core = GCC
 
-capital = "Coachichitl"
+#capital = "Coachichitl"
 trade_goods = unknown
 culture = chichimecha
 religion = cocijo
@@ -33,7 +33,7 @@ discovered_by = mesoamerican
 #1577.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Saltillo"
+#	#capital = "Saltillo"
 ##	citysize = 200
 #	culture = castillian
 #	religion = catholic

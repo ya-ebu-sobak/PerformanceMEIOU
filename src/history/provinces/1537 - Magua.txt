@@ -1,6 +1,6 @@
 # 1537 - Magua
 
-capital = "Magua"
+#capital = "Magua"
 trade_goods = unknown
 culture = arawak
 religion = iocauna
@@ -19,6 +19,9 @@ native_hostileness = 3
     add_province_triggered_modifier = land2x
 	set_key = { lhs = pop_level value = 3 }
 	#set_province_flag = tribals_control_province
+	set_province_flag = TN_Harbour_Important
+	set_province_flag = TN_Natural_Important
+	set_province_flag = coffee
 }
 #1492.12.5 = {
 #	discovered_by = CAS
@@ -29,7 +32,7 @@ native_hostileness = 3
 #	culture = castillian
 #	religion = catholic
 #	citysize = 600
-#	capital = "Les Cayes"
+#	#capital = "Les Cayes"
 #	trade_goods = sugar
 #	set_province_flag = trade_good_set
 #}

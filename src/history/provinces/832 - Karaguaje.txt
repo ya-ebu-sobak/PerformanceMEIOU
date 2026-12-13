@@ -4,7 +4,7 @@ owner = CBS
 controller = CBS
 add_core = CBS
 
-capital = "Karaguaje"
+#capital = "Karaguaje"
 trade_goods = maize
 culture = muisca
 religion = chiminigagua
@@ -39,7 +39,7 @@ discovered_by = south_american
 #	owner = SPA
 #	controller = SPA
 #	change_province_name = "Antioquéia"
-#	rename_capital = "Cartago"
+#	rename_#capital = "Cartago"
 #	culture = castillian
 #	religion = catholic
 #	trade_goods = coffee
@@ -48,7 +48,7 @@ discovered_by = south_american
 #	set_province_flag = trade_good_set
 #}
 #1616.1.1 = {
-#	rename_capital = "Medellin"
+#	rename_#capital = "Medellin"
 #}
 #1750.1.1 = {
 #	add_core = COL

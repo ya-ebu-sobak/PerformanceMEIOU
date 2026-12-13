@@ -84,60 +84,24 @@ Inst_Can_Meritocracy_Inst_Spread = {
 	AND = {
 		Legalism = 100
 		owner = {
-			custom_trigger_tooltip = {
-				tooltip = Privilege_BUOffice2HasGreater
-				Privilege_HasGreater = { Privilege=BUOffice Lvl=2 }
-			}
-			custom_trigger_tooltip = {
-				tooltip = Privilege_BUFarm2HasGreater
-				Privilege_HasGreater = { Privilege=BUFarm Lvl=2 }
-			}
-			custom_trigger_tooltip = {
-				tooltip = Privilege_BUHierarchy1HasGreater
-				Privilege_HasGreater = { Privilege=BUHierarchy Lvl=1 }
-			}
-			custom_trigger_tooltip = {
-				tooltip = Privilege_BUHire1HasGreater
-				Privilege_HasGreater = { Privilege=BUHire Lvl=1 }
-			}
-			custom_trigger_tooltip = {
-				tooltip = Privilege_BUStructure2HasGreater
-				Privilege_HasGreater = { Privilege=BUStructure Lvl=2 }
-			}
-			custom_trigger_tooltip = {
-				tooltip = Privilege_BUCourts2HasGreater
-				Privilege_HasGreater = { Privilege=BUCourts Lvl=2 }
-			}
+			Privilege_HasGreater = { Privilege=BUOffice Lvl=2 }
+			Privilege_HasGreater = { Privilege=BUFarm Lvl=2 }
+			Privilege_HasGreater = { Privilege=BUHierarchy Lvl=1 }
+			Privilege_HasGreater = { Privilege=BUHire Lvl=1 }
+			Privilege_HasGreater = { Privilege=BUStructure Lvl=2 }
+			Privilege_HasGreater = { Privilege=BUCourts Lvl=2 }
 		}
 	}
 }
 Inst_Can_Meritocracy_Inst_Embrace = {
 	AND = {
 		has_institution = Legalism
-		custom_trigger_tooltip = {
-			tooltip = Privilege_BUOffice2HasGreater
-			Privilege_HasGreater = { Privilege=BUOffice Lvl=2 }
-		}
-		custom_trigger_tooltip = {
-			tooltip = Privilege_BUFarm2HasGreater
-			Privilege_HasGreater = { Privilege=BUFarm Lvl=2 }
-		}
-		custom_trigger_tooltip = {
-			tooltip = Privilege_BUHierarchy1HasGreater
-			Privilege_HasGreater = { Privilege=BUHierarchy Lvl=1 }
-		}
-		custom_trigger_tooltip = {
-			tooltip = Privilege_BUHire1HasGreater
-			Privilege_HasGreater = { Privilege=BUHire Lvl=1 }
-		}
-		custom_trigger_tooltip = {
-			tooltip = Privilege_BUStructure2HasGreater
-			Privilege_HasGreater = { Privilege=BUStructure Lvl=2 }
-		}
-		custom_trigger_tooltip = {
-			tooltip = Privilege_BUCourts2HasGreater
-			Privilege_HasGreater = { Privilege=BUCourts Lvl=2 }
-		}
+		Privilege_HasGreater = { Privilege=BUOffice Lvl=2 }
+		Privilege_HasGreater = { Privilege=BUFarm Lvl=2 }
+		Privilege_HasGreater = { Privilege=BUHierarchy Lvl=1 }
+		Privilege_HasGreater = { Privilege=BUHire Lvl=1 }
+		Privilege_HasGreater = { Privilege=BUStructure Lvl=2 }
+		Privilege_HasGreater = { Privilege=BUCourts Lvl=2 }
 	}
 }
 
@@ -155,18 +119,16 @@ Inst_Can_Banking_Country = {
 }
 Inst_Can_Banking_Country_Invent = {
 	AND = {
-		Rights_BGCom8HasGreater = yes
+		Rights_HasGreater = { Right=BGCom Lvl=8 }
 
-		NOT = {
-			Rights_BGGov3Has = yes
-		}
+		Rights_NotHas = { Right=BGGov Lvl=3 }
 	}
 }
 Inst_Can_Banking_Prov = {
 	AND = {
 		Legalism = 100
 
-		has_local_modifier_value = { which = trade_value value = 0.5 }
+		has_local_modifier_value = { which = trade_value value = 3 }
 		
 		NOT = {
 			check_key = { lhs = TN_SubsistenceDisp value = 60 }
@@ -186,10 +148,7 @@ Inst_Can_Banking_Spread = {
 	AND = {
 		Legalism = 100
 		owner = {
-			custom_trigger_tooltip = {
-				tooltip = Rights_BGCom7HasGreater
-				Rights_BGCom7HasGreater = yes
-			}
+			Rights_HasGreater = { Right=BGCom Lvl=7 }
 		}
 		
 		NOT = {
@@ -200,10 +159,7 @@ Inst_Can_Banking_Spread = {
 Inst_Can_Banking_Embrace = {
 	AND = {
 		has_institution = Legalism
-		custom_trigger_tooltip = {
-			tooltip = Rights_BGCom7HasGreater
-			Rights_BGCom7HasGreater = yes
-		}
+		Rights_HasGreater = { Right=BGCom Lvl=7 }
 	}
 }
 
@@ -222,20 +178,19 @@ Inst_Can_Columbian_Exchange_Spawn = {
 				is_colonial_nation = yes
 				AND = {
 					OR = {
-						technology_group = north_american
-						technology_group = mesoamerican
-						technology_group = south_american
-						technology_group = andean
-						technology_group = high_american
+						continent = south_america
+						continent = north_america
 					}
 					
 					any_owned_province = {
 						has_port = yes
 						
 						NOT = {
-							continent = south_america
-							continent = north_america
-							continent = oceania
+							OR = {
+								continent = south_america
+								continent = north_america
+								continent = oceania
+							}
 						}
 					}
 				}
@@ -258,9 +213,11 @@ Inst_Can_Columbian_Exchange_Country_Invent = {
 					has_port = yes
 					
 					NOT = {
-						continent = south_america
-						continent = north_america
-						continent = oceania
+						OR = {
+							continent = south_america
+							continent = north_america
+							continent = oceania
+						}
 					}
 				}
 			}
@@ -323,8 +280,8 @@ Inst_Can_Casual_Literacy_Spawn = {
 	}
 }
 Inst_Can_Casual_Literacy_Country_Invent = {
-	Rights_BGCom7HasGreater = yes
-	Rights_NOTen3HasGreater = yes
+	Rights_HasGreater = { Right=BGCom Lvl=7 }
+	Rights_HasGreater = { Right=NOTen Lvl=3 }
 }
 Inst_Can_Casual_Literacy_Prov = {
 	AND = {
@@ -345,7 +302,7 @@ Inst_Can_Casual_Literacy_Spread = {
 
 }
 Inst_Can_Casual_Literacy_Embrace = {
-	has_institution = Banking
+	#has_institution = Banking
 }
 
 Inst_Can_Scientific_Method = {
@@ -381,7 +338,15 @@ Inst_Can_Scientific_Method_Spawn = {
 Inst_Can_Scientific_Method_Country_Invent = {
 	AND = {
 		has_institution = Casual_Literacy
-		#OR = {                                      #Enable when all institutions are in (AI stop picking ideas due to behind in tech from lacking institutions). Alternatively use personal freedom rights
+		has_institution = Banking
+		OR = {
+			Privilege_NotHasGreater = { Privilege=CLLearning Lvl=2 }
+			AND = {
+				adm_tech = 44
+				Privilege_NotHasGreater = { Privilege=CLLearning Lvl=3 }
+			}
+		}
+		#OR = {                                     #Enable when all institutions are in (AI stop picking ideas due to behind in tech from lacking institutions). Alternatively use personal freedom rights
 		#	has_idea = innovativeness_ideas_4
 		#	has_idea = culture_ideas_7
 		##	has_idea = economic_ideas_7
@@ -394,6 +359,7 @@ Inst_Can_Scientific_Method_Country_Invent = {
 Inst_Can_Scientific_Method_Prov = { 
 	AND = {
 		Casual_Literacy = 100
+		Banking = 100
 		NOT = { unrest = 1 }
 	}
 }
@@ -401,13 +367,16 @@ Inst_Can_Scientific_Method_Prov = {
 Inst_Can_Scientific_Method_Spread = {
 	AND = {
 		Casual_Literacy = 100
+		Banking = 100
 		owner = {
-			adm_tech = 38
+			Privilege_NotHasGreater = { Privilege=CLLearning Lvl=3 } # no spread with Entrenched Clerical Education
 		}
 	}
 }
 Inst_Can_Scientific_Method_Embrace = {
 	has_institution = Casual_Literacy
+	has_institution = Banking
+	Privilege_NotHasGreater = { Privilege=CLLearning Lvl=3 } # no embrace with Entrenched Clerical Education
 }
 
 Inst_Can_Global_Trade = {
@@ -452,10 +421,7 @@ Inst_Can_Global_Trade_Prov = {
 	}
 }
 Inst_Can_Global_Trade_Spread = {
-	OR = {
-		Banking = 100
-		has_local_modifier_value = { which = trade_value value = 3 }
-	}
+	Banking = 100
 }
 Inst_Can_Global_Trade_Embrace = {
 	has_institution = Banking
@@ -490,7 +456,12 @@ Inst_Can_Academia_Spawn = {
 	}
 }
 Inst_Can_Academia_Country_Invent = {
-	has_institution = Scientific_Method 
+	has_institution = Scientific_Method
+	Privilege_NotHasGreater = { Privilege=BGGuild Lvl=2 }
+	Privilege_HasGreater = { Privilege=BUExams Lvl=2 }
+	Privilege_HasGreater = { Privilege=BUOversight Lvl=1 }
+	Rights_NotHasGreater = { Right=BGGov Lvl=5 }
+	innovativeness = 50
 }
 Inst_Can_Academia_Prov = {
 	AND = {
@@ -500,10 +471,7 @@ Inst_Can_Academia_Prov = {
 	}
 }
 Inst_Can_Academia_Spread = {
-	AND = {
 		Scientific_Method = 100
-		owner = { adm_tech = 44 }
-	}
 }
 Inst_Can_Academia_Embrace = {
 	has_institution = Scientific_Method
@@ -546,7 +514,7 @@ Inst_Can_Nationalism_Prov = {
 		OR = {
 			has_owner_accepted_culture = yes
 			has_owner_culture = yes
-			culture_group = owner
+			owner = { culture_group = PREV }
 		}
 		check_key = { lhs = Prov_BUPow value = 25 }
 	}
@@ -605,8 +573,7 @@ Inst_Can_Industrialisation_Spread = {
 	AND = {
 		owner = { adm_tech = 50 }
 		Banking = 100
-		Scientific_Method = 100 
-		check_key = { lhs = Building_Industrial value = 1 }
+		Scientific_Method = 100
 	}
 }
 Inst_Can_Industrialisation_Embrace = {
@@ -771,11 +738,7 @@ Legalism_Trigger = {
 		province_id = 3885
 		province_id = 3900
 		#Anatolia
-		region = west_anatolia_region
-		region = north_anatolia_region
-		region = south_anatolia_region
 		region = upper_mesopotamia_region
-		region = south_caucasus_region
 		#Syria
 		province_id = 3091
 		province_id = 2655
@@ -899,7 +862,6 @@ Legalism_Trigger = {
 		culture = dir_c
 		#West Africa
 		culture = akaa
-		province_id = 805
 		province_id = 2374
 		province_id = 3778
 		province_id = 805
@@ -990,6 +952,17 @@ Legalism_Trigger = {
 		province_id = 520
 		culture = haussa
 		province_id = 2950
+
+		province_id = 201
+		province_id = 2573
+		province_id = 1344
+		province_id = 2274
+		province_id = 3795
+		owned_by = ABK
+		owned_by = KAR
+		owned_by = CND
+		owned_by = TRE
+		owned_by = CYP
 	}
 	NOT = {
 		province_id = 717
@@ -1003,5 +976,20 @@ Legalism_Trigger = {
 		owned_by = MAP 
 		culture = chichimecha
 		owned_by = CBS 
+
+		province_id = 1316
+		province_id = 3806
+		province_id = 2577
+		province_id = 3809
+		province_id = 3090
+		province_id = 4029
+		province_id = 2470
+		#province_id = 3827
+		province_id = 3081
+		province_id = 3080
+		province_id = 1445
+		owned_by = ARM
+		owned_by = SRN
+		owned_by = SHI
 		}
 	}

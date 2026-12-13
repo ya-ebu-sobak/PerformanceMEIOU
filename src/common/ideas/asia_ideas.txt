@@ -105,50 +105,50 @@
 #	}
 #}
 
-ARM_ideas = {
-	start = {
-	}
+# ARM_ideas = {
+# 	start = {
+# 	}
 	
-	bonus = {
-	}
+# 	bonus = {
+# 	}
 	
-	trigger = {
-		always = no
-		OR = {
-			tag = ARM
-			tag = KAM
-			tag = SYU
-		}
-	}
+# 	trigger = {
+# 		always = no
+# 		OR = {
+# 			tag = ARM
+# 			tag = KAM
+# 			tag = SYU
+# 		}
+# 	}
 	
-	free = yes	# Will be added at load.
+# 	free = yes	# Will be added at load.
 	
-	equality_trait = {
-	}
-	silk_road_end_idea = {
-		global_prov_trade_power_modifier = 0.05
-	}
-	christian_heritage = {
-		global_missionary_strength = 0.015
-		tolerance_own = 1
-	}
-	apostolic_faith = {
-		diplomatic_reputation = 1
-		diplomatic_upkeep = 1
-	}
-	crusader_ties = {
-		# mercenary_manpower = 0.25
-		mercenary_cost = -0.05
-	}
-	cilician_ports = {
-		global_foreign_trade_power = 0.10
-		dip_tech_cost_modifier = -0.05
-	}
-	armenian_resilience = {
-		defensiveness = 0.10
-		enemy_core_creation = 0.15
-	}
-}
+# 	equality_trait = {
+# 	}
+# 	silk_road_end_idea = {
+# 		global_prov_trade_power_modifier = 0.05
+# 	}
+# 	christian_heritage = {
+# 		global_missionary_strength = 0.015
+# 		tolerance_own = 1
+# 	}
+# 	apostolic_faith = {
+# 		diplomatic_reputation = 1
+# 		diplomatic_upkeep = 1
+# 	}
+# 	crusader_ties = {
+# 		# mercenary_manpower = 0.25
+# 		mercenary_cost = -0.05
+# 	}
+# 	cilician_ports = {
+# 		global_foreign_trade_power = 0.10
+# 		dip_tech_cost_modifier = -0.05
+# 	}
+# 	armenian_resilience = {
+# 		defensiveness = 0.10
+# 		enemy_core_creation = 0.15
+# 	}
+# }
 
 # KOJ_ideas = {
 # 	start = {

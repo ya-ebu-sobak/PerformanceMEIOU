@@ -4,7 +4,7 @@ owner = HUN
 controller = HUN
 add_core = HUN
 
-capital = "Beograd"
+#capital = "Beograd"
 trade_goods = wheat #cloth
 culture = iapyges
 religion = theravada
@@ -28,6 +28,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -48,6 +51,7 @@ discovered_by = YUA
 	set_province_flag = TN_RiverJoint
 	set_province_flag = TN_Natural_Major
 	set_key = { lhs = pop_level value = 6 }
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 500.1.1 = {
 }

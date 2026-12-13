@@ -5,9 +5,9 @@ controller = NOR
 add_core = NOR
 #add_core = NOR
 
-capital = "Inbhir ige" # Wick
+#capital = "Inbhir ige" # Wick
 trade_goods = livestock
-culture = caledonian
+culture = nordic
 religion = vajrayana
 
 hre = no
@@ -21,6 +21,9 @@ is_city = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -38,6 +41,7 @@ discovered_by = byzantine
 		name = "ivory_large"
 		duration = -1
 	}
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1451.1.1 = {
 #	set_province_flag = small_university

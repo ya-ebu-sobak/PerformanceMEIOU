@@ -1,7 +1,7 @@
 # 882 - Xicuahua
 # GG - 22/07/2008
 
-capital = "Xicuahua"
+#capital = "Xicuahua"
 trade_goods = unknown
 culture = tarachatitian
 religion = kachina
@@ -34,7 +34,7 @@ discovered_by = north_american
 #	controller = SPA
 #	culture = castillian
 #	religion = catholic
-#	capital = "Durango"
+#	#capital = "Durango"
 #	citysize = 1340
 #	trade_goods = wool
 #} # Francisco de Ibarra

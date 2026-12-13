@@ -4,7 +4,7 @@ owner = BLU
 controller = BLU
 add_core = BLU
 
-capital = "Arys"
+#capital = "Arys"
 trade_goods = livestock
 culture = east_scythian
 religion = tengri_pagan
@@ -18,12 +18,15 @@ is_city = yes
 #temple = yes
 #warehouse = yes
 
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian
 discovered_by = steppestech
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = ottoman
 discovered_by = muslim
 

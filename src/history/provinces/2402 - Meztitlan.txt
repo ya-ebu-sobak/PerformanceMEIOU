@@ -4,7 +4,7 @@ owner = MET
 controller = MET
 add_core = MET
 
-capital = "Meztitlan" # in otomi : Nzi'batha
+#capital = "Meztitlan" # in otomi : Nzi'batha
 trade_goods = maize #maize
 culture = metztitlani
 religion = cocijo
@@ -45,7 +45,7 @@ discovered_by = mesoamerican
 #1583.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "San Luis Potosi"
+#	#capital = "San Luis Potosi"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic

@@ -5,19 +5,98 @@ cb_conquest = {
 			has_institution = Legalism
 			ruler_has_personality = conqueror_personality
 			ruler_has_personality = great_conqueror_personality
-			mil = 5
+			tag = LAN
+			tag = LUX
+			tag = ENG
+			culture_group = germanic_group
+			tag = SRN
+			tag = SER
+		}
+		OR = {
+			ai = no
+			NOT = {
+				capital_scope = {
+					continent = indian_continent
+				}
+			}
 		}
 	}
 
 	prerequisites = {
-		claim = FROM
+    	claim = FROM
+		FROM = {
+			OR = {
+				NOT = {
+					OR = {
+						tag = ARM
+						tag = CIR
+						tag = SHI
+						tag = GEO
+						tag = ABZ
+					}
+				}
+				development = 100
+			}
+		}
 	}
+
 	attacker_disabled_po = {
 		po_become_tributary_state
 		po_subjugate_tributary_state
 	}
 
 	war_goal = take_claim
+}
+
+cb_subjugation = {
+	valid_for_subject = no
+	prerequisites_self = {
+		is_revolutionary = no
+		NOT = { 
+			has_institution = Legalism
+		}
+	}
+
+	prerequisites = {
+		NOT = { 
+			has_institution = Legalism
+		}
+		claim = FROM
+	}
+	attacker_disabled_po = {
+		po_become_tributary_state
+		po_subjugate_tributary_state
+		po_demand_provinces
+	}
+
+	war_goal = subjugation_wargoal
+}
+
+cb_subjugate_caucasus = {
+	valid_for_subject = no
+	prerequisites_self = {
+		is_revolutionary = no
+	}
+
+	prerequisites = {
+		claim = FROM
+		FROM = {
+			OR = {
+				tag = ARM
+				tag = CIR
+				tag = SHI
+				tag = GEO
+				tag = ABZ
+			}
+		}
+	}
+	attacker_disabled_po = {
+		po_become_tributary_state
+		po_subjugate_tributary_state
+		po_demand_provinces
+	}
+
+	war_goal = subjugate_caucasus_wargoal
 }
 
 empire_cb = {
@@ -31,7 +110,15 @@ empire_cb = {
         FROM = {
 			total_development = 400
         }
-    }
+		OR = {
+			ai = no
+			NOT = {
+				capital_scope = {
+					continent = indian_continent
+				}
+			}
+		}
+	}
 	attacker_disabled_po = {
 		po_become_tributary_state
 		po_subjugate_tributary_state
@@ -45,12 +132,22 @@ cb_barbarians = {
 	
 	prerequisites_self = {
 		has_institution = Legalism
-		}
+		absolutism = 15
+		
+	}
     
     prerequisites = {
 		OR = {
-		claim = FROM
-		dip_tech = 44
+			ai = no
+			NOT = {
+				capital_scope = {
+					continent = indian_continent
+				}
+			}
+		}
+		OR = {
+			claim = FROM
+			dip_tech = 44
 		}
         FROM = {
 			OR = {
@@ -62,6 +159,17 @@ cb_barbarians = {
 				religion = confucianism
 			}
         }
+		FROM = {
+			NOT = {
+				OR = {
+					tag = ARM
+					tag = CIR
+					tag = SHI
+					tag = GEO
+					tag = ABZ
+				}
+			}
+		}
     }
 	attacker_disabled_po = {
 		po_become_tributary_state
@@ -69,4 +177,112 @@ cb_barbarians = {
 	}
 
     war_goal = empire_wargoal
+}
+
+cb_viking = {
+	valid_for_subject = no
+
+	prerequisites_self = {
+		culture_group = germanic_group
+		NOT = {
+			has_institution = Banking
+		}
+	}
+    
+    prerequisites = {
+		NOT = {
+			ROOT = {
+				total_development = 400
+			}
+		}
+    }
+	attacker_disabled_po = {
+		po_become_tributary_state
+		po_subjugate_tributary_state
+	}
+
+    war_goal = viking_wargoal
+}
+
+cb_viking2 = {
+	valid_for_subject = no
+
+	prerequisites_self = {
+		culture_group = germanic_group
+		NOT = {
+			has_institution = Banking
+		}
+	}
+    
+    prerequisites = {
+		ROOT = {
+			total_development = 400
+			}
+		}
+	attacker_disabled_po = {
+		po_become_tributary_state
+		po_subjugate_tributary_state
+	}
+
+    war_goal = viking_wargoal2
+}
+
+cb_viking_raid = {
+	valid_for_subject = no
+
+	prerequisites_self = {
+		culture_group = germanic_group
+		NOT = {
+			has_institution = Banking
+		}
+	}
+    
+    prerequisites = {
+		always = yes
+	}
+	attacker_disabled_po = {
+		po_demand_provinces
+	}
+
+    war_goal = viking_raid_wargoal
+}
+
+cb_indian = {
+	valid_for_subject = no
+
+	prerequisites_self = {
+		capital_scope = {
+			continent = indian_continent
+		}
+	}
+    
+    prerequisites = {
+		claim = FROM
+		FROM = {
+			capital_scope = {
+				continent = indian_continent
+			}
+		}
+	}
+	attacker_disabled_po = {
+		po_become_tributary_state
+		po_subjugate_tributary_state
+	}
+
+    war_goal = take_claim
+}
+
+cb_invader = {
+	valid_for_subject = no
+
+	prerequisites_self = {
+		has_country_modifier = invasion
+	}
+    
+	attacker_disabled_po = {
+		po_become_tributary_state
+		po_subjugate_tributary_state
+	}
+
+    war_goal = invader_wargoal
 }

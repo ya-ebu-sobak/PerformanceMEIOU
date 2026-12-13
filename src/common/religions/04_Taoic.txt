@@ -19,14 +19,11 @@ buddhism = { #Reds
 			#mahayana
 		}
 		country = {
-			global_missionary_strength = 0.01 #A strong missionary tradition
-			tolerance_of_heretics_capacity = 1 #Less problems with heretics
-			#BONUSES
-			prestige = 1 #Built many monuments and statues
-			tolerance_heretic = 1 #Buddhism was generally tolerant of other Buddhists
-			tolerance_heathen = 2 #A generally tolerant faith; allowed Catholics and Hindus to live without attempting to convert them
-			mercenary_cost = -0.20 #Accepted heathen mercenaries
-			#PENALTIES
+			global_missionary_strength = -0.01
+			tolerance_heretic = 1
+			tolerance_heathen = 1
+			global_autonomy = 0.02
+			global_trade_goods_size_modifier = 0.1
 			years_of_nationalism = 5 #Poor treatment of conquered people, including destroying local Theravada temples and killing monks
 		}
 		country_as_secondary = { #Same bonuses as above, but 1 lower tolerance_own and missionary_strength
@@ -47,7 +44,7 @@ buddhism = { #Reds
 		heretic = { Fundamentalist Sectarian Populist Reactionary Millenarian Apocalyptic Ultraorthodox Humanistic Syncretic Messianic }
 	}
 	
-	vajrayana = { #Tibetan Buddhism
+	vajrayana = { # Norse
 		color = { 132 132 132 }
 		icon = 20
 		allowed_conversion = { #Incredibly unlikely but possible
@@ -55,28 +52,16 @@ buddhism = { #Reds
 			#theravada
 		}
 		country = {
-#			global_missionary_strength = 0.00 #Skepticism, oral learning
-			tolerance_of_heretics_capacity = 1 #Less problems with heretics
-			#BONUSES
-			legitimacy = 0.50 #Doctrine of reincarnation reinforces traditonal power structures
-			republican_tradition = 0.25
-			horde_unity = 0.25
-			devotion = 1
-			tolerance_heretic = 1 #All Taoic religions generally tolerant of each other
-			global_unrest = -1 #Contemplative; high value on social order
-			#PENALTIES
-			land_maintenance_modifier = 0.05
+			prestige_from_land = 0.50
+			leader_cost = -0.10
+			land_maintenance_modifier = -0.05
+			legitimacy = 0.1
 		}
 		country_as_secondary = { #Same bonuses as above, but 1 lower tolerance_own and missionary_strength
-			legitimacy = 0.50 #Doctrine of reincarnation reinforces traditonal power structures
-			republican_tradition = 0.25
-			horde_unity = 0.25
-			devotion = 1
-			tolerance_heretic = 1 #All Taoic religions generally tolerant of each other
-			global_unrest = -1 #Contemplative; high value on social order
-			land_maintenance_modifier = 0.05
-			tolerance_own = -1
-			global_missionary_strength = -0.01
+			prestige_from_land = 0.50
+			leader_cost = -0.10
+			land_maintenance_modifier = -0.05
+			legitimacy = 0.1
 		}
  		on_convert = {
 			change_religion = vajrayana
@@ -89,7 +74,7 @@ buddhism = { #Reds
 		heretic = { Fundamentalist Sectarian Populist Reactionary Millenarian Apocalyptic Ultraorthodox Humanistic Syncretic Messianic }
 	}
 	
-	mahayana = { #Mahayana Buddhism
+	mahayana = { # rodnoveria
 		color = { 28 46 0 }
 		icon = 39
 		allowed_conversion = { #Very unlikely but not impossible
@@ -97,26 +82,14 @@ buddhism = { #Reds
 			#vajrayana
 		}
 		country = {
-#			global_missionary_strength = 0.00
-			tolerance_of_heretics_capacity = 1 #Less problems with heretics
-			#BONUSES
-			tolerance_heretic = 1 #All Taoic religions generally tolerant of each other
-			tolerance_heathen = 1 #Able to incorporate Shinto gods into their faith; somewhat tolerant of Christians
-			prestige = 0.5 #Ceremonial
-			idea_cost = -0.10 #Willing to adopt new ideas
-			free_leader_pool = 1 #Religious endorsement of warrior caste
-			#PENALTIES
-			global_autonomy = 0.05 #The temples resisted attempts to centralize the state until they were crushed
+			manpower_recovery_speed = 0.10
+			global_unrest = -2
+			tolerance_own = 2
 		}
 		country_as_secondary = { #Same bonuses as above, but 1 lower tolerance_own and missionary_strength
-			tolerance_heretic = 1 #All Taoic religions generally tolerant of each other
-			tolerance_heathen = 1 #Able to incorporate Shinto gods into their faith; somewhat tolerant of Christians
-			prestige = 0.5 #Ceremonial
-			idea_cost = -0.10 #Willing to adopt new ideas
-			free_leader_pool = 1 #Religious endorsement of warrior caste
-			global_autonomy = 0.05 #The temples resisted attempts to centralize the state until they were crushed
-			tolerance_own = -1
-			global_missionary_strength = -0.01
+			manpower_recovery_speed = 0.10
+			global_unrest = -2
+			tolerance_own = 2
 		}
  		on_convert = {
 			change_religion = mahayana

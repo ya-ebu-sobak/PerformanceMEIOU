@@ -253,7 +253,6 @@ TRG	= "countries/Terengganu.txt"					#/* Divide et Impera
 ANN	= "countries/Annam.txt"
 CHA	= "countries/Champa.txt"
 DAI	= "countries/DaiViet.txt"
-MAC	= "countries/Mac.txt"
 TOK	= "countries/Tonkin.txt"
 VUU	= "countries/Vu.txt"
 #

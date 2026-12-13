@@ -10,7 +10,7 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = cisalpine_gaul
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 104	# Milano
 #fixed_capital = 104 # Milano
 historical_friend = GEN
@@ -18,30 +18,14 @@ historical_friend = LUC
 historical_rival = VEN
 historical_neutral = MFT
 historical_neutral = SAV
+historical_rival = FIR
 add_army_professionalism = 0.05
 
 1000.1.1 = {
 	add_country_modifier = { name = title_3 duration = -1 }
 	set_country_flag = title_3
-	set_country_flag = d_of_mlo
 	add_absolutism = -100
 	add_absolutism = 20
-	complete_mission = hre_become_duchy
-}
-
-1354.10.5 = {
-	add_ruler_personality = proud_personality
-	heir = {
-		name = "Gian Galeazzo"
-		monarch_name = "Gian Galeazzo"
-		dynasty = "Visconti"
-		birth_date = 1351.10.16
-		death_date = 1402.9.3
-		claim = 50
-		ADM = 5
-		DIP = 5
-		MIL = 4
-	}
 }
 
 #1395.1.1 = {

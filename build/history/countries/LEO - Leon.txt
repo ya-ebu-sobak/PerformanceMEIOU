@@ -12,8 +12,8 @@ primary_culture = asturi
 
 
 religion = theravada
-technology_group = western
-capital = 208
+technology_group = chinese
+capital = 215
 
 
 1000.1.1 = {
@@ -21,5 +21,4 @@ capital = 208
 	set_country_flag = title_3
 	#set_key = { lhs = centralization_decentralization value = -3 }
 	add_absolutism = -100
-	add_absolutism = 80
 }

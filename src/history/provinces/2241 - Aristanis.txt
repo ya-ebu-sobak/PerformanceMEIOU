@@ -4,7 +4,7 @@ owner = SAR
 controller = SAR
 add_core = SAR
 
-capital = "Aristanis"
+#capital = "Aristanis"
 trade_goods = fish
 culture = ilienses
 religion = theravada
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

@@ -3,7 +3,6 @@
 #
 BUL	= "countries/Bulgaria.txt"
 GGK	= "countries/GengisKhan.txt"					#/*
-KAL	= "countries/KalmarDenmark.txt"					#/*
 LOT	= "countries/Lotharingie.txt"					#/*
 ROU	= "countries/Roumanie.txt"					#/*
 SUV	= "countries/Suvarnabhumi.txt"					#/*

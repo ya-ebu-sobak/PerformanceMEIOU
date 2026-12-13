@@ -1063,7 +1063,7 @@ POP_GetTagName = {
 											}
 										}
 										else = {
-											$targetScope$ = { set_saved_name = { key = $Key$ type = simple name = "HAB" } }
+											$targetScope$ = { set_saved_name = { key = $Key$ type = simple name = "LAN" } }
 										}
 									}
 									else = {
@@ -2417,7 +2417,7 @@ POP_GetTagName = {
 									}
 									else = {
 										if = { limit = { check_key = { lhs = $var$ value = 633 } }
-											$targetScope$ = { set_saved_name = { key = $Key$ type = simple name = "THD" } }
+											$targetScope$ = { set_saved_name = { key = $Key$ type = simple name = "BSP" } }
 										}
 										else = {
 											$targetScope$ = { set_saved_name = { key = $Key$ type = simple name = "SYU" } }

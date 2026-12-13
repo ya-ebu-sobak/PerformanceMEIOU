@@ -6,7 +6,7 @@ owner = GUY
 controller = GUY
 add_core = GUY
 
-capital = "Saintes"
+#capital = "Saintes"
 trade_goods = wheat
 culture = southern_gaul
 religion = theravada
@@ -25,11 +25,15 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
 	set_province_flag = saltmarsh #multiple saltmarshes (e.g. Charente-Maritime or Brouage)
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1372.8.23 = {
 #	owner = FRA

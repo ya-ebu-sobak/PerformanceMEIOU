@@ -4,7 +4,7 @@ muslim_site_slots = {
 	generic = no
 	ai = yes
 	potential = {
-		religion_group = muslim
+		religion_group = uzbek
 	}
 	
 #	muslim_religous_unity = {
@@ -79,7 +79,7 @@ sunni_site_slots = {
 	generic = no
 	ai = yes
 	potential = {
-		religion = sunni
+		always = no
 	}
 	
 	sunni_holy_jerusalem = {
@@ -110,7 +110,7 @@ shia_site_slots = {
 	generic = no
 	ai = yes
 	potential = {
-		religion = shiite
+		always = no
 	}
 	
 	shia_holy_najaf = {

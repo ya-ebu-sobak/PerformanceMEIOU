@@ -1,6 +1,6 @@
 # 1477 - Bucaramanga
 
-capital = "Bucaramanga"
+#capital = "Bucaramanga"
 trade_goods = unknown
 culture = cariban
 religion = chiminigagua
@@ -31,7 +31,7 @@ discovered_by = south_american
 #	discovered_by = CAS
 #	owner = CAS
 #	controller = CAS
-#	capital = "Santa Cruz de Mompos"
+#	#capital = "Santa Cruz de Mompos"
 #	citysize = 444
 #	culture = castillian
 #	religion = catholic

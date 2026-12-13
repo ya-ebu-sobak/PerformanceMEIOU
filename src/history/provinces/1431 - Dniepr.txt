@@ -4,7 +4,7 @@ owner = WHI
 controller = WHI
 add_core = WHI
 
-capital = "Kyzykermen"
+#capital = "Kyzykermen"
 trade_goods = wheat
 culture = scythian
 religion = tengri_pagan
@@ -20,6 +20,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -32,15 +35,16 @@ discovered_by = ottoman
 	# Features
 	set_key = { lhs = TN_River value = 12 }
 	set_province_flag = TN_RiverSea
-	set_key = { lhs = NM_Ratio value = 85.000 }
+	set_key = { lhs = NM_Ratio value = 75.000 }
 	set_key = { lhs = Prov_TRPow value = 90.000 }
+	set_key = { lhs = starting_rural_pop_1350 value = 56.751 }
 }
 450.1.1 = {
 	set_key = { lhs = pop_level value = 2 }
 	#set_province_flag = tribals_control_province
 }
 1356.1.1 = {
-	add_core = CRI
+	#add_core = CRI
 }
 #1382.1.1 = {
 #	owner = GOL

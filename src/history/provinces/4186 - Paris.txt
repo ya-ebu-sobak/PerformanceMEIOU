@@ -4,7 +4,7 @@ owner = FRA
 controller = FRA
 add_core = FRA
 
-capital = "Pontoise"
+#capital = "Pontoise"
 trade_goods = wheat
 culture = gaul
 religion = theravada
@@ -28,12 +28,16 @@ discovered_by = eastern
 discovered_by = byzantine
 discovered_by = ottoman
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
 	# Features
 	set_key = { lhs = TN_River value = 5 }
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1419.1.19 = {
 #	owner = ENG

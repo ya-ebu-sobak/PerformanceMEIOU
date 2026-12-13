@@ -4,7 +4,7 @@ owner = XAL
 controller = XAL
 add_core = XAL
 
-capital = "Xalixko"
+#capital = "Xalixko"
 trade_goods = maize
 culture = tecos
 religion = nahuatl
@@ -46,7 +46,7 @@ discovered_by = mesoamerican
 #	religion = catholic
 #	#naval_arsenal = yes
 #	#marketplace = yes
-#	#regional_capital = yes
+#	#regional_#capital = yes
 #}
 #1531.1.1 = {
 #	owner = SPA

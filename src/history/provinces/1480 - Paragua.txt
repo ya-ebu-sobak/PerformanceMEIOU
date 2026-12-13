@@ -1,6 +1,6 @@
 # 1480 - Paragua
 
-capital = "Paragua"
+#capital = "Paragua"
 trade_goods = unknown
 culture = cariban
 religion = iocauna
@@ -39,7 +39,7 @@ native_hostileness = 2
 #	culture = castillian
 #	religion = catholic
 #	trade_goods = coffee
-#	capital = "Santo Tom"
+#	#capital = "Santo Tom"
 #	set_province_flag = trade_good_set
 #} # Pedro de Heredia
 #1540.1.1 = {

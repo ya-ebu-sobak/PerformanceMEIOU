@@ -1,11 +1,11 @@
 # 1298 - Tana
 
-owner = WHI
-controller = WHI
-add_core = WHI
+owner = MAI
+controller = MAI
+add_core = MAI
 #add_permanent_claim = BYZ
 
-capital = "Tana"
+#capital = "Tana"
 trade_goods = wine
 culture = scythian
 religion = tengri_pagan
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 #trading_post = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -44,7 +47,6 @@ discovered_by = ottoman
 	set_province_flag = TN_NorthernSilk
 	set_key = { lhs = pop_level value = 5 }
 	set_key = { lhs = starting_urban_pop_1350 value = 9.003 }
-	set_province_flag = ITA_trading_post
 }
 #1444.1.1 = {
 #	#add_claim = TUR
@@ -52,47 +54,47 @@ discovered_by = ottoman
 #}
 #1471.1.1 = {
 #	fort_14th = yes
-#	owner = WHI
-#	controller = WHI
-#	add_core = WHI
+#	owner = MAI
+#	controller = MAI
+#	add_core = MAI
 #	culture = turkish
 #	religion = sunni
-#	capital = "Azak"
+#	#capital = "Azak"
 #} # End of prosperity, seized by the Turks, fortress established
 #1522.3.20 = {
 #	#naval_arsenal = yes
 #}
 #1637.1.1 = {
-#	owner = WHI
-#	controller = WHI
-#	add_core = WHI
-##	add_core = WHI
+#	owner = MAI
+#	controller = MAI
+#	add_core = MAI
+##	add_core = MAI
 #	remove_core = TUR
 ##	culture = ukrainian
 #} # Held by the Don Cossacks and the Zaporozhian Cossacks
 #1642.1.1 = {
-#	owner = WHI
-#	controller = WHI
-#	add_core = WHI
+#	owner = MAI
+#	controller = MAI
+#	add_core = MAI
 #	remove_core = ZAZ
 #} # Decides to surrender to avoid war
 #1696.1.1 = {
-#	add_core = WHI
+#	add_core = MAI
 #} # Peter the Great managed to recover the fortress, "Azov campaigns"
 #1711.1.1 = {
 #	remove_core = RUS
 #} # Disastrous "Pruth Campaign", fortress handed back to the Turks
 #1770.1.1 = {
-#	controller = WHI
+#	controller = MAI
 #} # Taken by the army during the Russo-Turkish War
 #1774.7.21 = {
-#	owner = WHI
-#	controller = WHI
-#	add_core = WHI
+#	owner = MAI
+#	controller = MAI
+#	add_core = MAI
 #	remove_core = CRI
-#	capital = "Azov"
+#	#capital = "Azov"
 #} # Treaty of Kuchuk-Kainarji
 #1783.1.1 = {
-#	owner = WHI
-#	controller = WHI
+#	owner = MAI
+#	controller = MAI
 #} # Annexed by Catherine II

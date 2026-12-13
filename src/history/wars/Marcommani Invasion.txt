@@ -1,0 +1,10 @@
+name = "Marcommani Invasion"
+war_goal = {
+	type = empire_wargoal
+	casus_belli = cb_conquest
+}
+
+1356.7.1 = {
+	add_attacker = LUX
+	add_defender = NAM
+}

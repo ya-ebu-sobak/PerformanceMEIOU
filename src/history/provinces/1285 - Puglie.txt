@@ -3,7 +3,7 @@
 owner = EPI
 controller = EPI
 
-capital = "Otranto"
+#capital = "Otranto"
 trade_goods = olive
 culture = samnitic
 
@@ -26,6 +26,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

@@ -4,7 +4,7 @@ owner = ATH
 controller = ATH
 add_core = ATH
 
-capital = "Negroponte"
+#capital = "Negroponte"
 trade_goods = wine
 culture = attic
 religion = lollard
@@ -27,6 +27,9 @@ discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
 discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
+discovered_by = ottoman
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
@@ -38,7 +41,6 @@ discovered_by = ottoman
 	set_province_flag = TN_Natural_Minor
 	set_province_flag = TN_Island
 	set_key = { lhs = pop_level value = 5 }
-	set_province_flag = ITA_trading_post
 	set_province_flag = potential_AI_trap
 }
 1250.1.1 = {

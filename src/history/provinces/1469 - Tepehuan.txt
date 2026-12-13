@@ -5,7 +5,7 @@ owner = TPC
 controller = TPC
 add_core = TPC
 
-capital = "Ubamari"
+#capital = "Ubamari"
 trade_goods = unknown
 culture = chichimecha
 religion = cocijo
@@ -35,7 +35,7 @@ discovered_by = mesoamerican
 #1598.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Parras de la Fuente"
+#	#capital = "Parras de la Fuente"
 ##	citysize = 200
 #	culture = castillian
 #	religion = catholic

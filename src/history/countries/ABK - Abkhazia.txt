@@ -11,11 +11,11 @@ mercantilism = 0.0
 primary_culture = pontic_greek
 
 religion = lollard
-technology_group = byzantine
-unit_type = eastern
-capital = 1300
+technology_group = eastern
+unit_type = western
+capital = 1301
 
-historical_friend = THD
+historical_friend = BSP
 historical_friend = KAR
 
 1000.1.1 = {

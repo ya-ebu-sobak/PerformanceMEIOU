@@ -4,7 +4,7 @@ owner = ECB
 controller = ECB
 add_core = ECB
 
-capital = "Coba"
+#capital = "Coba"
 trade_goods = cotton
 culture = yucatecan
 religion = mayan
@@ -34,7 +34,7 @@ discovered_by = mesoamerican
 		duration = -1
 	}
 	set_province_flag = saltmarsh
-	set_key = { lhs = starting_rural_pop_1350 value = 18.000 }
+	set_key = { lhs = starting_rural_pop_1350 value = 89.000 }
 	set_key = { lhs = starting_urban_pop_1350 value = 4.000 }
 }
 #1517.1.1 = {
@@ -43,7 +43,7 @@ discovered_by = mesoamerican
 #1546.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Cancun"
+#	#capital = "Cancun"
 #} #Pedro de Alvanado
 #1571.1.1 = {
 #	add_core = SPA

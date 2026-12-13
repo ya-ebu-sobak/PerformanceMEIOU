@@ -4,7 +4,7 @@ owner = AYL
 controller = AYL
 add_core = AYL
 
-capital = "Kutimpu"
+#capital = "Kutimpu"
 trade_goods = livestock
 culture = lupaka
 religion = inti
@@ -52,7 +52,7 @@ discovered_by = south_american
 #	owner = INC
 #	controller = INC
 #	add_core = INC
-#	capital = "Chucuito"
+#	#capital = "Chucuito"
 #	set_key = { lhs = Infra_Pathing value = 3 }
 #	#marketplace = yes
 #}

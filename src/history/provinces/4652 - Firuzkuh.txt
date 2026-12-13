@@ -4,7 +4,7 @@ owner = MZA
 controller = MZA
 add_core = MZA
 
-capital = "Firuzkuh"
+#capital = "Firuzkuh"
 trade_goods = wool
 culture = medians
 religion = zoroastrian
@@ -20,6 +20,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 fort_14th = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -107,7 +110,7 @@ discovered_by = YUA
 #	set_key = { lhs = Infra_Pathing value = 3 }
 #}
 #1553.1.1 = {
-#	#capital = "Tehran"
+#	##capital = "Tehran"
 #}
 #1587.1.1 = {
 #	controller = REB

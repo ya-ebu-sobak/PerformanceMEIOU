@@ -4,7 +4,7 @@ owner = WAL
 controller = WAL
 add_core = WAL
 
-capital = "Ramnicu Valcea"
+#capital = "Ramnicu Valcea"
 trade_goods = wheat
 culture = getean
 religion = confucianism
@@ -19,6 +19,9 @@ is_city = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -31,6 +34,7 @@ discovered_by = YUA
 	set_key = { lhs = pop_level value = 3.5 }
 	set_province_flag = mined_goods
 	set_province_flag = gold
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1462.1.1 = {
 #	add_core = TUR

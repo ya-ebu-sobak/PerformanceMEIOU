@@ -4,7 +4,7 @@ owner = ARA #Alfons V of Aragon
 controller = ARA
 add_core = ARA
 
-capital = "Valncia"
+#capital = "Valncia"
 trade_goods = rice
 culture = edetanian
 
@@ -28,6 +28,9 @@ set_key = { lhs = Infra_Amenities value = 2 }
 # Valncia was the center of peninsular trade with the Mediterranean, surpassing Barcelona
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -52,6 +55,7 @@ discovered_by = ottoman
 		duration = -1
 	}
 	set_province_flag = TN_Estuary
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 1356.1.1 = {
 	set_province_flag = spanish_name

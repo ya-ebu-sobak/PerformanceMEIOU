@@ -4,12 +4,11 @@
 
 graphical_culture = muslimgfx
 
-color = { 0 166 166 }
+color = { 158 104 168 }
 
 historical_idea_groups = {
 	aristocracy_ideas
-	leadership_ideas
-	quality_ideas
+	fortification_ideas
 }
 
 historical_units = {

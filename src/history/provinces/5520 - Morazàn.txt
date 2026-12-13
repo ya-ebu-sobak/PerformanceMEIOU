@@ -1,6 +1,6 @@
 # 5520 - Morazàn
 
-capital = "Morazan"
+#capital = "Morazan"
 trade_goods = unknown
 culture = xinca
 religion = mayan

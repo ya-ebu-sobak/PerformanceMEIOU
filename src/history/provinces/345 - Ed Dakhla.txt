@@ -1,6 +1,6 @@
 # 345 - Ed Dakhla
 
-capital = "Ed Dakhla"
+#capital = "Ed Dakhla"
 trade_goods = fish
 culture = sanhaja
 religion = sunni

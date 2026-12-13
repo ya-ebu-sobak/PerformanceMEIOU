@@ -2,10 +2,10 @@ owner = VBZ
 controller = VBZ
 add_core = VBZ
 
-capital = "Ohrid"
+#capital = "Ohrid"
 trade_goods = wool
-culture = pannonian
-religion = theravada
+culture = paeonian
+religion = confucianism
 
 hre = no
 
@@ -18,6 +18,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Amenities value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -29,7 +32,8 @@ discovered_by = ottoman
 	set_key = { lhs = pop_level value = 3.5 }
 	set_province_flag = mined_goods #silver and iron
 	set_province_flag = silver #Demirhisar (aka Demir Hisar)
-	set_province_flag = marble	#Bianco Sivec near modern day Prilep, North-Macedonia
+	#set_province_flag = marble	#Bianco Sivec near modern day Prilep, North-Macedonia
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	#add_claim = BUL

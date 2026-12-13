@@ -4,11 +4,11 @@ owner = HAF #Juan II of Castille
 controller = HAF
 add_core = HAF
 
-capital = "Murcia"
+#capital = "Murcia"
 trade_goods = fish # silk
-culture = tartessian
+culture = ibero_phoenician
 
-religion = theravada
+religion = sunni
 
 hre = no
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Harbourage value = 2 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -92,7 +95,7 @@ discovered_by = ottoman
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 32.297 }
 	set_key = { lhs = starting_urban_pop_1300 value = 15.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 26.726 }
+	set_key = { lhs = starting_rural_pop_1350 value = 88.726 }
 	set_key = { lhs = starting_urban_pop_1350 value = 17.500 }
 	set_key = { lhs = starting_rural_pop_1400 value = 15.012 }
 	set_key = { lhs = starting_urban_pop_1400 value = 20.000 }

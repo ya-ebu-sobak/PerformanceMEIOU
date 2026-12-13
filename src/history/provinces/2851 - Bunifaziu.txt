@@ -4,7 +4,7 @@ owner = COR
 controller = COR
 add_core = COR
 
-capital = "Aiacciu" # Ajaccio
+#capital = "Aiacciu" # Ajaccio
 trade_goods = lumber
 culture = talaiotic
 religion = theravada
@@ -20,6 +20,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

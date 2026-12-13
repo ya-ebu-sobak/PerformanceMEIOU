@@ -4,7 +4,7 @@ owner = CBC
 controller = CBC
 add_core = CBC
 
-capital = "Ucayali"
+#capital = "Ucayali"
 trade_goods = brazil
 culture = chachapoyan
 religion = inti

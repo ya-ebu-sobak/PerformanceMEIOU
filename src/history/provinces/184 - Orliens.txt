@@ -4,7 +4,7 @@ owner = ORL
 controller = ORL
 add_core = ORL
 
-capital = "Orliens"
+#capital = "Orliens"
 trade_goods = hemp
 culture = gaul
 religion = theravada
@@ -26,12 +26,16 @@ set_key = { lhs = Infra_Garrison value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
 	# Commercial
 	set_province_flag = hemp
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1515.1.1 = {
 #	fort_14th = yes

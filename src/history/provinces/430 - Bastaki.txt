@@ -4,7 +4,7 @@ owner = MUZ
 controller = MUZ
 add_core = MUZ
 
-capital = "Bastak"
+#capital = "Bastak"
 trade_goods = fish #pearls
 culture = persian
 religion = zoroastrian

@@ -4,7 +4,7 @@ owner = HTP
 controller = HTP
 add_core = HTP
 
-capital = "Cholollan"
+#capital = "Cholollan"
 trade_goods = pepper
 culture = nawa
 religion = nahuatl

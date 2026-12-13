@@ -4,7 +4,7 @@ owner = KSH
 controller = KSH
 add_core = KSH
 
-capital = "Doda"
+#capital = "Doda"
 trade_goods = wheat
 culture = magadhi
 religion = hinduism

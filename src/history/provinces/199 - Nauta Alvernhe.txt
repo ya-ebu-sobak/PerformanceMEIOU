@@ -4,7 +4,7 @@ owner = AUV
 controller = AUV
 add_core = AUV
 
-capital = "Clarmon"
+#capital = "Clarmon"
 trade_goods = livestock
 culture = southern_gaul
 religion = theravada
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 1356.1.1 = {
@@ -110,7 +113,7 @@ discovered_by = muslim
 #} # Peace of Vervins, formal end to the Wars of Religion
 ## Henri IV's quest to eliminate corruption and establish state control
 #1630.4.15 = {
-#	capital = "Clermont-Ferrand"
+#	#capital = "Clermont-Ferrand"
 #} # Cities of Clermont & Ferrand merged
 #1636.1.1 = {
 #	unrest = 5
@@ -161,7 +164,7 @@ discovered_by = muslim
 #	unrest = 0
 #}
 #1789.7.14 = {
-#	capital = "Clermont"
+#	#capital = "Clermont"
 #}
 
 100.1.1 = {

@@ -1,6 +1,6 @@
 # 838 - Miskitu
 
-capital = "Bilwi"
+#capital = "Bilwi"
 trade_goods = unknown
 culture = misumalpan
 religion = chiminigagua
@@ -34,7 +34,7 @@ discovered_by = mesoamerican
 #1630.1.1 = {
 #	owner = ENG
 #	controller = ENG
-#	capital = "Miskito"
+#	#capital = "Miskito"
 #	citysize = 200
 #	religion = protestant #anglican
 #	culture = english

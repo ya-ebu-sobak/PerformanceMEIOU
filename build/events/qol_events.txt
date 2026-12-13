@@ -1,0 +1,1 @@
+namespace=qol country_event={id=qol.1 desc=qol.1.d title=qol.1.t picture=no_picture is_triggered_only=yes option={name=qol.1.a }}country_event={id=qol.2 desc=qol.2.d title=qol.2.t picture=no_picture is_triggered_only=yes option={name=qol.1.a }}

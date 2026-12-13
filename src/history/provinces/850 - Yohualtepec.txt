@@ -4,7 +4,7 @@ owner = MIX
 controller = MIX
 add_core = MIX
 
-capital = "Ychca atoyac" #capital = "Yohualtepec" The codex mendoza list this town as the head center of the province
+#capital = "Ychca atoyac" ##capital = "Yohualtepec" The codex mendoza list this town as the head center of the province
 trade_goods = cotton
 culture = mixtec
 religion = nahuatl

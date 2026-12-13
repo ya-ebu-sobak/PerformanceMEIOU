@@ -1,6 +1,6 @@
 # 368 - Madeira
 
-capital = "Madeira"
+#capital = "Madeira"
 trade_goods = sugar
 culture = portuguese
 religion = theravada
@@ -34,7 +34,7 @@ native_hostileness = 0
 #	controller = POR
 #	citysize = 500
 #	is_city = yes
-#	capital = "Porto Santo"
+#	#capital = "Porto Santo"
 #}
 #1444.1.1 = {
 #	add_core = POR
@@ -43,7 +43,7 @@ native_hostileness = 0
 #	#temple = yes
 #}
 #1497.1.1 = {
-#	capital = "Funchal"
+#	#capital = "Funchal"
 #	set_key = { lhs = Infra_Harbourage value = 1 }
 #	#marketplace = yes
 #}

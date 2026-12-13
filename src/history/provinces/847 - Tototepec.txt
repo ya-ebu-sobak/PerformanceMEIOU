@@ -6,7 +6,7 @@ owner = MIX
 controller = MIX
 add_core = MIX
 
-capital = "Tututepec"
+#capital = "Tututepec"
 trade_goods = cotton
 culture = mixtec
 religion = nahuatl
@@ -53,7 +53,7 @@ discovered_by = mesoamerican
 #	#marketplace = yes
 #} #Fall of Tenochtitlan
 #1523.1.1 = {
-#	capital = "Villa de Tututepec de Melchor Ocampo"
+#	#capital = "Villa de Tututepec de Melchor Ocampo"
 #}
 #1546.1.1 = {
 #	add_core = SPA

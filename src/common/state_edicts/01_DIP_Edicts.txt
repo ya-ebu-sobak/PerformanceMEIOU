@@ -11,6 +11,7 @@ dip_edict_improve_elite_loyalty = {
 		all_estate_loyalty_equilibrium = 0.001 # icon purpose only
 		# 3.0 API - +0.75 Yearly Elite Loyalty 
         # Mana Cost: 0.01 per Month per DEV
+		local_gold_depletion_chance_modifier = 0.3
 	}
 	
 	color = { 0 102 255 }
@@ -82,6 +83,7 @@ dip_edict_promote_local_commerce = {
 	
 	modifier = {
 		province_trade_power_modifier = 0.001 # icon purpose only
+		local_gold_depletion_chance_modifier = 0.3
         # 3.0 API - +10.0% Commerce
         # 3.0 API - +10.0% Sector Score
         # Mana Cost: 0.01 per Month per DEV
@@ -153,7 +155,8 @@ dip_edict_learning_and_education_act = {
 	}
 	
 	modifier = {
-		local_institution_spread = 0.1 # icon and value purpose
+		local_institution_spread = 0.3 # icon and value purpose
+		local_gold_depletion_chance_modifier = 0.3
         # 3.0 API - +10.0% Knowledge Output
         # Mana Cost: 0.01 per Month per DEV
 	}
@@ -217,6 +220,7 @@ dip_encourage_city_growth_act = {
 	
 	modifier = {
 		allowed_num_of_buildings = 0.001 # for icon purpose only
+		local_gold_depletion_chance_modifier = 0.3
         # 3.0 API: -10% Resident Migration Pressure
         # 3.0 API: -5% Burgher Migration Pressure
         # Mana Cost: 0.01 per Month per DEV
@@ -252,6 +256,7 @@ dip_edict_establish_missions = {
 	modifier = {
 		local_missionary_strength = 0.03
 		local_missionary_maintenance_cost = -0.25
+		local_gold_depletion_chance_modifier = 0.3
 		# Mana Cost: 0.01 per Month per DEV
 		# Future - add passive conversion speed via API
 	}

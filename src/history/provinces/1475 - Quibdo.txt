@@ -1,6 +1,6 @@
 # 1475 - Quibdo
 
-capital = "Quibdó"
+#capital = "Quibdó"
 trade_goods = unknown
 culture = muisca
 religion = chiminigagua
@@ -40,7 +40,7 @@ discovered_by = mesoamerican
 #	culture = castillian
 #	religion = catholic
 #	trade_goods = coffee
-#	capital = "Quibdo"
+#	#capital = "Quibdo"
 #	set_province_flag = trade_good_set
 #} # Spanish conquest, Francisco Pizarro
 #1650.1.1 = {

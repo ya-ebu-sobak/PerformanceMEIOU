@@ -4,7 +4,7 @@ owner = HAF
 controller = HAF
 add_core = HAF
 
-capital = "Annabah"
+#capital = "Annabah"
 trade_goods = wax
 culture = punic
 religion = sunni
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

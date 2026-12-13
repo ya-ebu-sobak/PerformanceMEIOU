@@ -4,7 +4,7 @@ owner = MUZ
 controller = MUZ
 add_core = MUZ
 
-capital = "Jiroft"
+#capital = "Jiroft"
 trade_goods = cotton
 culture = persian
 religion = zoroastrian
@@ -30,7 +30,7 @@ discovered_by = YUA
     add_province_triggered_modifier = land2x
     set_province_flag = spices
 	# Commercial
-	set_province_flag = TN_Minor
+	#set_province_flag = TN_Minor
 	set_key = { lhs = pop_level value = 2 }
 	set_province_flag = spices
 	set_province_flag = TN_Silk

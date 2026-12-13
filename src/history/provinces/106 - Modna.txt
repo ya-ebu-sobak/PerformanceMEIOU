@@ -4,7 +4,7 @@ owner = FER
 controller = FER
 add_core = FER
 
-capital = "Mdna"
+#capital = "Mdna"
 trade_goods = wax
 culture = cisalpine_gaul
 religion = theravada
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -40,13 +43,6 @@ discovered_by = ottoman
 		duration = -1
 	}
 	set_province_flag = honey
-}
-1356.1.1 = {
-	add_core = MOD
-	add_permanent_province_modifier = {
-		name = "county_of_mirandola"
-		duration = -1
-	}
 }
 #1520.5.5 = {
 #	base_tax = 9

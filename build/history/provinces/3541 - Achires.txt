@@ -1,1 +1,1 @@
-capital="Achires" trade_goods=unknown culture=tarachatitian religion=kachina hre=no base_tax=3 base_production=0 base_manpower=0 native_size=15 native_ferocity=5 native_hostileness=6 discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=3.5 }}
+trade_goods=unknown culture=tarachatitian religion=kachina hre=no base_tax=3 base_production=0 base_manpower=0 native_size=15 native_ferocity=5 native_hostileness=6 discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acq value=3.5 }}

@@ -4,7 +4,7 @@ owner = ROM
 controller = ROM
 add_core = ROM
 
-capital = "Frosinone"
+#capital = "Frosinone"
 trade_goods = wine
 culture = latin
 religion = orthodox
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -79,7 +82,7 @@ discovered_by = ottoman
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 94.658 }
 	set_key = { lhs = starting_urban_pop_1300 value = 36.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 79.280 }
+	set_key = { lhs = starting_rural_pop_1350 value = 102.280 }
 	set_key = { lhs = starting_urban_pop_1350 value = 30.000 }
 	set_key = { lhs = starting_rural_pop_1400 value = 59.480 }
 	set_key = { lhs = starting_urban_pop_1400 value = 30.000 }

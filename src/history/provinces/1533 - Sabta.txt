@@ -4,7 +4,7 @@ owner = HAF
 controller = HAF
 add_core = HAF
 
-capital = "Ceuta"
+#capital = "Ceuta"
 trade_goods = olive
 culture = punic
 religion = sunni
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Amenities value = 2 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -42,9 +45,6 @@ discovered_by = MAL
 	#set_key = { lhs = tribals_ratio value = 11 }
 	#set_key = { lhs = settlement_score_progress_preset value = 80 }
 	set_key = { lhs = starting_urban_pop_1350 value = 13.047 }
-}
-1356.1.1 = {
-	add_core = HAF
 }
 #1384.1.1 = {
 #	owner = HAF
@@ -91,7 +91,7 @@ discovered_by = MAL
 #	add_core = HAF
 #	culture = andalucian # western_andalucian
 #	religion = catholic
-#	rename_capital = "Ceuta"
+#	rename_#capital = "Ceuta"
 #	change_province_name = "Ceuta"
 #} # Conquered by the Duke of Medina Sidonia
 #1780.12.25 = {

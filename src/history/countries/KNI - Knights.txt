@@ -1,11 +1,13 @@
-# KNI - Knights of Saint John
+# krete
 
-government = theocracy
-add_government_reform = Pol_Mediumship1
-add_government_reform = Pol_Organisation2
+government = republic
+add_government_reform = Pol_Mandate1
+add_government_reform = Pol_Stylings1
+add_government_reform = Pol_ExtraPowers1
+add_government_reform = Pol_Assembly2
+add_government_reform = Pol_TermOfOffice5
 add_government_reform = Pol_Nobility2
 add_government_reform = Pol_Centralisation2
-add_government_reform = Pol_Assembly1
 government_rank = 1
 mercantilism = 0.0
 # quality_quantity = -5
@@ -13,11 +15,10 @@ primary_culture = cretan
 
 
 religion = lollard
-technology_group = byzantine
+technology_group = eastern
 unit_type = western
 capital = 2749
 historical_friend = ATH
-add_army_professionalism = 0.1
 
 1000.1.1 = {
 	add_country_modifier = { name = title_2 duration = -1 }
@@ -25,24 +26,12 @@ add_army_professionalism = 0.1
 	#set_key = { lhs = centralization_decentralization value = 1 }
 	add_absolutism = -100
 	add_absolutism = 40
-	set_country_flag = crusader_kingdom
 	add_country_modifier = {
 		name = Knights_Pilgrims
 		duration = -1
 	}
 }
 
-1355.1.1 = {
-	monarch = {
-		name = "Roger II DesPins"
-		birth_date = 1294.1.1
-		death_date = 1365.5.28
-		ADM = 3
-		DIP = 4
-		MIL = 3
-	}
-	add_ruler_personality = kind_hearted_personality #known from charitable work mostly
-}
 
 #1365.1.1 = {
 #	monarch = {

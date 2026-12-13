@@ -4,7 +4,7 @@ owner = MUZ
 controller = MUZ
 add_core = MUZ
 
-capital = "Bardsir"
+#capital = "Bardsir"
 trade_goods = wool #carpet
 culture = hyrcanian
 
@@ -26,10 +26,9 @@ discovered_by = ottoman
 discovered_by = muslim
 
 450.1.1 = {
-    add_province_triggered_modifier = land2x
     set_province_flag = spices
 	# Commercial
-	set_province_flag = TN_Minor
+	#set_province_flag = TN_Minor
 	set_key = { lhs = pop_level value = 2 }
 	set_province_flag = copper
 	# Features

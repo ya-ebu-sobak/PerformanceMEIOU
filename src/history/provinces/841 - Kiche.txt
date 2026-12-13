@@ -5,7 +5,7 @@ owner = PIP
 controller = PIP
 add_core = PIP
 
-capital = "Xelaju"
+#capital = "Xelaju"
 trade_goods = maize
 culture = pipil # nahuatl : Quetzaltenango
 religion = nahuatl
@@ -37,7 +37,7 @@ discovered_by = mesoamerican
 #1528.2.12 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Guatemala"
+#	#capital = "Guatemala"
 #	#citysize = 200
 #	culture = castillian
 #	religion = catholic

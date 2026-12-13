@@ -6,7 +6,7 @@ add_core = TRE
 add_core = TRE #local lords became more autonomous during civil wars of early 1350s
 #add_permanent_claim = BYZ
 
-capital = "Thrmae"
+#capital = "Thrmae"
 trade_goods = hemp
 culture = pontic_greek
 
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Irrigation value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -63,7 +66,7 @@ discovered_by = YUA
 #	revolt = { }
 #	controller = TRE
 #	change_province_name = "Giresun"
-#	rename_capital = "Giresun"
+#	rename_#capital = "Giresun"
 #} # Jem escapes to Rhodes
 #1500.3.3 = {
 #	base_tax = 7

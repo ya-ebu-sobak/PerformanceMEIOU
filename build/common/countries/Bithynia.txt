@@ -1,0 +1,119 @@
+# Karamanoglu
+# Tag = KAR
+# Tech : ottoman
+
+graphical_culture = easterngfx
+
+color = { 89 64 66 }
+
+historical_idea_groups = {
+	fortification_ideas
+	trade_ideas
+}
+
+
+monarch_names = {
+	# Bithynian
+	"Doedalsos" = 20
+	"Boteiras" = 20
+	"Bas" = 20
+	"Zipoites" = 20
+	"Nikomedes" = 35
+	"Ziaelas" = 20
+	"Prusias" = 20
+	# Other
+	"Teres" = 5
+	"Sparatocos" = 5
+	"Sitalces" = 5
+	"Seuthes" = 5
+	"Amadocus" = 5
+	"Cotys" = 5
+	"Berisades" = 5
+	"Cetriporis" = 5
+	"Raizdos" = 5
+	"Pleuratus" = 5
+	"Beithys" = 5
+	"Rhoemetalces" = 5
+	"Rhescuporis" = 5
+	"Abendeinos" = 5
+	"Abezelmis" = 5
+	"Agatho" = 5
+	"Aulousoukos" = 5
+	"Aulouzenis" = 5
+	"Bergoule" = 5
+	"Bithys" = 5
+	"Bitoulousos" = 5
+	"Byzantas" = 5
+	"Dorpanas" = 5
+	"Drakolas" = 5
+	"Dromichaites" = 5
+	"Dyntas" = 5
+	"Dyrpanais" = 5
+	"Ebruzelmis" = 5
+	"Keilaebithys" = 5
+	"Koseitrales" = 5
+	"Mokapores" = 5
+	"Kozeimases" = 5
+	"Mokasos" = 5
+	"Mucatra" = 5
+	"Pulpu" = 5
+	"Sadalas" = 5
+	"Sese" = 5
+	"Scoris" = 5
+	"Scorinis" = 5
+	"Tyrimmas" = 5
+	"Meros" = 5
+	"Brytos" = 5
+	"Douros" = 5
+	"Kamoles" = 5
+	"Zeilas" = 5
+	"Stenes" = 5
+	"Balios" = 5
+	"Skaras" = 5
+	"Sartas" = 5
+	"Siltas" = 5
+	"Rudas" = 5
+	"Kersas" = 5
+	"Ermas" = 5
+	"Dindiporis" = 5
+	"Diaiporis" = 5
+	"Kotytaris" = 5
+	"Ouastobalos" = 5
+	"Daleporis" = 5
+	"Dizatelmis" = 5
+	"Ketriporis" = 5
+	"Skostodokos" = 5
+	"Kesrivaulos" = 5
+
+	"Kotys" = -1
+	"Elpinike" = -1
+	"Hegesipyle" = -1
+	"Sabia" = -1
+	"Brianda" = -1
+}
+
+leader_names = {
+	"the Bithyni" "the Bithyni" "the Bithyni" "the Bithyni" "the Thyni" "the Thyni"
+	Rhaskuporis Orpheus Emolpos Maron Spartacus Sosias Thukydides Antisthenes Rhoimetlkes
+	Rhaskos Kotys Rhaskuporis Sadales Teres Amatokos Zibelmios Barsabas Diedylis Charaspes
+	Lysimachos Arsinoe Kavaros Skostokos Seuthes Syrmos Patraios Theres Kersebleptes Berisades
+	Maisades Medokos Sitalkes Sparadokos Oloros
+	Paurakis Beras Zvakas Zilas Berazenis Tithazenis Taruzenis Suradonos Suragavas Bruzas Dumas Gaidrus
+	Germas Kenthas Paivis Perus Ramus Raskus Zumos Udrenas Chalas
+}
+
+ship_names = {
+	Agessos Altas Arzas Asamus Bebrus Belsourdos Beos Beras Berzas Bolinthos Bredai Brentas Bruzas Buzas Carpatis Dakina Daphas Darsas
+	Datos Dobiros Drenis Dumas Eitiosaros Ermas Esvas Gaidrus Gesa Ieter Kandaon Kasibounon Kella Kenthas Kersas Kogaionon Krisos Mezena
+	Pautas Putras Raimas Ramus Raskus Rhomphaia Rudas Sabazias Saldas Sara Sartas Satras Serma Skalme Skaplis Skaras Skilas Stene Stra
+	Suchis Suras Taru Titha Udra Udrenas Ukas Zburul Zilas Zvakas
+	"Heros Karabazmos" Sabazios Zibelthiurdos Kotys Pleistoros Bendis Zemela Zalmoxis Derzelas "Zulmo-Drenos" Darzalas Manimiazoi Perkunei Kogaionon Tasagai
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Ships of $PROVINCE$"
+}

@@ -4,7 +4,7 @@
 #controller = CTM
 #add_core = CTM
 
-capital = "Caracol"
+#capital = "Caracol"
 trade_goods = cacao
 culture = itza
 religion = mayan
@@ -36,7 +36,7 @@ discovered_by = mesoamerican
 #	discovered_by = ENG
 #	owner = ENG
 #	controller = ENG
-#	capital = "Dangriga"
+#	#capital = "Dangriga"
 #	citysize = 200
 #	religion = protestant #anglican
 #	culture = english

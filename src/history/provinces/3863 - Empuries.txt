@@ -4,9 +4,9 @@ owner = FRI
 controller = FRI
 add_core = FRI
 
-capital = "Grunnen"
+#capital = "Grunnen"
 trade_goods = livestock
-culture = frisian
+culture = ingaevones
 religion = vajrayana
 
 #hre = yes
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 #workshop = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -30,7 +33,7 @@ discovered_by = muslim
     add_province_triggered_modifier = land2x
 	# Commercial
 	add_permanent_province_modifier = {
-		name = "city_of_groningen"
+		name = "ivory_large"
 		duration = -1
 	}
 	set_province_flag = freeholders_control_province

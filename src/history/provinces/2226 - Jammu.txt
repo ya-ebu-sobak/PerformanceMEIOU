@@ -7,7 +7,7 @@ owner = KSH
 controller = KSH
 add_core = KSH
 
-capital = "Jammu"
+#capital = "Jammu"
 trade_goods = wool #carpet
 culture = magadhi
 religion = hinduism
@@ -18,11 +18,12 @@ base_tax = 24
 base_production = 1
 base_manpower = 2
 
+
 is_city = yes
 #workshop = yes
 set_key = { lhs = Infra_Amenities value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
-#fort_14th = yes
+fort_14th = yes
 
 discovered_by = indian
 discovered_by = muslim
@@ -70,7 +71,7 @@ discovered_by = ottoman
 #	owner = MUG
 #	controller = MUG
 #	add_core = MUG
-#	remove_core = DLH
+#	remove_core = MUL
 #	remove_core = TIM
 #} # Battle of Panipat & Tag Change
 #1690.1.1 = {

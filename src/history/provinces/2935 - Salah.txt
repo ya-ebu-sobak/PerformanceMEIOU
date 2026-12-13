@@ -4,7 +4,7 @@ owner = GHD
 controller = GHD
 add_core = GHD
 
-capital = "Biskra"
+#capital = "Biskra"
 trade_goods = wool
 culture = numidian
 religion = shiite

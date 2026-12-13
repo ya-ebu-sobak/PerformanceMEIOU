@@ -4,7 +4,7 @@ owner = AYP
 controller = AYP
 add_core = AYP
 
-capital = "Pacasa"
+#capital = "Pacasa"
 trade_goods = livestock
 culture = aimara
 religion = inti

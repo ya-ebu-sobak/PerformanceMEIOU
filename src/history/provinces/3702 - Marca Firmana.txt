@@ -4,7 +4,7 @@ owner = ROM
 controller = ROM
 add_core = ROM
 
-capital = "Fermo"
+#capital = "Fermo"
 trade_goods = wine
 culture = latin
 religion = orthodox
@@ -24,6 +24,9 @@ set_province_flag = small_university	# University of Macerata
 #marketplace = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -67,7 +70,7 @@ discovered_by = ottoman
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 41.024 }
 	set_key = { lhs = starting_urban_pop_1300 value = 54.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 54.522 }
+	set_key = { lhs = starting_rural_pop_1350 value = 108.522 }
 	set_key = { lhs = starting_urban_pop_1350 value = 27.500 }
 	set_key = { lhs = starting_rural_pop_1400 value = 39.076 }
 	set_key = { lhs = starting_urban_pop_1400 value = 26.000 }

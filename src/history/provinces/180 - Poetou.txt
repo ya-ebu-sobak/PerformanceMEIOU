@@ -6,7 +6,7 @@ owner = ANJ
 controller = ANJ
 add_core = ANJ
 
-capital = "Poitiers"
+#capital = "Poitiers"
 trade_goods = livestock
 culture = gaul
 religion = theravada
@@ -32,6 +32,9 @@ AddCardinal = yes
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 500.1.1 = {
@@ -41,11 +44,7 @@ discovered_by = muslim
 		name = urban_goods_linen
 		duration = -1
 	}
-}
-1356.1.1 = {
-	add_core = ANJ
-	add_core = ANJ
-	controller = ANJ
+	set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1360.10.24 = {
 #	owner = ANJ

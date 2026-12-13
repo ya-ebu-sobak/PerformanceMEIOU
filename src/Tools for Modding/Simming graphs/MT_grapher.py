@@ -1,6 +1,5 @@
 try:
     import os
-
     os.chdir(os.path.dirname(__file__))
 
     import matplotlib.pyplot as plt
@@ -8,6 +7,7 @@ try:
     from matplotlib.widgets import Button
     from functools import partial
     import glob
+    import re
 
     fig, ax = plt.subplots(num="MEIOU and Taxes - Sim graphs", figsize=(16, 9))
     ax.show = lambda: None  # type:ignore
@@ -31,7 +31,7 @@ Refresh to read game.log again.
     """.strip(),
         )
         if msg:
-            ax.text(0.5, 0.5, msg)
+            ax.text(0.5, 0.5, msg, horizontalalignment="center", verticalalignment="center")
         plt.draw()
 
     menu()
@@ -53,18 +53,24 @@ Refresh to read game.log again.
 
     def get_data(_, i):
         lst = []
-        loc = 0
-
+        needle = i + ":"
+        pos = 0
         while True:
-            loc = data.find(i, loc)
-
-            if loc != -1:
-                end = data.find("\n", loc)
-                lst.append(float(data[loc:end].strip().split(":")[1].strip().split("£")[-1]))
-                loc = end
-            else:
+            loc = data.find(needle, pos)
+            if loc == -1:
                 break
-
+            # Совпадение должно быть в начале строки
+            if loc == 0 or data[loc - 1] == "\n":
+                end = data.find("\n", loc)
+                if end == -1:
+                    end = len(data)
+                val_str = data[loc + len(needle):end]
+                matches = re.findall(r'[-+]?\d*\.?\d+', val_str)
+                if matches:
+                    lst.append(float(matches[-1]))
+                pos = end
+            else:
+                pos = loc + 1
         return np.array(lst)
 
     # Highly cursed
@@ -118,6 +124,7 @@ Refresh to read game.log again.
         if page:
             pages.append(page)
         del page
+
     hpad = 0.0125
     vpad = 0.0125
     vsizemin = 0.04
@@ -134,7 +141,9 @@ Refresh to read game.log again.
         ax.clear()
         try:
             graph(data, ax)
-            ax.legend(loc=2, ncol=2)
+            handles, labels = ax.get_legend_handles_labels()
+            if labels:
+                ax.legend(loc=2, ncol=2)
         except Exception as e:
             ax.text(0.5, 0.5, f"Error:\n{e}", horizontalalignment="center", verticalalignment="center")
         ax.set_title(title)
@@ -161,13 +170,13 @@ Refresh to read game.log again.
                 pos.set_visible(False)
                 if color:
                     try:
-                        btn = Button(pos, slot, None, *colors[color])
+                        btn = Button(pos, slot, color=colors[color][0], hovercolor=colors[color][1])
                     except KeyError:
                         print(f"WARNING: Unknown color {color} used for {slot}")
-                        btn = Button(pos, slot, None, *colors["l"])
+                        btn = Button(pos, slot, color=colors["l"][0], hovercolor=colors["l"][1])
                     color = None
                 else:
-                    btn = Button(pos, slot, None, *colors["l"])
+                    btn = Button(pos, slot, color=colors["l"][0], hovercolor=colors["l"][1])
                 btn.on_clicked(partial(plot_new, title=graphs[slot][0], graph=graphs[slot][1]))
                 pages[pi][ri][si] = (btn, pos)  # type:ignore
                 done.add(slot)
@@ -201,14 +210,16 @@ Refresh to read game.log again.
         global cur_page
         load_page(cur_page + 1 if cur_page < len(pages) else 1)
 
-    next_button = Button(plt.axes((0.825, 0.9375, 0.15, 0.05)), "Next", None, *reversed(colors["c"]))
+    next_button = Button(plt.axes((0.825, 0.9375, 0.15, 0.05)), "Next",
+                         color=colors["c"][0], hovercolor=colors["c"][1])
     next_button.on_clicked(page_next)
 
     def page_prev(_):
         global cur_page
         load_page(cur_page - 1 if cur_page > 1 else len(pages))
 
-    prev_button = Button(plt.axes((0.65, 0.9375, 0.15, 0.05)), "Prev", None, *reversed(colors["c"]))
+    prev_button = Button(plt.axes((0.65, 0.9375, 0.15, 0.05)), "Prev",
+                         color=colors["c"][0], hovercolor=colors["c"][1])
     prev_button.on_clicked(page_prev)
 
     def reload_log(_):
@@ -216,22 +227,26 @@ Refresh to read game.log again.
         logs, data = read_all_logs()
         menu()
 
-    reload_button = Button(plt.axes((0.025, 0.9375, 0.2, 0.05)), "Refresh data", None, *reversed(colors["g"]))
+    reload_button = Button(plt.axes((0.025, 0.9375, 0.2, 0.05)), "Refresh data",
+                           color=colors["g"][0], hovercolor=colors["g"][1])
     reload_button.on_clicked(reload_log)
 
     def backup_log(_):
-        last_log_num = int(logs[-1][5:-4])
-        try:
-            os.rename("game.log", f"game_{last_log_num + 1}.log")
-        except FileNotFoundError:
-            pass
+        if logs:
+            last_log_num = int(logs[-1][5:-4])
+            try:
+                os.rename("game.log", f"game_{last_log_num + 1}.log")
+            except FileNotFoundError:
+                pass
         menu()
 
-    backup_button = Button(plt.axes((0.25, 0.9375, 0.1, 0.05)), "Backup game.log", None, *reversed(colors["r"]))
+    backup_button = Button(plt.axes((0.25, 0.9375, 0.1, 0.05)), "Backup game.log",
+                           color=colors["r"][0], hovercolor=colors["r"][1])
     backup_button.on_clicked(backup_log)
 
     plt.show()
 
-except Exception as e:
-    print(e)
+except Exception:
+    import traceback
+    traceback.print_exc()
     input("\nPress enter to close...")

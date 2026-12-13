@@ -1,0 +1,146 @@
+#Country Name: Please see filename.
+
+color = { 148 37 128 }
+
+graphical_culture = easterngfx
+
+historical_idea_groups = {
+	administrative_ideas
+	leadership_ideas
+	diplomacy_ideas
+}
+
+historical_units = { #Southern Slav group
+	eastern_mourtatoi_infantry
+	eastern_mountain_nomad_cavalry
+	eastern_bandiera_infantry
+	unique_SER_gusar_cavalry
+	eastern_waggonberg_infantry
+	eastern_deli_cavalry
+	eastern_draby_infantry
+	eastern_medium_hussar_cavalry
+	eastern_drabant_infantry
+	eastern_light_hussar
+	eastern_slavic_western_infantry
+	eastern_pancerni_cavalry
+	eastern_platoon_infantry
+	eastern_carabinier_cavalry
+	eastern_bayonet_infantry
+	eastern_uhlan_cavalry
+	eastern_rifled_infantry
+	eastern_impulse_infantry
+	eastern_lancer_cavalry
+	eastern_breech_infantry
+}
+
+
+monarch_names = {
+	"Kassander" = 10
+	"Philip" = 30
+	"Alexander" = 30
+	"Demetrius" = 5
+	"Lysimachus" = 5
+	"Antipater" = 10
+	"Sostenes" = 1
+	"Antigonus " = 10
+	"Andriscus" = 1
+	"Archelaus" = 20
+	"Craterus" = 10
+	"Seleucos" = 10
+	"Archelaus" = 20
+	"Amyntas" = 20
+	"Pausanias" = 20
+	"Coenos" = 1
+	"Perdiccas" = 10
+	"Perseus" = 10
+	"Polyperchon" = 1
+	"Orestes" = 20
+	"Addaeus" = 5
+	"Argeios" = 5
+	"Aeropus" = 5
+	"Admetus" = 5
+	"Andromenes" = 5
+	"Anthemusian" = 5
+	"Karanos" = 1
+	"Aretis" = 1
+	"Arrhabaeus" = 5
+	"Atharrias" = 1
+	"Arribas" = 5
+	"Cleander" = 5
+	"Clearchus" = 5
+	"Hegelochus" = 1
+	"Leonnatus" = 5
+	"Menestheus" = 5
+	"Neoptolemus" = 5
+	"Menelaus" = 5
+	"Orontes" = 1
+	"Peroedas" = 1
+	"Polemocrates" = 5
+	"Timander" = 5
+	"Lysanios" = 5
+	"Atrometos" = 1
+	"Hippasus" = 1
+	"Dieneces" = 1
+	"Idaios" = 1
+	"Skiron" = 1
+	"Prymneus" = 1
+	"Pyris" = 1
+	"Sosimenes" = 1
+	"Stratios" = 1
+	"Maron" = 1
+	"Xanthippos" = 1
+	"Elys" = 1
+	"Thersites" = 1
+	"Ophelestes" = 1
+	"Adromeios" = 1
+	"Ken" = 1
+	"Polemaios" = 1
+	"Antigenes" = 5
+	"Agathocles" = 1
+	"Autholikos" = 1
+	"Hermodores" = 1
+	"Zoilos" = 1
+
+
+	"Berenike" = -1
+	"Apama" = -1
+	"Stratonice" = -1
+	"Kleopatra" = -1
+	"Alexandra" = -1
+	"Euridice" = -1
+	"Phila" = -1
+	"Selene" = -1
+	"Arsinoe" = -1
+	"Arsinoe Philadelphia" = -1
+	"Eurinoia" = -1
+	"Gygaea" = -1
+	"Cynane" = -1
+	"Simache" = -1
+	"Thessalonike" = -1
+
+}
+
+leader_names = {
+	Argeadai Antipatridai Lyncestidai Orestidai "of Tymphaeia" "of Krete" Philotidai Ptolemaioi Antigonidai Seleucidae Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
+	"of Pella" "the Macedon" "the Wise" "the Black" "o Leukos" "the One-Eyed" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""  Parmenidai
+	"of Elymais" Nikanoridai Alcestidai Aloridai "of Pella" "of Europos" "of Edessa" "of Amphipolis" "of Beroia" "of Aloros" "of Azoros" "of Orestia" "of Lynkestis"
+	"of Leukas" "of Dion" "of Addramythion" "of Emathia" "of Thessaly" "of Syndos" "of Krestonia" ""
+}
+
+ship_names = {
+	Zeus Hera Aphrodite Apollo Ares Artemis Athena Demeter Dionysus Hades Hephaestos Hermes Hestia Poseidon
+	Achlys Aether Aion Ananke Chaos Chronos Erebus Eros Gaia Hemera Hypnos Nemesis Nyx Pontus Tartaros Thalassa
+	Thanatos Uranus Koios Kreios Kronos Hyperion Iapetós Oceanós Phoibe Rhéa Theía Thémis Astería Atlas Aúra
+	Clymene Dione Helios Eurybía Lelantos Leto Menoítios Pállas Perses Prometheus Alcyoneus Chthonius Damysus
+	Mimas Pallas Porphyrion Antaeus Agathodaemon Aegaeon Achelous Benthesikyme Ceto Graeae Delphin Aello
+	Celaeno Aphros Bythos Leucothea Achilles Heracles Aiax Jason Argo Odysseus Orpheus Theseus Aegea Antiope
+	Hippolyta Iphito Marpesia Otrera Penthesilea
+}
+
+army_names = {
+	"Basilike Ile" "Agema Basilikoi" "Ieros Lochos" "Lochos of $PROVINCE$"
+}
+
+fleet_names = {
+	"Ships of $PROVINCE$"
+}

@@ -1,6 +1,6 @@
 # 3431 - Atico
 
-capital = "Atico"
+#capital = "Atico"
 trade_goods = unknown
 culture = chiribaya
 religion = inti
@@ -50,7 +50,7 @@ discovered_by = south_american
 #	owner = SPA
 #	controller = SPA
 #	change_province_name = "Caravelí"
-#	rename_capital = "Caravelí"
+#	rename_#capital = "Caravelí"
 #	religion = catholic
 #	culture = castillian
 #}

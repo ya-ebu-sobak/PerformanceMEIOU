@@ -1,6 +1,6 @@
 # No previous file for Yuki
 
-capital = "Yuki"
+#capital = "Yuki"
 trade_goods = unknown
 culture = wintuan
 religion = northwestern

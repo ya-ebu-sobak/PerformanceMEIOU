@@ -71,7 +71,7 @@
  culture_ideas_6:1 "Learned Administration"
  culture_ideas_6_desc:1 "There are many benefits to an educated administration- and aside from those obvious ones like numeracy and literacy, education also broadens the mind to an extent which makes conceiving of- and executing- new ideas that much easier."
  culture_ideas_7:1 "Open Minds"
- culture_ideas_7_desc:1 "There comes a point in one's exposure to and subsequent understanding of foreign experiences that one begins to.. if not expect the unexpected, then certainly not be surprised by it. Simply put, it is difficult to be outraged when you yourself have become familiar with so many formerly outrageous things."
+ culture_ideas_7_desc:1 "There comes a point in one's exposure to and subsequent understanding of foreign experiences that one begins to.. if not expect the unexpected, then certainly not be surprised by it. Simply put, it is difficult to be outraged when you yourself have become familiar with so many formerly outrageous things.\n§GAllows decision to establish colonies.§!"
  
  diplomacy_ideas:1 "Diplomacy Ideas" #Diplo
  diplomacy_ideas_bonus:1 "Fully Diplomacy"
@@ -438,7 +438,7 @@
  naval_ideas_2:1 "Familiarity of the Sea"
  naval_ideas_2_desc:1 "Once you stop falling overboard and puking up your breakfast, sailing isn't so bad."
  naval_ideas_3:1 "Safe Harbour"
- naval_ideas_3_desc:1 "A vector for resupply, a refuge to retreat to, a location to refresh and celebrate after a victory. Some may even call it home. Everyone fights harder with a friendly port at their back."
+ naval_ideas_3_desc:1 "A vector for resupply, a refuge to retreat to, a location to refresh and celebrate after a victory. Some may even call it home. Everyone fights harder with a friendly port at their back.\nEmbark Cost for CE: §G-15.0%§!"
  naval_ideas_4:1 "Patrol of the Seas"
  naval_ideas_4_desc:1 "The seas are wide and empty, but that does not excuse our fleets from the arduous task of sweeping them for undesirables."
  naval_ideas_5:1 "Naval Training"

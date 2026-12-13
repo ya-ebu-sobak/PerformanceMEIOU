@@ -220,12 +220,10 @@ age_of_discovery = {
 }
 
 age_of_reformation = {
-	start = 1530
+	start = 2500
 	
 	can_start = {
-		any_country = {
-			has_institution = Casual_Literacy
-		} 
+		always = no
 	}
 	
 	absolutism = {
@@ -395,12 +393,10 @@ age_of_reformation = {
 
 
 age_of_absolutism = {
-	start = 1620
+	start = 2500
 	
 	can_start = {
-		any_country = {
-			has_institution = Global_Trade
-		} 
+		always = no
 	}
 	
 	religious_conflicts = yes
@@ -561,12 +557,10 @@ age_of_absolutism = {
 }
 
 age_of_revolutions = {
-	start = 1710
+	start = 2500
 	
 	can_start = {
-		any_country = {
-			has_institution = Nationalism
-		} 
+		always = no 
 	}
 	
 	papacy = 2.0

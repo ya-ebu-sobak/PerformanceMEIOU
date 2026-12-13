@@ -4,7 +4,7 @@ owner = CXC
 controller = CXC
 add_core = CXC
 
-capital = "Nochistlan"
+#capital = "Nochistlan"
 trade_goods = unknown
 culture = chichimecha
 religion = cocijo
@@ -32,7 +32,7 @@ discovered_by = mesoamerican
 #1563.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Durango"
+#	#capital = "Durango"
 ##	citysize = 200
 #	culture = castillian
 #	religion = catholic

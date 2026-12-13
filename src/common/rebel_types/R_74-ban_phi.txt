@@ -24,22 +24,6 @@ ban_phi_rebels = {
 	spawn_chance = {
 		factor = 1
 		modifier = {
-			factor = 2
-			owner = {
-				NOT = {
-					ban_phi = -2
-				}
-			}
-		}
-		modifier = {
-			factor = 2
-			owner = {
-				NOT = {
-					ban_phi = 0
-				}
-			}
-		}
-		modifier = {
 			factor = 0.5
 			owner = {
 				ban_phi = 1
@@ -74,6 +58,37 @@ ban_phi_rebels = {
 			has_province_modifier = religious_autonomy
 		}
 		modifier = {
+			factor = 0.5
+			is_overseas = yes
+		}
+		modifier = {
+			has_province_modifier = religious_uprising_cooldown
+			factor = 0.1
+		}
+		modifier = {
+			factor = 2
+			owner = {
+				NOT = {
+					ban_phi = -2
+				}
+			}
+		}
+		modifier = {
+			factor = 2
+			owner = {
+				NOT = {
+					ban_phi = 0
+				}
+			}
+		}
+		# modifier = {
+		# 	owner = {
+		# 		has_country_flag = religious_turmoil_ban_phi
+		# 	}
+		# 	has_province_modifier = heretic_bastion
+		# 	factor = 10
+		# }
+		modifier = {
 			factor = 50
 			has_missionary = yes
 			religion = ban_phi
@@ -85,13 +100,6 @@ ban_phi_rebels = {
 				religion = ban_phi
 			}
 		}
-		# modifier = {
-		# 	owner = {
-		# 		has_country_flag = religious_turmoil_ban_phi
-		# 	}
-		# 	has_province_modifier = heretic_bastion
-		# 	factor = 10
-		# }
 		modifier = {
 			factor = 1.4
 			owner = {
@@ -123,10 +131,6 @@ ban_phi_rebels = {
 					religious_unity = 0.20
 				}
 			}
-		}
-		modifier = {
-			factor = 0.5
-			is_overseas = yes
 		}
 		modifier = {
 			factor = 1.4
@@ -165,10 +169,6 @@ ban_phi_rebels = {
 		modifier = {
 			has_province_modifier = fanatics_organizing
 			factor = 1.4
-		}
-		modifier = {
-			has_province_modifier = religious_uprising_cooldown
-			factor = 0.1
 		}
 	}
 	movement_evaluation = {

@@ -385,7 +385,7 @@ country_event = {
 			is_overseas = no
 			is_capital = no
 		}
-		NOT = { Rights_NOTen4Has = yes }
+		Rights_NotHas = { Right=NOTen Lvl=4 }
 		num_of_cities = 5
 	    NOT = { stability = 3 }
 	}
@@ -484,7 +484,8 @@ country_event = {
 		NO_ProtectSerfs = yes
 		custom_tooltip = NO_ProtectSerfs_effect
 		add_adm_power = -25
-		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=-10 }
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=-15 }
+		Public_ChangeConcernTooltipProv = { Concern=Welfare Amount=2 }
 	}
 }
 
@@ -503,8 +504,8 @@ country_event = {
 		NOT = { has_country_modifier = BG_CommerceDrive_S }
 		NOT = { has_country_modifier = BG_CommerceDrive_M }
 		NOT = { has_country_modifier = BG_CommerceDrive_L }
-		NOT = { Rights_BGCom9Has = yes }
-		NOT = { Rights_BGCom10Has = yes }
+		Rights_NotHas = { Right=BGCom Lvl=9 }
+		Rights_NotHas = { Right=BGCom Lvl=10 }
 	}
 
 	mean_time_to_happen = {
@@ -571,7 +572,6 @@ country_event = {
 	trigger = {
 		government = monarchy
 		check_key = { lhs = Prov_NOPow value = 50 }
-		has_estate = estate_no
 	}
 
 	mean_time_to_happen = {
@@ -667,7 +667,7 @@ country_event = {
 		NOT = { has_country_modifier = NO_Concessions_S }
 		NOT = { has_country_modifier = NO_Concessions_M }
 		NOT = { has_country_modifier = NO_Concessions_L }
-		Rights_NOGov5HasGreater = no
+		Rights_NotHasGreater = { Right=NOGov Lvl=5 }
 	}
 
 	mean_time_to_happen = {
@@ -721,10 +721,10 @@ country_event = {
 		NOT = { has_country_modifier = BG_Autonomy_M }
 		NOT = { has_country_modifier = BG_Autonomy_L }
 		OR = { #Cities has a partial autonomy
-		    Rights_BGGov3Has = yes
-		    Rights_BGGov4Has = yes
-			Rights_BGGov5Has = yes
-			Rights_BGGov6Has = yes
+		    Rights_Has = { Right=BGGov Lvl=3 }
+		    Rights_Has = { Right=BGGov Lvl=4 }
+			Rights_Has = { Right=BGGov Lvl=5 }
+			Rights_Has = { Right=BGGov Lvl=6 }
 		}
 	}
 
@@ -758,7 +758,7 @@ country_event = {
 		}
 		BG_Autonomy = yes
 		add_prestige = -5
-		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=10 }
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=25 }
 	}
 }
 
@@ -1311,7 +1311,7 @@ country_event = {
 	is_triggered_only = yes #on_bi_yearly_pulse_4 on_action
 
 	trigger = {
-		NOT = { Privilege_Has = { Privilege=BUOffice Lvl=2 } }
+		Privilege_NotHas = { Privilege=BUOffice Lvl=2 }
 		num_of_owned_provinces_with = {
 		    value = 8
 			check_key = { lhs = NO_Wealth value = 250 }
@@ -1423,6 +1423,11 @@ country_event = {
 	}
 
 	option = {
+		trigger = {
+			NOT = {
+				is_year = 1500
+			}
+		}
 		name = "EVTOPTA5071"		# Accept their demands.
 		ai_chance = {
 			factor = 50
@@ -1443,6 +1448,32 @@ country_event = {
 		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=5 }
 		capital_scope = {
 			Public_ChangeClassWealthVal = { class=NO type=value inp=50 }
+		}
+	}
+	option = {
+		trigger = {
+				is_year = 1500
+		}
+		name = "EVTOPTA5071"		# Accept their demands.
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1.5
+				NOT = { check_key = { lhs = Prov_NOLoy value = 25 } }
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { check_key = { lhs = Prov_NOLoy value = 50 } }
+			}
+			modifier = {
+				factor = 0.1
+				NOT = { treasury = 50 }
+			}
+		}
+		add_treasury = -200
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=5 }
+		capital_scope = {
+			Public_ChangeClassWealthVal = { class=NO type=value inp=200 }
 		}
 	}
 	option = {
@@ -1735,7 +1766,7 @@ country_event = {
 			is_overseas = no
 			is_capital = no
 		}
-		NOT = { Rights_NOTen4Has = yes }
+		Rights_NotHas = { Right=NOTen Lvl=4 }
 		NOT = { has_country_modifier = NO_ProtectSerfs_S }
 		NOT = { has_country_modifier = NO_ProtectSerfs_M }
 		NOT = { has_country_modifier = NO_ProtectSerfs_L }
@@ -1843,6 +1874,11 @@ country_event = {
 	}
 
 	option = {
+		trigger = {
+			NOT = {
+				is_year = 1500
+			}
+		}
 		name = "EVTOPTA5090"		# Grant aid
 		ai_chance = {
 			factor = 50
@@ -1863,6 +1899,32 @@ country_event = {
 		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=10 }
 		event_target:seat_of_nobles = {
 			Public_ChangeClassWealthVal = { class=NO type=value inp=100 }
+		}
+	}
+	option = {
+		trigger = {
+			is_year = 1500
+		}
+		name = "EVTOPTA5090"		# Grant aid
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1.5
+				NOT = { check_key = { lhs = Prov_NOLoy value = 25 } }
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { check_key = { lhs = Prov_NOLoy value = 50 } }
+			}
+			modifier = {
+				factor = 0.1
+				NOT = { treasury = 100 }
+			}
+		}
+		add_treasury = -250
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=10 }
+		event_target:seat_of_nobles = {
+			Public_ChangeClassWealthVal = { class=NO type=value inp=250 }
 		}
 	}
 	option = {
@@ -2302,7 +2364,6 @@ country_event = {
 		NOT = {	has_ruler_modifier = power_to_nobles }
 		NOT = {	has_ruler_modifier = power_to_provinces	}
 		NOT = {	has_ruler_modifier = power_to_advisors }
-		has_estate = estate_no
 	}
 
 	mean_time_to_happen = {
@@ -2811,7 +2872,7 @@ country_event = {
 	
 	trigger = {
 		full_idea_group = leadership_ideas
-        NOT = { Rights_BUSer1Has = yes } #Reformation of the military has begun	
+        Rights_NotHas = { Right=BUSer Lvl=1 } #Reformation of the military has begun	
 		army_tradition = 25
 	}	
 	
@@ -3545,34 +3606,34 @@ country_event = {
 }
 
 ### THE GREAT FIRE OF CAPITAL
-country_event = {
-	id = random_event.27
-	title = random_event.27.t
-	desc = random_event.27.desc
-	picture = COUNTRY_COLLAPSE_eventPicture
-	is_triggered_only = yes
-	goto = capital
+# country_event = {
+# 	id = random_event.27
+# 	title = random_event.27.t
+# 	desc = random_event.27.desc
+# 	picture = COUNTRY_COLLAPSE_eventPicture
+# 	is_triggered_only = yes
+# 	goto = capital
 	
-	trigger = {
-		NOT = { has_country_flag = had_capital_fire }
-		capital_scope = { check_key = { lhs = Class_Urban value = 5 } }
-	}
+# 	trigger = {
+# 		NOT = { has_country_flag = had_capital_fire }
+# 		capital_scope = { check_key = { lhs = Class_Urban value = 5 } }
+# 	}
 	
-	mean_time_to_happen = {
-		days = 1
-	}
+# 	mean_time_to_happen = {
+# 		days = 1
+# 	}
 
-	immediate = {
-		hidden_effect = { set_country_flag = had_capital_fire }
-		hidden_effect = {
-			capital_scope = {
-				save_event_target_as = capital
-			}
-		}
-	}
+# 	immediate = {
+# 		hidden_effect = { set_country_flag = had_capital_fire }
+# 		hidden_effect = {
+# 			capital_scope = {
+# 				save_event_target_as = capital
+# 			}
+# 		}
+# 	}
 	
-	option = {
-		name = random_event.27.a
-		capital_scope = { add_devastation = 25 }
-	}
-}
+# 	option = {
+# 		name = random_event.27.a
+# 		capital_scope = { add_devastation = 25 }
+# 	}
+# }

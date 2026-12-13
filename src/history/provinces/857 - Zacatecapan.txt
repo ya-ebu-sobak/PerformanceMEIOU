@@ -4,7 +4,7 @@ owner = ZCT
 controller = ZCT
 add_core = ZCT
 
-capital = "Chicomoztoc"
+#capital = "Chicomoztoc"
 trade_goods = unknown # silver
 culture = chichimecha
 religion = cocijo
@@ -33,7 +33,7 @@ discovered_by = mesoamerican
 #1577.7.25 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Santiago de la Monclova"
+#	#capital = "Santiago de la Monclova"
 ##	citysize = 200
 #	culture = castillian
 #	religion = catholic

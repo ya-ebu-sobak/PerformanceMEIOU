@@ -4,7 +4,7 @@ owner = BHA
 controller = BHA
 add_core = BHA
 
-capital = "al Quds"
+#capital = "al Quds"
 trade_goods = olive
 culture = hebrew
 religion = jewish
@@ -16,9 +16,9 @@ base_production = 0
 base_manpower = 0
 
 is_city = yes
-set_key = { lhs = Infra_Amenities value = 1 }
+set_key = { lhs = Infra_Amenities value = 3 }
 #workshop = yes
-set_key = { lhs = Infra_Pathing value = 2 }
+set_key = { lhs = Infra_Pathing value = 3 }
 #temple = yes
 set_key = { lhs = Infra_Garrison value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
@@ -29,6 +29,9 @@ discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
 discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
+discovered_by = ottoman
 
 200.1.1 = {
     add_province_triggered_modifier = land2x
@@ -36,11 +39,9 @@ discovered_by = ottoman
 }
 450.1.1 = {
     set_province_flag = TN_Minor
-	set_key = { lhs = starting_urban_pop_1350 value = 9.316 }
+	set_key = { lhs = starting_urban_pop_1350 value = 63.316 }
 	# Religion
 	#set_province_flag = orthodox_metropolitan
-	set_province_flag = orthodox_patriarchate
-	set_key = { lhs = orthodox_authocephaly value = 100 }
 	# Commercial
 	set_province_flag = TN_Natural_Minor
 	set_key = { lhs = pop_level value = 4 }

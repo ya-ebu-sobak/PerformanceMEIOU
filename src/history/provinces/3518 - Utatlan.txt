@@ -4,7 +4,7 @@ owner = MAA
 controller = MAA
 add_core = MAA
 
-capital = "Zaculeu"
+#capital = "Zaculeu"
 trade_goods = cacao
 culture = mamean
 religion = mayan
@@ -48,7 +48,7 @@ discovered_by = mesoamerican
 #1521.8.13 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Escuintla"
+#	#capital = "Escuintla"
 #	citysize = 2000
 #	add_core = SPA
 #} #Fall of Tenochtitlan

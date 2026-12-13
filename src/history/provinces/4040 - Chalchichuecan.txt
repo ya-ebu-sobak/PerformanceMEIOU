@@ -4,7 +4,7 @@
 # controller = TOT
 # add_core = TOT
 
-capital = "Chalchichuecan"
+#capital = "Chalchichuecan"
 trade_goods = maize
 culture = totonac
 religion = cocijo
@@ -30,13 +30,13 @@ discovered_by = mesoamerican
 }
 #1518.4.8 = {
 #	discovered_by = SPA
-#	capital = "San Juan de Ulua"
+#	#capital = "San Juan de Ulua"
 #} # juan de grijalva
 #1519.4.22 = {
 #	owner = SPA
 #	controller = SPA
 #	add_core = SPA
-#	capital = "Villa Rica de la Vera Cruz"
+#	#capital = "Villa Rica de la Vera Cruz"
 #	#citysize = 200
 #	culture = castillian
 #	religion = catholic
@@ -45,7 +45,7 @@ discovered_by = mesoamerican
 #	set_province_flag = mined_goods
 #	#naval_arsenal = yes
 #	#marketplace = yes
-#	#regional_capital = yes
+#	#regional_#capital = yes
 #	is_city = yes
 #} # hernan cortès disembarked
 #1530.1.3 = {
@@ -57,7 +57,7 @@ discovered_by = mesoamerican
 #}
 #1608.1.1 = {
 #	add_core = SPA
-#	capital = "Veracruz"
+#	#capital = "Veracruz"
 #}
 #1750.1.1 = {
 #	add_core = MEX

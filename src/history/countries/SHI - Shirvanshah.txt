@@ -11,7 +11,7 @@ government_rank = 1 #SHAHDOM
 mercantilism = 10
 primary_culture = albanian
 religion = khabzeism
-technology_group = muslim
+technology_group = chinese
 capital = 3811 # Baku
 
 1000.1.1 = {

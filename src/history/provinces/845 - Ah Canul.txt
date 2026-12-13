@@ -4,7 +4,7 @@ owner = AHC
 controller = AHC
 add_core = AHC
 
-capital = "Maxcanú"
+#capital = "Maxcanú"
 trade_goods = fish
 culture = yucatecan
 religion = mayan

@@ -4,9 +4,9 @@ owner = NOR
 controller = NOR
 add_core = NOR
 
-capital = "Kirkjuvagr"
+#capital = "Kirkjuvagr"
 trade_goods = fish
-culture = caledonian
+culture = nordic
 religion = vajrayana
 
 hre = no
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -35,6 +38,7 @@ discovered_by = byzantine
 		name = "pearls_large"
 		duration = -1
 	}
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1469.1.1 = {
 #	owner = SCO
@@ -43,7 +47,7 @@ discovered_by = byzantine
 #	remove_core = NOR
 #	culture = lowland_scottish
 #	change_province_name = "Orkney"
-#	capital = "Kirkwall"
+#	#capital = "Kirkwall"
 #} # Dowry of Margaret, Daughter of Christian I of Denmark and Norway and Wife of James III of Scotland
 #1609.1.1 = {
 #	religion = reformed

@@ -53,39 +53,39 @@ Pol_Succession1 = {		 		#Birthright; The throne is passed down a line of success
 		ruler_stats_affect_legitimacy = yes
 	}
 }
-Pol_Succession2 = {				#Foreign; Those who take the throne are necessarily of an alien culture, having come from far away lands to join the ruling class.
-	icon = "mamluk_government"
-	allow_normal_conversion = yes
-	legacy_equivalent = Monarchy_Foreign
-	potential = {
-		OR = {
-			tag = MAM
-			has_reform = Pol_Succession2
-			#is_key_equal = { lhs = Pol_Succession value = 1 }
-		}
-	}
-	valid_for_nation_designer = yes
-	nation_designer_cost = 0
+# Pol_Succession2 = {				#Foreign; Those who take the throne are necessarily of an alien culture, having come from far away lands to join the ruling class.
+# 	icon = "mamluk_government"
+# 	allow_normal_conversion = yes
+# 	legacy_equivalent = Monarchy_Foreign
+# 	potential = {
+# 		OR = {
+# 			tag = MAM
+# 			has_reform = Pol_Succession2
+# 			#is_key_equal = { lhs = Pol_Succession value = 1 }
+# 		}
+# 	}
+# 	valid_for_nation_designer = yes
+# 	nation_designer_cost = 0
 	
-	lock_level_when_selected = yes
-	allow_convert = no
-	heir = no
-	foreign_slave_rulers = yes
-	is_eligible_for_hre_emperor = no
+# 	lock_level_when_selected = yes
+# 	allow_convert = no
+# 	heir = no
+# 	foreign_slave_rulers = yes
+# 	is_eligible_for_hre_emperor = no
 	
-	modifiers = {
-		monarch_military_power = 1
-		stability_cost_modifier = 0.30
-	}
-	effect = {
-		hidden_effect = { set_key = { lhs = Pol_Succession value = 1 } }
-		add_government_reform = Pol_Family2 #the ruler's wife is irrelevant in the succession regardless of religion
-	}
-	custom_attributes = {
-		dynamic_heir_claim = yes
-		ruler_stats_affect_legitimacy = yes
-	}
-}
+# 	modifiers = {
+# 		monarch_military_power = 1
+# 		stability_cost_modifier = 0.30
+# 	}
+# 	effect = {
+# 		hidden_effect = { set_key = { lhs = Pol_Succession value = 1 } }
+# 		add_government_reform = Pol_Family2 #the ruler's wife is irrelevant in the succession regardless of religion
+# 	}
+# 	custom_attributes = {
+# 		dynamic_heir_claim = yes
+# 		ruler_stats_affect_legitimacy = yes
+# 	}
+# }
 Pol_Succession3 = {					#Undefined; There are no clear rules regarding the passing of the crown, and subsequently there can always be said to be a legal heir.
 	icon = "crown"
 	allow_normal_conversion = yes

@@ -5,7 +5,7 @@ owner = ORL
 controller = ORL
 add_core = ORL
 
-capital = "Bourges"
+#capital = "Bourges"
 trade_goods = wheat
 culture = gaul
 religion = theravada
@@ -27,6 +27,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
@@ -41,6 +44,7 @@ discovered_by = muslim
 	}
 
 
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 
 #1360.10.1 = {

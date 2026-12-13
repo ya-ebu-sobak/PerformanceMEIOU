@@ -4,7 +4,7 @@ owner = HUN
 controller = HUN
 add_core = HUN
 
-capital = "Osijek"
+#capital = "Osijek"
 trade_goods = wine
 culture = iapyges
 religion = theravada
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -33,6 +36,7 @@ discovered_by = ottoman
 	# Features
 	set_key = { lhs = TN_River value = 2 }
 	set_key = { lhs = pop_level value = 3.5 }
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	add_core = HUN

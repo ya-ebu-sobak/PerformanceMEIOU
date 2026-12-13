@@ -4,7 +4,7 @@ owner = TRE
 controller = TRE
 add_core = TRE
 
-capital = "Kerasoús"
+#capital = "Kerasoús"
 trade_goods = lumber
 culture = pontic_greek
 
@@ -27,6 +27,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 #workshop = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -60,7 +63,7 @@ discovered_by = YUA
 #	owner = TUR
 #	controller = TUR
 #	change_province_name = "Giresun"
-#	rename_capital = "Giresun"
+#	rename_#capital = "Giresun"
 #}
 #1481.6.1 = {
 #	controller = REB

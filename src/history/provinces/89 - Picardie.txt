@@ -4,7 +4,7 @@ owner = HAI
 controller = HAI
 add_core = HAI
 
-capital = "Amiens"
+#capital = "Amiens"
 trade_goods = indigo
 culture = belgae
 religion = theravada
@@ -26,17 +26,14 @@ set_key = { lhs = Infra_Irrigation value = 2 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 500.1.1 = {
     add_province_triggered_modifier = land2x
-	add_permanent_province_modifier = {
-		name = Knights_Commandery_Med
-		duration = -1
-	}	
-}
-1356.1.1 = {
-	add_core = HAI
+	set_key = { lhs = NM_Ratio value = 12.000 }	
 }
 #1384.1.1 = {
 #	owner = HAI

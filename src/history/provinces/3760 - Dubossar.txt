@@ -1,10 +1,10 @@
 # 3760 - Dubossar
 
-owner = WHI
-controller = WHI
-add_core = WHI
+owner = KAL
+controller = KAL
+add_core = KAL
 
-capital = "Birzula"
+#capital = "Birzula"
 trade_goods = fish
 culture = scythian
 religion = tengri_pagan
@@ -18,6 +18,9 @@ base_manpower = 0
 is_city = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -30,6 +33,7 @@ discovered_by = ottoman
     add_province_triggered_modifier = land2x
 	set_key = { lhs = NM_Ratio value = 75.000 }
 	set_key = { lhs = Prov_TRPow value = 85.000 }
+	set_key = { lhs = starting_rural_pop_1350 value = 67.751 }
 }
 450.1.1 = {
 	# Features
@@ -39,7 +43,7 @@ discovered_by = ottoman
 	set_province_flag = silver
 }
 1356.1.1 = {
-	add_core = CRI
+	#add_core = CRI
 	#add_claim = LIT
 }
 #1362.12.25 = {
@@ -48,7 +52,7 @@ discovered_by = ottoman
 #} # Aftermath of the Battle of Blue Waters
 #1382.1.1 = {
 #	add_core = GOL
-#	remove_core = WHI
+#	remove_core = KAL
 #}
 #1399.8.12 = {
 #	owner = GOL
@@ -57,7 +61,7 @@ discovered_by = ottoman
 #1427.1.1 = {
 #	owner = CRI
 #	controller = CRI
-#	rename_capital = "Hacibey"
+#	rename_#capital = "Hacibey"
 #	change_province_name = "Hacibey"
 #}
 #1444.1.1 = {
@@ -68,7 +72,7 @@ discovered_by = ottoman
 #	controller = LIT
 #	add_core = LIT
 #	remove_core = CRI
-#	rename_capital = "Odachyk"
+#	rename_#capital = "Odachyk"
 #	change_province_name = "Dikra"
 #}
 #1501.1.1 = {
@@ -80,8 +84,8 @@ discovered_by = ottoman
 #1529.1.1 = {
 #	owner = CRI
 #	controller = CRI
-#	add_core = CRI
-#	rename_capital = "Hocabey"
+#	#add_core = CRI
+#	rename_#capital = "Hocabey"
 #	change_province_name = "Yedisan"
 #	remove_core = LIT
 #} #province alternated between the two, this makes Crimea an effective buffer
@@ -98,6 +102,6 @@ discovered_by = ottoman
 #1792.1.1 = {
 #	owner = RUS
 #	controller = RUS
-#	rename_capital = "Odessa"
+#	rename_#capital = "Odessa"
 #	change_province_name = "Novorossiya"
 #}

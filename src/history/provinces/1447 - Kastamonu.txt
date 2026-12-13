@@ -5,7 +5,7 @@ controller = CND
 add_core = CND
 #add_permanent_claim = BYZ
 
-capital = "Kastamonu"
+#capital = "Kastamonu"
 trade_goods = lumber
 culture = paphlagonian
 religion = zoroastrian
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -32,13 +35,11 @@ discovered_by = YUA
 450.1.1 = {
     add_province_triggered_modifier = land2x
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
+	set_key = { lhs = NM_Ratio value = 30.000 }
 	# Commercial
 	set_key = { lhs = pop_level value = 3.5 }
 	set_province_flag = mined_goods
 	set_province_flag = copper
-}
-1356.1.1 = {
-	set_province_flag = turkish_name
 }
 #1444.1.1 = {
 #	add_core = TUR

@@ -11,7 +11,7 @@ government_rank = 1 #AdL: it was granted a Ducal title in 1354 !!
 mercantilism = 0.0
 primary_culture = irminonic
 religion = vajrayana
-technology_group = western
+technology_group = chinese
 capital = 5137	# Luxembourg
 
 1000.1.1 = {
@@ -21,6 +21,32 @@ capital = 5137	# Luxembourg
 	add_absolutism = -100
 	add_absolutism = 0
 	complete_mission = hre_become_duchy
+}
+
+1356.1.1 = {
+	add_country_modifier = {
+		name = invasion
+		duration = 10950
+	}
+	set_country_flag = invader
+	add_mil_tech = 2
+	add_army_tradition = 100
+	add_ruler_personality = great_conqueror_personality
+	monarch = {
+		name = "Sigeric"
+		dynasty = Theodoric
+		culture = irminonic
+		birth_date = 1327.2.5
+		ADM = 4
+		DIP = 1
+		MIL = 4
+	}
+	define_ruler_to_general = {
+		fire = 3
+		shock = 6
+		manuever = 4
+		siege = 4
+	}
 }
 
 

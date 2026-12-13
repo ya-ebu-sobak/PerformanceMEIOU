@@ -1,6 +1,6 @@
 # 487 - Xamaica
 
-capital = "Xamaica"
+#capital = "Xamaica"
 trade_goods = unknown
 culture = arawak
 religion = iocauna
@@ -19,9 +19,8 @@ native_hostileness = 6
     add_province_triggered_modifier = land2x
 	# Features
 	set_province_flag = TN_Island
-	set_province_flag = TN_Harbour_Important
-	set_province_flag = TN_Natural_Important
 	set_key = { lhs = pop_level value = 2 }
+	set_province_flag = sugar
 	#set_province_flag = tribals_control_province
 }
 #1494.1.1 = {
@@ -31,7 +30,7 @@ native_hostileness = 6
 #	culture = castillian
 #	religion = catholic
 #	citysize = 350
-#	capital = "Seville"
+#	#capital = "Seville"
 #	trade_goods = sugar
 #	set_province_flag = trade_good_set
 #} # Christopher Columbus
@@ -50,7 +49,7 @@ native_hostileness = 6
 #	base_tax = 1
 #}
 #1534.1.1 = {
-#	capital = "Villa de la Vega"
+#	#capital = "Villa de la Vega"
 #}
 #1650.1.1 = { } # Earhtquakes
 #1655.1.1 = {
@@ -58,7 +57,7 @@ native_hostileness = 6
 #	controller = ENG
 #	culture = english
 #	religion = protestant #anglican
-#	capital = "Port Royal"
+#	#capital = "Port Royal"
 #	remove_core = SPA
 #} # General Venables seized the island
 #1680.1.1 = {
@@ -66,7 +65,7 @@ native_hostileness = 6
 #}
 #1685.1.1 = { } # During the British rule, Jamaica became the worlds largest sugar exporting nation
 #1693.1.1 = {
-#	capital = "Kingston"
+#	#capital = "Kingston"
 #}
 #1700.1.1 = { } # African slave labor
 #1707.5.12 = {

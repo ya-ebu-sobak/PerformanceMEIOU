@@ -866,6 +866,19 @@ Startup_LandSizeBoosts = {
 		}
 		multiply_key = { lhs = Land_Size value = 0.8 }
 	}
+	if = { # performance shit
+		limit = {
+			OR = {
+				province_id = 491
+				province_id = 2596
+				province_id = 3516
+				province_id = 5240
+				province_id = 747
+				province_id = 1540
+			}
+		}
+		multiply_key = { lhs = Land_Size value = 1.5 }
+	}
 }
 StartUp_SimMerchants = {
 	# South Sea
@@ -2216,7 +2229,7 @@ StartUp_SimMerchants = {
 	}
 	1402 = { #Aegean
 		add_trade_modifier = {
-			who = THD
+			who = BSP
 			duration = 2
 			power = 1
 			key = trade_capital
@@ -2621,7 +2634,7 @@ StartUp_SimMerchants = {
 	}
 	2612 = { #Lower Danube
 		add_trade_modifier = {
-			who = HAB
+			who = LAN
 			duration = 2
 			power = 1
 			key = trade_capital
@@ -2670,7 +2683,7 @@ StartUp_SimMerchants = {
 	}
 	83 = { #Upper Danube
 		add_trade_modifier = {
-			who = HAB
+			who = LAN
 			duration = 2
 			power = 1
 			key = trade_capital

@@ -6,9 +6,8 @@ graphical_culture = westerngfx
 color = { 58 85 130 }
 
 historical_idea_groups = {
-	economic_ideas
-	standing_army_ideas
-	administrative_ideas
+	fortification_ideas
+	trade_ideas
 }
 
 historical_units = { #Dutch group

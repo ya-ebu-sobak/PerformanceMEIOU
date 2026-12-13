@@ -12,7 +12,7 @@ mercantilism = 0.0
 primary_culture = achaean
 
 #add_accepted_culture = pontic
-technology_group = western
+technology_group = eastern
 unit_type = eastern
 religion = lollard
 capital = 145	# Nafplio

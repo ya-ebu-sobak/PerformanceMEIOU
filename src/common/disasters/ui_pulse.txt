@@ -1,0 +1,67 @@
+pop_display_pulse_system = {
+	potential = {
+		tag = AAA
+	}
+	
+	can_start = {
+		always = yes
+	}
+	
+	can_stop = {
+		always = no
+	}
+	
+	progress = {
+		modifier = {
+			factor = 100
+			
+			always = yes
+		}
+	}
+	
+	can_end = {
+		always = no
+	}
+	
+	on_monthly = {
+		trigger_switch = {
+			on_trigger = is_month
+			
+			11 = { # December
+
+			}
+			10 = { # November
+
+			}
+			09 = { # October
+
+			}
+			08 = { # September
+
+			}
+			07 = { # August
+
+			}
+			06 = { # July
+
+			}
+			05 = { # June
+
+			}
+			04 = { # May
+
+			}
+			03 = { # April
+
+			}
+			02 = { # March
+				
+			}
+			01 = { # February
+				country_event = { id = ui_event.2 days = 30 } # update
+			}
+			00 = { # January
+			}
+		}
+	}
+}

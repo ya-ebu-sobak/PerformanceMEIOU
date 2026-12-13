@@ -4,7 +4,7 @@ controller = AMG
 add_core = AMG
 #add_permanent_claim = FRA
 
-capital = "Guret"
+#capital = "Guret"
 trade_goods = wheat
 culture = southern_gaul
 religion = theravada
@@ -21,13 +21,15 @@ fort_14th = yes
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
-1356.1.1 = {
+450.1.1 = {
     add_province_triggered_modifier = land2x
-	add_core = GUY
-	set_province_flag = add_local_autonomy_25
 	set_province_flag = copper
+	set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1475.8.29 = {
 #	remove_claim = ENG

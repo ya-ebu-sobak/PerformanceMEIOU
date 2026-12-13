@@ -4,9 +4,9 @@ owner = ARB
 controller = ARB
 add_core = ARB
 
-capital = "Girgenti"
+#capital = "Girgenti"
 trade_goods = wheat
-culture = sicels
+culture = italiote
 religion = lollard
 
 hre = no
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -104,7 +107,7 @@ discovered_by = ottoman
 	set_key = { lhs = starting_rural_pop_1300 value = 36.195 }
 	set_key = { lhs = starting_urban_pop_1300 value = 36.000 }
 	set_key = { lhs = starting_rural_pop_1350 value = 120.555 }
-	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
+	set_key = { lhs = starting_urban_pop_1350 value = 28.000 }
 	set_key = { lhs = starting_rural_pop_1400 value = 29.909 }
 	set_key = { lhs = starting_urban_pop_1400 value = 26.000 }
 	set_key = { lhs = starting_rural_pop_1450 value = 34.194 }

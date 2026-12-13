@@ -8,6 +8,7 @@ default_monarchy = {
 		3 = KINGDOM
 		4 = GREAT_KINGDOM
 		5 = EMPIRE
+		6 = EMPIRE
 	}
 
 	ruler_male = {
@@ -16,6 +17,7 @@ default_monarchy = {
 		3 = KING
 		4 = KING
 		5 = EMPEROR
+		6 = EMPEROR
 	}
 
 	ruler_female = {
@@ -24,9 +26,8 @@ default_monarchy = {
 		3 = QUEEN
 		4 = QUEEN
 		5 = EMPRESS
+		6 = EMPRESS
 	}
-
-	government_reform = monarchy_mechanic
 
 	trigger = {
 		government = monarchy
@@ -48,6 +49,7 @@ default_tribe = {
 		3 = CHIEF
 		4 = GREAT_CHIEF
 		5 = GREAT_CHIEF
+		6 = GREAT_CHIEF
 	}
 
 	ruler_female = {
@@ -56,9 +58,8 @@ default_tribe = {
 		3 = CHIEFNESS
 		4 = GREAT_CHIEFNESS
 		5 = GREAT_CHIEFNESS
+		6 = GREAT_CHIEFNESS
 	}
-
-	government_reform = tribe_mechanic
 
 	trigger = {
 		government = tribal
@@ -80,6 +81,7 @@ default_native = {
 		3 = CHIEF
 		4 = GREAT_CHIEF
 		5 = GREAT_CHIEF
+		6 = GREAT_CHIEF
 	}
 
 	ruler_female = {
@@ -88,6 +90,7 @@ default_native = {
 		3 = CHIEFNESS
 		4 = GREAT_CHIEFNESS
 		5 = GREAT_CHIEFNESS
+		6 = GREAT_CHIEFNESS
 	}
 
 	government_reform = native_basic_reform
@@ -97,37 +100,33 @@ default_native = {
 	}
 }
 
-default_oligarchy = {
-	rank = {
-		1 = CITY
-		2 = OLIGARCHY
-		3 = OLIGARCHY
-		4 = GREAT_OLIGARCHY
-		4 = EMPIRE
-	}
+# default_oligarchy = {
+# 	rank = {
+# 		1 = CITY
+# 		2 = OLIGARCHY
+# 		3 = OLIGARCHY
+# 		4 = GREAT_OLIGARCHY
+# 		4 = EMPIRE
+# 	}
 
-	ruler_male = {
-		1 = CONSUL
-		2 = CONSUL
-		3 = CONSUL
-		4 = GRAND_CONSUL
-		5 = GREAT_CONSUL
-	}
+# 	ruler_male = {
+# 		1 = CONSUL
+# 		2 = CONSUL
+# 		3 = CONSUL
+# 		4 = GRAND_CONSUL
+# 		5 = GREAT_CONSUL
+# 		6 = GREAT_CONSUL
+# 	}
 
-	ruler_female = {
-		1 = CONSULESS
-		2 = CONSULESS
-		3 = CONSULESS
-		4 = GRAND_CONSULESS
-		5 = GREAT_CONSULESS
-	}
-
-	government_reform = theocracy_mechanic
-
-	trigger = {
-		government = theocracy
-	}
-}
+# 	ruler_female = {
+# 		1 = CONSULESS
+# 		2 = CONSULESS
+# 		3 = CONSULESS
+# 		4 = GRAND_CONSULESS
+# 		5 = GREAT_CONSULESS
+# 		6 = GREAT_CONSULESS
+# 	}
+# }
 
 default_republic = {
 	rank = {
@@ -136,6 +135,7 @@ default_republic = {
 		3 = REPUBLIC
 		4 = GREAT_REPUBLIC
 		5 = EMPIRE
+		6 = EMPIRE
 	}
 
 	ruler_male = {
@@ -144,6 +144,7 @@ default_republic = {
 		3 = CONSUL
 		4 = GRAND_CONSUL
 		5 = GREAT_CONSUL
+		6 = GREAT_CONSUL
 	}
 
 	ruler_female = {
@@ -152,10 +153,8 @@ default_republic = {
 		3 = CONSULESS
 		4 = GRAND_CONSULESS
 		5 = GREAT_CONSULESS
+		6 = GREAT_CONSULESS
 	}
-
-	government_reform = republic_mechanic
-
 	trigger = {
 		government = republic
 	}

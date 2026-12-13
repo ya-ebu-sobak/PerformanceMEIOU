@@ -24,22 +24,6 @@ nummo_rebels = {
 	spawn_chance = {
 		factor = 1
 		modifier = {
-			factor = 2
-			owner = {
-				NOT = {
-					nummo = -2
-				}
-			}
-		}
-		modifier = {
-			factor = 2
-			owner = {
-				NOT = {
-					nummo = 0
-				}
-			}
-		}
-		modifier = {
 			factor = 0.5
 			owner = {
 				nummo = 1
@@ -74,6 +58,37 @@ nummo_rebels = {
 			has_province_modifier = religious_autonomy
 		}
 		modifier = {
+			factor = 0.5
+			is_overseas = yes
+		}
+		modifier = {
+			has_province_modifier = religious_uprising_cooldown
+			factor = 0.1
+		}
+		modifier = {
+			factor = 2
+			owner = {
+				NOT = {
+					nummo = -2
+				}
+			}
+		}
+		modifier = {
+			factor = 2
+			owner = {
+				NOT = {
+					nummo = 0
+				}
+			}
+		}
+		# modifier = {
+		# 	owner = {
+		# 		has_country_flag = religious_turmoil_nummo
+		# 	}
+		# 	has_province_modifier = heretic_bastion
+		# 	factor = 10
+		# }
+		modifier = {
 			factor = 50
 			has_missionary = yes
 			religion = nummo
@@ -85,13 +100,6 @@ nummo_rebels = {
 				religion = nummo
 			}
 		}
-		# modifier = {
-		# 	owner = {
-		# 		has_country_flag = religious_turmoil_nummo
-		# 	}
-		# 	has_province_modifier = heretic_bastion
-		# 	factor = 10
-		# }
 		modifier = {
 			factor = 1.4
 			owner = {
@@ -123,10 +131,6 @@ nummo_rebels = {
 					religious_unity = 0.20
 				}
 			}
-		}
-		modifier = {
-			factor = 0.5
-			is_overseas = yes
 		}
 		modifier = {
 			factor = 1.4
@@ -165,10 +169,6 @@ nummo_rebels = {
 		modifier = {
 			has_province_modifier = fanatics_organizing
 			factor = 1.4
-		}
-		modifier = {
-			has_province_modifier = religious_uprising_cooldown
-			factor = 0.1
 		}
 	}
 	movement_evaluation = {
@@ -298,6 +298,15 @@ nummo_rebels = {
 					duration = 7300
 					hidden = yes
 				}
+			}
+		}
+		if = {
+			limit = {
+				tag = MAM
+			}
+			country_event = {
+				id = perflavour.181
+				days = 5
 			}
 		}
 		# if = {

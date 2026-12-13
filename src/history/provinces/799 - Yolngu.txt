@@ -1,6 +1,6 @@
 # 799 - Yolngu
 
-capital = "Yolngu"
+#capital = "Yolngu"
 trade_goods = unknown #grain
 culture = aboriginal
 religion = australian_pagan

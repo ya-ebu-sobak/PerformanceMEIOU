@@ -1,6 +1,6 @@
 # 798 - Chuquimayo
 
-capital = "Chinchipe"
+#capital = "Chinchipe"
 trade_goods = unknown
 culture = kanari
 religion = inti
@@ -68,7 +68,7 @@ discovered_by = south_american
 #	controller = SPA
 #	culture = castillian
 #	religion = catholic
-#	capital = "Chachapoyas"
+#	#capital = "Chachapoyas"
 #}
 #1541.1.1 = {
 #	unrest = 6

@@ -1,0 +1,1078 @@
+namespace = fenor
+namespace = fegerm
+
+country_event = {
+    id = fenor.1 # choice of nords
+    title = fenor.1.t
+    desc = fenor.1.d
+    is_triggered_only = yes
+    picture = asatru_althing_chiefs
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        tag = NOR
+		is_year = 1358
+    }
+
+    option = { # join our brothers! south awaits!
+		name = fenor.1.a
+		trigger = {
+			NOT = {
+				has_global_flag = invaders_disabled
+			}
+		}
+        set_country_flag = invader
+        add_country_modifier = {
+            name = invasion
+            duration = 18250
+        }
+		define_ruler = {
+			culture = nordic
+			ADM = 2
+			DIP = 3
+			MIL = 6
+			age = 32
+			claim = 100
+		}
+		add_ruler_personality = great_conqueror_personality
+		set_country_flag = nords_invaders
+		ai_chance = {
+            factor = 50
+        }
+		define_ruler_to_general = {
+			fire = 3
+			shock = 8
+			manuever = 8
+			siege = 4
+		}
+		add_army_tradition = 50
+		add_historical_friend = ENG
+		ENG = {
+			add_historical_friend = ROOT
+		}
+    }
+
+    option = { # we will follow the footsteps of our forefathers, to the west!
+		name = fenor.1.b
+		add_idea_group = exploration_ideas
+		define_ruler = {
+			name = "Leifur"
+			dynasty = "Eiriksson"
+			culture = nordic
+			ADM = 4
+			DIP = 6
+			MIL = 3
+			age = 25
+			claim = 100
+		}
+		add_ruler_personality = navigator_personality
+		add_ruler_personality = expansionist_personality
+		set_country_flag = nords_settlers
+		set_country_flag = no_colonial_nations
+		ai_chance = {
+            factor = 20
+        }
+    }
+
+	option = { # we're fine as we are
+		name = fenor.1.c
+		add_stability = 1
+		define_ruler = {
+			adm = 5
+			dip = 3
+			mil = 2
+		}
+		ai_chance = {
+            factor = 30
+        }
+	}
+}
+
+
+
+country_event = {
+	id = fenor.2 # colonial culture
+    title = fenor.2.t
+    desc = fenor.2.d
+    is_triggered_only = yes
+    picture = COLONIZATION_eventPicture
+    fire_only_once = yes
+    major = yes
+
+	trigger = {
+		has_country_flag = nords_settlers
+		num_of_owned_provinces_with = {
+			value = 15
+			NOT = { culture = ROOT }
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+	}
+
+	option = { # we can live together
+		name = fenor.2.a
+		set_country_flag = integrating_americans
+		add_stability = 1
+		custom_tooltip = integrating_americans_tt
+		add_accepted_culture_or_dip_power = {
+			culture = tenochlandic
+			free = yes
+		}
+		add_accepted_culture_or_dip_power = {
+			culture = jormungandian
+			free = yes
+		}
+		add_accepted_culture_or_dip_power = {
+			culture = sunnlandish
+			free = yes
+		}
+		add_accepted_culture_or_dip_power = {
+			culture = stromlandic
+			free = yes
+		}
+		add_country_modifier = {
+			name = american_future
+			duration = -1
+		}
+	}
+
+	option = { # their lands and future are ours
+		name = fenor.2.b
+		add_army_tradition_or_mil_power = {
+			amount = 25
+		}
+	}
+}
+
+country_event = {
+	id = fenor.3 # first heavy ship
+    title = fenor.3.t
+    desc = fenor.3.d
+    is_triggered_only = yes
+    picture = NAVAL_MILITARY_eventPicture
+    fire_only_once = yes
+    major = yes
+	
+	trigger = {
+		culture_group = germanic_group
+		num_of_heavy_ship = 1
+	}
+
+	option = { # whatever naval god is with us
+		name = fenor.3.a
+		add_navy_tradition = 25
+		add_prestige_or_monarch_power = {
+            amount = 25
+        }
+	}
+
+	option = { # more to come!
+		name = fenor.3.b
+		add_country_modifier = {
+			name = norse_shipbuilding
+			duration = 5475
+		}
+	}
+
+}
+
+country_event = { # relations with the south
+	id = fegerm.1
+    title = fegerm.1.t
+    desc = fegerm.1.d
+    is_triggered_only = yes
+    picture = NAVAL_MILITARY_eventPicture
+    fire_only_once = yes
+    #major = yes
+
+	trigger = {
+		tag = WIN
+		has_country_flag = invader_had_collapse_event
+		is_year = 1400
+		is_at_war = no
+		total_development = 80
+	}
+
+	option = { # trade
+		name = fegerm.1.a
+		add_country_modifier = {
+			name = trading_with_south
+			duration = 36500
+		}
+		add_dip_power = 100
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=25 }
+	}
+
+	option = { # raid
+		name = fegerm.1.b
+		add_country_modifier = {
+			name = raiding_south
+			duration = 36500
+		}
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=TR Amount=25 }
+		add_mil_power = 100
+		random_owned_province = {
+			limit = {
+				has_port = yes
+				check_key = { lhs = RE_Total value = 0.001 }
+			}
+			add_unit_construction = {
+				type = transport
+				amount = 2
+				speed = 1
+				cost = 0
+			}
+		}
+		random_owned_province = {
+			limit = {
+				has_port = yes
+				check_key = { lhs = RE_Total value = 0.001 }
+			}
+			add_unit_construction = {
+				type = transport
+				amount = 2
+				speed = 1
+				cost = 0
+			}
+		}
+		random_owned_province = {
+			limit = {
+				has_port = yes
+				check_key = { lhs = RE_Total value = 0.001 }
+			}
+			add_unit_construction = {
+				type = transport
+				amount = 2
+				speed = 1
+				cost = 0
+			}
+		}
+		random_owned_province = {
+			limit = {
+				has_port = yes
+				check_key = { lhs = RE_Total value = 0.001 }
+			}
+			add_unit_construction = {
+				type = transport
+				amount = 2
+				speed = 1
+				cost = 0
+			}
+		}
+		random_owned_province = {
+			limit = {
+				has_port = yes
+				check_key = { lhs = RE_Total value = 0.001 }
+			}
+			add_unit_construction = {
+				type = transport
+				amount = 2
+				speed = 1
+				cost = 0
+			}
+		}
+	}
+}
+
+country_event = { # ingaevones in britain
+	id = fegerm.2
+    title = fegerm.2.t
+    desc = fegerm.2.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    fire_only_once = yes
+
+	trigger = {
+		num_of_owned_provinces_with = {
+			value = 3
+			culture = ingaevones
+			Legalism = 100
+		}
+	}
+
+	option = {
+		name = fegerm.2.a
+		every_province = {
+			limit = {
+				culture = ingaevones
+				superregion = british_isles_superregion
+			}
+			change_culture = anglisk
+		}
+		every_country = {
+			limit = { ruler_culture = ingaevones }
+			set_ruler_culture = anglisk
+		}
+		every_country = {
+			limit = { heir_culture = ingaevones }
+			set_heir_culture = anglisk
+		}
+		every_country = {
+			limit = { primary_culture = ingaevones }
+			change_primary_culture = anglisk
+		}
+	}
+
+	option = {
+		name = fegerm.2.b
+		trigger = { NOT = { accepted_culture = anglisk } }
+		every_province = {
+			limit = {
+				culture = ingaevones
+				superregion = british_isles_superregion
+			}
+			change_culture = anglisk
+		}
+		every_country = {
+			limit = { ruler_culture = ingaevones }
+			set_ruler_culture = anglisk
+		}
+		every_country = {
+			limit = { heir_culture = ingaevones }
+			set_heir_culture = anglisk
+		}
+		every_country = {
+			limit = { primary_culture = ingaevones }
+			change_primary_culture = anglisk
+		}
+		add_dip_power = -100
+		add_accepted_culture = anglisk
+	}
+}
+
+country_event = { # irminons in italy
+	id = fegerm.3
+    title = fegerm.3.t
+    desc = fegerm.3.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    fire_only_once = yes
+
+	trigger = {
+		num_of_owned_provinces_with = {
+			value = 3
+			culture = irminonic
+			Legalism = 100
+		}
+	}
+
+	option = {
+		name = fegerm.3.a
+		every_province = {
+			limit = {
+				culture = irminonic
+				superregion = italy_superregion
+			}
+			change_culture = ostrogothic
+		}
+		every_country = {
+			limit = { ruler_culture = irminonic }
+			set_ruler_culture = ostrogothic
+		}
+		every_country = {
+			limit = { heir_culture = irminonic }
+			set_heir_culture = ostrogothic
+		}
+		every_country = {
+			limit = { primary_culture = irminonic }
+			change_primary_culture = ostrogothic
+		}
+	}
+
+	option = {
+		name = fegerm.3.b
+		trigger = { NOT = { accepted_culture = ostrogothic } }
+		every_province = {
+			limit = {
+				culture = irminonic
+				superregion = italy_superregion
+			}
+			change_culture = ostrogothic
+		}
+		every_country = {
+			limit = { ruler_culture = irminonic }
+			set_ruler_culture = ostrogothic
+		}
+		every_country = {
+			limit = { heir_culture = irminonic }
+			set_heir_culture = ostrogothic
+		}
+		every_country = {
+			limit = { primary_culture = irminonic }
+			change_primary_culture = ostrogothic
+		}
+		add_dip_power = -100
+		add_accepted_culture = ostrogothic
+	}
+}
+
+country_event = { # irminons in gaul
+	id = fegerm.4
+    title = fegerm.4.t
+    desc = fegerm.4.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    fire_only_once = yes
+
+	trigger = {
+		num_of_owned_provinces_with = {
+			value = 3
+			culture = irminonic
+			Legalism = 100
+		}
+	}
+
+	option = {
+		name = fegerm.4.a
+		every_province = {
+			limit = {
+				culture = irminonic
+				superregion = france_superregion
+			}
+			change_culture = frankish
+		}
+		every_country = {
+			limit = { ruler_culture = irminonic }
+			set_ruler_culture = frankish
+		}
+		every_country = {
+			limit = { heir_culture = irminonic }
+			set_heir_culture = frankish
+		}
+		every_country = {
+			limit = { primary_culture = irminonic }
+			change_primary_culture = frankish
+		}
+	}
+
+	option = {
+		name = fegerm.4.b
+		trigger = { NOT = { accepted_culture = frankish } }
+		every_province = {
+			limit = {
+				culture = irminonic
+				superregion = france_superregion
+			}
+			change_culture = frankish
+		}
+		every_country = {
+			limit = { ruler_culture = irminonic }
+			set_ruler_culture = frankish
+		}
+		every_country = {
+			limit = { heir_culture = irminonic }
+			set_heir_culture = frankish
+		}
+		every_country = {
+			limit = { primary_culture = irminonic }
+			change_primary_culture = frankish
+		}
+		add_dip_power = -100
+		add_accepted_culture = frankish
+	}
+}
+
+country_event = { # istvaeonic in gaul
+	id = fegerm.5
+    title = fegerm.5.t
+    desc = fegerm.5.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    fire_only_once = yes
+
+	trigger = {
+		num_of_owned_provinces_with = {
+			value = 3
+			culture = istvaeonic
+			Legalism = 100
+		}
+	}
+
+	option = {
+		name = fegerm.5.a
+		every_province = {
+			limit = {
+				culture = istvaeonic
+				superregion = france_superregion
+			}
+			change_culture = escionic
+		}
+		every_country = {
+			limit = { ruler_culture = istvaeonic }
+			set_ruler_culture = escionic
+		}
+		every_country = {
+			limit = { heir_culture = istvaeonic }
+			set_heir_culture = escionic
+		}
+		every_country = {
+			limit = { primary_culture = istvaeonic }
+			change_primary_culture = escionic
+		}
+	}
+
+	option = {
+		name = fegerm.5.b
+		trigger = { NOT = { accepted_culture = escionic } }
+		every_province = {
+			limit = {
+				culture = istvaeonic
+				superregion = france_superregion
+			}
+			change_culture = escionic
+		}
+		every_country = {
+			limit = { ruler_culture = istvaeonic }
+			set_ruler_culture = escionic
+		}
+		every_country = {
+			limit = { heir_culture = istvaeonic }
+			set_heir_culture = escionic
+		}
+		every_country = {
+			limit = { primary_culture = istvaeonic }
+			change_primary_culture = escionic
+		}
+		add_dip_power = -100
+		add_accepted_culture = escionic
+	}
+}
+
+country_event = { # istvaeonic in italy
+	id = fegerm.6
+    title = fegerm.6.t
+    desc = fegerm.6.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    fire_only_once = yes
+
+	trigger = {
+		num_of_owned_provinces_with = {
+			value = 3
+			culture = istvaeonic
+			Legalism = 100
+		}
+	}
+
+	option = {
+		name = fegerm.6.a
+		every_province = {
+			limit = {
+				culture = istvaeonic
+				superregion = italy_superregion
+			}
+			change_culture = teutonic
+		}
+		every_country = {
+			limit = { ruler_culture = istvaeonic }
+			set_ruler_culture = teutonic
+		}
+		every_country = {
+			limit = { heir_culture = istvaeonic }
+			set_heir_culture = teutonic
+		}
+		every_country = {
+			limit = { primary_culture = istvaeonic }
+			change_primary_culture = teutonic
+		}
+	}
+
+	option = {
+		name = fegerm.6.b
+		trigger = { NOT = { accepted_culture = teutonic } }
+		every_province = {
+			limit = {
+				culture = istvaeonic
+				superregion = italy_superregion
+			}
+			change_culture = teutonic
+		}
+		every_country = {
+			limit = { ruler_culture = istvaeonic }
+			set_ruler_culture = teutonic
+		}
+		every_country = {
+			limit = { heir_culture = istvaeonic }
+			set_heir_culture = teutonic
+		}
+		every_country = {
+			limit = { primary_culture = istvaeonic }
+			change_primary_culture = teutonic
+		}
+		add_dip_power = -100
+		add_accepted_culture = teutonic
+	}
+}
+
+country_event = { # ingaevones in gaul
+	id = fegerm.7
+    title = fegerm.7.t
+    desc = fegerm.7.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    fire_only_once = yes
+
+	trigger = {
+		num_of_owned_provinces_with = {
+			value = 3
+			culture = ingaevones
+			Legalism = 100
+		}
+	}
+
+	option = {
+		name = fegerm.7.a
+		every_province = {
+			limit = {
+				culture = ingaevones
+				superregion = france_superregion
+				NOT = { region = low_countries_region }
+			}
+			change_culture = neustrian
+		}
+		every_country = {
+			limit = { ruler_culture = ingaevones }
+			set_ruler_culture = neustrian
+		}
+		every_country = {
+			limit = { heir_culture = ingaevones }
+			set_heir_culture = neustrian
+		}
+		every_country = {
+			limit = { primary_culture = ingaevones }
+			change_primary_culture = neustrian
+		}
+	}
+
+	option = {
+		name = fegerm.7.b
+		trigger = { NOT = { accepted_culture = neustrian } }
+		every_province = {
+			limit = {
+				culture = ingaevones
+				superregion = france_superregion
+				NOT = { region = low_countries_region }
+			}
+			change_culture = neustrian
+		}
+		every_country = {
+			limit = { ruler_culture = ingaevones }
+			set_ruler_culture = neustrian
+		}
+		every_country = {
+			limit = { heir_culture = ingaevones }
+			set_heir_culture = neustrian
+		}
+		every_country = {
+			limit = { primary_culture = ingaevones }
+			change_primary_culture = neustrian
+		}
+		add_dip_power = -100
+		add_accepted_culture = neustrian
+	}
+}
+
+country_event = { # frisians in frisia
+	id = fegerm.11
+    title = fegerm.11.t
+    desc = fegerm.11.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    fire_only_once = yes
+
+	trigger = {
+		num_of_owned_provinces_with = {
+			value = 3
+			region = low_countries_region
+			culture = ingaevones
+			Legalism = 100
+		}
+	}
+
+	option = {
+		name = fegerm.11.a
+		every_province = {
+			limit = {
+				culture = ingaevones
+				OR = {
+					owned_by = FRI
+					region = low_countries_region
+				}
+			}
+			change_culture = frisian
+		}
+		every_country = {
+			limit = {
+				capital_scope = { region = low_countries_region }
+				ruler_culture = ingaevones
+			}
+			set_ruler_culture = frisian
+		}
+		every_country = {
+			limit = {
+				capital_scope = { region = low_countries_region }
+				ruler_culture = ingaevones
+			}
+			set_heir_culture = frisian
+		}
+		every_country = {
+			limit = {
+				capital_scope = { region = low_countries_region }
+				primary_culture = ingaevones
+			}
+			change_primary_culture = frisian
+		}
+	}
+
+	option = {
+		name = fegerm.11.b
+		trigger = { NOT = { accepted_culture = frisian } }
+		every_province = {
+			limit = {
+				culture = ingaevones
+				OR = {
+					owned_by = FRI
+					region = low_countries_region
+				}
+			}
+			change_culture = frisian
+		}
+		every_country = {
+			limit = {
+				capital_scope = { region = low_countries_region }
+				ruler_culture = ingaevones
+			}
+			set_ruler_culture = frisian
+		}
+		every_country = {
+			limit = {
+				capital_scope = { region = low_countries_region }
+				ruler_culture = ingaevones
+			}
+			set_heir_culture = frisian
+		}
+		every_country = {
+			limit = {
+				capital_scope = { region = low_countries_region }
+				primary_culture = ingaevones
+			}
+			change_primary_culture = frisian
+		}
+		add_dip_power = -100
+		add_accepted_culture = frisian
+	}
+}
+
+country_event = { # Saxsland
+	id = fegerm.8
+    title = fegerm.8.t
+    desc = fegerm.8.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    fire_only_once = yes
+
+	trigger = {
+		primary_culture = saxonic
+		capital_scope = {
+			superregion = british_isles_superregion
+		}
+		num_of_owned_provinces_with = {
+			culture_group = germanic_group
+			Legalism = 100
+			value = 15
+		}
+	}
+
+	option = { # change name to Konungriki Saxsland
+		name = fegerm.8.a 
+		override_country_name = SAXSL
+		trigger = {
+			any_owned_province = {
+				culture = saxonic
+			}
+		}
+	}
+
+	option = { # change name to Konungriki Nordregr
+		name = fegerm.8.b
+		override_country_name = NORDR
+		trigger = {
+			any_owned_province = {
+				culture = nordic
+			}
+		}
+	}
+
+	option = { # change name to Engla Cyningriki
+		name = fegerm.8.c
+		override_country_name = ENGLA
+		trigger = {
+			any_owned_province = {
+				culture = anglisk
+			}
+		}
+	}
+
+	option = { # dont change
+		name = fegerm.8.e
+	}
+
+}
+
+country_event = { # Frankland
+	id = fegerm.9
+    title = fegerm.9.t
+    desc = fegerm.9.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    fire_only_once = yes
+
+	trigger = {
+		culture_group = germanic_group
+		capital_scope = {
+			superregion = france_superregion
+		}
+		num_of_owned_provinces_with = {
+			culture_group = germanic_group
+			Legalism = 100
+			value = 15
+		}
+	}
+
+	option = { # change name to Konungriki Frankland
+		name = fegerm.9.a 
+		override_country_name = FRAN
+		trigger = {
+			any_owned_province = {
+				culture = frankish
+			}
+		}
+	}
+
+	option = { # change name to Konungriki Eskon
+		name = fegerm.9.b
+		override_country_name = ISKN
+		trigger = {
+			any_owned_province = {
+				culture = escionic
+			}
+		}
+	}
+
+	option = { # change name to Konungriki Niwiland
+		name = fegerm.9.c
+		override_country_name = NIWL
+		trigger = {
+			any_owned_province = {
+				culture = neustrian
+			}
+		}
+	}
+
+	option = { # dont change
+		name = fegerm.9.e
+	}
+
+}
+
+country_event = { # Ostrogothic Kingdom
+	id = fegerm.10
+    title = fegerm.10.t
+    desc = fegerm.10.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    fire_only_once = yes
+
+	trigger = {
+		culture_group = germanic_group
+		capital_scope = {
+			superregion = italy_superregion
+		}
+		num_of_owned_provinces_with = {
+			culture_group = germanic_group
+			Legalism = 100
+			value = 15
+		}
+	}
+
+	option = { # change name to Konungriki Ostgaut
+		name = fegerm.10.a 
+		override_country_name = OSTG
+		trigger = {
+			any_owned_province = {
+				culture = ostrogothic
+			}
+		}
+	}
+
+	option = { # change name to Konungriki Langbard
+		name = fegerm.10.b
+		override_country_name = LNGB
+		trigger = {
+			any_owned_province = {
+				culture = langobardic
+			}
+		}
+	}
+
+	option = { # change name to Konungriki Thiodland
+		name = fegerm.10.c
+		override_country_name = THIO
+		trigger = {
+			any_owned_province = {
+				culture = teutonic
+			}
+		}
+	}
+
+	option = { # dont change
+		name = fegerm.10.e
+	}
+
+}
+
+
+# country_event = { # germanic union?
+# 	id = fegerm.11
+#     title = fegerm.11.t
+#     desc = fegerm.11.d
+#     is_triggered_only = yes
+#     picture = asatru_althing_chiefs
+#     fire_only_once = yes
+# 	major = yes
+
+# 	trigger = {
+# 		WIN = {
+# 			exists = yes
+# 			has_country_flag = invader
+# 			NOT = {
+# 				has_country_modifier = invasion
+# 			}
+# 			NOT = {
+# 				war_with = WES
+# 			}
+# 			NOT = {
+# 				is_enemy = WES
+# 			}
+# 			is_at_war = no
+# 			is_subject = no
+# 		}
+# 		WES = {
+# 			exists = yes
+# 			has_country_flag = invader
+# 			NOT = {
+# 				has_country_modifier = invasion
+# 			}
+# 			NOT = {
+# 				war_with = WIN
+# 			}
+# 			NOT = {
+# 				is_enemy = WIN
+# 			}
+# 			is_at_war = no
+# 			is_subject = no
+# 		}
+# 		OR = {
+# 			ai = no
+# 			AND = {
+# 				WIN = {
+# 					ai = yes
+# 				}
+# 				WES = {
+# 					ai = yes
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = { # propose a union
+# 		name = fegerm.11.a
+# 		if = {
+# 			limit = {
+# 				tag = WIN
+# 			}
+# 			WES = {
+# 				country_event = {
+# 					id = fegerm.12
+# 					days = 15
+# 				}
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				tag = WES
+# 			}
+# 			WIN = {
+# 				country_event = {
+# 					id = fegerm.12
+# 					days = 15
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = { # we're fine as we are
+# 		name = fegerm.11.b
+# 	}
+# }
+
+# country_event = { # germanic union?
+# 	id = fegerm.12
+#     title = fegerm.12.t
+#     desc = fegerm.12.d
+#     is_triggered_only = yes
+#     picture = asatru_althing_chiefs
+#     fire_only_once = yes
+
+# 	option = { # accept
+# 		name = fegerm.12.a
+# 		FROM = {
+# 			country_event = {
+# 				id = fegerm.13
+# 				days = 15
+# 			}
+# 		}
+# 	}
+
+# 	option = { # accept
+# 		name = fegerm.12.b
+# 		FROM = {
+# 			country_event = {
+# 				id = fegerm.14
+# 				days = 15
+# 			}
+# 		}
+# 	}
+# }
+
+# country_event = { # [from] accepts
+# 	id = fegerm.13
+#     title = fegerm.13.t
+#     desc = fegerm.13.d
+#     is_triggered_only = yes
+#     picture = asatru_althing_chiefs
+#     fire_only_once = yes
+
+# 	option = { # perfect
+# 		name = fegerm.13.a
+# 		inherit = FROM
+# 	}
+# }
+
+# country_event = { # [from] refuses
+# 	id = fegerm.13
+#     title = fegerm.13.t
+#     desc = fegerm.13.d
+#     is_triggered_only = yes
+#     picture = asatru_althing_chiefs
+
+# 	option = { # perfect
+# 		name = fegerm.13.a
+# 		add_prestige = -15
+# 	}
+# }
+
+# high american tech group

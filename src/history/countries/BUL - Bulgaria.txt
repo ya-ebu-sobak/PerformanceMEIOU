@@ -8,7 +8,7 @@ add_government_reform = Pol_Centralisation1
 
 government_rank = 1 #Tsardom
 mercantilism = 0.0
-technology_group = eastern
+technology_group = chinese
 primary_culture = odrysian
 
 religion = confucianism

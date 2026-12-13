@@ -6,16 +6,7 @@ cb_tribal_raid = {
 		is_year = 1360
 		is_tribal = yes
 		is_nomad = no
-		OR = {
-			is_free_or_tributary_trigger = yes
-			overlord = { is_tribal = yes }
-			overlord = { is_nomad = yes }
-			overlord = { 
-				has_reform = Horde_MonarchyS
-				#is_key_equal = { lhs = Pol_Privileges value = 8 } 
-			}
-			is_subject_of_type = daimyo_vassal
-		}
+		is_subject = no
 		NOT = { has_country_flag = War_Block }
 	}
 	

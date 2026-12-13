@@ -4,7 +4,7 @@ owner = AHK
 controller = AHK
 add_core = AHK
 
-capital = "Ichkanzihóo"
+#capital = "Ichkanzihóo"
 trade_goods = fish
 culture = yucatecan
 religion = mayan
@@ -39,7 +39,7 @@ discovered_by = mesoamerican
 		name = urban_goods_luxury_cloth
 		duration = -1
 	}
-	set_key = { lhs = starting_rural_pop_1350 value = 47.500 }
+	set_key = { lhs = starting_rural_pop_1350 value = 85.500 }
 	set_key = { lhs = starting_urban_pop_1350 value = 9.000 }
 }
 #1517.1.1 = {
@@ -48,7 +48,7 @@ discovered_by = mesoamerican
 #1546.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Mérida"
+#	#capital = "Mérida"
 #} #Pedro de Alvanado
 #1571.1.1 = {
 #	add_core = SPA

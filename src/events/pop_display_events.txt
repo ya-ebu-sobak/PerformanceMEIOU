@@ -1,0 +1,1842 @@
+namespace = ui_event
+
+
+country_event = {
+    id = ui_event.1
+    title = ui_event1_t
+    desc = ui_event.1_d
+    is_triggered_only = yes
+    hidden = yes
+
+    trigger = {
+        ai = no
+    }
+    immediate = {
+        hidden_effect = { country_event = { id = POP_Census.994 } }
+        Nat_SumStats = yes
+        Nat_CalcRealmExpenses = yes
+		set_key = { lhs = Class_Total value = 0 }
+		set_key = { lhs = Class_TotalChange value = 0 }
+		set_key = { lhs = Class_Wealth value = 0 }
+
+		set_key = { lhs = SF_Birth value = 0 }
+		set_key = { lhs = NM_Birth value = 0 }
+		set_key = { lhs = RE_Birth value = 0 }
+		set_key = { lhs = BG_Birth value = 0 }
+		set_key = { lhs = NO_Birth value = 0 }
+		set_key = { lhs = CL_Birth value = 0 }
+
+		set_key = { lhs = BG_Promoted value = 0 }
+		set_key = { lhs = Class_RuralChange value = 0 }
+		set_key = { lhs = Class_UrbanChange value = 0 }
+
+		set_key = { lhs = SF_Wealth value = 0 }
+		set_key = { lhs = NM_Wealth value = 0 }
+		set_key = { lhs = RE_Wealth value = 0 }
+		set_key = { lhs = BG_Wealth value = 0 }
+		set_key = { lhs = NO_Wealth value = 0 }
+		set_key = { lhs = CL_Wealth value = 0 }
+
+		set_key = { lhs = SF_Total value = 0 }
+		set_key = { lhs = NM_Total value = 0 }
+		set_key = { lhs = RE_Total value = 0 }
+		set_key = { lhs = BG_Total value = 0 }
+		set_key = { lhs = NO_Total value = 0 }
+		set_key = { lhs = CL_Total value = 0 }
+		export_to_variable = { which = impatience value = average_autonomy }
+	}
+    option = {
+        name = "ui1_option"
+		every_owned_province = {
+			PREV = {
+				change_key = { lhs = Class_Total which = PREV }
+				change_key = { lhs = Class_TotalChange which = PREV }
+				change_key = { lhs = Class_Wealth which = PREV }
+
+				change_key = { lhs = SF_Birth which = PREV }
+				change_key = { lhs = RE_Birth which = PREV }
+				change_key = { lhs = NM_Birth which = PREV }
+				change_key = { lhs = BG_Birth which = PREV }
+				change_key = { lhs = NO_Birth which = PREV }
+				change_key = { lhs = CL_Birth which = PREV }
+
+				change_key = { lhs = BG_Promoted which = PREV }
+				change_key = { lhs = Class_RuralChange which = PREV }
+				change_key = { lhs = Class_UrbanChange which = PREV }
+
+				change_key = { lhs = SF_Wealth which = PREV }
+				change_key = { lhs = RE_Wealth which = PREV }
+				change_key = { lhs = NM_Wealth which = PREV }
+				change_key = { lhs = BG_Wealth which = PREV }
+				change_key = { lhs = NO_Wealth which = PREV }
+				change_key = { lhs = CL_Wealth which = PREV }
+
+				change_key = { lhs = SF_Total which = PREV }
+				change_key = { lhs = RE_Total which = PREV }
+				change_key = { lhs = NM_Total which = PREV }
+				change_key = { lhs = BG_Total which = PREV }
+				change_key = { lhs = NO_Total which = PREV }
+				change_key = { lhs = CL_Total which = PREV }
+				#divide_key = { lhs = GV_Class_UrbanR which = num_of_cities }
+			}
+		}
+    }
+}
+
+country_event = {
+    id = ui_event.2 # trigger 1st event
+    title = ui_event.2_t
+    desc = ui_event.2_d
+    is_triggered_only = yes
+    hidden = yes
+
+	immediate = {
+		every_country = {
+			limit = {
+				ai = no
+			}
+			country_event = {
+				id = ui_event.1
+			}
+		}
+	}
+
+	option = {
+		name = 123
+	}
+}
+
+country_event = {
+    id = ui_event.3 # grain dole
+    title = ui_event.3_t
+    desc = ui_event.3_d
+    is_triggered_only = yes
+    hidden = yes
+    
+    trigger = {
+        ai = no
+    }
+
+    option = {
+        name = "123"
+        set_country_flag = ProvUI_Action
+		BU_DistributeGrainFull = yes
+		Stab_Add25Percent = yes
+		add_adm_power = -30
+		log ="SYS-Politics:[GetYear]:[This.GetName]:Grain Dole Full:Commoners:+:[This.GovernmentName]"
+
+		custom_tooltip = BU_DistributeGrainFull_expl
+    }
+    after = {
+		if = {
+			limit = {
+				OR = {
+					ai = no
+					has_country_flag = ProvUI_Action
+				}
+			}
+			clr_country_flag = ProvUI_Action
+			Nat_Update = yes
+			Unrest_Update = yes
+			AI_Interactions_Recalc = yes
+		}
+	}
+}
+
+country_event = {
+    id = ui_event.4 # tax relief
+    title = ui_event.4_t
+    desc = ui_event.4_d
+    is_triggered_only = yes
+    hidden = yes
+    
+    trigger = {
+        NOT = {
+            has_country_flag = BU_TaxReliefStarted
+            has_country_modifier = BU_TaxRelief
+        }
+    }
+
+    option = {
+        name = "123"
+        log ="SYS-Politics:[GetYear]:[This.GetName]:Tax Relief:Commoners:+:[This.GovernmentName]"
+
+		set_country_flag = ProvUI_Action
+
+		# BU_TaxRelief = yes
+		# BrutusY: Instead of immediately applying the timed modifier
+		# We will first set the BU_TaxReliefStarted flag
+		# In the province tax calculation, the flag will first be checked
+		# So that the timed modifier is applied in sync with tax cycle
+		
+		set_country_flag = BU_TaxReliefStarted
+		
+		Stab_Add50Percent = yes
+		add_adm_power = -20
+		Pol_ChangeRelationsEliteStateTooltip = { val=10 }	
+		
+		custom_tooltip = BU_TaxRelief_expl
+    }
+    after = {
+		if = {
+			limit = {
+				OR = {
+					ai = no
+					has_country_flag = ProvUI_Action
+				}
+			}
+			clr_country_flag = ProvUI_Action
+			Nat_Update = yes
+			Unrest_Update = yes
+			AI_Interactions_Recalc = yes
+		}
+	}
+}
+
+country_event = {
+    id = ui_event.5 # state reach
+    title = ui_event.5_t
+    desc = ui_event.5_d
+    is_triggered_only = yes
+    hidden = yes
+    
+    trigger = {
+        ai = no
+    }
+
+    option = {
+        name = "123"
+        log ="SYS-Politics:[GetYear]:[This.GetName]:Increase State Reach:Bureaucrats:+:[This.GovernmentName]"
+
+		set_country_flag = ProvUI_Action
+		BU_Develop = yes
+		add_adm_power = -20
+		add_mil_power = -5
+		Pol_FacInfReactPos = { Fac=BU }
+		Pol_ProvStabSet7 = { Prov=BU }
+		
+		if = {
+			limit = { Fac_HasTR = yes }
+			Pol_FacInfReact = {Fac=TR}
+			Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=TR Amount=-5 }
+		}
+
+		custom_tooltip = Rights_LB
+		custom_tooltip = Rights_EveryProvince
+		if = { 
+			limit = {has_idea = bureaucracy_ideas_7}
+			custom_tooltip = BU_Develop_effect_BU_idea
+		}
+		else = {
+			custom_tooltip = BU_Develop_effect
+		}
+		add_corruption = 2.5
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BU Amount=2.5 }
+
+		custom_tooltip = BU_Develop_expl
+
+		hidden_effect = {
+			change_key = { lhs = BU_Favors value = 1 }
+		}
+    }
+    after = {
+		if = {
+			limit = {
+				OR = {
+					ai = no
+					has_country_flag = ProvUI_Action
+				}
+			}
+			clr_country_flag = ProvUI_Action
+			Nat_Update = yes
+			Unrest_Update = yes
+			AI_Interactions_Recalc = yes
+		}
+	}
+}
+
+country_event = {
+    id = ui_event.6 # grain dole forever
+    title = ui_event.3_t
+    desc = ui_event.3_d
+    is_triggered_only = yes
+    hidden = yes
+    
+    trigger = {
+        ai = no
+        has_country_flag = grain_forever_full
+    }
+
+    option = {
+        name = "123"
+        set_country_flag = ProvUI_Action
+		BU_DistributeGrainFull = yes
+		Stab_Add25Percent = yes
+		add_adm_power = -30
+		log ="SYS-Politics:[GetYear]:[This.GetName]:Grain Dole Full:Commoners:+:[This.GovernmentName]"
+
+		custom_tooltip = BU_DistributeGrainFull_expl
+
+        country_event = {
+            id = ui_event.6 # grain dole forever
+            days = 1096
+        }
+    }
+    after = {
+		if = {
+			limit = {
+				OR = {
+					ai = no
+					has_country_flag = ProvUI_Action
+				}
+			}
+			clr_country_flag = ProvUI_Action
+			Nat_Update = yes
+			Unrest_Update = yes
+			AI_Interactions_Recalc = yes
+		}
+	}
+}
+
+country_event = {
+    id = ui_event.7 # tax forever
+    title = ui_event.4_t
+    desc = ui_event.4_d
+    is_triggered_only = yes
+    hidden = yes
+    
+    trigger = {
+        NOT = {
+            has_country_flag = BU_TaxReliefStarted
+            has_country_modifier = BU_TaxRelief
+        }
+        has_country_flag = tax_forever
+    }
+
+    option = {
+        name = "123"
+        log ="SYS-Politics:[GetYear]:[This.GetName]:Tax Relief:Commoners:+:[This.GovernmentName]"
+
+		set_country_flag = ProvUI_Action
+
+		# BU_TaxRelief = yes
+		# BrutusY: Instead of immediately applying the timed modifier
+		# We will first set the BU_TaxReliefStarted flag
+		# In the province tax calculation, the flag will first be checked
+		# So that the timed modifier is applied in sync with tax cycle
+		
+		set_country_flag = BU_TaxReliefStarted
+		
+		Stab_Add50Percent = yes
+		add_adm_power = -20
+		Pol_ChangeRelationsEliteStateTooltip = { val=10 }	
+		
+		custom_tooltip = BU_TaxRelief_expl
+
+        country_event = {
+            id = ui_event.7
+            days = 1096
+        }
+    }
+    after = {
+		if = {
+			limit = {
+				OR = {
+					ai = no
+					has_country_flag = ProvUI_Action
+				}
+			}
+			clr_country_flag = ProvUI_Action
+			Nat_Update = yes
+			Unrest_Update = yes
+			AI_Interactions_Recalc = yes
+		}
+	}
+}
+
+country_event = {
+    id = ui_event.8 # state reach forever
+    title = ui_event.5_t
+    desc = ui_event.5_d
+    is_triggered_only = yes
+    hidden = yes
+    
+    trigger = {
+        ai = no
+        has_country_flag = sr_forever
+        NOT = { has_country_modifier = BU_Develop_S }
+        NOT = { has_country_modifier = BU_Develop_M }
+        NOT = { has_country_modifier = BU_Develop_L }
+        NOT = { has_country_modifier = BU_FightCrptRecall }
+    }
+
+    option = {
+        name = "123"
+        log ="SYS-Politics:[GetYear]:[This.GetName]:Increase State Reach:Bureaucrats:+:[This.GovernmentName]"
+
+		set_country_flag = ProvUI_Action
+		BU_Develop = yes
+		add_adm_power = -20
+		add_mil_power = -5
+		Pol_FacInfReactPos = { Fac=BU }
+		Pol_ProvStabSet7 = { Prov=BU }
+		
+		if = {
+			limit = { Fac_HasTR = yes }
+			Pol_FacInfReact = {Fac=TR}
+			Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=TR Amount=-5 }
+		}
+
+		custom_tooltip = Rights_LB
+		custom_tooltip = Rights_EveryProvince
+		if = { 
+			limit = {has_idea = bureaucracy_ideas_7}
+			custom_tooltip = BU_Develop_effect_BU_idea
+		}
+		else = {
+			custom_tooltip = BU_Develop_effect
+		}
+		add_corruption = 2.5
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BU Amount=2.5 }
+
+		custom_tooltip = BU_Develop_expl
+
+		hidden_effect = {
+			change_key = { lhs = BU_Favors value = 1 }
+		}
+
+        country_event = {
+            id = ui_event.8 # state reach forever
+            days = 1096
+        }
+    }
+    after = {
+		if = {
+			limit = {
+				OR = {
+					ai = no
+					has_country_flag = ProvUI_Action
+				}
+			}
+			clr_country_flag = ProvUI_Action
+			Nat_Update = yes
+			Unrest_Update = yes
+			AI_Interactions_Recalc = yes
+		}
+	}
+}
+# 1. build pathing
+country_event = {
+    id = ui_event.9
+    title = SYS_Construct.001.t
+    desc = SYS_Construct.001.desc
+    picture = CITY_DEVELOPMENT_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+
+    option = {
+        set_key = { lhs = Construct_Building value = 1 }
+        set_key = { lhs = Construct_TypeToggle value = 1 }
+        set_key = { lhs = Construct_Amount value = 1 }
+        set_key = { lhs = Construct_Type value = 3 }
+        country_event = {
+            id = ui_event.16
+        }
+    }
+}
+
+# 2. build harbour
+country_event = {
+    id = ui_event.10
+    title = SYS_Construct.001.t
+    desc = SYS_Construct.001.desc
+    picture = CITY_DEVELOPMENT_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+
+    option = {
+        set_key = { lhs = Construct_Building value = 2 }
+        set_key = { lhs = Construct_TypeToggle value = 1 }
+        set_key = { lhs = Construct_Amount value = 1 }
+        set_key = { lhs = Construct_Type value = 3 }
+        country_event = {
+            id = ui_event.16
+        }
+    }
+}
+
+# 3. build amenities
+country_event = {
+    id = ui_event.11
+    title = SYS_Construct.001.t
+    desc = SYS_Construct.001.desc
+    picture = CITY_DEVELOPMENT_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+
+    option = {
+        set_key = { lhs = Construct_Building value = 3 }
+        set_key = { lhs = Construct_TypeToggle value = 1 }
+        set_key = { lhs = Construct_Amount value = 1 }
+        set_key = { lhs = Construct_Type value = 3 }
+        country_event = {
+            id = ui_event.16
+        }
+    }
+}
+
+# 4. build irrigation
+country_event = {
+    id = ui_event.12
+    title = SYS_Construct.001.t
+    desc = SYS_Construct.001.desc
+    picture = CITY_DEVELOPMENT_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+
+    option = {
+        set_key = { lhs = Construct_Building value = 4 }
+        set_key = { lhs = Construct_TypeToggle value = 1 }
+        set_key = { lhs = Construct_Amount value = 1 }
+        set_key = { lhs = Construct_Type value = 3 }
+        country_event = {
+            id = ui_event.16
+        }
+    }
+}
+
+# 5. build capitol
+country_event = {
+    id = ui_event.13
+    title = SYS_Construc`t.001.t
+    desc = SYS_Construct.001.desc
+    picture = CITY_DEVELOPMENT_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+
+    option = {
+        set_key = { lhs = Construct_Building value = 5 }
+        set_key = { lhs = Construct_TypeToggle value = 1 }
+        set_key = { lhs = Construct_Amount value = 1 }
+        set_key = { lhs = Construct_Type value = 3 }
+        country_event = {
+            id = ui_event.16
+        }
+    }
+}
+
+# 6. build garrison
+country_event = {
+    id = ui_event.14
+    title = SYS_Construct.001.t
+    desc = SYS_Construct.001.desc
+    picture = CITY_DEVELOPMENT_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+
+    option = {
+        set_key = { lhs = Construct_Building value = 7 }
+        set_key = { lhs = Construct_TypeToggle value = 1 }
+        set_key = { lhs = Construct_Amount value = 1 }
+        set_key = { lhs = Construct_Type value = 3 }
+        country_event = {
+            id = ui_event.16
+        }
+    }
+}
+
+country_event = {
+	id = ui_event.16 # build infra
+	title = SYS_Construct.001.t
+	desc = SYS_Construct.001.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+            set_key = { lhs = Construct_Tmp4 value = 0 }
+			Construct_Calc = yes
+			set_country_flag = UI_Freeze
+			export_to_key = { lhs = Construct_Tmp1 value = treasury }
+			
+			# Amount post contribution
+			set_key = { lhs = Construct_Tmp0 which = Construct_Cost }
+			subtract_key = { lhs = Construct_Tmp0 which = Construct_ContribNO }
+			subtract_key = { lhs = Construct_Tmp0 which = Construct_ContribBG }
+			subtract_key = { lhs = Construct_Tmp0 which = Construct_ContribCL }
+			subtract_key = { lhs = Construct_Tmp0 which = Construct_ContribLV }
+			subtract_key = { lhs = Construct_Tmp0 which = Construct_ContribMP }
+			
+			set_key = { lhs = Construct_Tmp2 which = Construct_Parallel }
+			change_key = { lhs = Construct_Tmp2 value = 1 }
+            if = {
+                limit = {
+                    NOT = {
+                        OR = {
+                            is_key_equal = { lhs = Construct_Tmp3 value = 1 }
+                            is_key_equal = { lhs = Construct_Tmp3 value = 2 }
+                            is_key_equal = { lhs = Construct_Tmp3 value = 3 }
+                            is_key_equal = { lhs = Construct_Tmp3 value = 4 }
+                            is_key_equal = { lhs = Construct_Tmp3 value = 5 }
+                        }
+                    }                    
+                }
+                set_key = { lhs = Construct_Tmp3 value = 0 }
+            }
+        }
+	}
+	
+	option = { # Build
+		name = SYS_Construct.001.a
+		trigger = {
+			any_province = {
+			    OR = {
+				has_province_flag = UI_Select
+				has_province_flag = Autobuilder_Selected_1
+				has_province_flag = Autobuilder_Selected_2
+				has_province_flag = Autobuilder_Selected_3
+				has_province_flag = Autobuilder_Selected_4
+				has_province_flag = Autobuilder_Selected_5
+				has_province_flag = Autobuilder_Selected_6
+				has_province_flag = Autobuilder_Selected_7
+				}
+				OR = {
+					owned_by = ROOT
+					owner = {
+						is_subject_other_than_tributary_trigger = yes
+						is_subject_of = ROOT
+					}
+				}
+			}
+			check_key = { lhs = Construct_Type value = 1 }
+			check_key = { lhs = Construct_Building value = 1 }
+			check_key = { lhs = Construct_Amount value = 0.001 }
+		}
+		hidden_effect = {
+			Construct_Calc = yes # Exploit-proof, come and try, please, just test it. See what you can do. Doubt you can break it, 100%, 1000% exploit-proof
+			export_to_key = { lhs = Construct_Tmp1 value = treasury } # incase of player shenanigans, we're watching you. Dont even try. Please. Stop breaking shit
+			
+			# Amount post contribution, recalced.
+			set_key = { lhs = Construct_Tmp0 which = Construct_Cost }
+			subtract_key = { lhs = Construct_Tmp0 which = Construct_ContribNO }
+			subtract_key = { lhs = Construct_Tmp0 which = Construct_ContribBG }
+			subtract_key = { lhs = Construct_Tmp0 which = Construct_ContribCL }
+			subtract_key = { lhs = Construct_Tmp0 which = Construct_ContribLV }
+			subtract_key = { lhs = Construct_Tmp0 which = Construct_ContribMP }
+            every_owned_province = {
+                Pow_UI_R = yes
+            }
+		}
+		if = {
+			limit = {
+				all_owned_province = {
+					NOT = { check_key = { lhs = Construct_Amount value = 0.001 } }
+				}
+				all_subject_country = {
+					is_subject_other_than_tributary_trigger = yes
+					all_owned_province = {
+						NOT = { check_key = { lhs = Construct_Amount value = 0.001 } }
+					}
+				}
+			}
+			custom_tooltip = SYS_Construct.001.aNOPEAMOUNT
+			hidden_country_event = { id = SYS_Construct.100 }
+		}
+		else_if = {
+			limit = {
+				check_key = { lhs = Construct_Tmp1 which = Construct_Tmp0 }
+			}
+			custom_tooltip = SYS_Construct.001.aYEPCOST
+			hidden_effect = {
+				Construct_Build = yes # Dont look into this one
+			}
+		}
+		else = {
+			custom_tooltip = SYS_Construct.001.aNOPEWHY
+			hidden_country_event = { id = SYS_Construct.100 }
+		}
+	}
+	
+	option = { # Seek Contribution
+		name = SYS_Construct.001.b
+		trigger = {
+			always = no # Still has work to be done
+			any_owned_province = {
+				always = no
+				has_province_flag = UI_Select
+			}
+			check_key = { lhs = Construct_Type value = 1 }
+			check_key = { lhs = Construct_Building value = 1 }
+			check_key = { lhs = Construct_Amount value = 0.001 }
+            ai = no
+		}
+		custom_tooltip = SYS_Construct.001.btooltip
+		hidden_country_event = { id = SYS_Construct.002 }
+	}
+	
+	option = { # Cancel the Project, Refund Contributors
+		name = SYS_Construct.001.c
+		trigger = {
+			any_owned_province = {
+				OR = {
+					check_key = { lhs = Construct_ContribNO value = 0.001 }
+					check_key = { lhs = Construct_ContribBG value = 0.001 }
+					check_key = { lhs = Construct_ContribCL value = 0.001 }
+					check_key = { lhs = Construct_ContribLV value = 0.001 }
+					check_key = { lhs = Construct_ContribMP value = 0.001 }
+				}
+			}
+		}
+		custom_tooltip = SYS_Construct.001.ctooltip
+		hidden_effect = {
+			Construct_Clear = yes
+			hidden_country_event = { id = SYS_Construct.100 }
+		}
+	}
+	
+	option = { # Change Parallelism
+		name = SYS_Construct.001.e
+		trigger = {
+			OR = {
+				any_owned_province = {
+			    OR = {
+				has_province_flag = UI_Select
+				has_province_flag = Autobuilder_Selected_1
+				has_province_flag = Autobuilder_Selected_2
+				has_province_flag = Autobuilder_Selected_3
+				has_province_flag = Autobuilder_Selected_4
+				has_province_flag = Autobuilder_Selected_5
+				has_province_flag = Autobuilder_Selected_6
+				has_province_flag = Autobuilder_Selected_7
+				}
+				}
+				any_subject_country = {
+					is_non_sovereign_subject_trigger = yes
+					is_subject_of = ROOT
+					any_owned_province = {
+	    		    OR = {
+	    			has_province_flag = UI_Select
+   	    			has_province_flag = Autobuilder_Selected_1
+	    			has_province_flag = Autobuilder_Selected_2
+	    			has_province_flag = Autobuilder_Selected_3
+	    			has_province_flag = Autobuilder_Selected_4
+	    			has_province_flag = Autobuilder_Selected_5
+	    			has_province_flag = Autobuilder_Selected_6
+	    			has_province_flag = Autobuilder_Selected_7
+				}
+					}
+				}
+			}
+			check_key = { lhs = Construct_Type value = 1 }
+			check_key = { lhs = Construct_Building value = 1 }
+			check_key = { lhs = Construct_Amount value = 0.001 }
+            ai = no
+		}
+		custom_tooltip = SYS_Construct.001.etooltip
+		hidden_country_event = { id = SYS_Construct.014 }
+	}
+	
+	option = { # Change Configuration
+		name = SYS_Construct.001.d
+		trigger = {
+			all_owned_province = {
+				NOT = { check_key = { lhs = Construct_ContribNO value = 0.001 } }
+				NOT = { check_key = { lhs = Construct_ContribBG value = 0.001 } }
+				NOT = { check_key = { lhs = Construct_ContribCL value = 0.001 } }
+				NOT = { check_key = { lhs = Construct_ContribLV value = 0.001 } }
+				NOT = { check_key = { lhs = Construct_ContribMP value = 0.001 } }
+			}
+			all_subject_country = {
+				all_owned_province = {
+					NOT = { check_key = { lhs = Construct_ContribNO value = 0.001 } }
+					NOT = { check_key = { lhs = Construct_ContribBG value = 0.001 } }
+					NOT = { check_key = { lhs = Construct_ContribCL value = 0.001 } }
+					NOT = { check_key = { lhs = Construct_ContribLV value = 0.001 } }
+					NOT = { check_key = { lhs = Construct_ContribMP value = 0.001 } }				
+				}
+			}
+            ai = no
+		}
+		custom_tooltip = SYS_Construct.001.dtooltip
+		hidden_country_event = { id = SYS_Construct.008 }
+	}
+	
+	option = {
+		name = PTM_EXIT
+		highlight = yes
+	}
+	after = {
+	    every_province = { 
+		limit = {
+		    OR = {
+   	        has_province_flag = Autobuilder_Selected_1
+	    	has_province_flag = Autobuilder_Selected_2
+	    	has_province_flag = Autobuilder_Selected_3
+	    	has_province_flag = Autobuilder_Selected_4
+	    	has_province_flag = Autobuilder_Selected_5
+	    	has_province_flag = Autobuilder_Selected_6
+	    	has_province_flag = Autobuilder_Selected_7
+			}
+		}
+		clr_province_flag = Autobuilder_Selected_1
+		clr_province_flag = Autobuilder_Selected_2
+		clr_province_flag = Autobuilder_Selected_3
+	    clr_province_flag = Autobuilder_Selected_4
+		clr_province_flag = Autobuilder_Selected_5
+		clr_province_flag = Autobuilder_Selected_6
+		clr_province_flag = Autobuilder_Selected_7
+		}
+		set_key = { lhs = Construct_Tmp0 value = 0 }
+		set_key = { lhs = Construct_Tmp1 value = 0 }
+		set_key = { lhs = Construct_Tmp2 value = 0 }
+		if = {
+			limit = {
+				all_owned_province = {
+					NOT = { check_key = { lhs = Construct_ContribNO value = 0.001 } }
+					NOT = { check_key = { lhs = Construct_ContribBG value = 0.001 } }
+					NOT = { check_key = { lhs = Construct_ContribCL value = 0.001 } }
+					NOT = { check_key = { lhs = Construct_ContribLV value = 0.001 } }
+					NOT = { check_key = { lhs = Construct_ContribMP value = 0.001 } }
+				}
+				all_subject_country = {
+					all_owned_province = {
+						NOT = { check_key = { lhs = Construct_ContribNO value = 0.001 } }
+						NOT = { check_key = { lhs = Construct_ContribBG value = 0.001 } }
+						NOT = { check_key = { lhs = Construct_ContribCL value = 0.001 } }
+						NOT = { check_key = { lhs = Construct_ContribLV value = 0.001 } }
+						NOT = { check_key = { lhs = Construct_ContribMP value = 0.001 } }				
+					}
+				}
+			}
+			clr_country_flag = UI_Freeze
+		}
+	}
+}
+
+country_event = {
+    id = ui_event.17 #unpin everything
+    title = SYS_Construct.001.t
+    desc = SYS_Construct.001.desc
+    picture = CITY_DEVELOPMENT_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+
+    option = {
+        name = 123
+        every_owned_province = {
+            Pow_UI_R = yes
+        }
+    }
+}
+
+country_event = {
+    id = ui_event.18 # grain dole minor
+    title = ui_event.3_t
+    desc = ui_event.18_d
+    is_triggered_only = yes
+    hidden = yes
+    
+    trigger = {
+        ai = no
+    }
+
+    option = {
+        name = "123"
+        set_country_flag = ProvUI_Action
+        BU_DistributeGrainMinor = yes
+        add_adm_power = -10
+        log = "SYS-Politics:[GetYear]:[This.GetName]:Grain Dole Minor:Commoners:+:[This.GovernmentName]"
+
+        custom_tooltip = BU_DistributeGrainMinor_expl
+    }
+    after = {
+        if = {
+            limit = {
+                OR = {
+                    ai = no
+                    has_country_flag = ProvUI_Action
+                }
+            }
+            clr_country_flag = ProvUI_Action
+            Nat_Update = yes
+            Unrest_Update = yes
+            AI_Interactions_Recalc = yes
+        }
+    }
+}
+
+country_event = {
+    id = ui_event.19 # grain dole major
+    title = ui_event.3_t
+    desc = ui_event.19_d
+    is_triggered_only = yes
+    hidden = yes
+    
+    trigger = {
+        ai = no
+    }
+
+    option = {
+        name = "123"
+        set_country_flag = ProvUI_Action
+        BU_DistributeGrainMajor = yes
+        Stab_Add10Percent = yes
+        add_adm_power = -20
+        log = "SYS-Politics:[GetYear]:[This.GetName]:Grain Dole Major:Commoners:+:[This.GovernmentName]"
+
+        custom_tooltip = BU_DistributeGrainMajor_expl
+    }
+    after = {
+        if = {
+            limit = {
+                OR = {
+                    ai = no
+                    has_country_flag = ProvUI_Action
+                }
+            }
+            clr_country_flag = ProvUI_Action
+            Nat_Update = yes
+            Unrest_Update = yes
+            AI_Interactions_Recalc = yes
+        }
+    }
+}
+
+country_event = {
+    id = ui_event.20 # grain dole minor forever
+    title = ui_event.18_t
+    desc = ui_event.18_d
+    is_triggered_only = yes
+    hidden = yes
+    
+    trigger = {
+        ai = no
+        has_country_flag = grain_forever_minor
+    }
+
+    option = {
+        name = "123"
+        set_country_flag = ProvUI_Action
+        BU_DistributeGrainMinor = yes
+        add_adm_power = -10
+        log = "SYS-Politics:[GetYear]:[This.GetName]:Grain Dole Minor:Commoners:+:[This.GovernmentName]"
+
+        custom_tooltip = BU_DistributeGrainMinor_expl
+
+        country_event = {
+            id = ui_event.20 # grain dole minor forever
+            days = 1096
+        }
+    }
+    after = {
+        if = {
+            limit = {
+                OR = {
+                    ai = no
+                    has_country_flag = ProvUI_Action
+                }
+            }
+            clr_country_flag = ProvUI_Action
+            Nat_Update = yes
+            Unrest_Update = yes
+            AI_Interactions_Recalc = yes
+        }
+    }
+}
+
+country_event = {
+    id = ui_event.21 # grain dole major forever
+    title = ui_event.19_t
+    desc = ui_event.19_d
+    is_triggered_only = yes
+    hidden = yes
+    
+    trigger = {
+        ai = no
+        has_country_flag = grain_forever_major
+    }
+
+    option = {
+        name = "123"
+        set_country_flag = ProvUI_Action
+        BU_DistributeGrainMajor = yes
+        Stab_Add10Percent = yes
+        add_adm_power = -20
+        log = "SYS-Politics:[GetYear]:[This.GetName]:Grain Dole Major:Commoners:+:[This.GovernmentName]"
+
+        custom_tooltip = BU_DistributeGrainMajor_expl
+
+        country_event = {
+            id = ui_event.21 # grain dole major forever
+            days = 1096
+        }
+    }
+    after = {
+        if = {
+            limit = {
+                OR = {
+                    ai = no
+                    has_country_flag = ProvUI_Action
+                }
+            }
+            clr_country_flag = ProvUI_Action
+            Nat_Update = yes
+            Unrest_Update = yes
+            AI_Interactions_Recalc = yes
+        }
+    }
+}
+
+country_event = { 
+	id = ui_event.22
+	title = ui_event.22.t
+	desc = ui_event.22.d
+	picture = TRADE_GOODS_PLANTATION_GOODS_IN_WAREHOUSE_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = "ui_event.close_menu"	
+	}
+ 
+	# Prod 1 - Crop
+	option = {		
+		name = "ui_event.crop" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 1 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 1 }
+				}							
+				Public_PopProd = {
+					prod = 1
+				}
+			}
+		}												
+	}			
+
+	# Prod 6 - Fishery
+	option = {		
+		name = "ui_event.fishery" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 6 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 6 }
+				}							
+				Public_PopProd = {
+					prod = 6
+				}	
+			}
+		}											
+	}		
+
+	# Prod 7 - Settled Pasture
+	option = {		
+		name = "ui_event.settled_pasture" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 7 }
+			}
+		}	
+		hidden_effect = {	
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 7 }
+				}							
+				Public_PopProd = {
+					prod = 7
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 8 - Nomad Pasture
+	option = {		
+		name = "ui_event.nomad_pasture" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 8 }
+			}
+		}		
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 8 }
+				}						
+				Public_PopProd = {
+					prod = 8
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 9 - Sea Salt
+	option = {		
+		name = "ui_event.sea_salt" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 9 }
+			}
+		}	
+		hidden_effect = {	
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 9 }
+				}							
+				Public_PopProd = {
+					prod = 9
+				}		
+			}
+		}										
+	}		
+
+	# Prod 10 - Rock Salt
+	option = {		
+		name = "ui_event.rock_salt" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 10 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 10 }
+				}							
+				Public_PopProd = {
+					prod = 10
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 11 - Plant Fibre
+	option = {		
+		name = "ui_event.plant_fibre" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 11 }
+			}
+		}		
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 11 }
+				}					
+				Public_PopProd = {
+					prod = 11
+				}		
+			}		
+		}								
+	}		
+
+	# Prod 12 - Dyes
+	option = {		
+		name = "ui_event.dyes" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 12 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 12 }
+				}							
+				Public_PopProd = {
+					prod = 12
+				}				
+			}	
+		}							
+	}		
+
+	# Prod 13 - Timber
+	option = {		
+		name = "ui_event.timber" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 13 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 13 }
+				}							
+				Public_PopProd = {
+					prod = 13
+				}	
+			}
+		}											
+	}		
+
+	# Prod 14 - Coal
+	option = {		
+		name = "ui_event.coal" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 14 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 14 }
+				}								
+				Public_PopProd = {
+					prod = 14
+				}	
+			}
+		}											
+	}		
+
+	# Prod 15 - Metal
+	option = {		
+		name = "ui_event.metal"
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 15 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 15 }
+				}							 	
+				Public_PopProd = {
+					prod = 15
+				}		
+			}
+		}										
+	}		
+
+	# Prod 16 - Rare Metals
+	option = {		
+		name = "ui_event.rare_metals" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 16 }
+			}
+		}	
+		hidden_effect = {	
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 16 }
+				}							
+				Public_PopProd = {
+					prod = 16
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 17 - Gold
+	option = {		
+		name = "ui_event.gold" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 17 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 17 }
+				}								
+				Public_PopProd = {
+					prod = 17
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 18 - Silver
+	option = {		
+		name = "ui_event.silver" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 18 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 18 }
+				}							
+				Public_PopProd = {
+					prod = 18
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 19 - CashCrop
+	option = {		
+		name = "ui_event.cash_crops" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 19 }
+			}
+		}
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 19 }
+				}									
+				Public_PopProd = {
+					prod = 19
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 20 - Spices
+	option = {		
+		name = "ui_event.spices" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 20 }
+			}
+		}
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 20 }
+				}									
+				Public_PopProd = {
+					prod = 20
+				}	
+			}		
+		}									
+	}		
+
+	# Prod 21 - Game
+	option = {		
+		name = "ui_event.game" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 21 }
+			}
+		}
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 21 }
+				}									
+				Public_PopProd = {
+					prod = 21
+				}		
+			}
+		}										
+	}		
+
+	# Prod 22 - Pearls
+	option = {		
+		name = "ui_event.pearls" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 22 }
+			}
+		}		
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 22 }
+				}						
+				Public_PopProd = {
+					prod = 22
+				}	
+			}		
+		}									
+	}		
+
+	# Prod 23 - Stone
+	option = {		
+		name = "ui_event.stone"
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 23 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 23 }
+				}							 	
+				Public_PopProd = {
+					prod = 23
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 24 - Houseware
+	option = {		
+		name = "ui_event.houseware" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 24 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 24 }
+				}							
+				Public_PopProd = {
+					prod = 24
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 25 - Textile
+	option = {		
+		name = "ui_event.textile" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 25 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 25 }
+				}								
+				Public_PopProd = {
+					prod = 25
+				}	
+			}		
+		}									
+	}		
+
+	# Prod 26 - Metalwork
+	option = {		
+		name = "ui_event.metalwork" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 26 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 26 }
+				}							
+				Public_PopProd = {
+					prod = 26
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 27 - Ship
+	option = {		
+		name = "ui_event.ship" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 27 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 27 }
+				}							
+				Public_PopProd = {
+					prod = 27
+				}	
+			}		
+		}									
+	}		
+
+	# Prod 28 - Carpentry
+	option = {		
+		name = "ui_event.carpentry" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 28 }
+			}
+		}		
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 28 }
+				}						
+				Public_PopProd = {
+					prod = 28
+				}		
+			}	
+		}									
+	}		
+
+	# Prod 29 - Reli Learning
+	option = {		
+		name = "ui_event.religious_education" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 29 }
+			}
+		}
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 29 }
+				}								
+				Public_PopProd = {
+					prod = 29
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 30 - Higher Learning
+	option = {		
+		name = "ui_event.higher_education" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 30 }
+			}
+		}
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 30 }
+				}									
+				Public_PopProd = {
+					prod = 30
+				}			
+			}		
+		}							
+	}		
+
+	# Prod 31 - Markets
+	option = {		
+		name = "ui_event.markets" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 31 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 31 }
+				}							
+				Public_PopProd = {
+					prod = 31
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 32 - Commerce
+	option = {		
+		name = "ui_event.commerce" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 32 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 32 }
+				}							
+				Public_PopProd = {
+					prod = 32
+				}		
+			}	
+		}									
+	}		
+
+	# Prod 33 - Furniture
+	option = {		
+		name = "ui_event.furniture" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 33 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 33 }
+				}							
+				Public_PopProd = {
+					prod = 33
+				}		
+			}	
+		}									
+	}		
+
+	# Prod 34 - Tailors
+	option = {		
+		name = "ui_event.tailors" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 34 }
+			}
+		}
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 34 }
+				}									
+				Public_PopProd = {
+					prod = 34
+				}		
+			}	
+		}									
+	}		
+
+	# Prod 35 - Machinery
+	option = {		
+		name = "ui_event.machinery" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 35 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 35 }
+				}							
+				Public_PopProd = {
+					prod = 35
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 36 - Tableware
+	option = {		
+		name = "ui_event.tableware" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 36 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 36 }
+				}							
+				Public_PopProd = {
+					prod = 36
+				}		
+			}		
+		}								
+	}		
+
+	# Prod 37 - Gadget
+	option = {		
+		name = "ui_event.gadget" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 37 }
+			}
+		}
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 37 }
+				}									
+				Public_PopProd = {
+					prod = 37
+				}	
+			}	
+		}										
+	}		
+
+	# Prod 38 - Cottage
+	option = {		
+		name = "ui_event.cottage" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 38 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 38 }
+				}								
+				Public_PopProd = {
+					prod = 38
+				}		
+			}	
+		}									
+	}		
+
+	# Prod 39 - Luxury Cloth
+	option = {		
+		name = "ui_event.luxury_cloth" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 39 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 39 }
+				}							
+				Public_PopProd = {
+					prod = 39
+				}
+			}	
+		}											
+	}		
+
+	# Prod 40 - Armaments
+	option = {		
+		name = "ui_event.armaments" 	
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 40 }
+			}
+		}	
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 40 }
+				}							
+				Public_PopProd = {
+					prod = 40
+				}
+			}	
+		}											
+	}		
+
+	# Prod 41 - Marble
+	option = {		
+		name = "ui_event.marble" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 41 }
+			}
+		}
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 41 }
+				}									
+				Public_PopProd = {
+					prod = 41
+				}
+			}	
+		}											
+	}		
+
+	# Prod 42 - Sericulture
+	option = {		
+		name = "ui_event.sericulture" 
+		trigger = {
+			any_province = {
+				has_province_flag = UI_Select
+				Prod_HasProd = { Prod = 42 }
+			}
+		}
+		hidden_effect = {
+			every_province = {
+				limit = {
+					has_province_flag = UI_Select
+					Prod_HasProd = { Prod = 42 }
+				}									
+				Public_PopProd = {
+					prod = 42
+				}	
+			}	
+		}										
+	}																																																																																																																													
+	
+	# Закрыть меню
+	option = {
+		name = "ui_event.close_menu"	
+	}																																																																		
+}

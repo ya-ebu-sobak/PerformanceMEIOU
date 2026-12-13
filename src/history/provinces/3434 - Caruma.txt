@@ -1,6 +1,6 @@
 # No previous file for Caruma
 
-capital = "Caruma"
+#capital = "Caruma"
 trade_goods = cotton
 culture = chiribaya
 religion = inti

@@ -17,4 +17,9 @@ capital = 5154
 	set_country_flag = title_5
 	add_absolutism = -100
 	add_absolutism = 30
+	elector = yes
+	add_country_modifier = {
+		name = immortal_ruler
+		duration = -1
+	}
 }

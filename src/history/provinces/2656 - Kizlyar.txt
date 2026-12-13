@@ -4,7 +4,7 @@ owner = ABZ
 controller = ABZ
 add_core = ABZ
 
-capital = "Tarki"
+#capital = "Tarki"
 trade_goods = olive
 culture = sarmatian
 religion = tengri_pagan
@@ -22,13 +22,16 @@ discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = steppestech
 discovered_by = YUA
 discovered_by = ottoman
 
 200.1.1 = {
     add_province_triggered_modifier = land2x
-	set_key = { lhs = NM_Ratio value = 5.000 }
+	set_key = { lhs = NM_Ratio value = 60.000 }
 	set_key = { lhs = Prov_TRPow value = 100.000 }
 	set_key = { lhs = starting_rural_pop_1350 value = 120.861 }
 }

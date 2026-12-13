@@ -4,7 +4,7 @@ owner = FEZ
 controller = FEZ
 add_core = FEZ
 
-capital = "Bouarfa"
+#capital = "Bouarfa"
 trade_goods = unknown
 culture = mauretanian
 religion = shiite

@@ -1,6 +1,6 @@
 # 796 - Hatun Canar
 
-capital = "Hatun Canar"
+#capital = "Hatun Canar"
 trade_goods = unknown
 culture = kanari
 religion = inti
@@ -40,7 +40,7 @@ discovered_by = south_american
 #1501.1.1 = {
 #	base_tax = 7
 #	base_production = 2
-#	capital = "Tomebamba"
+#	#capital = "Tomebamba"
 #	set_key = { lhs = Infra_Amenities value = 2 }
 #	#marketplace = yes
 #}
@@ -61,7 +61,7 @@ discovered_by = south_american
 #	controller = SPA
 #	culture = castillian
 #	religion = catholic
-#	capital = "San Pedro de Riobamba"
+#	#capital = "San Pedro de Riobamba"
 #}
 #1537.1.1 = {
 #	unrest = 8

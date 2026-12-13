@@ -9,13 +9,10 @@ add_government_reform = Pol_Centralisation2
 government_rank = 1
 mercantilism = 0.0
 # quality_quantity = -5
-primary_culture = kashmiri
-add_accepted_culture = balti
+primary_culture = magadhi
 religion = hinduism
 technology_group = indian
-capital = 2115
-historical_friend = DLH
-historical_friend = PTA
+capital = 2114
 
 1000.1.1 = {
 	add_country_modifier = { name = title_4 duration = -1 }
@@ -27,19 +24,6 @@ historical_friend = PTA
 }
 
 #Sultans of Kashmir
-1354.1.1 = {
-	monarch = {
-		name = "Shihu'd-Din"
-		dynasty = "Shah Miri"
-		ADM = 3
-		DIP = 3
-		MIL = 3
-	}
-	add_mutual_opinion_modifier_effect = {
-		scope_country = DLH
-		opinion_modifier = delhi_crushed_rebellion
-	}
-}
 #1373.1.1 = {
 #	monarch = {
 #		name = "Qutub'd-Din"

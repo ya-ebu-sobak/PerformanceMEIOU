@@ -4,7 +4,7 @@ owner = MGH
 controller = MGH
 add_core = MGH
 
-capital = "Erkeshtam"
+#capital = "Erkeshtam"
 trade_goods = wool
 culture = sogdian
 
@@ -18,7 +18,7 @@ is_city = yes
 set_key = { lhs = Infra_Pathing value = 1 }
 
 discovered_by = indian
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian

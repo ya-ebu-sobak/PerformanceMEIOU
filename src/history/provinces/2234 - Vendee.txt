@@ -4,7 +4,7 @@ owner = GUY
 controller = GUY
 add_core = GUY
 
-capital = "Fontenay le Comte"
+#capital = "Fontenay le Comte"
 trade_goods = wheat
 culture = southern_gaul
 religion = theravada
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 1356.1.1 = {

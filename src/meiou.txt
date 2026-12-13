@@ -1,3 +1,1 @@
-every_province = {
-            change_province_name
-        }
+	release_all_possible_countries = yes

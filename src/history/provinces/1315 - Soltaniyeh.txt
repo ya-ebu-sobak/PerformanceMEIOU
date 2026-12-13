@@ -5,7 +5,7 @@ owner = QAR
 controller = QAR
 add_core = QAR
 
-capital = "Ahar"
+#capital = "Ahar"
 trade_goods = wool
 culture = lezgi_rutul_tsakh
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Pathing value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

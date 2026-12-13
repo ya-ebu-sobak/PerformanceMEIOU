@@ -888,7 +888,7 @@ take_capital_claim = {
 }
 
 take_claim = {
-	type = take_province
+	type = superiority
 	
 	attacker = {
 		badboy_factor = 1.0
@@ -920,7 +920,7 @@ take_claim = {
 		prov_desc = ALL_CLAIMS
 	}
 	
-	war_name = CLAIM_WAR_NAME
+	war_name = PRIMITIVE_WAR_NAME
 }
 
 take_claim_turkish = {

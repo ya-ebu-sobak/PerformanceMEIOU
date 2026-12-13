@@ -4,7 +4,7 @@ owner = FIR
 controller = FIR
 add_core = FIR
 
-capital = "Pisa"
+#capital = "Pisa"
 trade_goods = wheat #naval_supplies
 culture = etruscan
 religion = bogomilist
@@ -26,6 +26,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 set_province_flag = small_university #University of Pisa 1343
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -162,8 +165,8 @@ discovered_by = ottoman
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 19.877 }
 	set_key = { lhs = starting_urban_pop_1300 value = 44.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 45.457 }
-	set_key = { lhs = starting_urban_pop_1350 value = 18.500 }
+	set_key = { lhs = starting_rural_pop_1350 value = 113.457 }
+	set_key = { lhs = starting_urban_pop_1350 value = 28.500 }
 	set_key = { lhs = starting_rural_pop_1400 value = 16.800 }
 	set_key = { lhs = starting_urban_pop_1400 value = 28.000 }
 	set_key = { lhs = starting_rural_pop_1450 value = 41.985 }

@@ -1,0 +1,46 @@
+
+new_branch2 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = CYP
+			tag = KNI
+			tag = ATH } 
+	}
+
+	form_hellas = {
+		icon = mission_greece
+		position = 1
+		provinces_to_highlight = { 
+			OR = {
+				area = morea_area
+				area = thessalia_area
+				area = macedonia_area
+			}
+		} 
+
+		trigger = { 
+			morea_area = {
+				type = all
+				owned_by = ROOT
+			}
+			thessalia_area = {
+				type = all
+				owned_by = ROOT
+			}
+			macedonia_area = {
+				type = all
+				owned_by = ROOT
+			}
+		} 
+
+		effect = { 
+		country_event = { 
+			id = form_hel.1
+			}
+		}
+	}
+}

@@ -1,10 +1,10 @@
 # 1591 - Pirin
 
-owner = BUL
-controller = BUL
-add_core = BUL
+owner = BSS
+controller = BSS
+add_core = BSS
 
-capital = "Plovdiv"
+#capital = "Plovdiv"
 trade_goods = lumber
 culture = odrysian
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -36,6 +39,7 @@ discovered_by = YUA
 	# Commercial
 	set_key = { lhs = pop_level value = 4.5 }
 	set_key = { lhs = TN_River value = 134 }
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	#add_permanent_claim = BYZ
@@ -44,13 +48,13 @@ discovered_by = YUA
 #	owner = TAR
 #	controller = TAR
 #	add_core = TAR
-#	remove_core = BUL
+#	remove_core = BSS
 #}
 #1372.1.1 = {
 #	owner = OTT
 #	controller = OTT
 #	add_core = OTT
-#	capital = "Filibe"
+#	#capital = "Filibe"
 #	change_province_name = "Filibe"
 #}
 #1390.1.1 = {
@@ -60,7 +64,7 @@ discovered_by = YUA
 #	remove_core = OTT
 #}
 #1393.7.17 = {
-#	add_core = BUL
+#	add_core = BSS
 #	remove_core = TAR
 #}
 #1400.1.1 = {

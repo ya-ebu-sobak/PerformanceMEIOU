@@ -15,7 +15,7 @@ primary_culture = gaul
 #add_accepted_culture = brabantian
 #add_accepted_culture = dutch
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 192	# Dijon
 add_army_professionalism = 0.05
 

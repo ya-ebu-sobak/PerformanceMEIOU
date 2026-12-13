@@ -4,7 +4,7 @@ owner = OTO
 controller = OTO
 add_core = OTO
 
-capital = "Paxtitlan"
+#capital = "Paxtitlan"
 trade_goods = unknown
 culture = otomi
 religion = cocijo

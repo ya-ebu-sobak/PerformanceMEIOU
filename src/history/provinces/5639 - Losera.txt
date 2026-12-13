@@ -4,7 +4,7 @@ owner = AUV
 controller = AUV
 add_core = AUV
 
-capital = "Vivirs"
+#capital = "Vivirs"
 trade_goods = livestock
 culture = southern_gaul
 religion = theravada
@@ -27,6 +27,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
@@ -38,6 +41,7 @@ discovered_by = muslim
 	}
 	# Features
 	set_key = { lhs = TN_River value = 4 }
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 
 1356.1.1 = {

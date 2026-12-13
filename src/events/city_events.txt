@@ -1,0 +1,1055 @@
+namespace = city_events
+
+# ======================== 500k ========================
+
+province_event = {
+    id = city_events.1
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 341
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.341.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.2
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 2530
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.2530.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.3
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 201
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.201.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.4
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 146
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.146.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.5
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 147
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.147.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.6
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 145
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.145.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.7
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 358
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.358.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.8
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 410
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.410.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.9
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 429
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.429.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.10
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 2220
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.2220.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.11
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 457
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.457.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.12
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 2573
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.2573.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.13
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 1413
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.1413.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+# ======================== 1M ========================
+
+province_event = {
+    id = city_events.14
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 341
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.341.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.15
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 2530
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.2530.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.16
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 201
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.201.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.17
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 146
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.146.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.18
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 147
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.147.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.19
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 145
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.145.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.20
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 358
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.358.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.21
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 410
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.410.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.22
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 429
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.429.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.23
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 2220
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.2220.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.24
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 457
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.457.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.25
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 2573
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.2573.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.26
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        province_id = 1413
+        is_capital = yes
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.1413.b
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.27
+    title = perflavour.215.t
+    desc = perflavour.215.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_500k_event }
+        check_key = { lhs = RE_Total value = 500 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+        NOT = { is_capital = yes }
+        NOT = {
+            OR = { 
+                province_id = 341 # qart hadasht 
+                province_id = 2530 # roma 
+                province_id = 201 # massalia 
+                province_id = 146 # athens 
+                province_id = 147 # chalkidike(thessalonike) 
+                province_id = 145 # peloponessos(sparta) 
+                province_id = 358 # alexandreia 
+                province_id = 410 # baghdad/seleukia/tisfun 
+                province_id = 429 # persepolis 
+                province_id = 2220 # masada 
+                province_id = 457 # marakanda 
+                province_id = 2573 # pantikapaion 
+                province_id = 1413 # syrakousai 
+            } 
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_500k_event
+        }
+    }
+
+    option = {
+        name = perflavour.215.a
+        trigger = {
+            NOT = {
+                OR = {
+                    province_id = 341  # qart hadasht
+                    province_id = 2530 # roma
+                    province_id = 201  # massalia
+                    province_id = 146  # athens
+                    province_id = 147  # chalkidike(thessalonike)
+                    province_id = 145  # peloponessos(sparta)
+                    province_id = 358  # alexandreia
+                    province_id = 410  # baghdad/seleukia/tisfun
+                    province_id = 429  # persepolis
+                    province_id = 2220 # masada
+                    province_id = 457  # marakanda
+                    province_id = 2573 # pantikapaion
+                    province_id = 1413 # syrakousai
+                }
+            }
+        }
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}
+
+province_event = {
+    id = city_events.28
+    title = perflavour.216.t
+    desc = perflavour.216.d
+    picture = CITY_VIEW_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        has_global_flag = only_new_patch
+        NOT = { has_global_flag = had_100mil_event }
+        check_key = { lhs = RE_Total value = 1000 }
+        NOT = {
+            any_province = {
+                NOT = { province_id = ROOT }
+                check_key = { lhs = RE_Total which = ROOT }
+            }
+        }
+        NOT = { is_capital = yes }
+        NOT = {
+            OR = { 
+                province_id = 341 # qart hadasht 
+                province_id = 2530 # roma 
+                province_id = 201 # massalia 
+                province_id = 146 # athens 
+                province_id = 147 # chalkidike(thessalonike) 
+                province_id = 145 # peloponessos(sparta) 
+                province_id = 358 # alexandreia 
+                province_id = 410 # baghdad/seleukia/tisfun 
+                province_id = 429 # persepolis 
+                province_id = 2220 # masada 
+                province_id = 457 # marakanda 
+                province_id = 2573 # pantikapaion 
+                province_id = 1413 # syrakousai 
+            } 
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_global_flag = had_100mil_event
+        }
+    }
+
+    option = {
+        name = perflavour.216.a
+        trigger = {
+            NOT = {
+                OR = {
+                    province_id = 341  # qart hadasht
+                    province_id = 2530 # roma
+                    province_id = 201  # massalia
+                    province_id = 146  # athens
+                    province_id = 147  # chalkidike(thessalonike)
+                    province_id = 145  # peloponessos(sparta)
+                    province_id = 358  # alexandreia
+                    province_id = 410  # baghdad/seleukia/tisfun
+                    province_id = 429  # persepolis
+                    province_id = 2220 # masada
+                    province_id = 457  # marakanda
+                    province_id = 2573 # pantikapaion
+                    province_id = 1413 # syrakousai
+                }
+            }
+        }
+        owner = { add_prestige_or_monarch_power = { amount = 50 } }
+    }
+}

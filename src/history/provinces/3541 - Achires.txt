@@ -1,6 +1,6 @@
 # 3541 - Achires
 
-capital = "Achires"
+#capital = "Achires"
 trade_goods = unknown
 culture = tarachatitian
 religion = kachina
@@ -28,7 +28,7 @@ discovered_by = mesoamerican
 #1614.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Achires"
+#	#capital = "Achires"
 #	citysize = 100
 #	culture = castillian
 #	religion = catholic

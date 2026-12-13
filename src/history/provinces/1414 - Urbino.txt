@@ -4,10 +4,10 @@ owner = PEA
 controller = PEA
 add_core = PEA
 
-capital = "Urbn"
+#capital = "Urbn"
 trade_goods = wool
 culture = umbri
-religion = theravada
+religion = orthodox
 
 hre = no
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Garrison value = 2 }
 #marketplace = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -60,7 +63,7 @@ discovered_by = ottoman
 #	base_manpower = 0
 #}
 #1523.1.1 = {
-#	rename_capital = "Ps're"
+#	rename_#capital = "Ps're"
 #	set_key = { lhs = Infra_Pathing value = 0 }
 #	set_key = { lhs = Infra_Pathing value = 3 }
 #}

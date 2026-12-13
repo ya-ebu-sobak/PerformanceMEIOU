@@ -1,0 +1,116 @@
+# Autonomous Roman Territories of the Papal States
+
+graphical_culture = westerngfx
+
+color = { 99 81 39 }
+
+historical_idea_groups = {
+	fortification_ideas
+	leadership_ideas
+}
+
+historical_units = { #Italian group
+	western_spearman_infantry
+	western_knight_cavalry
+	western_manatarms_infantry
+	western_freecompany_infantry
+	unique_GEN_crossbow_infantry
+	western_condottieri_cavalry
+	western_jinete_cavalry
+	western_pike_infantry
+	western_stradioti_cavalry
+	western_wheellock_infantry
+	western_earlytercio_infantry
+	western_escopeteros_cavalry
+	western_tercio_infantry
+	western_musketeersquare_infantry
+	western_dragoon_cavalry
+	western_countermarch_infantry
+	western_volley_infantry
+	western_regular_infantry
+	western_line_infantry
+	western_carabinier_cavalry
+	western_drill_infantry
+	western_lighthussar_cavalry
+	western_columnar_infantry
+	western_lancer_cavalry
+	western_breech_infantry
+}
+
+monarch_names = {
+	"Statius" = 30
+	"Stenius" = 30
+	"Vibius" = 25
+	"Trebius" = 25
+	"Herius" = 20
+	"Ovius" = 20
+	"Minius" = 20
+	"Paccius" = 20
+	"Gellius" = 15
+	"Seppius" = 15
+	"Nero" = 15       # (У осков это означало «мужественный», «сильный»)
+	"Berius" = 15
+	"Gavius" = 15
+	"Salvius" = 15
+	"Novius" = 10
+	"Oppius" = 10
+	"Matius" = 10
+	"Pompo" = 10
+	"Attius" = 10
+	"Plator" = 5      # (Редкое иллирийское влияние на юге Италии)
+
+	"Statia" = 25
+	"Vibia" = 25
+	"Trebia" = 20
+	"Heria" = 20
+	"Ovia" = 20
+	"Paccia" = 15
+	"Gellia" = 15
+	"Seppia" = 15
+	"Gavia" = 15
+	"Salvia" = 15
+	"Novia" = 10
+	"Oppia" = 10
+	"Attia" = 10
+	"Amica" = 10
+	"Lucana" = 5
+
+}
+
+leader_names = {
+	Statius Stenius Vibius Trebius Herius Ovius Minius Paccius Gellius Seppius
+	Nero Berius Gavius Salvius Novius Oppius Matius Pompo Attius Plator
+	Decius Marius Caesius Decidius Numerius Papius Egnatius Pontius Magius Minatius
+	Blassius Cluatius Meddix Minatus Mutilus Paquius
+}
+
+
+ship_names = {
+	Cerfum Diuvei Maatreis Heretate Futrei Mefa Fluusa Kerri Tatat Maat
+	Herclo Reginei Piistia Deivatua Anterstatai Evklui Valaimas Statis
+	Mephitis "Arai Lousas" "Sila Silva"
+
+	Hirpus Vitellio Touto Meddiss "Meddix Tuticus" "Ver Sacrum" Loukanoi
+	Kastro "Oskoi Safineis" Brutios
+
+	Aufidus Sybaris Bradanus Siris Tanager Laos Casuentus Silarus Aciris
+	Pyxus Melpes "Vultur Mons" Palinurus
+
+	Konsentia Loukania Numistro Grumentum Potentia Bantia Volcei Forensicum
+	Atina Nerulum Pandosia Armentum Heraclea "Acqui Terme" Aufidena Abella 
+	Anaceta Aufina Compsa Nuvlana Peltuina Rufru Tamarus Tauro
+}
+
+
+army_names = {
+	"Touto Loukana Legio" "Legio Linteata" "Ver Sacrum Cohors"
+	"Konsentia Cohors" "Potentia Cohors" "Grumentum Cohors" "Bantia Cohors"
+	"Vultur Cohors" "Hirpi Loukanoi" "Meddix Alae" "Safineis Cohors"
+	"Numistro Cohors" "Volcei Cohors" "Atina Cohors" "Nerulum Cohors"
+	"Pandosia Cohors" "Armentum Cohors" "Forensicum Cohors"
+}
+
+fleet_names = {
+	"Loukana Triera" "Hirpus Classis" "Vitellio Classis" "Mephitis Classis"
+	"Sybaris Classis" "Siris Classis" "Aufidus Classis"
+}

@@ -1,0 +1,699 @@
+namespace = inheritance
+namespace = ruler
+
+country_event = {
+	id = inheritance.1 # set flag to a strong ruler
+	desc = inheritance.1.d
+	title = inheritance.1.t
+	is_triggered_only = yes
+
+	trigger = {
+		adm = 4
+		dip = 4
+		mil = 4
+        months_of_ruling = 48
+        government = monarchy
+	}
+
+	immediate = {
+        set_country_flag = strong_ruler
+    }
+}
+
+country_event = {
+	id = inheritance.2 # death of a strong ruler
+	desc = inheritance.2.d
+	title = inheritance.2.t
+	is_triggered_only = yes
+    picture = BAD_WITH_MONARCH_eventPicture
+
+    trigger = {
+        has_country_flag = strong_ruler
+        government = monarchy
+    }
+
+    option = { # we have a suitable heir!
+        trigger = {
+            adm = 3
+            dip = 3
+            mil = 3
+        }
+        add_legitimacy = 5
+        add_prestige = 10
+        Stab_Subtract25Percent = yes
+        clr_country_flag = strong_ruler
+    }
+    option = { # current monarch is a disappointment
+        trigger = {
+            NOT = {
+                adm = 3
+                dip = 3
+                mil = 3
+            }
+        }
+        add_legitimacy = -15
+        add_prestige = -25
+        Stab_Subtract50Percent = yes
+        clr_country_flag = strong_ruler
+    }
+}
+
+country_event = {
+	id = inheritance.3 # heir is... not amusing
+	desc = inheritance.3.d
+	title = inheritance.3.t
+	is_triggered_only = yes
+
+    trigger = {
+        NOT = {
+            heir_adm = 3
+            heir_dip = 3
+            heir_mil = 3
+        }
+        heir_age = 10
+    }
+
+    option = { # we need the best teachers!
+        set_heir_flag = harsh_teaching
+        heir = {
+            save_global_event_target_as = 123
+        }
+    }
+}
+
+country_event = {
+    id = ruler.1 # ruler wants to extend his power
+    title = ruler.1.t
+    desc = ruler.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        has_regency = no
+        adm = 4
+        dip = 2
+        mil = 2
+        government = monarchy
+        NOT = { has_ruler_flag = ambitious_ruler }
+    }
+
+    option = {
+        name = ruler.1.a # yes
+        set_ruler_flag = ambitious_ruler
+        add_prestige = 10
+        add_ruler_modifier = {
+            name = ruler_in_power
+            duration = -1
+        }
+        add_absolutism = 10
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=-20 }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=CL Amount=-20 }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=-20 }
+        add_stability = -1
+    }
+    option = {
+        name = ruler.1.b # we cant destabilize now
+        set_ruler_flag = ambitious_ruler
+        add_country_modifier = {
+            name = ruler_conflicted
+            duration = 3650
+        }
+    }
+}
+
+country_event = {
+    id = ruler.2 # ruler takes interest in military affairs
+    title = ruler.2.t
+    desc = ruler.2.d
+    picture = MILITARY_CAMP_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        has_regency = no
+        mil = 4
+        adm = 2
+        government = monarchy
+        NOT = { has_ruler_flag = ambitious_ruler }
+    }
+
+    option = {
+        name = ruler.2.a # let him do it
+        set_ruler_flag = ambitious_ruler
+        add_ruler_modifier = {
+            name = ruler_army_reforms
+            duration = -1
+        }
+        add_army_tradition = -20
+        add_mil_power = 150
+    }
+    option = {
+        name = ruler.2.b # we should just praise the generals for what they're doing
+        set_ruler_flag = ambitious_ruler
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=5 }
+    }
+}
+
+country_event = {
+    id = ruler.3 # ruler takes interest in justice
+    title = ruler.3.t
+    desc = ruler.3.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        has_regency = no
+        adm = 4
+        government = monarchy
+        NOT = { has_ruler_flag = ambitious_ruler }
+        NOT = { Privilege_Has = { Privilege=BUCourts Lvl=2 }}
+    }
+
+    option = {
+        name = ruler.3.a # this is his prerogative
+        set_ruler_flag = ambitious_ruler
+        add_ruler_modifier = {
+            name = ruler_royal_courts
+            duration = -1
+        }
+        Stab_Subtract50Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=-20 }
+        add_adm_power = 100
+        add_absolutism = 5
+    }
+    option = {
+        name = ruler.3.b # this is insane!
+        set_ruler_flag = ambitious_ruler
+        add_country_modifier = {
+            name = ruler_conflicted
+            duration = 3650
+        }
+        add_legitimacy = -15
+    }
+}
+
+country_event = { 
+    id = ruler.4 # ruler wants to confiscate the wealth of burghers
+    title = ruler.4.t
+    desc = ruler.4.d
+    picture = BURGHER_ESTATE_UPSET_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        has_regency = no
+        mil = 3
+        OR = {
+            AND = {
+                any_owned_province = {
+                    check_key = { lhs = BG_Wealth value = 1000 }
+                }
+                NOT = {
+                    is_year = 1500
+                }
+            }
+            AND = {
+                any_owned_province = {
+                    check_key = { lhs = BG_Wealth value = 2000 }
+                }
+                is_year = 1500
+            }
+        }
+        NOT = { has_ruler_flag = ambitious_ruler }
+        government = monarchy
+    }
+
+    option = {
+        trigger = {
+            NOT = {
+                is_year = 1500
+            }
+        }
+        name = ruler.4.a # do it
+        set_ruler_flag = ambitious_ruler
+        add_treasury = 500
+        hidden_effect = {
+            random_owned_province = {
+                limit = {
+                    check_key = { lhs = BG_Wealth value = 1000 }
+                }
+                subtract_key = { lhs = BG_Wealth value = 500 }
+            }
+        }
+        add_country_modifier = {
+            name = merchants_harassed
+            duration = 3650
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=-50 }
+    }
+    option = {
+        trigger = {
+            is_year = 1500
+        }
+        name = ruler.4.a # do it
+        set_ruler_flag = ambitious_ruler
+        add_treasury = 1500
+        hidden_effect = {
+            random_owned_province = {
+                limit = {
+                    check_key = { lhs = BG_Wealth value = 2000 }
+                }
+                subtract_key = { lhs = BG_Wealth value = 1500 }
+            }
+        }
+        add_country_modifier = {
+            name = merchants_harassed
+            duration = 3650
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=-30 }
+    }
+    option = {
+        name = ruler.4.b # he's insane!
+        set_ruler_flag = ambitious_ruler
+        add_country_modifier = {
+            name = ruler_conflicted
+            duration = 3650
+        }
+        add_legitimacy = -15
+    }
+}
+
+country_event = {
+    id = ruler.5 # ruler wants to take church's money
+    title = ruler.5.t
+    desc = ruler.5.d
+    picture = CHURCH_ESTATE_UPSET_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        has_regency = no
+        adm = 4
+        NOT = {
+            ruler_has_personality = zealot_personality
+        }
+        OR = {
+            AND = {
+                any_owned_province = {
+                    check_key = { lhs = CL_Wealth value = 1000 }
+                }
+                NOT = {
+                    is_year = 1500
+                }
+            }
+            AND = {
+                any_owned_province = {
+                    check_key = { lhs = CL_Wealth value = 2000 }
+                }
+                is_year = 1500
+            }
+        }
+        NOT = { has_ruler_flag = ambitious_ruler }
+        government = monarchy
+    }
+
+    option = {
+        trigger = {
+            NOT = {
+                is_year = 1500
+            }
+        }
+        name = ruler.5.a # do it
+        set_ruler_flag = ambitious_ruler
+        add_treasury = 500
+        hidden_effect = {
+            random_owned_province = {
+                limit = {
+                    check_key = { lhs = CL_Wealth value = 1000 }
+                }
+                subtract_key = { lhs = CL_Wealth value = 500 }
+            }
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=CL Amount=-30 }
+        add_country_modifier = {
+            name = church_harassed
+            duration = 3650
+        }
+        add_legitimacy = -10
+    }
+    option = {
+        trigger = {
+            is_year = 1500
+        }
+        name = ruler.5.a # do it
+        set_ruler_flag = ambitious_ruler
+        add_treasury = 1500
+        hidden_effect = {
+            random_owned_province = {
+                limit = {
+                    check_key = { lhs = CL_Wealth value = 2000 }
+                }
+                subtract_key = { lhs = CL_Wealth value = 1500 }
+            }
+        }
+        add_country_modifier = {
+            name = church_harassed
+            duration = 3650
+        }
+        add_legitimacy = -10
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=CL Amount=-30 }
+    }
+    option = {
+        name = ruler.5.b # he's insane!
+        set_ruler_flag = ambitious_ruler
+        add_country_modifier = {
+            name = ruler_conflicted
+            duration = 3650
+        }
+        add_legitimacy = -15
+    }
+}
+
+country_event = {
+    id = ruler.6 # ruler is interested in economy
+    title = ruler.6.t
+    desc = ruler.6.d
+    picture = ECONOMY_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        adm = 4
+        NOT = { has_ruler_flag = ambitious_ruler }
+        government = monarchy
+    }
+
+    option = { 
+        name = ruler.6.a # agricultural reforms
+        set_ruler_flag = ambitious_ruler
+        add_country_modifier = {
+            name = agri_reforms
+            duration = 18250
+        }
+        add_adm_power = -200
+        custom_tooltip = agri_reforms_tt
+    }
+    option = { 
+        name = ruler.6.b # industrial reforms
+        set_ruler_flag = ambitious_ruler
+        add_country_modifier = {
+            name = industrial_reforms
+            duration = 18250
+        }
+        add_adm_power = -200
+        custom_tooltip = industrial_reforms_tt
+    }
+    option = { 
+        name = ruler.6.c # mining and coinage reforms
+        set_ruler_flag = ambitious_ruler
+        add_country_modifier = {
+            name = coinage_reforms
+            duration = 18250
+        }
+        add_adm_power = -200
+        custom_tooltip = coinage_reforms_tt
+    }
+    option = { 
+        name = ruler.6.e # focus on infrastructure
+        set_ruler_flag = ambitious_ruler
+        add_country_modifier = {
+            name = infra_focus
+            duration = 18250
+        }
+        add_adm_power = -200
+    }
+    option = { 
+        name = ruler.6.g # focus on trade
+        set_ruler_flag = ambitious_ruler
+        add_country_modifier = {
+            name = trade_focus
+            duration = 18250
+        }
+        add_adm_power = -200
+    }
+    option = { 
+        name = ruler.6.f # let him do some tax stuff so he understands how boring it is
+        set_ruler_flag = ambitious_ruler
+        add_country_modifier = {
+            name = small_tax_boost
+            duration = 3650
+        }
+        add_adm_power = 30
+    }
+}
+country_event = {
+    id = ruler.7 # strong ruler causes mana drain because of conflicts with republican stuff
+    title = ruler.7.t
+    desc = ruler.7.d
+    picture = BAD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        government = republic
+        adm = 4
+        dip = 4
+        mil = 3
+        NOT = { has_country_modifier = had_ruler_event }
+    }
+
+    immediate = {
+        hidden_effect = {
+            add_country_modifier = {
+                name = had_ruler_event
+                duration = 9125
+                hidden = yes
+            }
+        }
+    }
+
+    option = {
+        name = ruler.7.a
+        add_adm_power = -50
+        add_mil_power = -50
+        add_dip_power = -50
+        add_republican_tradition = -10
+    }
+}
+
+country_event = {
+    id = ruler.8 # weak ruler works perfecty with existing republican stuff
+    title = ruler.8.t
+    desc = ruler.8.d
+    picture = GOOD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        government = republic
+        NOT = {
+            adm = 4
+            dip = 4
+            mil = 3
+        }
+        NOT = { has_country_modifier = had_ruler_event }
+    }
+
+    immediate = {
+        hidden_effect = {
+            add_country_modifier = {
+                name = had_ruler_event
+                duration = 9125
+                hidden = yes
+            }
+        }
+    }
+
+    option = {
+        name = ruler.8.a
+        add_adm_power = 50
+        add_mil_power = 50
+        add_dip_power = 50
+        add_republican_tradition = 10
+    }
+}
+
+country_event = {
+    id = ruler.9 # adm ruler wants to improve governing apparatus
+    title = ruler.9.t
+    desc = ruler.9.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        adm = 4
+        NOT = { has_country_modifier = had_ruler_event }
+        government = monarchy
+    }
+
+    immediate = {
+        hidden_effect = {
+            add_country_modifier = {
+                name = had_ruler_event
+                duration = 9125
+                hidden = yes
+            }
+        }
+    }
+
+    option = { # add state reach
+        name = ruler.9.a
+        every_owned_province = {
+            Public_ChangePowBU = { type=value inp=2.5 }
+        }
+        custom_tooltip = POP_BUPowProv_2.5
+    }
+    option = { # reduce corruption
+        name = ruler.9.b
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BU Amount=-10 }
+        Stab_Subtract50Percent = yes
+    }
+    option = { # add absolutism
+        name = ruler.9.c
+        add_absolutism = 5
+    }
+}
+
+country_event = {
+    id = ruler.10 # dip ruler wants to improve foreign status
+    title = ruler.10.t
+    desc = ruler.10.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        dip = 4
+        NOT = { has_country_modifier = had_ruler_event }
+    }
+
+    immediate = {
+        hidden_effect = {
+            add_country_modifier = {
+                name = had_ruler_event
+                duration = 9125
+                hidden = yes
+            }
+        }
+    }
+
+    option = { # add prestige
+        name = ruler.10.a
+        add_prestige = 30
+    }
+    option = { # improve diplo rep
+        name = ruler.10.b
+        add_country_modifier = {
+            name = successful_diplomacy
+            duration = 9125
+        }
+    }
+    option = { # improve relations with neighbours
+        name = ruler.10.c
+        every_country = {
+            limit = {
+                is_neighbor_of = ROOT
+            }
+            add_opinion = {
+                who = ROOT
+                modifier = opinion_diplomatic_solution
+            }
+        }
+    }
+}
+
+country_event = {
+    id = ruler.11 # dip ruler wants to improve trade
+    title = ruler.11.t
+    desc = ruler.11.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        NOT = { has_country_modifier = had_ruler_event }
+        dip = 4
+    }
+
+    immediate = {
+        hidden_effect = {
+            add_country_modifier = {
+                name = had_ruler_event
+                duration = 9125
+                hidden = yes
+            }
+        }
+    }
+
+    option = { # improve our trade
+        name = ruler.11.a
+        add_country_modifier = {
+            name = trade_focus
+            duration = 3650
+        }
+    }
+    option = { # secure our foreign trade
+        name = ruler.11.b
+        every_country = {
+            limit = {
+                OR = {
+                    is_neighbor_of = ROOT
+                    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                        value = 2
+                        has_province_modifier = TN_Major
+                    }
+                    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                        value = 1
+                        has_province_modifier = TN_Dominant
+                    }
+                }
+            }
+            reverse_add_opinion = {
+                who = ROOT
+                modifier = trade_agreements
+            }
+            add_opinion = {
+                who = ROOT
+                modifier = trade_agreements
+            }
+        }
+    }
+}
+
+country_event = {
+    id = ruler.12 # strong ruler causes instability
+    title = ruler.12.t
+    desc = ruler.12.d
+    picture = BAD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        government = republic
+        adm = 4
+        dip = 4
+        mil = 3
+        NOT = { has_country_modifier = had_ruler_event }
+    }
+
+    immediate = {
+        hidden_effect = {
+            add_country_modifier = {
+                name = had_ruler_event
+                duration = 9125
+                hidden = yes
+            }
+        }
+    }
+
+    option = {
+        name = ruler.12.b
+        add_stability = -1
+    }
+}
+
+
+
+country_event = {
+    id = ruler.13 # ruler dies because of low nobles loyalty
+    title = ruler.13.t
+    desc = ruler.13.d
+    picture = 13
+    is_triggered_only = yes
+
+    trigger = {
+        
+    }
+
+}

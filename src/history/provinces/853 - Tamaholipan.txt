@@ -1,6 +1,6 @@
 # 853 - Tamaholipa
 
-capital = "Coachichitl"
+#capital = "Coachichitl"
 trade_goods = unknown
 culture = coahuiltec
 religion = cocijo

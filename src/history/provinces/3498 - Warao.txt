@@ -1,6 +1,6 @@
 # No previous file for Warao
 
-capital = "Warao"
+#capital = "Warao"
 trade_goods = unknown
 culture = cariban
 religion = iocauna
@@ -40,7 +40,7 @@ native_hostileness = 2
 #	religion = catholic
 #	trade_goods = coffee
 #	change_province_name = "Guárico"
-#	rename_capital = "Zaraza"
+#	rename_#capital = "Zaraza"
 #	set_province_flag = trade_good_set
 #} # Pedro de Heredia
 #1700.1.1 = {

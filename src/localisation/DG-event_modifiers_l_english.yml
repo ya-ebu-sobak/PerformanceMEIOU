@@ -551,7 +551,12 @@
  desc_heretic_bastion: "This province is a rebel stronghold, providing supplies, men and orders to the cause of the heretics in our civil war.  If we want to win this war of religion, we must seize all rebel strongholds from them."
  heretic_missionary: "Heretic Missionary"
  desc_heretic_missionary: "A missionary from another religion is working in this province.  This can only strengthen their faith."
+ heretic_centre: "Centre of Heresy"
  religious_riots: "Religious Riots"
+ 
+ religious_unrest: "Religious Riots"
+ religious_autonomy: "Religious Autonomy"
+ expulsion_of_heretics: "Expulsion of Heretics"
  religious_enthusiasm: "Religious Enthusiasm"
  desc_religious_enthusiasm: "The people of this province are eager to learn the ways of our faith.\nThey will accept our missionaries enthusiastically."
 

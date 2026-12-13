@@ -4,7 +4,7 @@ owner = MZA
 controller = MZA
 add_core = MZA
 
-capital = "Racht"
+#capital = "Racht"
 trade_goods = rice
 culture = tapurian
 
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Pathing value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine

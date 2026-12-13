@@ -14,7 +14,8 @@ na_colonial_ideas = {
 	free = yes
 
 	na_colonial_ideas_1 = {
-		may_establish_frontier = yes
+		colonists = 2
+		#may_establish_frontier = yes
 		#Peasant and Urban migration Bonus
 	}
 	na_colonial_ideas_2 = {
@@ -34,7 +35,7 @@ na_colonial_ideas = {
 		#Exotic production
 	}
 	na_colonial_ideas_6 = {
-		global_unrest = -1
+		global_unrest = -4
 		#minus hierarchy and minus Noble Power from autonomy
 	}
 	na_colonial_ideas_7 = {
@@ -45,6 +46,673 @@ na_colonial_ideas = {
 
 }
 
+pergamon_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = PER
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	pergamon_1 = {
+		legitimacy = 0.5
+		republican_tradition = 0.5
+		prestige = 0.25
+		free_adm_policy = 1
+		monarch_admin_power = 1
+	}
+	
+	pergamon_2 = {
+		global_autonomy = -0.02
+		expand_administration_cost = -0.1
+		stability_cost_modifier = -0.1
+		global_unrest = -3
+		# corruption from reforms -30%
+		yearly_absolutism = -0.1
+		years_of_nationalism = -15
+	}
+	
+	pergamon_3 = {
+		infantry_power = 0.1
+		defensiveness = 0.2
+		own_territory_dice_roll_bonus = 1
+		army_tradition_from_battle = 0.5
+		leader_cost = -0.25
+		reinforce_cost_modifier = -0.15
+	}
+	
+	pergamon_4 = {
+		idea_cost = -0.05
+		technology_cost = -0.05
+		global_institution_spread = 0.25
+		culture_conversion_cost = -0.5
+	}
+	
+	pergamon_5 = {
+		build_cost = -0.05
+		build_time = -0.10
+		garrison_size = 0.25
+	}
+	
+	pergamon_6 = {
+		trade_efficiency = 0.15
+		center_of_trade_upgrade_cost = 0.25
+		merchants = 2
+		# mining skill +20%
+		# woodworking skill +15%
+	}
+	
+	pergamon_7 = {
+		diplomatic_reputation = 2
+		improve_relation_modifier = 0.25
+		diplomats = 1
+		num_accepted_cultures = 2
+		reduced_liberty_desire = 15
+	}
+}
+
+rhodian_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = RHO
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	rhodian_1 = {
+		# Class labour +5%
+		production_efficiency = 0.15
+		build_time = -0.15
+		global_autonomy = 0.03
+		yearly_absolutism = -0.1
+	}
+	
+	rhodian_2 = {
+		global_ship_cost = -0.3
+		naval_forcelimit_modifier = 0.75
+		ship_durability = 0.05
+		naval_morale = 0.15
+		privateer_efficiency = 0.5
+		movement_speed_onto_off_boat_modifier = 0.33
+		own_coast_naval_combat_bonus = 1
+		sailor_maintenance_modifer = -0.25
+	}
+	
+	rhodian_3 = {
+		defensiveness = 0.3
+		own_territory_dice_roll_bonus = 1
+		garrison_size = 0.25
+		army_tradition_from_battle = 0.5
+		reinforce_cost_modifier = -0.15
+		reinforce_speed = 0.25
+		movement_speed = 0.15
+	}
+	
+	rhodian_4 = {
+		prestige = 0.5
+		legitimacy = 0.25
+		build_cost = -0.05
+	}
+	
+	rhodian_5 = {
+		trade_efficiency = 0.15
+		center_of_trade_upgrade_cost = 0.25
+		merchants = 2
+		# sector score +25%
+	}
+	
+	rhodian_6 = {
+		global_spy_defence = 0.3
+		diplomats = 1
+		diplomatic_upkeep = 2
+		diplomatic_reputation = 2
+		
+	}
+	
+	rhodian_7 = {
+		technology_cost = -0.1
+		idea_cost = -0.05
+		global_institution_spread = 0.25
+	}
+}
+
+termessian_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = TMS
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	termessian_1 = {
+		defensiveness = 0.4
+		own_territory_dice_roll_bonus = 2
+		hostile_attrition = 2
+		max_hostile_attrition = 2
+		# height impact on CE -33%
+	}
+	
+	termessian_2 = {
+		tolerance_heathen = 2
+		tolerance_heretic = 2
+		tolerance_own = -1
+		religious_unity = 0.25
+	}
+	
+	termessian_3 = {
+		prestige_decay = -0.02
+		prestige = 1
+		diplomatic_reputation = 1
+	}
+	
+	termessian_4 = {
+		infantry_power = 0.15
+		land_morale = 0.15
+		reinforce_cost_modifier = -0.1
+		discipline = 0.25
+		movement_speed = 0.15
+		land_attrition = -0.2
+	}
+	
+	termessian_5 = {
+		global_unrest = -3
+		global_institution_spread = -0.15
+		yearly_absolutism = -0.1
+		# herding skill +25%
+		# woodworking skill +25%
+	}
+	
+	termessian_6 = {
+		global_autonomy = 0.02
+		build_cost = -0.1
+		global_trade_goods_size_modifier = 0.2
+		liberty_desire = 15
+		enemy_core_creation = 0.3
+	}
+	
+	termessian_7 = {
+		idea_cost = -0.05
+		republican_tradition = 0.5
+		candidate_random_bonus = 1
+	}
+}
+
+phoenician_poleis_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		OR = {
+			tag = ARS
+			tag = TRS
+		}
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	phoenician_poleis_1 = {
+		republican_tradition = 0.5
+		stability_cost_modifier = -0.15
+		prestige_decay = 0.025
+		liberty_desire = 15
+	}
+	
+	phoenician_poleis_2 = {
+		global_missionary_strength = 0.025
+		tolerance_heretic = 2
+		culture_conversion_cost = -0.5
+	}
+	
+	phoenician_poleis_3 = {
+		global_institution_spread = 0.3
+		administrative_efficiency = 0.025
+	}
+	
+	phoenician_poleis_4 = {
+		production_efficiency = 0.15
+		trade_efficiency = 0.15
+		build_cost = -0.1
+		# sector score +30%
+		# harbourage infrastructure cost -25%
+	}
+	
+	phoenician_poleis_5 = {
+		diplomats = 2
+		trade_range_modifier = 0.25
+		caravan_power = 0.33
+	}
+	
+	phoenician_poleis_6 = {
+		global_ship_cost = -0.33
+		ship_durability = 0.05
+		naval_forcelimit_modifier = 0.5
+		navy_tradition = 2
+		siege_blockade_progress = 1
+		sunk_ship_morale_hit_recieved = -0.1
+	}
+	
+	phoenician_poleis_7 = {
+		defensiveness = 0.33
+		hostile_attrition = 2
+		max_hostile_attrition = 3
+		reinforce_cost_modifier = -0.25
+		own_territory_dice_roll_bonus = 3
+	}
+}
+
+phoenician_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		culture = phoenician
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	phoenician_1 = {
+		republican_tradition = 0.75
+		legitimacy = 0.75
+		stability_cost_modifier = -0.15
+		prestige = 1
+		# state reach +0.05%
+		# provincial corruption -0.02%
+	}
+	
+	phoenician_2 = {
+		global_missionary_strength = 0.025
+		culture_conversion_cost = -0.25
+		tolerance_heretic = 2
+	}
+	
+	phoenician_3 = {
+		global_institution_spread = 0.3
+		# corruption from reforms -50%
+		administrative_efficiency = 0.05
+	}
+	
+	phoenician_4 = {
+		production_efficiency = 0.25
+		trade_efficiency = 0.15
+		build_cost = -0.1
+		# sector score +40%
+		# harbourage infrastructure cost -25%
+	}
+	
+	phoenician_5 = {
+		diplomats = 2
+		trade_range_modifier = 0.25
+		caravan_power = 0.33
+		global_colonial_growth = 25
+		dip_tech_cost_modifier = -0.15
+	}
+	
+	phoenician_6 = {
+		global_ship_cost = -0.33
+		ship_durability = 0.075
+		naval_forcelimit_modifier = 0.5
+		navy_tradition = 2
+		siege_blockade_progress = 2
+	}
+	
+	phoenician_7 = {
+		defensiveness = 0.25
+		land_morale = 0.15
+		reinforce_cost_modifier = -0.15
+		own_territory_dice_roll_bonus = 1
+		yearly_army_professionalism = 0.0025
+	}
+}
+
+bithynian_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = BIT
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	bithynian_1 = {
+		prestige = 0.25
+		legitimacy = 0.5
+		republican_tradition = 0.5
+		heir_chance = 0.25
+		monthly_heir_claim_increase = 0.05
+		monarch_lifespan = 0.1
+	}
+	
+	bithynian_2 = {
+		infantry_power = 0.15
+		land_morale = 0.10
+		land_attrition = -0.15
+		reinforce_cost_modifier = -0.15
+		hostile_attrition = 1
+		movement_speed = 0.1
+		recover_army_morale_speed = 0.1
+	}
+	
+	bithynian_3 = {
+		build_cost = -0.1
+		production_efficiency = 0.15
+		center_of_trade_upgrade_cost = 0.2
+	}
+	
+	bithynian_4 = {
+		tolerance_own = 2
+		tolerance_heathen = 3
+		num_accepted_cultures = 2
+		promote_culture_cost = -0.5
+	}
+	
+	bithynian_5 = {
+		technology_cost = -0.1
+		global_institution_spread = 0.1
+		advisor_pool = 2
+	}
+	
+	bithynian_6 = {
+		global_ship_cost = -0.15
+		naval_morale = 0.15
+		# fishery skill +25%
+		# harbourage cost -15%
+	}
+	
+	bithynian_7 = {
+		global_spy_defence = 0.25
+		diplomatic_upkeep = 2
+		improve_relation_modifier = 0.25
+	}
+}
+
+galatian_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = SRN
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	galatian_1 = {
+		infantry_power = 0.15
+		morale_damage = 0.1
+		land_morale = 0.1
+		movement_speed = 0.15
+		land_attrition = -0.25
+		caravan_power = 0.2
+	}
+	
+	galatian_2 = {
+		stability_cost_modifier = -0.15
+		yearly_absolutism = -0.15
+		global_autonomy = 0.05
+		yearly_corruption = -0.5
+		# institutional authority +20%
+		# ruler authority -20%
+	}
+	
+	galatian_3 = {
+		reinforce_cost_modifier = -0.15
+		army_tradition_decay = -0.02
+		possible_condottieri = 0.5
+		diplomatic_reputation = -1
+		loot_amount = 0.5
+		siege_ability = 0.15
+	}
+	
+	galatian_4 = {
+		tolerance_own = 2
+		tolerance_heretic = 2
+		tolerance_heathen = 2
+		culture_conversion_cost = -0.5
+	}
+	
+	galatian_5 = {
+		global_trade_goods_size_modifier = 0.15
+		# herding skill +25%
+		# topography impact on CE -33%
+	}
+	
+	galatian_6 = {
+		war_exhaustion = -0.03
+		leader_land_shock = 2
+	}
+	
+	galatian_7 = {
+		monarch_military_power = 1
+		no_stability_loss_on_monarch_death = yes
+		religious_unity = 0.25
+		warscore_cost_vs_other_religion = -0.25
+	}
+}
+
+westariki_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = WES
+	}
+	westariki_1 = {
+		promote_culture_cost = 2
+		culture_conversion_cost = -0.75
+		years_of_nationalism = -15
+		# pop growth + 0.01%
+	}
+	westariki_2 = {
+		tolerance_own = 4
+		tolerance_heathen = -2
+		tolerance_heretic = -2
+	}
+	westariki_3 = {
+		global_trade_goods_size_modifier = 0.10
+		# forestry skill +25%
+		# mining skill +25%
+		defensiveness = 0.25
+		own_territory_dice_roll_bonus = 1
+	}
+	westariki_4 = {
+		reinforce_cost_modifier = -0.15
+		land_morale = 0.1
+		infantry_power = 0.15
+		movement_speed = 0.10
+		manpower_recovery_speed = 0.25
+		land_attrition = -0.25
+	}
+	westariki_5 = {
+		core_creation = -0.25
+		ae_impact = -0.15
+		overextension_impact_modifier = -0.25
+	}
+	westariki_6 = {
+		province_warscore_cost = -0.15
+		war_exhaustion = -0.02
+	}
+	westariki_7 = {
+		global_missionary_strength = 0.025
+		prestige = 0.5
+		legitimacy = 0.25
+	}
+}
+
+wintarland_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = WIN
+	}
+	wintarland_1 = {
+		promote_culture_cost = 2
+		culture_conversion_cost = -0.75
+		years_of_nationalism = -15
+		# pop growth + 0.01%
+	}
+	wintarland_2 = {
+		tolerance_own = 4
+		tolerance_heathen = -2
+		tolerance_heretic = -2
+	}
+	wintarland_3 = {
+		global_trade_goods_size_modifier = 0.10
+		# forestry skill +25%
+		# fishery skill +30%
+		# harbourage cost -15%
+	}
+	wintarland_4 = {
+		# shipbuilding skill +25%
+		global_ship_cost = -0.3
+		dip_tech_cost_modifier = -0.1
+		trade_efficiency = 0.15
+		center_of_trade_upgrade_cost = 0.20
+		naval_attrition = -0.25
+		land_attrition = -0.1
+		movement_speed_onto_off_boat_modifier = 0.25
+	}
+	wintarland_5 = {
+		core_creation = -0.25
+		ae_impact = -0.15
+		global_colonial_growth = 25
+		naval_forcelimit_modifier = 0.25
+	}
+	wintarland_6 = {
+		province_warscore_cost = -0.15
+		war_exhaustion = -0.02
+	}
+	wintarland_7 = {
+		global_missionary_strength = 0.025
+		prestige = 0.5
+		legitimacy = 0.25
+	}
+}
+
+walhawaldis_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = WLH
+	}
+	walhawaldis_1 = {
+		promote_culture_cost = 2
+		culture_conversion_cost = -0.75
+		years_of_nationalism = -15
+		# pop growth +0.01%
+	}
+	walhawaldis_2 = {
+		tolerance_own = 4
+		tolerance_heathen = -2
+		tolerance_heretic = -2
+	}
+	walhawaldis_3 = {
+		production_efficiency = 0.1
+		# fashion skill +15%
+		# agriculture skill +25%
+		# harbourage costs -10%
+	}
+	walhawaldis_4 = {
+		infantry_power = 0.1
+		mil_tech_cost_modifier = -0.1
+		yearly_army_professionalism = 0.0025
+		siege_ability = 0.15
+		land_attrition = -0.25
+	}
+	walhawaldis_5 = {
+		core_creation = -0.25
+		ae_impact = -0.15
+	}
+	walhawaldis_6 = {
+		province_warscore_cost = -0.15
+		war_exhaustion = -0.02
+	}
+	walhawaldis_7 = {
+		global_missionary_strength = 0.025
+		prestige = 0.5
+		legitimacy = 0.25
+	}
+}
+
+slavic_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = SLV
+	}
+	slavic_1 = {
+		promote_culture_cost = 2
+		culture_conversion_cost = -0.75
+		years_of_nationalism = -15
+		# pop growth +0.01%
+	}
+	slavic_2 = {
+		tolerance_own = 4
+		tolerance_heathen = -2
+		tolerance_heretic = -2
+	}
+	slavic_3 = {
+		global_trade_goods_size_modifier = 0.1
+		# mining skill +25%
+		# woodworking skill +30%
+	}
+	slavic_4 = {
+		reinforce_cost_modifier = -0.15
+		land_attrition = -0.25
+		# metalworking skill +25%
+		defensiveness = 0.15
+		hostile_attrition = 1
+	}
+	slavic_5 = {
+		core_creation = -0.25
+		ae_impact = -0.15
+	}
+	slavic_6 = {
+		stability_cost_modifier = -0.2
+		yearly_corruption = -0.5
+		envoy_travel_time = -0.1
+	}
+	slavic_7 = {
+		global_missionary_strength = 0.025
+		prestige = 0.5
+		legitimacy = 0.25
+	}
+}
+
 parthian_ideas = {
 	start = {}
 	bonus = {}
@@ -53,32 +721,33 @@ parthian_ideas = {
 		NOT = { is_colonial_nation = yes }
 	}
 	free = yes
-	1_parthian = {
-		envoy_travel_time = -0.30
+	parthian_1 = {
+		envoy_travel_time = -0.1
 		global_autonomy = -0.05
 		yearly_absolutism = 0.05
 		global_trade_goods_size_modifier = 0.15
 	}
-	2_parthian = {
+	parthian_2 = {
 		cavalry_flanking = 0.25
 		cavalry_power = 0.30
 		cav_to_inf_ratio = 0.25
 		leader_land_shock = 2
 		leader_land_manuever = 2
 	}
-	3_parthian = {
+	parthian_3 = {
 		reinforce_cost_modifier = -0.25
 		discipline = 0.05
 		movement_speed = 0.20
 		land_attrition = -0.25
 		war_exhaustion = -0.02
 	}
-	4_parthian = {
+	parthian_4 = {
 		culture_conversion_cost = -0.5
 		tolerance_own = 2
 		global_missionary_strength = 0.025
+		#topography
 	}
-	5_parthian = {
+	parthian_5 = {
 		caravan_power = 0.25
 		global_own_trade_power = 0.25
 		global_foreign_trade_power = -0.1
@@ -87,12 +756,13 @@ parthian_ideas = {
 		ship_durability = -0.05
 		center_of_trade_upgrade_cost = 0.15
 	}
-	6_parthian = {
+	parthian_6 = {
 		province_warscore_cost = -0.25
 		ae_impact = -0.25
 		years_of_nationalism = -25
+		reduced_liberty_desire = 25
 	}
-	7_parthian = {
+	parthian_7 = {
 		assault_fort_ability = 0.20
 		siege_ability = 0.25
 		army_tradition_decay = -0.02
@@ -108,8 +778,8 @@ sassanid_ideas = {
 	}
 	free = yes
 
-	1_sassanid = {
-		envoy_travel_time = -0.30
+	sassanid_1 = {
+		envoy_travel_time = -0.1
 		global_autonomy = -0.05
 		yearly_absolutism = 0.05
 		global_trade_goods_size_modifier = 0.20
@@ -118,12 +788,12 @@ sassanid_ideas = {
 		diplomatic_annexation_cost = -0.30
 		reduced_liberty_desire = 25
 	}
-	2_sassanid = {
+	sassanid_2 = {
 		cavalry_flanking = 0.25
 		cavalry_power = 0.25
 		cav_to_inf_ratio = 0.25
 	}
-	3_sassanid = {
+	sassanid_3 = {
 		reinforce_cost_modifier = -0.25
 		discipline = 0.025
 		movement_speed = 0.20
@@ -131,7 +801,7 @@ sassanid_ideas = {
 		defensiveness = 0.25
 		garrison_size = 0.25
 	}
-	4_sassanid = {
+	sassanid_4 = {
 		num_accepted_cultures = 3
 		tolerance_own = 2
 		administrative_efficiency = 0.05
@@ -139,8 +809,9 @@ sassanid_ideas = {
 		idea_cost = -0.15
 		advisor_pool = 2
 		prestige_decay = -0.02
+		#topography
 	}
-	5_sassanid = {
+	sassanid_5 = {
 		caravan_power = 0.50
 		global_own_trade_power = 0.30
 		global_foreign_trade_power = -0.15
@@ -149,7 +820,7 @@ sassanid_ideas = {
 		ship_durability = -0.05
 		center_of_trade_upgrade_cost = 0.30
 	}
-	6_sassanid = {
+	sassanid_6 = {
 		monarch_admin_power = 1
 		monarch_lifespan = 0.15
 		legitimacy = 0.5
@@ -158,7 +829,7 @@ sassanid_ideas = {
 		#education skill 30%
 		diplomats = 2
 	}
-	7_sassanid = {
+	sassanid_7 = {
 		#yearly state reach
 		#yearly prov corruption
 		production_efficiency = 0.1
@@ -176,61 +847,256 @@ roman_ideas = {
 	}
 	
 	trigger = {
-		culture_group = latin
-		NOT = { is_colonial_nation = yes }
+		tag = ROM
 	}
 	
 	free = yes	# Will be added at load.
 	
-	1_roman = {
+	roman_1 = {
 		discipline = 0.1
-		reinforce_cost_modifier = 0.15
+		reinforce_cost_modifier = 0.10
 		land_morale = 0.10
 		force_march_free = yes
 		enable_forced_march = yes
 		assault_fort_ability = 0.25
+		manpower_recovery_speed = 0.5
+		reinforce_speed = 0.5
 	}
-	2_roman = {
-		production_efficiency = 0.15
+	roman_2 = {
+		production_efficiency = 0.10
 		build_cost = -0.1
 		build_time = -0.1
 		fort_maintenance_modifier = -0.25
-		ship_durability = 0.1
+		ship_durability = 0.05
 	}
-	3_roman = {
+	roman_3 = {
 		yearly_corruption = -0.5
 		administrative_efficiency = 0.1
 		core_creation = -0.25
 		reduced_liberty_desire = 25
 		liberty_desire_from_subject_development = -0.25
 	}
-	4_roman = {
+	roman_4 = {
 		prestige = 0.5
-		culture_conversion_cost = -0.70
+		culture_conversion_cost = -0.5
 		unjustified_demands = -0.5
-		num_accepted_cultures = -3
+		promote_culture_cost = 1.5
 	}
-	5_roman = {
-		years_of_nationalism = -40
-		global_missionary_strength = 0.05
-		religious_unity = 0.2
+	roman_5 = {
+		years_of_nationalism = -25
+		global_missionary_strength = 0.025
 	}
-	6_roman = {
+	roman_6 = {
 		technology_cost = -0.05
-		army_tradition_decay = -0.02
+		army_tradition_decay = -0.01
 		army_tradition_from_battle = 0.5
 		general_cost = -0.5
 		drill_decay_modifier = -0.10
 		yearly_army_professionalism = 0.005
 		# 30% education skill
 	}
-	7_roman = {
+	roman_7 = {
 		# -0.2 tribal power yearly
 		max_absolutism = 10
-		global_rebel_suppression_efficiency = 0.2
+		global_rebel_suppression_efficiency = 0.25
 		overextension_impact_modifier = -0.25
 		free_mil_policy = 2
 		possible_mil_policy = 1
+	}
+}
+
+autocratic_punic_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	
+	trigger = {
+		primary_culture = punic
+		has_country_flag = autocratic_carthage
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	free = yes	# Will be added at load.
+	
+	autocratic_punic_1 = {
+		global_ship_cost = -0.3
+		movement_speed_onto_off_boat_modifier = 0.3
+		siege_blockade_progress = 1
+		sailor_maintenance_modifer = -0.25
+		naval_forcelimit_modifier = 0.25
+	}
+	autocratic_punic_2 = {
+		production_efficiency = 0.15
+		# harbour cost -25%
+	}
+	autocratic_punic_3 = {
+		culture_conversion_cost = -0.5
+		global_missionary_strength = 0.025
+	}
+	autocratic_punic_4 = {
+		stability_cost_modifier = -0.1
+		diplomatic_annexation_cost = -0.75
+		diplomats = 1
+		yearly_absolutism = 0.1
+		max_absolutism = 5
+	}
+	autocratic_punic_5 = {
+		tolerance_own = 2
+		prestige = 0.5
+		core_creation = -0.1
+	}
+	autocratic_punic_6 = {
+		merchants = 3
+		global_trade_power = 0.25
+		trade_range_modifier = 0.25
+		center_of_trade_upgrade_cost = 0.25
+		transfer_trade_power_reasons = 40
+		# +40% foreign attractiveness
+	}
+	autocratic_punic_7 = {
+		yearly_army_professionalism = 0.001
+		discipline = 0.025
+		global_rebel_suppression_efficiency = 0.25
+		province_warscore_cost = -0.15
+	}
+}
+
+democratic_punic_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	
+	trigger = {
+		has_country_flag = democratic_carthage
+		primary_culture = punic
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	free = yes	# Will be added at load.
+	
+	democratic_punic_1 = {
+		global_ship_cost = -0.3
+		movement_speed_onto_off_boat_modifier = 0.3
+		siege_blockade_progress = 1
+		sailor_maintenance_modifer = -0.25
+		naval_forcelimit_modifier = 0.25
+	}
+	democratic_punic_2 = {
+		production_efficiency = 0.15
+		# harbour cost -25%
+	}
+	democratic_punic_3 = {
+		num_accepted_cultures = 4
+		promote_culture_cost = -0.5
+		culture_conversion_cost = -0.15
+		relation_with_accepted_culture = 50
+	}
+	democratic_punic_4 = {
+		global_unrest = -5
+		years_of_nationalism = -15
+		liberty_desire_from_subject_development = -0.25
+		diplomatic_annexation_cost = -0.25
+		diplomats = 2
+		diplomatic_reputation = 2
+		can_fabricate_for_vassals = yes
+		yearly_absolutism = -0.15
+		reduced_liberty_desire = 30
+		diplomatic_upkeep = 3
+	}
+	democratic_punic_5 = {
+		tolerance_heretic = 2
+		tolerance_heathen = 2
+		relation_with_other_culture = 50
+		reverse_relation_with_same_religion = 25
+		reverse_relation_with_heretic_religion = 25
+		reverse_relation_with_heathen_religion = 25
+	}
+	democratic_punic_6 = {
+		merchants = 3
+		global_trade_power = 0.25
+		trade_range_modifier = 0.25
+		center_of_trade_upgrade_cost = 0.25
+		war_exhaustion = 0.03
+		transfer_trade_power_reasons = 40
+		# +40% foreign attractiveness
+	}
+	democratic_punic_7 = {
+		reinforce_cost_modifier = -0.1
+		reinforce_speed = 0.33
+		movement_speed = 0.1
+		land_morale = 0.1
+		manpower_recovery_speed = 0.25
+	}
+}
+
+stable_punic_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	
+	trigger = {
+		primary_culture = punic
+		has_country_flag = stable_carthage
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	free = yes	# Will be added at load.
+	
+	stable_punic_1 = {
+		global_ship_cost = -0.3
+		movement_speed_onto_off_boat_modifier = 0.3
+		siege_blockade_progress = 1
+		sailor_maintenance_modifer = -0.25
+		naval_forcelimit_modifier = 0.25
+	}
+	stable_punic_2 = {
+		production_efficiency = 0.15
+		# harbour cost -25%
+	}
+	stable_punic_3 = {
+		num_accepted_cultures = 4
+		promote_culture_cost = -0.75
+		relation_with_accepted_culture = 50
+		administrative_efficiency = -0.025
+	}
+	stable_punic_4 = {
+		stability_cost_modifier = 0.15
+		global_unrest = -5
+		liberty_desire_from_subject_development = -0.25
+		diplomatic_annexation_cost = -0.25
+		diplomats = 2
+		diplomatic_reputation = 2
+		can_fabricate_for_vassals = yes
+		yearly_absolutism = -0.05
+		reduced_liberty_desire = 30
+		diplomatic_upkeep = 3
+	}
+	stable_punic_5 = {
+		tolerance_heretic = 2
+		tolerance_heathen = 2
+		relation_with_other_culture = 50
+		reverse_relation_with_same_religion = 25
+		reverse_relation_with_heretic_religion = 25
+		reverse_relation_with_heathen_religion = 25
+	}
+	stable_punic_6 = {
+		merchants = 3
+		global_trade_power = 0.25
+		trade_range_modifier = 0.25
+		center_of_trade_upgrade_cost = 0.25
+		war_exhaustion = 0.02
+		transfer_trade_power_reasons = 40
+		# +40% foreign attractiveness
+	}
+	stable_punic_7 = {
+		reinforce_cost_modifier = -0.15
+		cavalry_power = 0.25
 	}
 }
 
@@ -248,34 +1114,36 @@ punic_ideas = {
 	
 	free = yes	# Will be added at load.
 	
-	1_punic = {
-		global_ship_cost = -0.5
+	punic_1 = {
+		global_ship_cost = -0.3
 		movement_speed_onto_off_boat_modifier = 0.3
-		siege_blockade_progress = 2
+		siege_blockade_progress = 1
 		sailor_maintenance_modifer = -0.25
 		naval_forcelimit_modifier = 0.25
 	}
-	2_punic = {
+	punic_2 = {
 		production_efficiency = 0.15
 		# harbour cost -25%
 	}
-	3_punic = {
+	punic_3 = {
 		num_accepted_cultures = 4
-		promote_culture_cost = -0.5
+		promote_culture_cost = -0.75
 		relation_with_accepted_culture = 50
 		administrative_efficiency = -0.05
 	}
-	4_punic = {
-		stability_cost_modifier = 0.2
+	punic_4 = {
+		stability_cost_modifier = 0.15
 		global_unrest = -5
 		liberty_desire_from_subject_development = -0.25
-		diplomatic_annexation_cost = -0.25
+		diplomatic_annexation_cost = 0.5
 		diplomats = 2
 		diplomatic_reputation = 2
 		can_fabricate_for_vassals = yes
-		yearly_absolutism = -0.05
+		yearly_absolutism = -0.1
+		reduced_liberty_desire = 30
+		diplomatic_upkeep = 3
 	}
-	5_punic = {
+	punic_5 = {
 		tolerance_heretic = 2
 		tolerance_heathen = 2
 		relation_with_other_culture = 50
@@ -283,7 +1151,7 @@ punic_ideas = {
 		reverse_relation_with_heretic_religion = 25
 		reverse_relation_with_heathen_religion = 25
 	}
-	6_punic = {
+	punic_6 = {
 		merchants = 3
 		global_trade_power = 0.25
 		trade_range_modifier = 0.25
@@ -292,7 +1160,7 @@ punic_ideas = {
 		transfer_trade_power_reasons = 40
 		# +40% foreign attractiveness
 	}
-	7_punic = {
+	punic_7 = {
 		army_tradition_decay = 0.02
 		reinforce_cost_modifier = -0.1
 		cavalry_power = 0.25
@@ -310,14 +1178,14 @@ gallic_ideas = {
 	trigger = {
 		NOT = { is_colonial_nation = yes }
 		OR = {
-		culture_group = gaulish_group
-		tag = GEN
-		tag = COR
-		tag = SAR
-		tag = SRN
+			culture_group = gaulish_group
+			tag = GEN
+			tag = COR
+			tag = SAR
+			tag = SRN
 		}
 	}
-	1_gallic = {
+	gallic_1 = {
 		land_morale = 0.10
 		defensiveness = 0.25
 		own_territory_dice_roll_bonus = 3
@@ -326,35 +1194,35 @@ gallic_ideas = {
 		siege_ability = -0.15
 		shock_damage = 0.1
 	}
-	2_gallic = {
+	gallic_2 = {
 		production_efficiency = -0.10
 		build_cost = 0.1
 		global_trade_goods_size_modifier = 0.25
 	}
-	3_gallic = {
-		envoy_travel_time = -0.3
+	gallic_3 = {
+		envoy_travel_time = -0.1
 		reduced_liberty_desire = 15
 		global_autonomy = 0.02
 		expand_administration_cost = -0.1
 	}
-	4_gallic = {
+	gallic_4 = {
 		stability_cost_modifier = -0.2
 		diplomatic_reputation = -3
 		yearly_absolutism = -0.1
 		spy_offence = -0.25
 	}
-	5_gallic = {
+	gallic_5 = {
 		loot_amount = 0.5
 		available_province_loot = 0.25
 		province_warscore_cost = 0.2
 		global_defender_dice_roll_bonus = 1
 	}
-	6_gallic = {
+	gallic_6 = {
 		monarch_military_power = 1
 		leader_land_shock = 2
 		monarch_lifespan = -0.2
 	}
-	7_gallic = {
+	gallic_7 = {
 		cav_to_inf_ratio = -0.25
 		cavalry_flanking = 0.1
 		cavalry_power = 0.15
@@ -373,35 +1241,35 @@ brittanic_ideas = {
 		NOT = { is_colonial_nation = yes }
 	}
 	
-	1_brittanic = {
+	brittanic_1 = {
 		tolerance_own = 2
 		religious_unity = 0.25
 		prestige = 0.25
 	}
-	2_brittanic = {
+	brittanic_2 = {
 		# metalworking skill +15%
 		# fishing skill +30%
 		global_trade_goods_size_modifier = 0.1
 	}
-	3_brittanic = {
+	brittanic_3 = {
 		morale_damage = 0.2
 		morale_damage_received = -0.1
 	}
-	4_brittanic = {
+	brittanic_4 = {
 		movement_speed_onto_off_boat_modifier = 0.25
 		global_ship_cost = -0.20
 		light_ship_cost = -0.15
 	}
-	5_brittanic = {
+	brittanic_5 = {
 		yearly_absolutism = -0.05
 		global_unrest = -2
 		expand_administration_cost = -0.05
 	}
-	6_brittanic = {
+	brittanic_6 = {
 		own_territory_dice_roll_bonus = 2
 		hostile_attrition = 1
 	}
-	7_brittanic = {
+	brittanic_7 = {
 		center_of_trade_upgrade_cost = 0.15
 		privateer_efficiency = 0.30
 	}
@@ -420,38 +1288,41 @@ iberian_ideas = {
 			culture_group = iberian_group
 			culture_group = turdetani_group
 			culture_group = ibero_celtic_group
+			culture_group = lusitanian_group
 		}
 	}
-	1_iberian = {
+	iberian_1 = {
 		defensiveness = 0.25
 		own_territory_dice_roll_bonus = 2
 		hostile_attrition = 1
 		fabricate_claims_cost = 0.2
 		siege_ability = -0.15
 	}
-	2_iberian = {
+	iberian_2 = {
 		fire_damage = 0.15
 		cavalry_power = 0.10
 	}
-	3_iberian = {
+	iberian_3 = {
 		#woodworking
 		#mining skill
 		# CE in woods and mountains
+		defensiveness = 0.20
 	}	
-	4_iberian = {
+	iberian_4 = {
 		center_of_trade_upgrade_cost = 0.2
 		administrative_efficiency = 0.05
 		tolerance_heathen = 1
 	}
-	5_iberian = {
+	iberian_5 = {
 		shock_damage = 0.1
 		shock_damage_received = 0.1
 	}
-	6_iberian = {
+	iberian_6 = {
 		envoy_travel_time = 0.25
-		global_autonomy = -0.02
+		global_autonomy = -0.03
+		diplomatic_reputation = 1
 	}
-	7_iberian = {
+	iberian_7 = {
 		# institutional authority
 		all_power_cost = -0.05
 	}
@@ -468,12 +1339,12 @@ illyrian_ideas = {
 		culture_group = illyrian_group
 		NOT = { is_colonial_nation = yes }
 	}
-	1_illyrian = {
+	illyrian_1 = {
 		defensiveness = 0.25
 		own_territory_dice_roll_bonus = 2
 		hostile_attrition = 2
 	}
-	2_illyrian = {
+	illyrian_2 = {
 		galley_cost = -0.5
 		galley_power = 0.25
 		naval_forcelimit_modifier = 0.25
@@ -481,30 +1352,32 @@ illyrian_ideas = {
 		own_coast_naval_combat_bonus = 2
 		privateer_efficiency = 0.5
 	}
-	3_illyrian = {
+	illyrian_3 = {
 		# fishing skill 20
 		# ship skill 25
 		# trapping skill 20
+		sailors_recovery_speed = 0.25
 	}
-	4_illyrian = {
+	illyrian_4 = {
 		tolerance_own = 1
 		tolerance_heretic = 1
 		tolerance_heathen = 1
 		relation_with_heathens = 25
 	}
-	5_illyrian = {
+	illyrian_5 = {
 		# 33% movement through mountains
 		# mining skill 25
 		infantry_power = 0.15
 		land_attrition = -0.10
+		movement_speed = 0.15
 	}
-	6_illyrian = {
+	illyrian_6 = {
 		loot_amount = 0.5
 		available_province_loot = 0.25
 		province_warscore_cost = 0.2
 		global_defender_dice_roll_bonus = 1
 	}
-	7_illyrian = {
+	illyrian_7 = {
 		monarch_military_power = 1
 		legitimacy = 0.5
 	}
@@ -521,7 +1394,7 @@ etruscan_ideas = {
 		culture_group = etruscan_culture_group
 		NOT = { is_colonial_nation = yes }
 	}
-	1_etruscan = {
+	etruscan_1 = {
 		# institutional authority
 		global_autonomy = 0.05
 		all_power_cost = -0.05
@@ -530,35 +1403,42 @@ etruscan_ideas = {
 		national_focus_years = -5
 		advisor_pool = 1
 	}
-	2_etruscan = {
+	etruscan_2 = {
 		build_cost = -0.1
 		build_time = -0.1
 		production_efficiency = 0.1
 	}
-	3_etruscan = {
+	etruscan_3 = {
 		infantry_power = 0.15
-		shock_damage_received = -0.10
+		shock_damage_received = -0.1
+		reinforce_cost_modifier = -0.1
 	}
-	4_etruscan = {
-		prestige = 0.25
-		tolerance_heathen = 1
+	etruscan_4 = {
+		prestige = 0.3
+		tolerance_heathen = 2
 		culture_conversion_cost = -0.25
-		culture_conversion_resistance = 0.25
+		promote_culture_cost = -0.5
+		num_accepted_cultures = 2
+		global_unrest = -2
 	}
-	5_etruscan = {
+	etruscan_5 = {
 		galley_cost = -0.25
 		galley_power = 0.20
+		global_ship_cost = -0.25
 	}
-	6_etruscan = {
+	etruscan_6 = {
 		diplomats = 1
 		diplomatic_reputation = 2
+		improve_relation_modifier = 0.25
+		spy_offence = 0.15
+		global_spy_defence = 0.15
 	}
-	7_etruscan = {
-		reinforce_cost_modifier = -0.2
+	etruscan_7 = {
 		# burgher manpower +25%
 		may_recruit_female_generals = yes
 		female_advisor_chance = 0.25
-		republican_tradition = 0.2
+		republican_tradition = 0.25
+		legitimacy = 0.25
 	}
 }
 
@@ -573,8 +1453,8 @@ spartan_ideas = {
 		tag = MOE
 		NOT = { is_colonial_nation = yes }
 	}
-	1_spartan = {
-		global_autonomy = -0.05
+	spartan_1 = {
+		global_autonomy = -0.02
 		all_power_cost = -0.05
 		yearly_absolutism = 0.1
 		legitimacy = 0.5
@@ -582,38 +1462,38 @@ spartan_ideas = {
 		global_unrest = -3
 		stability_cost_modifier = -0.15
 	}
-	2_spartan = {
+	spartan_2 = {
 		production_efficiency = 0.05
 		# metalworking +25%
 		# luxury demand -30%
 	}
-	3_spartan = {
+	spartan_3 = {
 		tolerance_heathen = -0.5
 		tolerance_heretic = -0.5
 		culture_conversion_cost = -0.50
-		num_accepted_cultures = -10
+		promote_culture_cost = 1.5
 		relation_with_other_culture = -50
 		harsh_treatment_cost = -0.5
 		warscore_cost_vs_other_religion = -0.15
 	}
-	4_spartan = {
+	spartan_4 = {
 		relation_with_same_culture_group = -50
 		province_warscore_cost = -0.25
 		global_spy_defence = 0.30
 		diplomatic_reputation = -2
 	}
-	5_spartan = {
+	spartan_5 = {
 		infantry_power = 0.30
 		land_morale = 0.20
 		reinforce_cost_modifier = -0.25
 		shock_damage_received = -0.15
 	}
-	6_spartan = {
+	spartan_6 = {
 		global_ship_cost = -0.25
 		ship_durability = 0.05
 		naval_morale = 0.10
 	}
-	7_spartan = {
+	spartan_7 = {
 		expand_administration_cost = -0.15
 		global_rebel_suppression_efficiency = 0.5
 		no_stability_loss_on_monarch_death = yes
@@ -631,36 +1511,36 @@ makedon_ideas = {
 		tag = TSL
 		NOT = { is_colonial_nation = yes }
 	}
-	1_makedon = {
-		global_autonomy = -0.05
+	makedon_1 = {
+		global_autonomy = -0.02
 		all_power_cost = -0.05
 		yearly_absolutism = 0.1
 		legitimacy = 0.5
 		monarch_military_power = 3
 	}
-	2_makedon = {
+	makedon_2 = {
 		# mining skill 40
 		production_efficiency = 0.05
 		global_trade_goods_size_modifier = 0.1
 		# education skill 15
 		defensiveness = 0.15
 	}
-	3_makedon = {
+	makedon_3 = {
 		tolerance_heathen = -0.5
 		tolerance_heretic = -0.5
 		culture_conversion_cost = -0.50
-		num_accepted_cultures = -10
+		promote_culture_cost = 1.5
 		relation_with_other_culture = -25
 		harsh_treatment_cost = -0.5
 		warscore_cost_vs_other_religion = -0.15
 	}
-	4_makedon = {
+	makedon_4 = {
 		relation_with_same_culture_group = -50
 		province_warscore_cost = -0.25
 		spy_offence = 0.25
 		ae_impact = -0.25
 	}
-	5_makedon = {
+	makedon_5 = {
 		infantry_power = 0.25
 		cavalry_flanking = 0.25
 		land_morale = 0.10
@@ -669,12 +1549,12 @@ makedon_ideas = {
 		# nobles investment into mil +25%
 		FC_NO_influence=0.1
 	}
-	6_makedon = {
+	makedon_6 = {
 		global_ship_cost = -0.25
 		ship_durability = 0.05
 		naval_morale = 0.10
 	}
-	7_makedon = {
+	makedon_7 = {
 		stability_cost_modifier = 0.1
 		# ruler authority +20%
 		monarch_lifespan = -0.15
@@ -694,42 +1574,44 @@ epirus_ideas = {
 		tag = EPI
 		NOT = { is_colonial_nation = yes }
 	}
-	1_epirus = {
-		global_autonomy = -0.05
+	epirus_1 = {
 		all_power_cost = -0.05
 		legitimacy = 0.5
 		monarch_military_power = 1
 	}
-	2_epirus = {
+	epirus_2 = {
 		global_trade_goods_size_modifier = 0.15
 		# pasture skill +25%
 		# harbour cost -10%
 	}
-	3_epirus = {
+	epirus_3 = {
 		culture_conversion_cost = -0.25
-		num_accepted_cultures = -10
+		promote_culture_cost = 1.5
 		warscore_cost_vs_other_religion = -0.15
 	}
-	4_epirus = {
+	epirus_4 = {
 		province_warscore_cost = -0.25
 		spy_offence = 0.25
+		ae_impact = -0.10
+		core_creation = -0.15
 	}
-	5_epirus = {
+	epirus_5 = {
 		infantry_power = 0.1
 		fire_damage = 0.1
 		cavalry_flanking = 0.25
 		land_morale = 0.10
 		# tribal levies cost reduction 25%
 	}
-	6_epirus = {
+	epirus_6 = {
 		global_ship_cost = -0.25
 		ship_durability = 0.05
 		naval_morale = 0.10
 	}
-	7_epirus = {
+	epirus_7 = {
 		# ruler authority +20%
 		army_tradition_decay = -0.02
 		defensiveness = -0.1
+		manpower_recovery_speed = 0.15
 	}
 }
 
@@ -744,51 +1626,52 @@ bactrian_ideas = {
 		tag = KTD
 		NOT = { is_colonial_nation = yes }
 	}
-	1_bactrian = {
+	bactrian_1 = {
 		all_power_cost = -0.05
 		yearly_absolutism = 0.1
 		legitimacy = 0.5
 		global_unrest = -2
 	}
-	2_bactrian = {
+	bactrian_2 = {
 		global_trade_goods_size_modifier = 0.25
 		center_of_trade_upgrade_cost = 0.25
 		# exotics skill +50%
 		# burgher power from wealth +30%
 	}
-	3_bactrian = {
+	bactrian_3 = {
 		tolerance_heathen = 1
 		culture_conversion_cost = -0.50
-		num_accepted_cultures = -10
+		promote_culture_cost = 1.5
 		harsh_treatment_cost = -0.5
 		warscore_cost_vs_other_religion = -0.25
 		global_missionary_strength = 0.05
 	}
-	4_bactrian = {
+	bactrian_4 = {
 		defensiveness = 0.3
 		build_cost = -0.1
 		build_time = -0.1
 		# irrigation cost
 		# pathing cost
 	}
-	5_bactrian = {
+	bactrian_5 = {
 		infantry_power = 0.15
-		cavalry_power = 0.30
-		cavalry_flanking = 0.5
+		cavalry_power = 0.1
+		cavalry_flanking = 0.25
 		# tribal levies cost
 		siege_ability = 0.15
 		movement_speed = 0.1
 		cav_to_inf_ratio = 0.25
 	}
-	6_bactrian = {
+	bactrian_6 = {
 		# ruler authority +20% inst -20%
-		administrative_efficiency = 0.05
+		administrative_efficiency = 0.025
 		# corruption from elites -15%
 	}
-	7_bactrian = {
+	bactrian_7 = {
 		# reduced prov corruption -0.05
 		# peasants attraction
 		# education skill +30%
+		global_autonomy = 0.05
 	}
 }
 
@@ -803,43 +1686,43 @@ seleucid_ideas = {
 		tag = SYR
 		NOT = { is_colonial_nation = yes }
 	}
-	1_seleucid = {
+	seleucid_1 = {
 		all_power_cost = -0.05
-		yearly_absolutism = 0.1
+		yearly_absolutism = 0.05
 		legitimacy = 0.5
 		global_unrest = -2
 	}
-	2_seleucid = {
+	seleucid_2 = {
 		global_trade_goods_size_modifier = 0.10
 		center_of_trade_upgrade_cost = 0.25
-		envoy_travel_time = -0.3
+		envoy_travel_time = -0.1
 		# agriculture skill +15%
 	}
-	3_seleucid = {
-		tolerance_heathen = 1.5
-		culture_conversion_cost = -0.50
-		num_accepted_cultures = -10
-		harsh_treatment_cost = -0.5
+	seleucid_3 = {
+		tolerance_heathen = 1
+		culture_conversion_cost = -0.25
+		promote_culture_cost = 1.5
+		harsh_treatment_cost = -0.25
 		warscore_cost_vs_other_religion = -0.25
-		global_missionary_strength = 0.05
+		global_missionary_strength = 0.025
 	}
-	4_seleucid = {
+	seleucid_4 = {
 		improve_relation_modifier = 0.25
 		diplomats = 1
 		diplomatic_reputation = 2
 	}
-	5_seleucid = {
+	seleucid_5 = {
 		infantry_power = 0.10
 		cavalry_power = 0.20
 		cavalry_flanking = 0.25
 		defensiveness = 0.1
 		cav_to_inf_ratio = 0.25
 	}
-	6_seleucid = {
+	seleucid_6 = {
 		technology_cost = -0.1
 		idea_cost = -0.1
 	}
-	7_seleucid = {
+	seleucid_7 = {
 		siege_ability = 0.15
 		reduced_liberty_desire = 15
 		diplomatic_upkeep = 3
@@ -858,44 +1741,44 @@ antigonid_ideas = {
 		tag = KAR
 		NOT = { is_colonial_nation = yes }
 	}
-	1_antigonid = {
+	antigonid_1 = {
 		all_power_cost = -0.05
-		yearly_absolutism = 0.1
+		yearly_absolutism = 0.05
 		legitimacy = 0.5
 		global_unrest = -2
 	}
-	2_antigonid = {
+	antigonid_2 = {
 		global_trade_goods_size_modifier = 0.10
 		center_of_trade_upgrade_cost = 0.25
 		envoy_travel_time = -0.1
 		# mining skill +30%
 	}
-	3_antigonid = {
+	antigonid_3 = {
 		tolerance_heathen = -1.0
 		tolerance_heretic = -1.0
-		culture_conversion_cost = -0.50
-		num_accepted_cultures = -10
+		culture_conversion_cost = -0.25
+		promote_culture_cost = 1.5
 		harsh_treatment_cost = -0.5
 		warscore_cost_vs_other_religion = -0.25
-		global_missionary_strength = 0.05
+		global_missionary_strength = 0.025
 	}
-	4_antigonid = {
+	antigonid_4 = {
 		improve_relation_modifier = 0.25
 		diplomats = 1
 		diplomatic_reputation = 2
 	}
-	5_antigonid = {
+	antigonid_5 = {
 		infantry_power = 0.15
 		cavalry_power = 0.10
 		reinforce_cost_modifier = -0.25
 		discipline = 0.05
 	}
-	6_antigonid = {
+	antigonid_6 = {
 		global_ship_cost = -0.25
 		naval_forcelimit_modifier = 0.25
 		galley_power = 0.20
 	}
-	7_antigonid = {
+	antigonid_7 = {
 		production_efficiency = 0.1
 		# amenities cost -15%
 		defensiveness = 0.15
@@ -913,7 +1796,7 @@ athens_ideas = {
 		tag = ATH
 		NOT = { is_colonial_nation = yes }
 	}
-	1_athens = {
+	athens_1 = {
 		global_autonomy = 0.05
 		all_power_cost = -0.05
 		yearly_absolutism = -0.05
@@ -922,42 +1805,42 @@ athens_ideas = {
 		# agriculture skill 15%
 		global_unrest = -2
 	}
-	2_athens = {
+	athens_2 = {
 		tolerance_own = 3
-		prestige_decay = -0.025
+		prestige_decay = -0.02
 		global_missionary_strength = 0.05
 		global_institution_spread = 0.25
-		technology_cost = -0.15
-		idea_cost = -0.15
+		technology_cost = -0.05
+		idea_cost = -0.05
 		# +30% education skill
 	}
-	3_athens = {
+	athens_3 = {
 		tolerance_heathen = -0.5
 		tolerance_heretic = -0.5
 		culture_conversion_cost = -0.50
-		num_accepted_cultures = -10
+		promote_culture_cost = 1.5
 		relation_with_other_culture = -25
 		harsh_treatment_cost = -0.5
 		warscore_cost_vs_other_religion = -0.15
 	}
-	4_athens = {
-		relation_with_same_culture_group_group = -40
+	athens_4 = {
+		relation_with_same_culture_group = -40
 		province_warscore_cost = -0.15
 		spy_offence = 0.25
 	}
-	5_athens = {
+	athens_5 = {
 		infantry_power = 0.15
-		land_morale = 0.15
+		land_morale = 0.10
 		defensiveness = 0.20
 	}
-	6_athens = {
+	athens_6 = {
 		global_ship_cost = -0.25
 		naval_forcelimit_modifier = 0.25
 		ship_durability = 0.05
 		naval_morale = 0.10
 		light_ship_cost = -0.25
 	}
-	7_athens = {
+	athens_7 = {
 		center_of_trade_upgrade_cost = 0.30
 		trade_efficiency = 0.15
 		placed_merchant_power = 3
@@ -975,45 +1858,42 @@ ptolemy_ideas = {
 		tag = MAM
 		NOT = { is_colonial_nation = yes }
 	}
-	1_ptolemy = {
-		global_autonomy = -0.20
-		all_power_cost = 0.15
-		yearly_absolutism = -0.05
+	ptolemy_1 = {
+		global_autonomy = 0.05
 		yearly_corruption = 0.5
 		free_policy = 1
 	}
-	2_ptolemy = {
+	ptolemy_2 = {
 		tolerance_own = 1
-		tolerance_heathen = 1.5
-		tolerance_heretic = 1.5
-		prestige_decay = -0.025
-		global_missionary_strength = -0.02
+		tolerance_heathen = 1
+		tolerance_heretic = 1
+		prestige_decay = -0.02
 	}
-	3_ptolemy = {
+	ptolemy_3 = {
 		num_accepted_cultures = 2
-		spy_offence = -0.5
+		spy_offence = -0.3
 		improve_relation_modifier = 0.25
-		global_unrest = -5
+		global_unrest = -2
 		legitimacy = -0.25
 	}
-	4_ptolemy = {
-		min_autonomy = 15
-		religious_unity = 0.5
+	ptolemy_4 = {
+		religious_unity = 0.15
 		liberty_desire = -50
+		years_of_nationalism = -15
 	}
-	5_ptolemy = {
+	ptolemy_5 = {
 		infantry_power = 0.10
 		cavalry_power = 0.25
 		defensiveness = -0.15
 		enemy_core_creation = -0.5
 	}
-	6_ptolemy = {
+	ptolemy_6 = {
 		country_military_power = -1
 		country_admin_power = 1
-		monthly_support_heir_gain = -0.05
+		monthly_heir_claim_increase = -0.05
 		global_institution_spread = -0.15
 	}
-	7_ptolemy = {
+	ptolemy_7 = {
 		global_trade_goods_size_modifier = 0.25
 		build_time = -0.3
 		build_cost = 0.15
@@ -1030,8 +1910,9 @@ massalian_ideas = {
 	free = yes	# Will be added at load.
 	trigger = {
 		tag = PRO
+		is_colonial_nation = no
 	}
-	1_massalian = {
+	massalian_1 = {
 		trade_efficiency = 0.25
 		center_of_trade_upgrade_cost = 0.5
 		#foreign attractiveness to trade +40%
@@ -1040,28 +1921,28 @@ massalian_ideas = {
 		global_autonomy = 0.05
 		#burgher power +50%
 	}
-	2_massalian = {
+	massalian_2 = {
 		tolerance_own = 1
 		tolerance_heathen = 1
-		prestige_decay = -0.025
+		prestige_decay = -0.02
 		global_missionary_strength = 0.025
 	}
-	3_massalian = {
-		num_accepted_cultures = -10
+	massalian_3 = {
+		promote_culture_cost = 1.5
 		culture_conversion_cost = -0.75
 		ae_impact = -0.2
 		warscore_cost_vs_other_religion = -0.25
 		global_spy_defence = 0.4
 	}
-	4_massalian = {
+	massalian_4 = {
 		global_ship_cost = -0.3
 		movement_speed_onto_off_boat_modifier = 0.15
-		envoy_travel_time = -0.20
+		envoy_travel_time = -0.10
 		ship_power_propagation = 0.25
 		# harbour cost -25%
 		sailors_recovery_speed = 0.3
 	}
-	5_massalian = {
+	massalian_5 = {
 		infantry_power = 0.25
 		defensiveness = 0.30
 		enemy_core_creation = 0.3
@@ -1069,12 +1950,12 @@ massalian_ideas = {
 		# elites investment into military +15%
 		# tribal levies cost -25%
 	}
-	6_massalian = {
+	massalian_6 = {
 		improve_relation_modifier = 0.2
 		relation_with_heathens = 75
 		reverse_relation_with_heathen_religion = 75
 	}
-	7_massalian = {
+	massalian_7 = {
 		global_trade_goods_size_modifier = 0.1
 		production_efficiency = 0.15
 		# migration attraction +10%
@@ -1091,8 +1972,9 @@ syrakusae_ideas = {
 	free = yes	# Will be added at load.
 	trigger = {
 		tag = SIC
+		is_colonial_nation = no
 	}
-	1_syrakusae = {
+	syrakusae_1 = {
 		trade_efficiency = 0.15
 		center_of_trade_upgrade_cost = 0.5
 		#foreign attractiveness to trade +25%
@@ -1101,19 +1983,19 @@ syrakusae_ideas = {
 		global_autonomy = 0.1
 		#burgher power +50%
 	}
-	2_syrakusae = {
+	syrakusae_2 = {
 		tolerance_own = 1
 		tolerance_heretic = 1
 		tolerance_heathen = 1
-		prestige_decay = -0.025
+		prestige_decay = -0.02
 		global_missionary_strength = 0.025
 	}
-	3_syrakusae = {
-		num_accepted_cultures = -10
+	syrakusae_3 = {
+		promote_culture_cost = 1.5
 		culture_conversion_cost = -0.75
 		warscore_cost_vs_other_religion = -0.25
 	}
-	4_syrakusae = {
+	syrakusae_4 = {
 		global_ship_cost = -0.25
 		ship_power_propagation = 0.25
 		# harbour cost -25%
@@ -1122,19 +2004,19 @@ syrakusae_ideas = {
 		movement_speed_onto_off_boat_modifier = 0.25
 		sailors_recovery_speed = 0.2
 	}
-	5_syrakusae = {
+	syrakusae_5 = {
 		infantry_power = 0.20
 		defensiveness = 0.30
 		enemy_core_creation = 0.3
 		reinforce_cost_modifier = -0.25
 	}
-	6_syrakusae = {
+	syrakusae_6 = {
 		diplomatic_reputation = 2
 		diplomatic_upkeep = 2
 		global_spy_defence = 0.40
 		improve_relation_modifier = 0.25
 	}
-	7_syrakusae = {
+	syrakusae_7 = {
 		production_efficiency = 0.1
 		# luxury output
 		# migration attraction +10%
@@ -1152,44 +2034,44 @@ bosporan_ideas = {
 	}
 	free = yes	# Will be added at load.
 	trigger = {
-		tag = THD
+		tag = BSP
 	}
-	1_bosporan = {
+	bosporan_1 = {
 		trade_efficiency = 0.10
 		center_of_trade_upgrade_cost = 0.25
 		trade_range_modifier = 0.25
 	}
-	2_bosporan = {
+	bosporan_2 = {
 		tolerance_own = 2
 		tolerance_heathen = -2
-		prestige_decay = -0.025
+		prestige_decay = -0.02
 		global_missionary_strength = 0.025
 	}
-	3_bosporan = {
-		num_accepted_cultures = -10
+	bosporan_3 = {
+		promote_culture_cost = 1.5
 		culture_conversion_cost = -0.75
 		ae_impact = -0.2
 		warscore_cost_vs_other_religion = -0.25
 	}
-	4_bosporan = {
+	bosporan_4 = {
 		global_ship_cost = -0.15
 		movement_speed_onto_off_boat_modifier = 0.15
-		envoy_travel_time = -0.20
+		envoy_travel_time = -0.1
 		ship_power_propagation = 0.25
 	}
-	5_bosporan = {
+	bosporan_5 = {
 		infantry_power = 0.10
 		defensiveness = 0.15
-		reinforce_cost_modifier = -0.25
+		reinforce_cost_modifier = -0.1
 	}
-	6_bosporan = {
+	bosporan_6 = {
 		#tribal levy cost -30%
 		cavalry_flanking = 0.25
 		cavalry_power = 0.15
 		cav_to_inf_ratio = 0.25
 		movement_speed = 0.15
 	}
-	7_bosporan = {
+	bosporan_7 = {
 		global_trade_goods_size_modifier = 0.25
 		# migration attraction +0.05 residents +0.10 peasants
 		# harbour cost 10%
@@ -1211,30 +2093,31 @@ persian_ideas = {
 		}
 		NOT = { is_colonial_nation = yes }
 	}
-	1_persian = {
-		envoy_travel_time = -0.30
+	persian_1 = {
+		envoy_travel_time = -0.10
 		global_autonomy = -0.05
 		yearly_absolutism = 0.05
 		global_trade_goods_size_modifier = 0.20
 	}
-	2_persian = {
+	persian_2 = {
 		cavalry_flanking = 0.25
 		cavalry_power = 0.25
 		cav_to_inf_ratio = 0.25
 	}
-	3_persian = {
+	persian_3 = {
 		reinforce_cost_modifier = -0.25
 		discipline = 0.05
 		movement_speed = 0.20
 		land_attrition = -0.25
 	}
-	4_persian = {
+	persian_4 = {
 		culture_conversion_cost = -0.1
 		num_accepted_cultures = 2
 		tolerance_own = 2
 		administrative_efficiency = 0.05
+		#topography
 	}
-	5_persian = {
+	persian_5 = {
 		caravan_power = 0.25
 		global_own_trade_power = 0.25
 		global_foreign_trade_power = -0.1
@@ -1243,14 +2126,14 @@ persian_ideas = {
 		ship_durability = -0.05
 		center_of_trade_upgrade_cost = 0.15
 	}
-	6_persian = {
+	persian_6 = {
 		monarch_admin_power = 1
 		legitimacy = 0.5
 		#pathing cost -25%
 		#capitol cost - 25%
 		#education skill 30%
 	}
-	7_persian = {
+	persian_7 = {
 		years_of_nationalism = -10
 		province_warscore_cost = -0.15
 	}
@@ -1268,42 +2151,96 @@ steppe_ideas = {
 		NOT = { is_colonial_nation = yes }
 	}
 	
-	1_steppe = {
-		envoy_travel_time = -0.30
+	steppe_1 = {
+		envoy_travel_time = -0.1
 		global_autonomy = 0.05
 		yearly_absolutism = -0.05
 	}
-	2_steppe = {
+	steppe_2 = {
 		siege_ability = 0.15
 		loot_amount = 0.5
 		available_province_loot = 0.25
 		province_warscore_cost = 0.25
 	}
-	3_steppe = {
+	steppe_3 = {
 		cavalry_flanking = 0.5
 		cavalry_power = 0.25
 		infantry_power = -0.15
 	}
-	4_steppe = {
+	steppe_4 = {
 		administrative_efficiency = -0.1
 		global_unrest = -2
 		tolerance_heathen = 2
 		tolerance_heretic = 2
 		tolerance_own = 2
 	}
-	5_steppe = {
+	steppe_5 = {
 		vassal_income = 0.4
 		reduced_liberty_desire = 10
 	}
-	6_steppe = {
+	steppe_6 = {
 		caravan_power = 0.2
 		center_of_trade_upgrade_cost = 0.1
 	}
-	7_steppe = {
+	steppe_7 = {
 		global_institution_spread = -0.1
 		land_attrition = 0.1
 		reinforce_cost_modifier = -0.10
 		hostile_attrition = 1
+	}
+}
+
+ardiaei_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = RAG
+	}
+	
+	ardiaei_1 = {
+		production_efficiency = 0.05
+		global_trade_goods_size_modifier = 0.1
+		global_ship_cost = -0.5
+		naval_forcelimit_modifier = 1
+		naval_forcelimit = 10
+		galley_power = 0.5
+		ship_durability = 0.05
+	}
+	ardiaei_2 = {
+		shock_damage_received = -0.15
+		fire_damage_received = -0.15
+		land_morale = -0.1
+		army_tradition_from_battle = 1
+		recover_army_morale_speed = 0.15
+		reinforce_speed = 0.15
+	}
+	ardiaei_3 = {
+		defensiveness = 0.25
+		own_territory_dice_roll_bonus = 1
+	}
+	ardiaei_4 = {
+		legitimacy = 0.5
+		culture_conversion_cost = -0.25
+		relation_with_same_culture_group = 50
+	}
+	ardiaei_5 = {
+		war_exhaustion = -0.02
+		privateer_efficiency = 1
+		#shipbuilding skill 30%
+		#woodworking skill +25%
+	}
+	ardiaei_6 = {
+		drill_gain_modifier = 0.50
+		army_tradition_decay = -0.01
+	}
+	ardiaei_7 = {
+		drill_decay_modifier = -0.30
+		#+15% noble investment into levies
+		#+10% manpower
 	}
 }
 
@@ -1319,13 +2256,13 @@ getae_ideas = {
 		NOT = { is_colonial_nation = yes }
 	}
 	
-	1_getean = {
-		production_efficiency = 0.05
-		global_trade_goods_size_modifier = 0.05
-		yearly_absolutism = 0.05
-		build_cost = 0.05
+	getean_1 = {
+		production_efficiency = 0.1
+		global_trade_goods_size_modifier = 0.1
+		yearly_absolutism = 0.1
+		# mining +30%
 	}
-	2_getean = {
+	getean_2 = {
 		shock_damage_received = -0.15
 		fire_damage_received = -0.15
 		land_morale = -0.1
@@ -1333,27 +2270,97 @@ getae_ideas = {
 		recover_army_morale_speed = 0.15
 		reinforce_speed = 0.15
 	}
-	3_getean = {
+	getean_3 = {
 		defensiveness = 0.25
 		own_territory_dice_roll_bonus = 1
 	}
-	4_getean = {
+	getean_4 = {
 		legitimacy = 0.5
 		culture_conversion_cost = -0.25
 		relation_with_same_culture_group = 50
 	}
-	5_getean = {
+	getean_5 = {
 		war_exhaustion = -0.02
 		administrative_efficiency = 0.025
 	}
-	6_getean = {
+	getean_6 = {
 		drill_gain_modifier = 0.50
 		army_tradition_decay = -0.01
 	}
-	7_getean = {
-		drill_decay_modifier = -0.2
+	getean_7 = {
+		drill_decay_modifier = -0.30
 		#+15% noble investment into levies
 		#+10% manpower
+	}
+}
+
+armenian_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = ARM
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	armenian_1 = {
+		legitimacy = 0.75
+		prestige = 0.5
+		stability_cost_modifier = -0.1
+		diplomatic_reputation = 1
+		# corruption from elites -33%
+	}
+	
+	armenian_2 = {
+		envoy_travel_time = -0.1
+		# height impact on CE - 33%
+		global_autonomy = -0.025
+		liberty_desire = 25
+		build_time = -0.33
+		build_cost = -0.05
+	}
+	
+	armenian_3 = {
+		cavalry_power = 0.25
+		cavalry_flanking = 0.25
+		own_territory_dice_roll_bonus = 1
+		defensiveness = 0.25
+		reinforce_cost_modifier = -0.15
+		enemy_core_creation = 0.3
+		manpower_recovery_speed = 0.25
+		# nobles investment into levies +20%
+	}
+	
+	armenian_4 = {
+		global_missionary_strength = 0.01
+		tolerance_heathen = 2
+		improve_relation_modifier = 0.25
+		num_accepted_cultures = 2
+		culture_conversion_cost = -0.25
+	}
+	
+	armenian_5 = {
+		center_of_trade_upgrade_cost = 0.15
+		trade_efficiency = 0.1
+		# pathing infrastructure cost -20%
+	}
+	
+	armenian_6 = {
+		administrative_efficiency = 0.025
+		hostile_attrition = 2
+		max_hostile_attrition = 2
+		garrison_size = 0.25
+		war_exhaustion = -0.02
+	}
+	
+	armenian_7 = {
+		global_trade_goods_size_modifier = 0.10
+		# metalworking skill +20%
+		# fashion skill +20%
+		# mining skill +50%
 	}
 }
 
@@ -1373,39 +2380,41 @@ caucasian_ideas = {
 		NOT = { is_colonial_nation = yes }
 	}
 	
-	1_caucasian = {
+	caucasian_1 = {
 		reinforce_cost_modifier = -0.10
 		hostile_attrition = 1
 		build_time = -0.25
 	}
-	2_caucasian = {
+	caucasian_2 = {
 		administrative_efficiency = 0.025
 		tolerance_heathen = 1
 		tolerance_heretic = 1
 		tolerance_own = 1
 	}
-	3_caucasian = {
+	caucasian_3 = {
 		diplomats = 2
 		diplomatic_reputation = 1
+		fabricate_claims_cost = 0.5
 	}
-	4_caucasian = {
-		global_spy_defence = 0.3
-		envoy_travel_time = -0.2
+	caucasian_4 = {
+		global_spy_defence = 0.5
+		envoy_travel_time = -0.1
 		culture_conversion_cost = -0.25
 	}
-	5_caucasian = {
+	caucasian_5 = {
 		caravan_power = 0.25
 		center_of_trade_upgrade_cost = 0.25
 	}
-	6_caucasian = {
+	caucasian_6 = {
 		defensiveness = 0.30
 		garrison_size = 0.25
 		war_exhaustion = -0.03
 	}
-	7_caucasian = {
+	caucasian_7 = {
 		global_defender_dice_roll_bonus = 1
 		own_territory_dice_roll_bonus = 1
 		# +15% nobles investment into military
+		enemy_core_creation = 1
 	}
 }
 
@@ -1422,37 +2431,37 @@ numidian_ideas = {
 	}
 	
 	
-	1_numidian = {
+	numidian_1 = {
 		cavalry_flanking = 0.5
 		cavalry_power = 0.30
 		cav_to_inf_ratio = 0.5
 		fire_damage = 0.1
 	}
-	2_numidian = {
+	numidian_2 = {
 		global_trade_goods_size_modifier = 0.2
 		production_efficiency = -0.1
 	}
-	3_numidian = {
+	numidian_3 = {
 		yearly_absolutism = -0.05
 		administrative_efficiency = -0.05
 	}
-	4_numidian = {
+	numidian_4 = {
 		defensiveness = -0.25
 		hostile_attrition = 2
 		max_hostile_attrition = 2
 		land_attrition = -0.10
 	}
-	5_numidian = {
+	numidian_5 = {
 		garrison_size = -0.1
 		fort_maintenance_modifier = -0.15
 		leader_land_manuever = 1
 		leader_land_shock = 1
 	}
-	6_numidian = {
+	numidian_6 = {
 		loot_amount = 0.25
 		available_province_loot = 0.25
 	}
-	7_numidian = {
+	numidian_7 = {
 		own_territory_dice_roll_bonus = 1
 		siege_ability = -0.15
 	}
@@ -1469,46 +2478,45 @@ invader_ideas = {
 		OR = {
 			tag = ENG
 			tag = LUX
-			tag = HAB
+			tag = LAN
 			tag = SER
 		}
 		NOT = { is_colonial_nation = yes }
 	}
-	1_invader = {
-		num_accepted_cultures = -10
+	invader_1 = {
+		promote_culture_cost = 2
 		culture_conversion_cost = -0.9
 		years_of_nationalism = -30
 	}
-	2_invader = {
+	invader_2 = {
 		tolerance_own = 4
 		tolerance_heathen = -2
 		tolerance_heretic = -2
 	}
-	3_invader = {
+	invader_3 = {
 		global_autonomy = -0.1
 		expand_administration_cost = -0.15
 		global_unrest = 2
 	}
-	4_invader = {
+	invader_4 = {
 		reinforce_cost_modifier = -0.15
 		discipline = -0.02
 		siege_ability = 0.15
 		loot_amount = 0.30
 		available_province_loot = 0.30
 	}
-	5_invader = {
+	invader_5 = {
 		core_creation = -0.5
 		all_power_cost = -0.1
 		legitimacy = 1
 	}
-	6_invader = {
+	invader_6 = {
 		stability_cost_modifier = 0.25
 		province_warscore_cost = -0.3
 		war_exhaustion = -0.05
 	}
-	7_invader = {
+	invader_7 = {
 		religious_unity = 0.5
-		cb_on_religious_enemies = yes
 		global_missionary_strength = 0.025
 	}
 }
@@ -1526,28 +2534,25 @@ norse_ideas = {
 		}
 		NOT = { is_colonial_nation = yes }
 	}
-	1_norse = {
-		num_accepted_cultures = -2
+	norse_1 = {
+		promote_culture_cost = 1
 		culture_conversion_cost = -0.9
 		years_of_nationalism = -30
-		range = 0.5
 		global_colonial_growth = 50
 		may_establish_frontier = yes
 		ignore_coring_distance = yes
 	}
-	2_norse = {
-		tolerance_own = 4
+	norse_2 = {
 		warscore_from_battles_modifier = 0.25
-		infantry_shock_modifier = 0.25
 		cav_to_inf_ratio = -0.25
 		land_morale = 0.1
 		land_attrition = -0.25
 		reinforce_cost_modifier = -0.25
 		loot_amount = 0.25
 		available_province_loot = 0.5
+		possible_condottieri = 1
 	}
-	3_norse = {
-		global_autonomy = -0.1
+	norse_3 = {
 		build_time = -0.15
 		build_cost = -0.15
 		global_ship_cost = -0.5
@@ -1556,7 +2561,7 @@ norse_ideas = {
 		global_trade_goods_size_modifier = 0.25
 		production_efficiency = -0.05
 	}
-	4_norse = {
+	norse_4 = {
 		privateer_efficiency = 1
 		ship_power_propagation = 0.5
 		warscore_cost_vs_other_religion = -0.25
@@ -1569,24 +2574,74 @@ norse_ideas = {
 		disengagement_chance = 0.05
 		movement_speed_onto_off_boat_modifier = 0.5
 	}
-	5_norse = {
+	norse_5 = {
 		core_creation = -0.5
 		all_power_cost = -0.1
 		legitimacy = 1
 	}
-	6_norse = {
+	norse_6 = {
 		development_cost = -0.1
 		global_institution_spread = 0.25
-		country_admin_power = 1
 		female_advisor_chance = 0.1
 		may_recruit_female_generals = yes
 	}
-	7_norse = {
-		religious_unity = 0.5
-		cb_on_religious_enemies = yes
+	norse_7 = {
+		religious_unity = 0.25
 		global_missionary_strength = 0.025
 		#autonomy from elites -25%
+		#fishery district cost
 	}
+}
+
+hellenistic_babylon_ideas = {
+    start = {
+    }
+    bonus = {
+    }
+    trigger = {
+        tag = HBA
+    }
+    free = yes
+
+    hellbab_1 = {
+        administrative_efficiency = 0.05
+		envoy_travel_time = -0.1
+		core_creation = -0.1
+    }
+    hellbab_2 = {
+        defensiveness = 0.15
+        fort_maintenance_modifier = -0.25
+        prestige = 0.25
+        build_cost = -0.05
+    }
+    hellbab_3 = {
+        global_trade_goods_size_modifier = 0.20
+        center_of_trade_upgrade_cost = 0.15
+		# agri skill 15%
+    }
+    hellbab_4 = {
+        technology_cost = -0.05
+        idea_cost = -0.05
+        global_institution_spread = 0.15
+        global_missionary_strength = 0.025
+    }
+    hellbab_5 = {
+        infantry_power = 0.10
+        cavalry_flanking = 0.25
+        siege_ability = 0.10
+        army_tradition_from_battle = 0.5
+    }
+    hellbab_6 = {
+        global_trade_power = 0.10
+        caravan_power = 0.25
+        merchants = 2
+    }
+    hellbab_7 = {
+        diplomatic_upkeep = 2
+		improve_relation_modifier = 0.25
+		diplomats = 1
+		ae_impact = -0.15
+    }
 }
 
 greek_ideas = {
@@ -1600,52 +2655,440 @@ greek_ideas = {
 		culture_group = hellenic_group
 		NOT = { is_colonial_nation = yes }
 	}
-	1_greek = {
-		global_autonomy = -0.1
+	greek_1 = {
+		global_autonomy = -0.02
 		all_power_cost = -0.05
 		yearly_absolutism = 0.1
 		yearly_corruption = 0.25
 		free_policy = 1
 		production_efficiency = 0.1
 	}
-	2_greek = {
+	greek_2 = {
 		tolerance_own = 3
-		culture_conversion_resistance = 0.5
-		prestige_decay = -0.025
-		global_missionary_strength = 0.05
+		prestige_decay = -0.02
+		global_missionary_strength = 0.025
 		global_institution_spread = 0.25
-		technology_cost = -0.1
-		idea_cost = -0.1
+		technology_cost = -0.05
+		idea_cost = -0.05
 		# +30% education skill
 	}
-	3_greek = {
+	greek_3 = {
 		tolerance_heathen = -0.5
 		tolerance_heretic = -0.5
 		culture_conversion_cost = -0.50
-		num_accepted_cultures = -10
+		promote_culture_cost = 1.5
 		relation_with_other_culture = -25
 		harsh_treatment_cost = -0.5
 		warscore_cost_vs_other_religion = -0.15
 	}
-	4_greek = {
+	greek_4 = {
 		relation_with_same_culture_group = -40
 		province_warscore_cost = -0.15
 		spy_offence = 0.25
 	}
-	5_greek = {
+	greek_5 = {
 		infantry_power = 0.15
 		cavalry_power = 0.15
 		land_morale = 0.10
 	}
-	6_greek = {
+	greek_6 = {
 		global_ship_cost = -0.25
 		naval_forcelimit_modifier = 0.25
 		ship_durability = 0.05
 		naval_morale = 0.10
 	}
-	7_greek = {
+	greek_7 = {
 		center_of_trade_upgrade_cost = 0.25
 		trade_efficiency = 0.15
 		placed_merchant_power = 3
+	}
+}
+
+palmyrene_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = FAD
+	}
+
+	palmyrene_1 = {
+		center_of_trade_upgrade_cost = 0.3
+		# burgher power from wealth +25%
+		# commercial district cost -20%
+		# industrial district cost -20%
+	}
+	palmyrene_2 = {
+		# resident attraction +5%
+		# unique mod for damascus
+		# metalworking skill +25%
+		production_efficiency = 0.1
+		reinforce_cost_modifier = -0.15
+	}
+	palmyrene_3 = {
+		global_missionary_strength = 0.025
+		tolerance_own = 2
+		tolerance_heathen = 2
+		num_accepted_cultures = 2
+	}
+	palmyrene_4 = {
+		cavalry_power = 0.25
+		land_morale = 0.15
+		# estates investments into mil +15%
+		hostile_attrition = 1
+	}
+	palmyrene_5 = {
+		# irrigation cost -15%
+		# pathing cost -15%
+		build_time = -0.3
+	}
+	palmyrene_6 = {
+		administrative_efficiency = 0.05
+		technology_cost = -0.1
+		idea_cost = -0.1
+		spy_offence = 0.25
+	}
+	palmyrene_7 = {
+		own_territory_dice_roll_bonus = 1
+		enemy_core_creation = 0.5
+		defensiveness = 0.25
+	}
+}
+
+judean_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = BHA
+	}
+
+	judean_1 = {
+		diplomats = 2
+		diplomatic_reputation = 2
+		liberty_desire = 40
+	}
+	judean_2 = {
+		# agri skill 25%
+		# CE through mountains 33%
+		envoy_travel_time = -0.10
+	}
+	judean_3 = {
+		global_missionary_strength = 0.025
+		tolerance_own = 2
+		tolerance_heathen = 2
+		num_accepted_cultures = 2
+	}
+	judean_4 = {
+		land_morale = 0.25
+		# estates investments into mil +15%
+		hostile_attrition = 1
+	}
+	judean_5 = {
+		# irrigation cost -15
+		# pathing cost -15
+		build_time = -0.3
+	}
+	judean_6 = {
+		administrative_efficiency = 0.05
+		technology_cost = -0.1
+		idea_cost = -0.1
+		spy_offence = 0.25
+	}
+	judean_7 = {
+		own_territory_dice_roll_bonus = 2
+		enemy_core_creation = 0.5
+		defensiveness = 0.5
+	}
+}
+
+babylon_ideas = {
+    start = {
+    }
+    bonus = {
+    }
+    trigger = {
+        tag = BAB
+    }
+    free = yes
+
+    babylon_1 = {
+        stability_cost_modifier = -0.10
+        global_unrest = -2
+        yearly_corruption = -0.5
+		# prov corruption -0.05
+		administrative_efficiency = 0.025
+    }
+    babylon_2 = {
+        defensiveness = 0.15
+        fort_maintenance_modifier = -0.25
+        prestige = 0.25
+		build_cost = -0.05
+    }
+    babylon_3 = {
+        global_trade_goods_size_modifier = 0.20
+		# agriculture skill 20
+    }
+    babylon_4 = {
+        technology_cost = -0.05
+        idea_cost = -0.05
+        global_institution_spread = 0.15
+		global_missionary_strength = 0.01
+    }
+    babylon_5 = {
+        siege_ability = 0.15
+        army_tradition_from_battle = 0.5
+		discipline = 0.05
+    }
+    babylon_6 = {
+        global_trade_power = 0.10
+        caravan_power = 0.25
+        merchants = 2
+    }
+    babylon_7 = {
+        reduced_liberty_desire = 10
+        diplomatic_annexation_cost = -0.15
+        global_autonomy = -0.03
+		envoy_travel_time = -0.10
+    }
+}
+
+egyptian_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = EGY
+	}
+	
+	egyptian_1 = {
+		administrative_efficiency = 0.05
+		yearly_corruption = -0.40
+		stability_cost_modifier = -0.15
+		global_unrest = -2
+	}
+	
+	egyptian_2 = {
+		global_trade_goods_size_modifier = 0.10
+		# agriculture skill 20%
+	}
+	
+	egyptian_3 = {
+		defensiveness = 0.20
+		garrison_size = 0.25
+		build_cost = -0.1
+	}
+	
+	egyptian_4 = {
+		tolerance_own = 2
+		tolerance_heathen = 1
+	}
+	
+	egyptian_5 = {
+		galley_cost = -0.15
+		galley_power = 0.25
+		naval_forcelimit_modifier = 0.20
+		movement_speed_onto_off_boat_modifier = 0.20
+	}
+	
+	egyptian_6 = {
+		defensiveness = -0.15
+		spy_offence = -0.25
+		liberty_desire = -40
+		diplomats = 2
+		reverse_relation_with_heretic_religion = 75
+		reverse_relation_with_heathen_religion = 75
+		relation_with_heretics = 75
+		relation_with_heathens = 75
+	}
+	
+	egyptian_7 = {
+		legitimacy = 0.50
+		reduced_liberty_desire = 20
+		heir_chance = 0.10
+		monarch_lifespan = 0.10
+	}
+}
+
+paphlagonian_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		culture = paphlagonian
+	}
+	paphlagonian_1 = {
+		army_tradition_decay = -0.01
+		defensiveness = 0.25
+		own_territory_dice_roll_bonus = 1
+		prestige = 0.25
+		max_hostile_attrition = 2
+		hostile_attrition = 1
+		# 25% woodworking skill
+		# forest impact on CE -25%
+	}
+	paphlagonian_2 = {
+		global_trade_goods_size_modifier = 0.1
+		global_missionary_strength = 0.02
+		yearly_corruption = -0.25
+	}
+	paphlagonian_3 = {
+		war_exhaustion = -0.02
+		global_spy_defence = 0.25
+		morale_damage = 0.1
+	}
+	paphlagonian_4 = {
+		core_decay_on_your_own = -0.5
+		land_morale = 0.1
+		liberty_desire = 25
+	}
+	paphlagonian_5 = {
+		global_trade_power = 0.1
+		center_of_trade_upgrade_cost = 0.15
+		tolerance_heathen = 2
+		tolerance_of_heathens_capacity = 2
+	}
+	paphlagonian_6 = {
+		legitimacy = 0.25
+		heir_chance = 0.25
+		stability_cost_modifier = -0.10
+	}
+	paphlagonian_7 = {
+		envoy_travel_time = -0.1
+		diplomatic_reputation = 2
+		diplomatic_upkeep = 2
+	}
+}
+
+italic_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		culture_group = latin
+		NOT = { is_colonial_nation = yes }
+	}
+	italic_1 = {
+		defensiveness = 0.25
+		own_territory_dice_roll_bonus = 1
+		max_hostile_attrition = 2
+		hostile_attrition = 1
+		# height impact on CE -25%
+	}
+	italic_2 = {
+		land_attrition = -0.15
+		loot_amount = 0.25
+		siege_ability = 0.15
+		morale_damage = 0.1
+	}
+	italic_3 = {
+		war_exhaustion = -0.02
+		reinforce_cost_modifier = -0.15
+		global_spy_defence = 0.25
+		recover_army_morale_speed = 0.05
+	}
+	italic_4 = {
+		liberty_desire = 25
+		province_warscore_cost = -0.15
+		ae_impact = -0.15
+	}
+	italic_5 = {
+		global_unrest = -2
+		manpower_recovery_speed = 0.25
+		movement_speed = 0.1
+	}
+	italic_6 = {
+		monarch_military_power = 1
+		enemy_core_creation = 0.25
+		no_stability_loss_on_monarch_death = yes
+	}
+	italic_7 = {
+		leader_land_shock = 2
+		leader_siege = 1
+		leader_cost = -0.25
+		army_tradition_from_battle = 1
+	}
+}
+
+frisian_ideas = {
+	start = {
+	}
+	
+	bonus = {
+	}
+	free = yes	# Will be added at load.
+	trigger = {
+		tag = FRI
+		NOT = { is_colonial_nation = yes }
+	}
+	
+	frisian_1 = {
+		global_autonomy = 0.02
+		num_accepted_cultures = 2
+		promote_culture_cost = -0.3
+		stability_cost_modifier = -0.10
+		yearly_corruption = -0.25
+		# ruler authority -20%
+	}
+	
+	frisian_2 = {
+		republican_tradition = 0.25
+		legitimacy = 0.25
+		global_unrest = -2
+	}
+	
+	frisian_3 = {
+		trade_efficiency = 0.15
+		center_of_trade_upgrade_cost = 0.15
+		merchants = 2
+		trade_range_modifier = 0.25
+		# fishery skill +25%
+		# agriculture skill +20%
+	}
+	
+	frisian_4 = {
+		sailors_recovery_speed = 0.25
+		movement_speed_onto_off_boat_modifier = 0.25
+		naval_attrition = -0.20
+		privateer_efficiency = 0.25
+		# shipbuilding skill +25%
+	}
+	
+	frisian_5 = {
+		core_creation = -0.25
+		ae_impact = -0.15
+		global_colonial_growth = 25
+		range = 0.25
+	}
+	
+	frisian_6 = {
+		war_exhaustion = -0.02
+		defensiveness = 0.25
+		own_territory_dice_roll_bonus = 1
+		hostile_attrition = 1
+		max_hostile_attrition = 2
+	}
+	
+	frisian_7 = {
+		# harbour costs -20%
+		# irrigation cost -20%
+		global_ship_cost = -0.30
+		naval_forcelimit_modifier = 0.25
+		ship_durability = 0.05
 	}
 }

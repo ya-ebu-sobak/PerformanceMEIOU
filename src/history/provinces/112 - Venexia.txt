@@ -4,7 +4,7 @@ owner = VEN
 controller = VEN
 add_core = VEN
 
-capital = "Venexia"
+#capital = "Venexia"
 trade_goods = fish #naval supplies and glassware after fall of Constantinople
 culture = cisalpine_gaul
 religion = theravada
@@ -29,6 +29,9 @@ fort_14th = yes
 extra_cost = 30
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

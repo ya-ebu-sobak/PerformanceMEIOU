@@ -1,29 +1,29 @@
 # 1334 - Tyrus
 
-owner = SYR
-controller = SYR
-add_core = SYR
+owner = TRS
+controller = TRS
+add_core = TRS
 
-capital = "Bayrut"
+#capital = "Bayrut"
 trade_goods = wine
 culture = phoenician
 
-religion = jewish
+religion = sunni
 
 
 
 hre = no
 
 base_tax = 14
-base_production = 1
+base_production = 3
 base_manpower = 1
 
 is_city = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Pathing value = 2 }
 #temple = yes
-set_key = { lhs = Infra_Harbourage value = 1 }
-set_key = { lhs = Infra_Amenities value = 1 }
+set_key = { lhs = Infra_Harbourage value = 2 }
+set_key = { lhs = Infra_Amenities value = 2 }
 fort_14th = yes
 #marketplace = yes
 #workshop = yes
@@ -33,6 +33,9 @@ discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = ottoman
 
 450.1.1 = {
@@ -78,8 +81,8 @@ discovered_by = ottoman
 #	set_key = { lhs = Infra_Pathing value = 3 }
 #}
 #1530.1.5 = {
-#	owner = SYR
-#	controller = SYR
+#	owner = TRS
+#	controller = TRS
 #	remove_core = TUR
 #}
 #1531.1.1 = {

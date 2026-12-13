@@ -6,7 +6,7 @@ add_core = KAR
 #add_claim = AKK
 #add_claim = KRD
 
-capital = "Mush"
+#capital = "Mush"
 trade_goods = wheat
 culture = sophene
 
@@ -25,6 +25,9 @@ is_city = yes
 discovered_by = steppestech
 discovered_by = YUA
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

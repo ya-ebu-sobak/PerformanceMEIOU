@@ -4,7 +4,7 @@ owner = TXL
 controller = TXL
 add_core = TXL
 
-capital = "Tlaxcallán"
+#capital = "Tlaxcallán"
 trade_goods = cacao #cacao
 culture = tlaxcallan
 religion = cocijo

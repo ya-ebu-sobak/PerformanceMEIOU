@@ -155,6 +155,16 @@ country_event = {
             country_event = { id = phlopsi_ce_main.1 } # Calc CE for each country
         }
 		
+        # Every province gets the defaults, even unowned ones! Helps custom nations.
+        every_province = {
+            limit = {
+                isValidEmpty = yes
+            }
+            Rights_ApplyBU = { Tax=1 Dir=1 Ind=1 Ser=1 }
+            Rights_ApplyNO = { Gov=3 Obl=2 Ten=3 Ser=2 }
+            Rights_ApplyBG = { Com=5 Gov=3 }
+            Rights_ApplyCL = { Hie=2 Obl=2 Tax=2 }
+        }
         # Initialize political system for reforms, privileges etc.
         country_event = { # Initialize provincial Rights data
             id = POP_StartInit.005
@@ -394,6 +404,25 @@ country_event = {
                 }
                 multiply_key = { lhs = Land_Rain value = 1.2 }
             }
+			if = {
+				limit = {
+					## Terrace Farms for Andean Culture
+					OR = {
+						culture_group = andean_group
+						culture_group = north_central_tradition_group
+					}
+					OR = {
+						has_terrain = forest_mountains
+						has_terrain = wood_mountains
+						has_terrain = shrub_mountains
+						has_terrain = grass_mountains
+						has_terrain = desert_mountains
+						has_terrain = forest_mountains
+						has_terrain = alpine_tundra
+					}
+				}
+				add_province_modifier = { name = terrace_farm duration = -1 }
+			}			
         }
             
         every_province = {
@@ -496,6 +525,9 @@ country_event = {
 								region = jiangnan_region
 								region = huguang_region
 								area = trebizond_area
+                                province_id = 1371
+                                province_id = 3863
+                                province_id = 100
 							}
 						}
 						set_key = { lhs = Land_Forest value = 60 }
@@ -697,12 +729,15 @@ country_event = {
                 }
                 grass_hills = {
                     set_key = { lhs = Tmp_2 value = 0.95 }
+					set_key = { lhs = Land_Forest value = 5 }
                 }
                 grass_mountains = {
                     set_key = { lhs = Tmp_2 value = 0.50 }
+					set_key = { lhs = Land_Forest value = 10 }
                 }
                 grass_highlands = {
                     set_key = { lhs = Tmp_2 value = 0.70 }
+					set_key = { lhs = Land_Forest value = 15 }
                 }
 
                 desert_flats = {
@@ -1544,9 +1579,6 @@ country_event = {
                 id = POP_Census.0017 # Calculate property / industry profits, maintenance, etc.
             }
             country_event = {
-                id = POP_Census.0018 # NO CONTENT
-            }
-            country_event = {
                 id = POP_Stockpile.0012 # Calc military spending 
             }
             country_event = {
@@ -1681,9 +1713,14 @@ country_event = {
 					}
                 }
                 # Update development values in provinces
-                Dev_Set = { inp = Dev_Notables  type = base_tax }
-                Dev_Set = { inp = Dev_Urban     type = base_production }
-                Dev_Set = { inp = Dev_Rural     type = base_manpower }
+                every_province = {
+                    limit = {
+                        isValidProv = yes
+                    }
+                    Dev_Set = { inp = Dev_Notables  type = base_tax }
+                    Dev_Set = { inp = Dev_Urban     type = base_production }
+                    Dev_Set = { inp = Dev_Rural     type = base_manpower }
+                }
                 country_event = {
                     id = POP_MP.001 # calculate fithing age men
                 }
@@ -1759,6 +1796,13 @@ country_event = {
 						is_key_equal = { lhs = iter value = 100 }
 					}
 					clr_global_flag = POP_Sim10
+                    every_province = {
+                        limit = {
+                            isValidEmpty = yes
+                        }
+                        clr_province_flag = LandTerrainsCE_set
+                        POP_GetLandTerrains = yes
+                    }                    
 				}
 				else_if = {
 					limit = {
@@ -2192,25 +2236,25 @@ country_event = {
             AAA = { 
                 if = { # Change amount
                     limit = {
-                        is_key_equal = { lhs = iter_max value = 3 }
+                        is_key_equal = { lhs = iter_max value = 10 }
                     }
-                    set_key = { lhs = iter_max value = 20 }
+                    set_key = { lhs = iter_max value = 50 }
                 }
                 else_if = {
                     limit = {
-                        is_key_equal = { lhs = iter_max value = 20 }
+                        is_key_equal = { lhs = iter_max value = 50 }
                     }
-                    set_key = { lhs = iter_max value = 100 }
+                    set_key = { lhs = iter_max value = 250 }
                 }
                 else_if = {
                     limit = {
                         is_key_equal = { lhs = iter_max value = 100 }
                     }
-                    set_key = { lhs = iter_max value = 175 }
+                    set_key = { lhs = iter_max value = 200 }
                 }
                 else_if = {
                     limit = {
-                        is_key_equal = { lhs = iter_max value = 175 }
+                        is_key_equal = { lhs = iter_max value = 200 }
                     }
                     set_key = { lhs = iter_max value = 250 }
                 }
@@ -2218,17 +2262,17 @@ country_event = {
                     limit = {
                         is_key_equal = { lhs = iter_max value = 250 }
                     }
-                    set_key = { lhs = iter_max value = 350 }
+                    set_key = { lhs = iter_max value = 10 }
                 }
                 else_if = {
                     limit = {
                         is_key_equal = { lhs = iter_max value = 350 }
                     }
-                    set_key = { lhs = iter_max value = 3 }
+                    set_key = { lhs = iter_max value = 10 }
                 }
                 else_if = {
                     limit = {
-                        is_key_equal = { lhs = iter_max value = 3 }
+                        is_key_equal = { lhs = iter_max value = 5 }
                     }
                     set_key = { lhs = iter_max value = 650 }
                 }
@@ -2248,7 +2292,7 @@ country_event = {
                     limit = {
                         is_key_equal = { lhs = iter_max value = 1000 }
                     }
-                    set_key = { lhs = iter_max value = 3 }
+                    set_key = { lhs = iter_max value = 5 }
                 }
             }
             country_event = { id = POP_StartUp.010 }
@@ -2367,9 +2411,16 @@ country_event = {
     is_triggered_only = yes
     
     immediate = {
-        set_key = { lhs = LegalismDate value = 1000 }
-        set_key = { lhs = MeritocracyDate value = 1000 }
-        set_key = { lhs = BankingDate value = 1350 }
+		set_key = { lhs = LegalismDate value = 1000 }
+		set_key = { lhs = MeritocracyDate value = 1000 }
+		set_key = { lhs = BankingDate value = 1350 }
+		set_key = { lhs = Casual_LiteracyDate value = 1450 }
+		set_key = { lhs = Columbian_ExchangeDate value = 1550 }
+		set_key = { lhs = Scientific_MethodDate value = 1600 }
+		set_key = { lhs = Global_TradeDate value = 1610 }
+		set_key = { lhs = AcademiaDate value = 1660 }
+		set_key = { lhs = NationalismDate value = 1740 }
+		set_key = { lhs = IndustrialisationDate value = 1760 }
         Post_TmpInit = yes
         every_province = {
             set_key = { lhs = Infra_Pathing value = 0 }
@@ -2517,14 +2568,12 @@ country_event = {
             remove_country_modifier = Sim_Mod
             Stat_Pre = yes
             set_country_flag = Tax_ScopeAll
-            set_country_flag = Tax_DelegationS
             set_key = { lhs = Construct_Parallel value = 4 }
             set_key = { lhs = Courthouse_Parallel value = 4 }
             if = {
                 limit = {
                     ai = no
                 }
-                set_country_flag = Automatic_Maint
                 set_key = { lhs = Tax_CostAdmInp value = 20 }
                 set_key = { lhs = Tax_CostDipInp value = 25 }
                 set_key = { lhs = Tax_CostMilInp value = 30 }
@@ -2582,6 +2631,17 @@ country_event = {
 			Privilege_NOHierarchy0Apply = yes
 			Privilege_NOTaxE3Apply = yes
 			Privilege_NOServiceE3Apply = yes
+
+            Privilege_CLImmunity1Apply = yes
+            Privilege_CLLearning1Apply = yes
+            Privilege_CLAttendance1Apply = yes
+            Privilege_CLBlasphemy1Apply = yes
+            Privilege_CLOffice1Apply = yes
+            Privilege_CLAppointments1Apply = yes
+            Privilege_CLPilgrimage1Apply = yes
+            Privilege_CLInquisition1Apply = yes
+            Privilege_CLTaxE1Apply = yes
+            Privilege_CLServiceE1Apply = yes            
 			
 			Privilege_BUOffice1Apply = yes
 			Privilege_BUFarm0Apply = yes
@@ -2622,6 +2682,17 @@ country_event = {
 			Privilege_NOHierarchy0Apply = yes
 			Privilege_NOTaxE3Apply = yes
 			Privilege_NOServiceE3Apply = yes
+
+            Privilege_CLImmunity1Apply = yes
+            Privilege_CLLearning1Apply = yes
+            Privilege_CLAttendance1Apply = yes
+            Privilege_CLBlasphemy1Apply = yes
+            Privilege_CLOffice1Apply = yes
+            Privilege_CLAppointments1Apply = yes
+            Privilege_CLPilgrimage1Apply = yes
+            Privilege_CLInquisition1Apply = yes
+            Privilege_CLTaxE1Apply = yes
+            Privilege_CLServiceE1Apply = yes              
 			
 			Privilege_BUOffice1Apply = yes
 			Privilege_BUFarm0Apply = yes
@@ -2662,6 +2733,17 @@ country_event = {
 			Privilege_NOHierarchy0Apply = yes
 			Privilege_NOTaxE3Apply = yes
 			Privilege_NOServiceE3Apply = yes
+
+            Privilege_CLImmunity1Apply = yes
+            Privilege_CLLearning1Apply = yes
+            Privilege_CLAttendance1Apply = yes
+            Privilege_CLBlasphemy1Apply = yes
+            Privilege_CLOffice1Apply = yes
+            Privilege_CLAppointments1Apply = yes
+            Privilege_CLPilgrimage1Apply = yes
+            Privilege_CLInquisition1Apply = yes
+            Privilege_CLTaxE1Apply = yes
+            Privilege_CLServiceE1Apply = yes             
 			
 			Privilege_BUOffice1Apply = yes
 			Privilege_BUFarm0Apply = yes
@@ -2702,6 +2784,17 @@ country_event = {
 			Privilege_NOHierarchy0Apply = yes
 			Privilege_NOTaxE3Apply = yes
 			Privilege_NOServiceE3Apply = yes
+
+            Privilege_CLImmunity1Apply = yes
+            Privilege_CLLearning1Apply = yes
+            Privilege_CLAttendance1Apply = yes
+            Privilege_CLBlasphemy1Apply = yes
+            Privilege_CLOffice1Apply = yes
+            Privilege_CLAppointments1Apply = yes
+            Privilege_CLPilgrimage1Apply = yes
+            Privilege_CLInquisition1Apply = yes
+            Privilege_CLTaxE1Apply = yes
+            Privilege_CLServiceE1Apply = yes              
 			
 			Privilege_BUOffice1Apply = yes
 			Privilege_BUFarm0Apply = yes
@@ -2877,6 +2970,12 @@ country_event = {
                                 duration = -1
                             }
                         }
+                        amber = {
+                            add_permanent_province_modifier = {
+                                name = gems_1
+                                duration = -1
+                            }
+                        }                        
                         obsidian = {
                             add_permanent_province_modifier = {
                                 name = obsidian_1
@@ -3006,25 +3105,25 @@ country_event = {
                         tag = AKK # strong ruler
                     }
                 }
-                add_horde_unity = -20 # 20%
+                #add_horde_unity = -20 # 20%
             }
             else_if = {
                 limit = {
                     tag = DLH
                 }
-                add_legitimacy = -20
+                #add_legitimacy = -20
             }
             else_if = {
                 limit = {
                     tag = MAD
                 }
-                add_legitimacy = -50
+                #add_legitimacy = -50
             }
             else_if = {
                 limit = {
                     is_nomad = yes
                 }
-                add_horde_unity = -50 # 50%
+                #add_horde_unity = -50 # 50%
             }
 
             Nat_Main = yes
@@ -3157,32 +3256,32 @@ country_event = {
                         tag = AKK # strong ruler
                     }
                 }
-                add_horde_unity = -20 # 20%
+                #add_horde_unity = -20 # 20%
             }
             else_if = {
                 limit = {
                     tag = DLH
                 }
-                add_legitimacy = -20
+                #add_legitimacy = -20
             }
             else_if = {
                 limit = {
                     tag = MAD
                 }
-                add_legitimacy = -50
+                #add_legitimacy = -50
             }
             else_if = {
                 limit = {
                     tag = FRA
                 }
-                add_stability = -2
-                add_legitimacy = -50
+                # add_stability = -2
+                # add_legitimacy = -50
             }
             else_if = {
                 limit = {
                     is_nomad = yes
                 }
-                add_horde_unity = -50 # 50%
+                #add_horde_unity = -50 # 50%
             }
             country_event = {
                 id = POP_StartUp.014 # Precalc Ruler/Institutional Authority & Power for every country
@@ -3250,281 +3349,350 @@ country_event = {
                 isValidCountry = yes
             }
             Stat_CountrySet = yes
+            # if = {
+            #     limit = {
+            #         OR = {
+            #             tag = FRA # their army got utterly wiped in a battle just the day like before
+            #             is_subject_of = FRA
+            #         }
+            #     }
+                # if = {
+                #     limit = {
+                #         tag = BUR
+                #     }
+                #     export_to_key = { lhs = Tmp_0 value = max_manpower }
+                #     multiply_key = { lhs = Tmp_0 value = 0.3 }
+                    
+                #     add_manpower = -10000
+
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
+                    
+                #     add_war_exhaustion = 7
+                # }
+                # if = {
+                #     limit = {
+                #         tag = FRA
+                #     }
+                #     export_to_key = { lhs = Tmp_0 value = max_manpower }
+                #     multiply_key = { lhs = Tmp_0 value = 0.1 }
+                    
+                #     #add_manpower = -10000
+
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
+
+
+                #     #add_war_exhaustion = 8
+                # }
+                # else = {
+                #     export_to_key = { lhs = Tmp_0 value = max_manpower }
+                #     multiply_key = { lhs = Tmp_0 value = 0.15 }
+                    
+                #     add_manpower = -10000
+
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
+                #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
+
+                #     add_war_exhaustion = 10
+                # }
+            #}
+            # else_if = {
+            #     limit = {
+            #         tag = BYZ
+            #     }
+            #     export_to_key = { lhs = Tmp_0 value = max_manpower }
+            #     multiply_key = { lhs = Tmp_0 value = 0.35 }
+                
+            #     add_manpower = -10000
+
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
+
+            # }
+            # else_if = {
+            #     limit = {
+            #         tag = FEZ
+            #     }
+            #     export_to_key = { lhs = Tmp_0 value = max_manpower }
+            #     multiply_key = { lhs = Tmp_0 value = 0.4 }
+                
+            #     add_manpower = -10000
+
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
+
+            # }
+            # else_if = {
+            #     limit = {
+            #         tag = CHU
+            #     }
+            #     add_manpower = -10000
+            # }
+            # else_if = {
+            #     limit = {
+            #         tag = BUL
+            #     }
+            #     export_to_key = { lhs = Tmp_0 value = max_manpower }
+            #     multiply_key = { lhs = Tmp_0 value = 0.3 }
+                
+            #     add_manpower = -10000
+
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
+
+            # }
+            # else_if = {
+            #     limit = {
+            #         tag = CAS
+            #     }
+            #     export_to_key = { lhs = Tmp_0 value = max_manpower }
+            #     multiply_key = { lhs = Tmp_0 value = 0.2 }
+                
+            #     add_manpower = -10000
+
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
+
+            # }
+            # else_if = {
+            #     limit = {
+            #         tag = DLH
+            #     }
+            #     export_to_key = { lhs = Tmp_0 value = max_manpower }
+            #     multiply_key = { lhs = Tmp_0 value = 0.3 }
+                
+            #     add_manpower = -10000
+
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
+
+            # }
+            # else_if = {
+            #     limit = {
+            #         is_subject_other_than_tributary_trigger = yes
+            #         is_subject_of = DLH
+            #     }
+            #     export_to_key = { lhs = Tmp_0 value = max_manpower }
+            #     multiply_key = { lhs = Tmp_0 value = 0.5 }
+                
+            #     add_manpower = -10000
+
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
+
+            # }
+            # else_if = {
+            #     limit = {
+            #         OR = {
+            #             tag = ENG
+            #             is_subject_of = ENG
+            #         }
+            #     }
+            #     export_to_key = { lhs = Tmp_0 value = max_manpower }
+            #     multiply_key = { lhs = Tmp_0 value = 0.4 }
+                
+            #     add_manpower = -10000
+
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
+            #     if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
+
+            # }
             if = {
                 limit = {
-                    OR = {
-                        tag = FRA # their army got utterly wiped in a battle just the day like before
-                        is_subject_of = FRA
+                    NOT = {
+                        has_country_flag = blabla
                     }
-                }
-                if = {
-                    limit = {
-                        tag = BUR
-                    }
-                    export_to_key = { lhs = Tmp_0 value = max_manpower }
-                    multiply_key = { lhs = Tmp_0 value = 0.3 }
-                    
-                    add_manpower = -10000
-
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
-                    
-                    add_war_exhaustion = 7
-                }
-                if = {
-                    limit = {
-                        tag = FRA
-                    }
-                    export_to_key = { lhs = Tmp_0 value = max_manpower }
-                    multiply_key = { lhs = Tmp_0 value = 0.1 }
-                    
-                    add_manpower = -10000
-
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
-
-
-                    add_war_exhaustion = 8
-                }
-                else = {
-                    export_to_key = { lhs = Tmp_0 value = max_manpower }
-                    multiply_key = { lhs = Tmp_0 value = 0.15 }
-                    
-                    add_manpower = -10000
-
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
-                    if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
-
-                    add_war_exhaustion = 10
-                }
-            }
-            else_if = {
-                limit = {
-                    tag = BYZ
-                }
-                export_to_key = { lhs = Tmp_0 value = max_manpower }
-                multiply_key = { lhs = Tmp_0 value = 0.35 }
-                
-                add_manpower = -10000
-
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
-
-            }
-            else_if = {
-                limit = {
-                    tag = FEZ
-                }
-                export_to_key = { lhs = Tmp_0 value = max_manpower }
-                multiply_key = { lhs = Tmp_0 value = 0.4 }
-                
-                add_manpower = -10000
-
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
-
-            }
-            else_if = {
-                limit = {
-                    tag = CHU
-                }
-                add_manpower = -10000
-            }
-            else_if = {
-                limit = {
-                    tag = BUL
-                }
-                export_to_key = { lhs = Tmp_0 value = max_manpower }
-                multiply_key = { lhs = Tmp_0 value = 0.3 }
-                
-                add_manpower = -10000
-
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
-
-            }
-            else_if = {
-                limit = {
-                    tag = CAS
-                }
-                export_to_key = { lhs = Tmp_0 value = max_manpower }
-                multiply_key = { lhs = Tmp_0 value = 0.2 }
-                
-                add_manpower = -10000
-
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
-
-            }
-            else_if = {
-                limit = {
-                    tag = DLH
-                }
-                export_to_key = { lhs = Tmp_0 value = max_manpower }
-                multiply_key = { lhs = Tmp_0 value = 0.3 }
-                
-                add_manpower = -10000
-
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
-
-            }
-            else_if = {
-                limit = {
-                    is_subject_other_than_tributary_trigger = yes
-                    is_subject_of = DLH
                 }
                 export_to_key = { lhs = Tmp_0 value = max_manpower }
                 multiply_key = { lhs = Tmp_0 value = 0.5 }
@@ -3552,71 +3720,6 @@ country_event = {
                 if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
                 if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
                 if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
-
-            }
-            else_if = {
-                limit = {
-                    OR = {
-                        tag = ENG
-                        is_subject_of = ENG
-                    }
-                }
-                export_to_key = { lhs = Tmp_0 value = max_manpower }
-                multiply_key = { lhs = Tmp_0 value = 0.4 }
-                
-                add_manpower = -10000
-
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
-
-            }
-            else = {
-                export_to_key = { lhs = Tmp_0 value = max_manpower }
-                multiply_key = { lhs = Tmp_0 value = 0.5 }
-                
-                add_manpower = -10000
-
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1048.576 } } subtract_key = { lhs = Tmp_0 value = 1048.576 } add_manpower = 1048.576 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 524.288 } } subtract_key = { lhs = Tmp_0 value = 524.288 } add_manpower = 524.288 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 262.144 } } subtract_key = { lhs = Tmp_0 value = 262.144 } add_manpower = 262.144 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 131.072 } } subtract_key = { lhs = Tmp_0 value = 131.072 } add_manpower = 131.072 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 65.536 } } subtract_key = { lhs = Tmp_0 value = 65.536 } add_manpower = 65.536 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 32.768 } } subtract_key = { lhs = Tmp_0 value = 32.768 } add_manpower = 32.768 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 16.384 } } subtract_key = { lhs = Tmp_0 value = 16.384 } add_manpower = 16.384 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 8.192 } } subtract_key = { lhs = Tmp_0 value = 8.192 } add_manpower = 8.192 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 4.096 } } subtract_key = { lhs = Tmp_0 value = 4.096 } add_manpower = 4.096 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 2.048 } } subtract_key = { lhs = Tmp_0 value = 2.048 } add_manpower = 2.048 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 1.024 } } subtract_key = { lhs = Tmp_0 value = 1.024 } add_manpower = 1.024 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.512 } } subtract_key = { lhs = Tmp_0 value = 0.512 } add_manpower = 0.512 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.256 } } subtract_key = { lhs = Tmp_0 value = 0.256 } add_manpower = 0.256 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.128 } } subtract_key = { lhs = Tmp_0 value = 0.128 } add_manpower = 0.128 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.064 } } subtract_key = { lhs = Tmp_0 value = 0.064 } add_manpower = 0.064 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.032 } } subtract_key = { lhs = Tmp_0 value = 0.032 } add_manpower = 0.032 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.016 } } subtract_key = { lhs = Tmp_0 value = 0.016 } add_manpower = 0.016 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.008 } } subtract_key = { lhs = Tmp_0 value = 0.008 } add_manpower = 0.008 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.004 } } subtract_key = { lhs = Tmp_0 value = 0.004 } add_manpower = 0.004 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.002 } } subtract_key = { lhs = Tmp_0 value = 0.002 } add_manpower = 0.002 }
-                if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } } subtract_key = { lhs = Tmp_0 value = 0.001 } add_manpower = 0.001 }
-
             }
             
             FC_Init = yes
@@ -3723,12 +3826,9 @@ country_event = {
                 set_country_flag = UI_SelectScopeChange_1
                 set_country_flag = PieChart_View_ResourceShare
                 country_event = { id = setup_event.2 } # scenario description event
-                country_event = { id = POP_Census.893 days = 6 }
                 hidden_effect = { country_event = { id = POP_Census.934 } }
             }
             country_event = { id = SYS_UI.001 }
-            country_event = { id = SYS_UI.003 }
-            country_event = { id = SYS_UI.004 }
             #Edu_DoCountry = yes
             MP_Init = yes
             Centralism_Check = yes

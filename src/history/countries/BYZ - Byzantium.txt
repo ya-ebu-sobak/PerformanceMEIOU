@@ -9,12 +9,12 @@ add_government_reform = Pol_Centralisation1
 	
 government_rank = 4 #Empire
 mercantilism = 0.0
-technology_group = eastern
+technology_group = chinese
 unit_type = eastern
 primary_culture = odrysian
 #add_accepted_culture = pontic
 religion = confucianism
-capital = 1402
+capital = 3876
 #fixed_capital = 1402
 
 1000.1.1 = {

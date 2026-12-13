@@ -342,6 +342,10 @@ pretender_rebels = {
  	siege_won_trigger = {
  	}
 	siege_won_effect = {
+		spawn_rebels = {
+			type = pretender_rebels
+			size = 1
+		}
 	}
 	
 	# Country scope
@@ -383,6 +387,25 @@ pretender_rebels = {
 				kill_heir = { allow_new_heir = no }
 			}
 			country_event = { id = Ottomans.014 }
+		}
+		if = {
+			limit = {
+				tag = EPI
+				NOT = {
+					has_country_flag = epirus_won
+				}
+			}
+			country_event = {
+				id = perflavour.191
+			}
+		}
+		if = {
+			limit = {
+				tag = ROM
+			}
+			country_event = {
+				id = fe_rom.73
+			}
 		}
 		else = {
 			define_ruler = {

@@ -4,7 +4,7 @@ owner = KAB
 controller = KAB
 add_core = KAB
 
-capital = "Jankent"
+#capital = "Jankent"
 trade_goods = wool
 culture = pashtuns
 
@@ -17,7 +17,7 @@ base_manpower = 0
 is_city = yes
 set_key = { lhs = Infra_Pathing value = 1 }
 
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian

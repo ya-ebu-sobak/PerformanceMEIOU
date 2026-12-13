@@ -3,7 +3,7 @@
 owner = HAF
 controller = HAF
 
-capital = "Castddu"
+#capital = "Castddu"
 trade_goods = fish
 culture = sardo_phoenician
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

@@ -4,7 +4,7 @@ owner = ROM
 controller = ROM
 add_core = ROM
 
-capital = "Cajeta"
+#capital = "Cajeta"
 trade_goods = olive
 culture = latin
 religion = orthodox
@@ -26,6 +26,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 #workshop = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -121,7 +124,7 @@ discovered_by = ottoman
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 181.771 }
 	set_key = { lhs = starting_urban_pop_1300 value = 37.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 188.466 }
+	set_key = { lhs = starting_rural_pop_1350 value = 240.466 }
 	set_key = { lhs = starting_urban_pop_1350 value = 15.000 }
 	set_key = { lhs = starting_rural_pop_1400 value = 126.823 }
 	set_key = { lhs = starting_urban_pop_1400 value = 30.000 }

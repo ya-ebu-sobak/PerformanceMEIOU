@@ -1,10 +1,10 @@
 # 2382 - Badin
 
-owner = BUL
-controller = BUL
-add_core = BUL
+owner = BSS
+controller = BSS
+add_core = BSS
 
-capital = "Vidin"
+#capital = "Vidin"
 trade_goods = lumber
 culture = odrysian
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 #marketplace = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -38,25 +41,26 @@ discovered_by = YUA
 	set_province_flag = mined_goods
 	set_province_flag = salt
 	set_province_flag = game
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1365.1.1 = {
-#	controller = BUL
+#	controller = BSS
 #}
 #1369.1.1 = {
-#	controller = BUL
+#	controller = BSS
 #}
 #1393.7.17 = {
-#	owner = BUL
-#	controller = BUL
-#	add_core = BUL
-#	add_core = BUL
+#	owner = BSS
+#	controller = BSS
+#	add_core = BSS
+#	add_core = BSS
 #	remove_core = VID
 #}
 #1481.6.1 = {
-#	controller = BUL
+#	controller = BSS
 #} # Civil war, Bayezid & Jem
 #1482.7.26 = {
-#	controller = BUL
+#	controller = BSS
 #} # Jem escapes to Rhodes
 #1520.5.5 = {
 #	base_tax = 8

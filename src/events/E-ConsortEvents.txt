@@ -3694,7 +3694,7 @@ country_event = {
 			}
 		}
 		else = {
-			limit = { NOT = { monthly_income = 3 } }
+			#limit = { NOT = { monthly_income = 3 } }
 			add_treasury = -5
 			hidden_effect = {
 			    capital_scope = {

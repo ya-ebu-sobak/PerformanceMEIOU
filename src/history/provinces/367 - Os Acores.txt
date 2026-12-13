@@ -1,6 +1,6 @@
 # 367 - The Azores
 
-capital = "Ponta Delgada"
+#capital = "Ponta Delgada"
 trade_goods = fish	#could be wheat
 culture = portuguese
 religion = theravada

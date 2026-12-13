@@ -4,7 +4,7 @@ owner = KAR
 controller = KAR
 add_core = KAR
 
-capital = "Elbistan"
+#capital = "Elbistan"
 trade_goods = wheat #leather
 culture = kappadokian
 religion = zoroastrian
@@ -19,6 +19,9 @@ is_city = yes
 #workshop = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

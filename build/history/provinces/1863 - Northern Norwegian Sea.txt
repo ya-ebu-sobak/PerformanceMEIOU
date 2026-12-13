@@ -1,1 +1,1 @@
-discovered_by=western 1356.1.1={add_province_triggered_modifier=land2x discovered_by=NOV }
+discovered_by=western discovered_by=ottoman discovered_by=eastern discovered_by=chinese 1356.1.1={add_province_triggered_modifier=land2x discovered_by=NOV }

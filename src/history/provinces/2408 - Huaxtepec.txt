@@ -5,7 +5,7 @@ owner = HTP
 controller = HTP
 add_core = HTP
 
-capital = "Oaxtepec"
+#capital = "Oaxtepec"
 trade_goods = maize
 culture = tlahuica
 religion = nahuatl

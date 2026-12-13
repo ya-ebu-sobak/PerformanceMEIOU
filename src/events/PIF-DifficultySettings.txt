@@ -42,7 +42,19 @@ country_event = { ### big menu
 	trigger = {
 			ai = no
 	}
-	immediate = {}
+	#immediate = {}
+	option = {
+		name = recommended_settings
+		set_global_flag = pif_reforms_global
+		set_global_flag = pif_loyalty_boost
+		set_global_flag = pif_statereach_boost
+		set_global_flag = pif_corruption_boost
+		custom_tooltip = testing_done
+		country_event = {
+			id = PIF_Difficulty.1001
+		}
+		highlight = yes
+	}
 	option = {
 		name = ai_freereform_customloc
 		custom_tooltip = ai_freereform_customloc_tooltip
@@ -134,15 +146,6 @@ country_event = { ### free reforms selections
 			ai = no
 	}
 	immediate = {
-	}
-	option = {
-		name = PIF_Difficulty.1a
-		custom_tooltip = PIF_Difficulty.1act
-		hidden_effect = {
-			set_global_flag = pif_reforms_western
-			clr_global_flag = pif_reforms_global
-			#country_event = { id = PIF_Difficulty.2 }
-		}
 	}
 	option = {
 		name = PIF_Difficulty.1b

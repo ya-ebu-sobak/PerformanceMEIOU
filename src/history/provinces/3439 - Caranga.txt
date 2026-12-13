@@ -4,7 +4,7 @@ owner = AYG
 controller = AYG
 add_core = AYG
 
-capital = "Caranga"
+#capital = "Caranga"
 trade_goods = livestock
 culture = aimara
 religion = inti

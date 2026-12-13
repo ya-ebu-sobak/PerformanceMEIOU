@@ -3,7 +3,7 @@
 owner = GRA #Juan II of Castille
 controller = GRA
 
-capital = "Jan"
+#capital = "Jan"
 trade_goods = olive
 culture = turdetani
 
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = ottoman
 
@@ -36,10 +39,11 @@ discovered_by = ottoman
 		duration = -1
 	}
 	set_province_flag = iron
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 1356.1.1 = {
 	add_core = GRA
-	add_core = ENR
+	
 	set_province_flag = spanish_name
 	add_permanent_province_modifier = {
 		name = "lordship_of_jaen"

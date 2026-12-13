@@ -8,11 +8,10 @@ add_government_reform = Pol_Centralisation1
 
 government_rank = 1
 mercantilism = 10
-technology_group = western
+technology_group = chinese
 religion = theravada
 primary_culture = belgae
-capital = 90
-historical_friend = BUR
+capital = 2363
 
 1000.1.1 = {
 	add_country_modifier = { name = title_1 duration = -1 }
@@ -20,33 +19,7 @@ historical_friend = BUR
 	#set_key = { lhs = centralization_decentralization value = 4 }
 	add_absolutism = -100
 	add_absolutism = 10
-	set_country_flag = c_of_fla
 }
-
-1350.4.13 = {
-	heir = {
-		name = "Margarethe"
-		monarch_name = "Margarethe III"
-		dynasty = "de Dampierre"
-		birth_date = 1350.4.13
-		death_date = 1405.3.21
-		claim = 95
-		DIP = 3
-		ADM = 5
-		MIL = 3
-		female = yes
-	}
-	queen = {
-		country_of_origin = BRB
-		name = "Margarethe"
-		dynasty = "Reginar"
-		female = yes
-		birth_date = 1323.2.9
-	}
-	add_ruler_personality = careful_personality
-	add_ruler_personality = indulgent_personality
-}
-
 #1384.1.30 = {
 #	remove_accepted_culture = lorrain
 #}

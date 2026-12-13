@@ -5,7 +5,7 @@ owner = SRN
 controller = SRN
 add_core = SRN
 
-capital = "Burdur"
+#capital = "Burdur"
 trade_goods = cotton
 culture = pisidian
 
@@ -21,6 +21,9 @@ is_city = yes
 set_key = { lhs = Infra_Amenities value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -32,7 +35,6 @@ discovered_by = ottoman
 	set_key = { lhs = Prov_TRPow value = 30.000 }
 }
 450.1.1 = {
-	set_key = { lhs = starting_urban_pop_1350 value = 3.500 }
 	# Commercial
 	set_province_flag = TN_Minor
 	set_key = { lhs = pop_level value = 3.5 }

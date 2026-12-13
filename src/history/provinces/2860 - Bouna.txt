@@ -4,7 +4,7 @@ owner = HAF
 controller = HAF
 add_core = HAF
 
-capital = "Baja"
+#capital = "Baja"
 trade_goods = wheat
 culture = punic
 religion = sunni
@@ -19,6 +19,9 @@ is_city = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = eastern

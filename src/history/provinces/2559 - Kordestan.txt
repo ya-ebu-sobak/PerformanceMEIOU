@@ -4,7 +4,7 @@ owner = QAR
 controller = QAR
 add_core = QAR
 
-capital = "Sanandaj"
+#capital = "Sanandaj"
 trade_goods = wheat
 culture = lullubi
 
@@ -19,12 +19,16 @@ base_manpower = 0
 is_city = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = ottoman
 discovered_by = steppestech
 discovered_by = YUA
+fort_14th = yes
 
 200.1.1 = {
     add_province_triggered_modifier = land2x

@@ -24,22 +24,6 @@ zoroastrian_rebels = {
 	spawn_chance = {
 		factor = 1
 		modifier = {
-			factor = 2
-			owner = {
-				NOT = {
-					zoroastrian = -2
-				}
-			}
-		}
-		modifier = {
-			factor = 2
-			owner = {
-				NOT = {
-					zoroastrian = 0
-				}
-			}
-		}
-		modifier = {
 			factor = 0.5
 			owner = {
 				zoroastrian = 1
@@ -74,6 +58,43 @@ zoroastrian_rebels = {
 			has_province_modifier = religious_autonomy
 		}
 		modifier = {
+			factor = 0.5
+			is_overseas = yes
+		}
+		modifier = {
+			owner = {
+				has_country_flag = useful_zoroastrian
+			}
+			factor = 0.5
+		}
+		modifier = {
+			has_province_modifier = religious_uprising_cooldown
+			factor = 0.1
+		}
+		modifier = {
+			factor = 2
+			owner = {
+				NOT = {
+					zoroastrian = -2
+				}
+			}
+		}
+		# modifier = {
+		# 	owner = {
+		# 		has_country_flag = religious_turmoil_zoroastrian
+		# 	}
+		# 	has_province_modifier = heretic_bastion
+		# 	factor = 10
+		# }
+		modifier = {
+			factor = 2
+			owner = {
+				NOT = {
+					zoroastrian = 0
+				}
+			}
+		}
+		modifier = {
 			factor = 50
 			has_missionary = yes
 			religion = zoroastrian
@@ -85,13 +106,6 @@ zoroastrian_rebels = {
 				religion = zoroastrian
 			}
 		}
-		# modifier = {
-		# 	owner = {
-		# 		has_country_flag = religious_turmoil_zoroastrian
-		# 	}
-		# 	has_province_modifier = heretic_bastion
-		# 	factor = 10
-		# }
 		modifier = {
 			factor = 25
 			owner = {
@@ -134,24 +148,10 @@ zoroastrian_rebels = {
 			}
 		}
 		modifier = {
-			factor = 0.5
-			is_overseas = yes
-		}
-		modifier = {
 			factor = 1.4
 			owner = {
 				advisor = inquisitor_CL
 			}
-		}
-		modifier = {
-			owner = {
-				has_country_flag = useful_zoroastrian
-			}
-			factor = 0.5
-		}
-		modifier = {
-			has_province_modifier = religious_uprising_cooldown
-			factor = 0.1
 		}
 		modifier = {
 			owner = {
@@ -361,6 +361,14 @@ zoroastrian_rebels = {
 					name = religious_autonomy
 					duration = 10000
 				}
+			}
+		}
+		if = {
+			limit = {
+				tag = KAR
+			}
+			country_event = {
+				id = perflavour.214
 			}
 		}
 	}

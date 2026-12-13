@@ -12,47 +12,46 @@ StartUp_InitArmy = {
         multiply_key = { lhs = StartUp_InitArmy value = 0.025 }
         change_key = { lhs = StartUp_InitArmy value = 1 }
 	}
-    else_if = {
-        limit = {
-			tag = FRA # their army got utterly wiped in a battle just the day like before
-			NOT = { has_global_flag = POP_Sim }
-		}
-        subtract_key = { lhs = StartUp_InitArmy value = 1 }
-        multiply_key = { lhs = StartUp_InitArmy value = 0.25 }
-        change_key = { lhs = StartUp_InitArmy value = 1 }
-	}
-    else_if = {
-        limit = {
-			is_subject_of = FRA
-			NOT = { has_global_flag = POP_Sim }
-		}
-        subtract_key = { lhs = StartUp_InitArmy value = 1 }
-        multiply_key = { lhs = StartUp_InitArmy value = 0.4 }
-        change_key = { lhs = StartUp_InitArmy value = 1 }
-	}
-    else_if = {
-        limit = {
-			# exhausted tags
-			OR = {
-				tag = CAS
-				tag = ENG
-				tag = MNF
-				tag = GUY
-				tag = HUN
-			}
-			NOT = { has_global_flag = POP_Sim }
-		}
-        subtract_key = { lhs = StartUp_InitArmy value = 3 }
-        multiply_key = { lhs = StartUp_InitArmy value = 0.75 }
-        change_key = { lhs = StartUp_InitArmy value = 3 }
-		
-	}
+    # else_if = {
+    #     limit = {
+	# 		tag = FRA # their army got utterly wiped in a battle just the day like before
+	# 		NOT = { has_global_flag = POP_Sim }
+	# 	}
+    #     subtract_key = { lhs = StartUp_InitArmy value = 1 }
+    #     multiply_key = { lhs = StartUp_InitArmy value = 0.25 }
+    #     change_key = { lhs = StartUp_InitArmy value = 1 }
+	# }
+    # else_if = {
+    #     limit = {
+	# 		is_subject_of = FRA
+	# 		NOT = { has_global_flag = POP_Sim }
+	# 	}
+    #     subtract_key = { lhs = StartUp_InitArmy value = 1 }
+    #     multiply_key = { lhs = StartUp_InitArmy value = 0.4 }
+    #     change_key = { lhs = StartUp_InitArmy value = 1 }
+	# }
+    # else_if = {
+    #     limit = {
+	# 		# exhausted tags
+	# 		OR = {
+	# 			tag = CAS
+	# 			tag = ENG
+	# 			tag = MNF
+	# 			tag = GUY
+	# 			tag = HUN
+	# 		}
+	# 		NOT = { has_global_flag = POP_Sim }
+	# 	}
+    #     subtract_key = { lhs = StartUp_InitArmy value = 3 }
+    #     multiply_key = { lhs = StartUp_InitArmy value = 0.75 }
+    #     change_key = { lhs = StartUp_InitArmy value = 3 }
+	# }
     else_if = {
         limit = {
 			# internal crisis tags
 			OR = {
 				tag = RSW #unable to rapidly muster to compete, also balance
-				tag = FEZ
+				#tag = FEZ
 			}
 			NOT = { has_global_flag = POP_Sim }
 		}
@@ -60,6 +59,22 @@ StartUp_InitArmy = {
         multiply_key = { lhs = StartUp_InitArmy value = 0.65 }
         change_key = { lhs = StartUp_InitArmy value = 3 }
 		
+	}
+    else_if = {
+        limit = {
+            tag = LUX
+			NOT = { has_global_flag = POP_Sim }
+		}
+        #change_key = { lhs = StartUp_InitArmy value = 3 }
+        multiply_key = { lhs = StartUp_InitArmy value = 1.5 }
+	}
+    else_if = {
+        limit = {
+            tag = LAN
+			NOT = { has_global_flag = POP_Sim }
+		}
+        #change_key = { lhs = StartUp_InitArmy value = 3 }
+        multiply_key = { lhs = StartUp_InitArmy value = 1.25 }
 	}
     else_if = {
         limit = {
@@ -130,24 +145,33 @@ StartUp_InitArmy = {
 	
     multiply_key = { lhs = StartUp_InitCavalry which = StartUp_InitArmy }
     subtract_key = { lhs = StartUp_InitArmy which = StartUp_InitCavalry }
-	if = {
+	# if = {
+	# 	limit = {
+	# 		tag = ENG # Brittany war
+	# 	}
+	# 	176 = {
+	# 		save_event_target_as = Prov
+	# 	}
+	# 	StartUp_InitArmySpawn = { scope=event_target:Prov }
+	# }
+    if = {
 		limit = {
-			tag = ENG # Brittany war
+			tag = EPI # Pyrrhic war
 		}
-		176 = {
+		1285 = {
 			save_event_target_as = Prov
 		}
 		StartUp_InitArmySpawn = { scope=event_target:Prov }
 	}
-	else_if = {
-		limit = {
-			tag = WHI # coming home historically
-		}
-		1317 = {
-			save_event_target_as = Prov
-		}
-		StartUp_InitArmySpawn = { scope=event_target:Prov }
-	}
+	# else_if = {
+	# 	limit = {
+	# 		tag = WHI # coming home historically
+	# 	}
+	# 	1317 = {
+	# 		save_event_target_as = Prov
+	# 	}
+	# 	StartUp_InitArmySpawn = { scope=event_target:Prov }
+	# }
 	else_if = {
 		limit = {
 			tag = MNG # red turban rebellion
@@ -247,33 +271,33 @@ StartUp_InitArmy = {
 		}
 		StartUp_InitArmySpawn = { scope=event_target:Prov }
 	}
-	else_if = {
-		limit = {
-			tag = MUZ # killing isfahan
-		}
-		3836 = {
-			save_event_target_as = Prov
-		}
-		StartUp_InitArmySpawn = { scope=event_target:Prov }
-	}
-	else_if = {
-		limit = {
-			tag = ARA # castille civil war balance
-		}
-		220 = {
-			save_event_target_as = Prov
-		}
-		StartUp_InitArmySpawn = { scope=event_target:Prov }
-	}
-	else_if = {
-		limit = {
-			tag = ENR # castille civil war balance
-		}
-		2567 = {
-			save_event_target_as = Prov
-		}
-		StartUp_InitArmySpawn = { scope=event_target:Prov }
-	}
+	# else_if = {
+	# 	limit = {
+	# 		tag = MUZ # killing isfahan
+	# 	}
+	# 	3836 = {
+	# 		save_event_target_as = Prov
+	# 	}
+	# 	StartUp_InitArmySpawn = { scope=event_target:Prov }
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		tag = ARA # castille civil war balance
+	# 	}
+	# 	220 = {
+	# 		save_event_target_as = Prov
+	# 	}
+	# 	StartUp_InitArmySpawn = { scope=event_target:Prov }
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		tag = ENR # castille civil war balance
+	# 	}
+	# 	2567 = {
+	# 		save_event_target_as = Prov
+	# 	}
+	# 	StartUp_InitArmySpawn = { scope=event_target:Prov }
+	# }
 	else = {
 		StartUp_InitArmySpawn = { scope=capital_scope }
 	}
@@ -325,10 +349,23 @@ StartUp_InitNavy = {
 	}
     if = {
         limit = {
-            tag = BYZ
+            tag = ENG
         }
-		multiply_key = { lhs = StartUp_InitNavy value = 0.5 }
+		multiply_key = { lhs = StartUp_InitNavy value = 4 }
 	}
+    if = {
+        limit = {
+            tag = NOR
+        }
+		multiply_key = { lhs = StartUp_InitNavy value = 1.25 }
+	}
+
+    if = {
+        limit = {
+            tag = VEN
+        }
+        multiply_key = { lhs = StartUp_InitNavy value = 0 }
+    }
 
     set_key = { lhs = StartUp_InitGalley value = 0.286 }
     set_key = { lhs = StartUp_InitTransp value = 0.571 }

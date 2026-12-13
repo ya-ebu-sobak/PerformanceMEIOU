@@ -4,23 +4,27 @@ owner = SYR
 controller = SYR
 add_core = SYR
 
-capital = "Wasit"
+#capital = "Wasit"
 trade_goods = wheat
 culture = syriac
 
-religion = zoroastrian
+religion = jewish
 
 hre = no
 
 base_tax = 3
-base_production = 0
+base_production = 1
 base_manpower = 0
 
 is_city = yes
 #temple = yes
 set_key = { lhs = Infra_Irrigation value = 1 }
+set_key = { lhs = Infra_Amenities value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -30,7 +34,7 @@ discovered_by = YUA
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
-	set_key = { lhs = starting_urban_pop_1350 value = 1.500 }
+	set_key = { lhs = starting_urban_pop_1350 value = 18.500 }
 	# Commercial
 	set_province_flag = TN_Minor
 	# Features

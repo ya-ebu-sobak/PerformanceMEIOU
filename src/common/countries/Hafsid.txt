@@ -6,8 +6,7 @@ color = { 235 235 235 }
 
 historical_idea_groups = {
 	naval_ideas
-	trade_ideas
-	diplomacy_ideas
+	plutocracy_ideas
 }
 
 historical_units = {

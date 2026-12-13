@@ -5,7 +5,7 @@ controller = TRE
 add_core = TRE
 #add_permanent_claim = BYZ
 
-capital = "Khaldia"
+#capital = "Khaldia"
 trade_goods = lumber
 culture = pontic_greek
 
@@ -14,7 +14,7 @@ religion = lollard
 hre = no
 
 base_tax = 12
-base_production = 0
+base_production = 1
 base_manpower = 1
 
 is_city = yes
@@ -30,6 +30,9 @@ fort_14th = yes
 set_province_flag = medium_university
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -51,7 +54,7 @@ discovered_by = YUA
 	set_province_flag = copper
 	set_province_flag = coal
 	set_province_flag = silk_road_town
-	set_key = { lhs = starting_urban_pop_1350 value = 10.861 }
+	set_key = { lhs = starting_urban_pop_1350 value = 35.861 }
 }
 #1444.1.1 = {
 #	add_core = TUR
@@ -60,7 +63,7 @@ discovered_by = YUA
 #	owner = TUR
 #	controller = TUR
 #	change_province_name = "Trabzon"
-#	rename_capital = "Trabzon"
+#	rename_#capital = "Trabzon"
 #}
 #1481.6.1 = {
 #	controller = REB

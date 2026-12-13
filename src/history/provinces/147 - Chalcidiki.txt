@@ -2,7 +2,7 @@ owner = TSL
 controller = TSL
 add_core = TSL
 
-capital = "Thessalonke"
+#capital = "Thessalonke"
 trade_goods = olive
 culture = macedon
 religion = lollard
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Irrigation value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

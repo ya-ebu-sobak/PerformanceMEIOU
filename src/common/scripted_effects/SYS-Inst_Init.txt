@@ -11,14 +11,14 @@ Inst_LegalismInit = {
 			NOT = { 
 				OR = {
 					AND = {
-					superregion = france_superregion
-					NOT = { province_id = 201 }
-				}
-				superregion = british_isles_superregion
+						superregion = france_superregion
+						NOT = { province_id = 201 }
+					}
+					superregion = british_isles_superregion
 					AND = {
-					superregion = iberia_superregion
-					NOT = { province_id = 223 }
-					NOT = { area = baleares_area }
+						superregion = iberia_superregion
+						NOT = { province_id = 223 }
+						NOT = { area = baleares_area }
 					}
 				superregion = germany_superregion
 				area = liguria_area
@@ -79,8 +79,32 @@ Inst_LegalismInit = {
 				province_id = 2852
 				province_id = 2851
 				province_id = 1247
+
+				province_id = 1316
+				province_id = 3806
+				province_id = 2577
+				province_id = 3809
+				province_id = 3090
+				province_id = 4029
+				province_id = 2470
+				#province_id = 3827
+				province_id = 3081
+				province_id = 3080
+				province_id = 1445
+				#owned_by = ARM
+				owned_by = SRN
+				owned_by = SHI
 					}
 				}
+			}
+		}
+		if = {
+			limit = {
+				province_id = 3799
+			}
+			add_institution_embracement = {
+				which = Legalism
+				value = 100
 			}
 		}
 		if = {
@@ -1013,30 +1037,6 @@ Inst_BankingInit = {
 		}
 	}
 	201 = {
-		add_institution_embracement = {
-			which = Banking
-			value = 100
-		}
-	}
-	2274 = {
-		add_institution_embracement = {
-			which = Banking
-			value = 100
-		}
-	}
-	2274 = {
-		add_institution_embracement = {
-			which = Banking
-			value = 100
-		}
-	}
-	2274 = {
-		add_institution_embracement = {
-			which = Banking
-			value = 100
-		}
-	}
-	2274 = {
 		add_institution_embracement = {
 			which = Banking
 			value = 100

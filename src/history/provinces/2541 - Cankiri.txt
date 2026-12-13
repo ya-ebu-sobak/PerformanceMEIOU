@@ -4,7 +4,7 @@ owner = KAR
 controller = KAR
 add_core = KAR
 
-capital = "Tosya"
+#capital = "Tosya"
 trade_goods = lumber
 culture = paphlagonian
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

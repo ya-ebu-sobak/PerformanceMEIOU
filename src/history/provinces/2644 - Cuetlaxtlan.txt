@@ -4,7 +4,7 @@ owner = TOT
 controller = TOT
 add_core = TOT
 
-capital = "Quauhtochco"
+#capital = "Quauhtochco"
 trade_goods = maize #maize
 culture = totonac
 religion = cocijo
@@ -52,7 +52,7 @@ discovered_by = mesoamerican
 #	controller = SPA
 #	add_core = SPA
 #	#citysize = 200
-#	capital = "La Antigua"
+#	#capital = "La Antigua"
 #	culture = castillian
 #	religion = catholic
 #	base_tax = 2
@@ -65,7 +65,7 @@ discovered_by = mesoamerican
 #	add_core = SPA
 #}
 #1618.1.1 = {
-#	capital = "Heroica Cordoba"
+#	#capital = "Heroica Cordoba"
 #}
 #1750.1.1 = {
 #	add_core = MEX

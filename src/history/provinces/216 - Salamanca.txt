@@ -4,7 +4,7 @@ owner = LEO #Juan II of Castille
 controller = LEO
 add_core = LEO
 
-capital = "Salamanca"
+#capital = "Salamanca"
 trade_goods = wheat
 culture = celtiberian
 
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_province_flag = medium_university
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

@@ -4,7 +4,7 @@ owner = ANJ
 controller = ANJ
 add_core = ANJ
 
-capital = "Le Mans"
+#capital = "Le Mans"
 trade_goods = hemp
 culture = gaul
 religion = theravada
@@ -24,13 +24,17 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
-1250.1.1 = {
+450.1.1 = {
     add_province_triggered_modifier = land2x
 	set_province_flag = mined_goods
 	set_province_flag = iron
 	set_province_flag = hemp
+	set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1481.1.1 = {
 #	owner = FRA

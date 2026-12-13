@@ -1,10 +1,10 @@
 # 1426 - Serdica
 
-owner = BUL
-controller = BUL
-add_core = BUL
+owner = BSS
+controller = BSS
+add_core = BSS
 
-capital = "Sofia"
+#capital = "Sofia"
 trade_goods = wheat
 culture = odrysian
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Pathing value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -44,6 +47,7 @@ discovered_by = YUA
 	set_key = { lhs = pop_level value = 4 }
 	set_province_flag = mined_goods
 	set_province_flag = copper
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	#add_permanent_claim = BYZ
@@ -52,13 +56,13 @@ discovered_by = YUA
 #	owner = TAR
 #	controller = TAR
 #	add_core = TAR
-#	remove_core = BUL
+#	remove_core = BSS
 #}
 #1382.1.1 = {
 #	owner = OTT
 #	controller = OTT
 #	add_core = OTT
-#	add_core = BUL
+#	add_core = BSS
 #	remove_core = TAR
 #}
 #1390.1.1 = {

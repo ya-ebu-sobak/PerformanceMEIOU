@@ -4,7 +4,7 @@ owner = SDB
 controller = SDB
 add_core = SDB
 
-capital = "Astarabad"
+#capital = "Astarabad"
 trade_goods = wool #silk
 culture = tapurian
 
@@ -25,6 +25,9 @@ discovered_by = eastern
 discovered_by = byzantine
 discovered_by = steppestech
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = ottoman
 discovered_by = muslim
 

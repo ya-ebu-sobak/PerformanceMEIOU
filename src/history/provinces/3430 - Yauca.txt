@@ -1,6 +1,6 @@
 # 3430 - Yauca
 
-capital = "Yauca"
+#capital = "Yauca"
 trade_goods = unknown
 culture = chiribaya
 religion = inti

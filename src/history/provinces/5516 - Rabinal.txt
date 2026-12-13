@@ -4,7 +4,7 @@ owner = QUM
 controller = QUM
 add_core = QUM
 
-capital = "Q'umarkaj"
+#capital = "Q'umarkaj"
 trade_goods = maize
 culture = quichean
 religion = mayan

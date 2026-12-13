@@ -5,7 +5,7 @@ controller = SYR
 add_core = SYR
 #add_claim = QAR
 
-capital = "Sinjar"
+#capital = "Sinjar"
 trade_goods = wool
 culture = carduchi
 
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -32,7 +35,6 @@ discovered_by = YUA
 
 200.1.1 = {
     add_province_triggered_modifier = land2x
-	set_key = { lhs = starting_urban_pop_1350 value = 2.000 }
 	set_key = { lhs = NM_Ratio value = 5.000 }
 	set_key = { lhs = Prov_TRPow value = 15.000 }
 }

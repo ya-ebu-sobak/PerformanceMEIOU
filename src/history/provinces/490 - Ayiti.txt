@@ -1,6 +1,6 @@
 # 490 - Ayiti
 
-capital = "Ayiti"
+#capital = "Ayiti"
 trade_goods = unknown
 culture = arawak
 religion = iocauna
@@ -32,7 +32,7 @@ native_hostileness = 2
 #	set_province_flag = trade_good_set
 #} # Christopher Columbus's arrival
 ##1498.1.1 = {
-##	capital = "Santo Domingo"
+##	#capital = "Santo Domingo"
 ##} # Founded by Bartolomeo Columbus
 #1499.1.1 = {
 #	unrest = 6

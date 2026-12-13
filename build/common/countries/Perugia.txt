@@ -2,7 +2,7 @@
 
 graphical_culture = westerngfx
 
-color = { 39 52 124 }
+color = { 31 19 125 }
 
 historical_idea_groups = {
 	plutocracy_ideas

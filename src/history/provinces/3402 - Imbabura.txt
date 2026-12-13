@@ -1,6 +1,6 @@
 # 3402 - Tumaco
 
-capital = "Tumaco"
+#capital = "Tumaco"
 trade_goods = unknown
 culture = cara
 religion = inti
@@ -49,7 +49,7 @@ discovered_by = mesoamerican
 #	controller = PIZ
 #	add_core = PIZ
 #	remove_core = SPA
-#	capital = "Barbacoas"
+#	#capital = "Barbacoas"
 #	set_key = { lhs = Infra_Pathing value = 2 }
 #	#naval_arsenal = yes
 #	#customs_house = yes

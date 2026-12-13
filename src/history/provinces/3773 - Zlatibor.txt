@@ -4,7 +4,7 @@ owner = HUM
 controller = HUM
 add_core = HUM
 
-capital = "Uzice"
+#capital = "Uzice"
 trade_goods = livestock
 culture = illyrian
 religion = theravada
@@ -19,6 +19,9 @@ is_city = yes
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -33,6 +36,7 @@ discovered_by = YUA
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
 	set_province_flag = mined_goods
 	set_province_flag = copper # silver
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1520.5.5 = {
 #	base_tax = 3

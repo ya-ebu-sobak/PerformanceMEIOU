@@ -1,10 +1,10 @@
 # No previous file for Ialomita
 
-owner = WAL
-controller = WAL
-add_core = WAL
+owner = KBZ
+controller = KBZ
+add_core = KBZ
 
-capital = "Calarasi"
+#capital = "Calarasi"
 trade_goods = wheat
 culture = getean
 religion = confucianism
@@ -19,6 +19,9 @@ is_city = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -31,6 +34,7 @@ discovered_by = YUA
 	# Features
 	set_key = { lhs = TN_River value = 2 }
 	set_key = { lhs = pop_level value = 3 }
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1462.1.1 = {
 #	add_core = TUR
@@ -45,15 +49,15 @@ discovered_by = YUA
 #}
 #1593.1.1 = {
 #	unrest = 7
-#} # Wallachian rising, the Turks & Tatars are expelled
+#} # KBZlachian rising, the Turks & Tatars are expelled
 #1595.1.1 = {
 #	unrest = 0
-#} # The Turks take control of most of Wallachia again
+#} # The Turks take control of most of KBZlachia again
 #1650.1.1 = {
 #	controller = REB
 #} # Boyar rebellions
 #1658.1.1 = {
-#	controller = WAL
+#	controller = KBZ
 #}
 #1663.1.1 = {
 #	unrest = 7
@@ -67,20 +71,20 @@ discovered_by = YUA
 #	add_core = HAB
 #} # Ceded to Austria
 #1739.1.1 = {
-#	owner = WAL
-#	controller = WAL
-#} # The Ottomans regained Wallachia
+#	owner = KBZ
+#	controller = KBZ
+#} # The Ottomans regained KBZlachia
 #1789.1.1 = {
 #	controller = HAB
 #} # Occupied by Austrian troops
 #1791.8.4 = {
-#	controller = WAL
+#	controller = KBZ
 #} # Treaty of Sistova
 #1806.1.1 = {
 #	controller = RUS
 #} # Occupied by Russian troops
 #1812.5.28 = {
-#	controller = WAL
+#	controller = KBZ
 #} # Treaty of Bucharest
 
 100.1.1 = {

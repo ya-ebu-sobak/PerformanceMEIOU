@@ -4,7 +4,7 @@ owner = MLO
 controller = MLO
 add_core = MLO
 
-capital = "Cuno"
+#capital = "Cuno"
 trade_goods = wheat
 culture = ligures
 
@@ -19,6 +19,9 @@ base_manpower = 1
 is_city = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

@@ -4,11 +4,11 @@ owner = ARB
 controller = ARB
 add_core = ARB
 
-capital = "Palermu"
+#capital = "Palermu"
 trade_goods = sugar
-culture = italiote
+culture = sicels
 
-religion = lollard
+religion = orthodox
 
 hre = no
 
@@ -28,6 +28,9 @@ set_key = { lhs = Infra_Harbourage value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

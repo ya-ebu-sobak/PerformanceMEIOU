@@ -37,252 +37,105 @@ Infra_GetAppealHelper = {
 				subtract_key = { lhs = Tmp_8 which = NM_Ratio }
 				multiply_key = { lhs = Tmp_8 value = 0.01 }
                 multiply_key = { lhs = Tmp_9 which = Tmp_8 }
-				set_key = { lhs = Tmp_8 value = 0 }
             }
         ]
-
+            
+        set_key = { lhs = Tmp_8 value = 0 }
         change_key = { lhs = $return$ which = Tmp_9 }
     }
 }
 
 Infra_RunScript = {
+    # 11-14
     if = {
         limit = {
-            check_key = { lhs = $id$ value = 9 }
+            check_key = { lhs = $id$ value = 11 }
         }
+
+        # 13-14
         if = {
             limit = {
                 check_key = { lhs = $id$ value = 13 }
             }
+
+            # 14
             if = {
                 limit = {
-                    check_key = { lhs = $id$ value = 15 }
+                    check_key = { lhs = $id$ value = 14 }
                 }
+                $script$ = { infra = Garrison [[paramInfra] $paramInfra$ = $inpInfra$ ] }
             }
+            # 13
             else = {
-                if = {
-                    limit = {
-                        check_key = { lhs = $id$ value = 14 }
-                    }
-                    $script$ = { infra = Garrison [[paramInfra] $paramInfra$ = $inpInfra$ ] }
-                }
-                #else = {
-                #    $script$ = { infra = Courthouse [[paramInfra] $paramInfra$ = $inpInfra$ ] }
-                #}
+                $script$ = { infra = Capitol [[paramInfra] $paramInfra$ = $inpInfra$ ] }
             }
         }
+        # 11-12
         else = {
+            # 12
             if = {
                 limit = {
-                    check_key = { lhs = $id$ value = 11 }
+                    check_key = { lhs = $id$ value = 12 }
                 }
-                if = {
-                    limit = {
-                        check_key = { lhs = $id$ value = 12 }
-                    }
-                    $script$ = { infra = Capitol [[paramInfra] $paramInfra$ = $inpInfra$ ] }
-                }
-                else = {
-                    $script$ = { infra = Irrigation [[paramInfra] $paramInfra$ = $inpInfra$ ] }
-                }
+                $script$ = { infra = Capitol [[paramInfra] $paramInfra$ = $inpInfra$ ] }
             }
+            # 11
             else = {
-                if = {
-                    limit = {
-                        check_key = { lhs = $id$ value = 10 }
-                    }
-                    $script$ = { infra = Amenities [[paramInfra] $paramInfra$ = $inpInfra$ ] }
-                }
-                else = {
-                    $script$ = { infra = Harbourage [[paramInfra] $paramInfra$ = $inpInfra$ ] }
-                }
+                $script$ = { infra = Irrigation [[paramInfra] $paramInfra$ = $inpInfra$ ] }
             }
         }
     }
+    # 8-10
     else = {
+        # 9-10
         if = {
             limit = {
-                check_key = { lhs = $id$ value = 8 }
+                check_key = { lhs = $id$ value = 9 }
             }
-            $script$ = { infra = Pathing [[paramInfra] $paramInfra$ = $inpInfra$ ] }
+
+            # 10
+            if = {
+                limit = {
+                    check_key = { lhs = $id$ value = 10 }
+                }
+                $script$ = { infra = Amenities [[paramInfra] $paramInfra$ = $inpInfra$ ] }
+            }
+            # 9
+            else = {
+                $script$ = { infra = Harbourage [[paramInfra] $paramInfra$ = $inpInfra$ ] }
+            }
+        }
+        else = {
+            # 8
+            if = {
+                limit = {
+                    check_key = { lhs = $id$ value = 8 }
+                }
+                $script$ = { infra = Pathing [[paramInfra] $paramInfra$ = $inpInfra$ ] }
+            }
         }
     }
 }
 
 Infra_GetCostBuild = {
-    [[building]
-        Infra_GetCostBuild$building$ = yes
-    ]
-    [[infra]
-        Infra_GetCostBuild$infra$ = yes
-    ]
+    Infra_GetCostBuild$infra$ = yes
 }
 Infra_GetCostMaint = {
-    [[building]
-        Infra_GetCostMaint$building$ = yes
-    ]
-    [[infra]
-        Infra_GetCostMaint$infra$ = yes
-    ]
+    Infra_GetCostMaint$infra$ = yes
 }
-Infra_AddBuilding = {
-    #[[building]
-    #    change_key = { lhs = Building_$building$ value = 1 }
-    #
-    #    if = {
-    #        limit = {
-    #            check_key = { lhs = $owner$ value = 4 }
-    #        }
-    #        if = {
-    #            limit = {
-    #                check_key = { lhs = $owner$ value = 5 }
-    #            }
-    #            if = {
-    #                limit = {
-    #                    check_key = { lhs = $owner$ value = 6 }
-    #                }
-    #                if = {
-    #                    limit = {
-    #                        check_key = { lhs = $owner$ value = 7 }
-    #                    }
-    #                    change_key = { lhs = BU_$building$ value = 1 }
-    #                }
-    #                else = {
-    #                    change_key = { lhs = CL_$building$ value = 1 }
-    #                }
-    #            }
-    #            else = {
-    #                change_key = { lhs = BG_$building$ value = 1 }
-    #            }
-    #        }
-    #        else = {
-    #            change_key = { lhs = NO_$building$ value = 1 }
-    #        }
-    #    }
-    #    else = {
-    #        if = {
-    #            limit = {
-    #                check_key = { lhs = $owner$ value = 2 }
-    #            }
-    #            if = {
-    #                limit = {
-    #                    check_key = { lhs = $owner$ value = 3 }
-    #                }
-    #                change_key = { lhs = RE_$building$ value = 1 }
-    #            }
-    #            else = {
-    #                change_key = { lhs = NM_$building$ value = 1 }
-    #            }
-    #        }
-    #        else = {
-    #            change_key = { lhs = SF_$building$ value = 1 }
-    #        }
-    #    }
-    #]
+Infra_IncreaseSizeByOne = {
+    change_key = { lhs = Infra_$infra$Size value = 1 }
 
-    [[infra]
-        change_key = { lhs = Infra_$infra$Size value = 1 }
-
-        Infra_SetRankInfra = { type = $infra$ }
-    ]
+    Infra_SetRankInfra = { type = $infra$ }
 }
 # Dont forget to check Maintenance Costs in Census as well, check Infra_SetMaint
 # The coming values represent the building costs, in Census are the Maintenance values
 
-#Infra_GetCostMaintAgriculture = {
-#    set_key = { lhs = Infra_Cost6 value = 0.01 }
-#	set_key = { lhs = Infra_Cost10 value = 0.025 }
-#    set_key = { lhs = Infra_CostR value = 0 }
-#}
-	#Infra_GetCostBuildAgriculture = {
-	#    set_key = { lhs = Infra_Cost6 value = 10 }
-	#    multiply_key = { lhs = Infra_Cost6 which = Modi_AgricultureCost }
-	#	multiply_key = { lhs = Infra_Cost6 which = Modi_BuildingCost }
-	#    set_key = { lhs = Infra_CostR value = 1 }
-	#    multiply_key = { lhs = Infra_CostR which = Modi_AgricultureCost }
-	#	multiply_key = { lhs = Infra_CostR which = Modi_BuildingTime }
-	#}
-#Infra_GetCostMaintForestry = {
-#    set_key = { lhs = Infra_Cost6 value = 0.7 }
-#    set_key = { lhs = Infra_CostR value = 0 }
-#}
-	#Infra_GetCostBuildForestry = {
-	#    set_key = { lhs = Infra_Cost6 value = 10 }
-	#    multiply_key = { lhs = Infra_Cost6 which = Modi_ForestryCost }
-	#	multiply_key = { lhs = Infra_Cost6 which = Modi_BuildingCost }
-	#    set_key = { lhs = Infra_CostR value = 1 }
-	#    multiply_key = { lhs = Infra_CostR which = Modi_ForestryCost }
-	#	multiply_key = { lhs = Infra_CostR which = Modi_BuildingTime }
-	#}
-#Infra_GetCostMaintExtraction = {
-#    set_key = { lhs = Infra_Cost6 value = 0.035 }
-#	set_key = { lhs = Infra_Cost10 value = 0.035 }
-#    set_key = { lhs = Infra_CostR value = 0 }
-#}
-	#Infra_GetCostBuildExtraction = {
-	#    set_key = { lhs = Infra_Cost6 value = 10 }
-	#    multiply_key = { lhs = Infra_Cost6 which = Modi_ExtractionCost }
-	#	multiply_key = { lhs = Infra_Cost6 which = Modi_BuildingCost }
-	#    set_key = { lhs = Infra_CostR value = 1 }
-	#    multiply_key = { lhs = Infra_CostR which = Modi_ExtractionCost }
-	#	multiply_key = { lhs = Infra_CostR which = Modi_BuildingTime }
-	#}
-#Infra_GetCostMaintFishery = {
-#    set_key = { lhs = Infra_Cost6 value = 0.02 }
-#	set_key = { lhs = Infra_Cost10 value = 0.05 }
-#    set_key = { lhs = Infra_CostR value = 0 }
-#}
-
-	#Infra_GetCostBuildFishery = {
-	#    set_key = { lhs = Infra_Cost6 value = 10 }
-	#    multiply_key = { lhs = Infra_Cost6 which = Modi_FisheryCost }
-	#	multiply_key = { lhs = Infra_Cost6 which = Modi_BuildingCost }
-	#    set_key = { lhs = Infra_CostR value = 1 }
-	#    multiply_key = { lhs = Infra_CostR which = Modi_FisheryCost }
-	#	multiply_key = { lhs = Infra_CostR which = Modi_BuildingTime }
-	#}
-Infra_GetCostMaintCommercial = {
-    set_key = { lhs = Infra_Cost24 value = 0.05 }
-    set_key = { lhs = Infra_CostUL value = 0.02 }
-}
-#Infra_GetCostBuildCommercial = {
-#    set_key = { lhs = Infra_Cost24 value = 10 }
-#    multiply_key = { lhs = Infra_Cost24 which = Modi_CommercialCost }
-#	multiply_key = { lhs = Infra_Cost24 which = Modi_BuildingCost }
-#    set_key = { lhs = Infra_CostUL value = 1 }
-#    multiply_key = { lhs = Infra_CostUL which = Modi_CommercialCost }
-#	multiply_key = { lhs = Infra_CostUL which = Modi_BuildingTime }
-#}
-Infra_GetCostMaintIndustrial = {
-    set_key = { lhs = Infra_Cost24 value = 0.05 }
-    set_key = { lhs = Infra_CostUL value = 0 }
-}
-#Infra_GetCostBuildIndustrial = {
-#    set_key = { lhs = Infra_Cost24 value = 10 }
-#    multiply_key = { lhs = Infra_Cost24 which = Modi_IndustrialCost }
-#	multiply_key = { lhs = Infra_Cost24 which = Modi_BuildingCost }
-#    set_key = { lhs = Infra_CostUL value = 1 }
-#    multiply_key = { lhs = Infra_CostUL which = Modi_IndustrialCost }
-#	multiply_key = { lhs = Infra_CostUL which = Modi_BuildingTime }
-#}
-Infra_GetCostMaintAcademic = {
-    set_key = { lhs = Infra_Cost24 value = 0.05 }
-    set_key = { lhs = Infra_CostUL value = 0.05 }
-}
-#Infra_GetCostBuildAcademic = {
-#    set_key = { lhs = Infra_Cost24 value = 10 }
-#    multiply_key = { lhs = Infra_Cost24 which = Modi_AcademicCost }
-#	multiply_key = { lhs = Infra_Cost24 which = Modi_BuildingCost }
-#    set_key = { lhs = Infra_CostUL value = 1 }
-#    multiply_key = { lhs = Infra_CostUL which = Modi_AcademicCost }
-#	multiply_key = { lhs = Infra_CostUL which = Modi_BuildingTime }
-#}
-
 Infra_GetCostMaintPathing = {
-    set_key = { lhs = Infra_Cost6 value = 0.013 } # Dont forget to update UI in buildings_I_english
-	set_key = { lhs = Infra_Cost10 value = 0.013 }
-    set_key = { lhs = Infra_Cost24 value = 0.006 }
-    set_key = { lhs = Infra_CostR value = 0.008 }
+    set_key = { lhs = Infra_Cost6 value = 0.07 } # Dont forget to update UI in buildings_I_english
+	set_key = { lhs = Infra_Cost10 value = 0.07 }
+    set_key = { lhs = Infra_Cost24 value = 0.035 }
+    set_key = { lhs = Infra_CostR value = 0.045 }
 	
 	multiply_key = { lhs = Infra_Cost6 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost10 which = Modi_BuildingCost }
@@ -300,10 +153,10 @@ Infra_GetCostMaintPathing = {
 	multiply_key = { lhs = Infra_CostR which = Modi_PathingMaint }
 }
 Infra_GetCostBuildPathing = {
-    set_key = { lhs = Infra_Cost6 value = 0.75 }
-	set_key = { lhs = Infra_Cost10 value = 0.75 }
-    set_key = { lhs = Infra_Cost24 value = 0.375 }
-    set_key = { lhs = Infra_CostR value = 1.25 }
+    set_key = { lhs = Infra_Cost6 value = 4.2 }
+	set_key = { lhs = Infra_Cost10 value = 4.2 }
+    set_key = { lhs = Infra_Cost24 value = 2.1 }
+    set_key = { lhs = Infra_CostR value = 7 }
 	
 	multiply_key = { lhs = Infra_Cost6 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost10 which = Modi_BuildingCost }
@@ -321,9 +174,9 @@ Infra_GetCostBuildPathing = {
 	multiply_key = { lhs = Infra_CostR which = Modi_PathingBuild }
 }
 Infra_GetCostMaintHarbourage = {
-    set_key = { lhs = Infra_Cost23 value = 0.025 } # Dont forget to update UI in buildings_I_english
+    set_key = { lhs = Infra_Cost23 value = 0.065} # Dont forget to update UI in buildings_I_english
     set_key = { lhs = Infra_Cost24 value = 0.025 }
-    set_key = { lhs = Infra_CostUL value = 0 }
+    set_key = { lhs = Infra_CostUL value = 0.015 }
 	
 	multiply_key = { lhs = Infra_Cost23 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost24 which = Modi_BuildingCost }
@@ -338,9 +191,9 @@ Infra_GetCostMaintHarbourage = {
 	multiply_key = { lhs = Infra_CostUL which = Modi_HarbourageMaint }
 }
 Infra_GetCostBuildHarbourage = {
-    set_key = { lhs = Infra_Cost23 value = 2 }
-    set_key = { lhs = Infra_Cost24 value = 2 }
-    set_key = { lhs = Infra_CostUL value = 0.5 }
+    set_key = { lhs = Infra_Cost23 value = 5.8 }
+    set_key = { lhs = Infra_Cost24 value = 1.4 }
+    set_key = { lhs = Infra_CostUL value = 0.7 }
 	
 	multiply_key = { lhs = Infra_Cost23 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost24 which = Modi_BuildingCost }
@@ -355,9 +208,9 @@ Infra_GetCostBuildHarbourage = {
 	multiply_key = { lhs = Infra_CostUL which = Modi_HarbourageBuild }
 }
 Infra_GetCostMaintAmenities = {
-    set_key = { lhs = Infra_Cost24 value = 0.035 } # Dont forget to update UI in buildings_I_english
-    set_key = { lhs = Infra_Cost41 value = 0.025 }
-    set_key = { lhs = Infra_CostUL value = 0 }
+    set_key = { lhs = Infra_Cost24 value = 0.065 } # Dont forget to update UI in buildings_I_english
+    set_key = { lhs = Infra_Cost41 value = 0.045 }
+    set_key = { lhs = Infra_CostUL value = 0.018 }
 	
 	multiply_key = { lhs = Infra_Cost24 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost41 which = Modi_BuildingCost }
@@ -372,9 +225,9 @@ Infra_GetCostMaintAmenities = {
 	multiply_key = { lhs = Infra_CostUL which = Modi_AmenitiesMaint }
 }
 Infra_GetCostBuildAmenities = {
-    set_key = { lhs = Infra_Cost24 value = 2 }
-    set_key = { lhs = Infra_Cost41 value = 2 }
-    set_key = { lhs = Infra_CostUL value = 0.5 }
+    set_key = { lhs = Infra_Cost24 value = 3.6 }
+    set_key = { lhs = Infra_Cost41 value = 3.6 }
+    set_key = { lhs = Infra_CostUL value = 0.9 }
 	
 	multiply_key = { lhs = Infra_Cost24 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost41 which = Modi_BuildingCost }
@@ -389,9 +242,9 @@ Infra_GetCostBuildAmenities = {
 	multiply_key = { lhs = Infra_CostUL which = Modi_AmenitiesBuild }
 }
 Infra_GetCostMaintIrrigation = {
-    set_key = { lhs = Infra_Cost6 value = 0.008 } # Dont forget to update UI in buildings_I_english
-	set_key = { lhs = Infra_Cost10 value = 0.015 }
-    set_key = { lhs = Infra_CostR value = 0.01 }
+    set_key = { lhs = Infra_Cost6 value = 0.022 } # Dont forget to update UI in buildings_I_english
+	set_key = { lhs = Infra_Cost10 value = 0.042 }
+    set_key = { lhs = Infra_CostR value = 0.028 }
 	
 	multiply_key = { lhs = Infra_Cost6 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost10 which = Modi_BuildingCost }
@@ -406,9 +259,9 @@ Infra_GetCostMaintIrrigation = {
 	multiply_key = { lhs = Infra_CostR which = Modi_IrrigationMaint }
 }
 Infra_GetCostBuildIrrigation = {
-    set_key = { lhs = Infra_Cost6 value = 1.5 }
-	set_key = { lhs = Infra_Cost10 value = 3.5 }
-    set_key = { lhs = Infra_CostR value = 1.5 }
+    set_key = { lhs = Infra_Cost6 value = 4 }
+	set_key = { lhs = Infra_Cost10 value = 10 }
+    set_key = { lhs = Infra_CostR value = 4 }
 	
 	multiply_key = { lhs = Infra_Cost6 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost10 which = Modi_BuildingCost }
@@ -424,8 +277,8 @@ Infra_GetCostBuildIrrigation = {
 }
 Infra_GetCostMaintCapitol = {
     set_key = { lhs = Infra_Cost24 value = 0.05 } # Dont forget to update UI in buildings_I_english
-    set_key = { lhs = Infra_Cost41 value = 0.1 }
-    set_key = { lhs = Infra_CostUL value = 0.1 }
+    set_key = { lhs = Infra_Cost41 value = 0.075 }
+    set_key = { lhs = Infra_CostUL value = 0.075 }
 	
 	multiply_key = { lhs = Infra_Cost24 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost41 which = Modi_BuildingCost }
@@ -440,9 +293,9 @@ Infra_GetCostMaintCapitol = {
 	multiply_key = { lhs = Infra_CostUL which = Modi_CapitolMaint }
 }
 Infra_GetCostBuildCapitol = {
-    set_key = { lhs = Infra_Cost24 value = 3 }
-    set_key = { lhs = Infra_Cost41 value = 6 }
-    set_key = { lhs = Infra_CostUL value = 2 }
+    set_key = { lhs = Infra_Cost24 value = 2.25 }
+    set_key = { lhs = Infra_Cost41 value = 4.5 }
+    set_key = { lhs = Infra_CostUL value = 1.5 }
 	
 	multiply_key = { lhs = Infra_Cost24 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost41 which = Modi_BuildingCost }
@@ -491,9 +344,9 @@ Infra_GetCostBuildCourthouse = {
 	multiply_key = { lhs = Infra_CostUL which = Modi_CourthouseBuild }
 }
 Infra_GetCostMaintGarrison = {
-    set_key = { lhs = Infra_Cost22 value = 0.015 } # Dont forget to update UI in buildings_I_english
-    set_key = { lhs = Infra_Cost24 value = 0.015 }
-    set_key = { lhs = Infra_CostR value = 0 }
+    set_key = { lhs = Infra_Cost22 value = 0.06 } # Dont forget to update UI in buildings_I_english
+    set_key = { lhs = Infra_Cost24 value = 0.03 }
+    set_key = { lhs = Infra_CostR value = 0.045 }
 	
 	multiply_key = { lhs = Infra_Cost22 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost24 which = Modi_BuildingCost }
@@ -508,9 +361,9 @@ Infra_GetCostMaintGarrison = {
 	multiply_key = { lhs = Infra_CostR which = Modi_GarrisonMaint }
 }
 Infra_GetCostBuildGarrison = {
-    set_key = { lhs = Infra_Cost22 value = 1 }
-    set_key = { lhs = Infra_Cost24 value = 1.2 }
-    set_key = { lhs = Infra_CostR value = 0.5 }
+    set_key = { lhs = Infra_Cost22 value = 4.2 }
+    set_key = { lhs = Infra_Cost24 value = 3 }
+    set_key = { lhs = Infra_CostR value = 1.5 }
 	
 	multiply_key = { lhs = Infra_Cost22 which = Modi_BuildingCost }
 	multiply_key = { lhs = Infra_Cost24 which = Modi_BuildingCost }
@@ -580,12 +433,10 @@ Infra_GetGoalHelper = {
                 set_key = { lhs = $return$ value = $val0$ }
             }
         }
-		
-		multiply_key = { lhs = $return$ value = 2 }
     }
 }
 Infra_GetGoalPathing = {
-    Infra_GetGoalHelper = { type = Pathing inp = $inp$ return = $return$ val0 = 3 val1 = 10 val2 = 20 val3 = 36 val4 = 60 val5 = 84 val6 = 120 }
+    Infra_GetGoalHelper = { type = Pathing inp = $inp$ return = $return$ val0 = 1 val1 = 3 val2 = 8 val3 = 13 val4 = 21 val5 = 30 val6 = 43 }
 
     if = {
         limit = {
@@ -594,24 +445,33 @@ Infra_GetGoalPathing = {
             }
         }
         set_key = { lhs = Tmp_9 which = Land_PRad }
-        divide_key = { lhs = Tmp_9 value = 10 }
+		multiply_key = { lhs = Tmp_9 value = 0.1 }
 		set_key = { lhs = CE_RoadImpact value = 1 }
+		set_key = { lhs = CE_RoadImpactForestation value = 1 }
 		POP_GetLandTime = yes
         multiply_key = { lhs = Tmp_9 which = Land_Travel }
-        multiply_key = { lhs = Tmp_9 value = 1.5 } # CE balancing var
-        divide_key = { lhs = Tmp_9 value = 3 }
+		multiply_key = { lhs = Tmp_9 value = 0.5 }
         change_key = { lhs = Tmp_9 value = 1 }
 
         multiply_key = { lhs = $return$ which = Tmp_9 }
+		
+		if = {
+			limit = {
+				check_key = { lhs = TN_Pass value = 1 }
+			}
+			multiply_key = { lhs = $return$ value = 0.75 }
+		}
+		
 		multiply_key = { lhs = $return$ value = 0.001 }
         multiply_key = { lhs = $return$ value = 1000 } 
 
         set_key = { lhs = Tmp_9 value = 0 }
 	    set_key = { lhs = CE_RoadImpact value = 0 }
+	    set_key = { lhs = CE_RoadImpactForestation value = 0 }
     }
 }
 Infra_GetGoalHarbourage = {
-    Infra_GetGoalHelper = { type = Harbourage inp = $inp$ return = $return$ val0 = 4 val1 = 12 val2 = 25 val3 = 50 val4 = 90 val5 = 150 val6 = 225 }
+    Infra_GetGoalHelper = { type = Harbourage inp = $inp$ return = $return$ val0 = 5 val1 = 15 val2 = 35 val3 = 70 val4 = 125 val5 = 200 val6 = 325 }
 
     if = {
         limit = {
@@ -623,21 +483,29 @@ Infra_GetGoalHarbourage = {
             on_trigger = has_province_flag
 
             TN_Harbour_Major = { 
-                multiply_key = { lhs = $return$ value = 0.5 } 
-				multiply_key = { lhs = $return$ value = 0.001 }
-                multiply_key = { lhs = $return$ value = 1000 } 
+                multiply_key = { lhs = $return$ value = 0.65 } 
             }
             TN_Harbour_Important = { 
-                multiply_key = { lhs = $return$ value = 0.666 } 
-				multiply_key = { lhs = $return$ value = 0.001 }
-                multiply_key = { lhs = $return$ value = 1000 } 
+                multiply_key = { lhs = $return$ value = 0.8 }
             }
             TN_Harbour_Minor = { 
-                multiply_key = { lhs = $return$ value = 0.8 }
-				multiply_key = { lhs = $return$ value = 0.001 }
-                multiply_key = { lhs = $return$ value = 1000 } 
+                multiply_key = { lhs = $return$ value = 0.9 } 
             }
         }
+		
+		if = {
+			limit = {
+				check_key = { lhs = TN_River value = 1 }
+				NOT = {
+					OR = {
+						has_province_flag = TN_Harbour_Major
+						has_province_flag = TN_Harbour_Important
+						has_province_flag = TN_Harbour_Minor
+					}
+				}
+			}
+			multiply_key = { lhs = $return$ value = 0.75 }
+		}
 
         if = {
             limit = {
@@ -645,13 +513,17 @@ Infra_GetGoalHarbourage = {
             }
             multiply_key = { lhs = $return$ value = 4 }
         }
+		multiply_key = { lhs = $return$ value = 0.001 }
+        multiply_key = { lhs = $return$ value = 1000 } 
     }
 }
 Infra_GetGoalAmenities = {
-    Infra_GetGoalHelper = { type = Amenities inp = $inp$ return = $return$ val0 = 2 val1 = 6 val2 = 15 val3 = 30 val4 = 65 val5 = 90 val6 = 130 }
+    Infra_GetGoalHelper = { type = Amenities inp = $inp$ return = $return$ val0 = 3 val1 = 8 val2 = 22 val3 = 44 val4 = 110 val5 = 220 val6 = 440 }
+	#These represent the following desired caps for residents:
+	#15k ; 35k ; 100k ; 200k ; 500k ; 1000k; 2000k ;
 }
 Infra_GetGoalIrrigation = {
-    Infra_GetGoalHelper = { type = Irrigation inp = $inp$ return = $return$ val0 = 1 val1 = 5 val2 = 12 val3 = 20 val4 = 30 val5 = 42 val6 = 60 }
+    Infra_GetGoalHelper = { type = Irrigation inp = $inp$ return = $return$ val0 = 2 val1 = 4 val2 = 7 val3 = 14 val4 = 28 val5 = 42 val6 = 60 }
 
     if = {
         limit = {
@@ -660,7 +532,8 @@ Infra_GetGoalIrrigation = {
             }
         }
         set_key = { lhs = Tmp_9 which = Building_AgricultureMax }
-        divide_key = { lhs = Tmp_9 value = 200 }
+		multiply_key = { lhs = Tmp_9 value = 0.005 }
+        #divide_key = { lhs = Tmp_9 value = 200 }
         change_key = { lhs = Tmp_9 value = 1 }
 
         multiply_key = { lhs = $return$ which = Tmp_9 }
@@ -671,13 +544,13 @@ Infra_GetGoalIrrigation = {
     }
 }
 Infra_GetGoalCapitol = {
-    Infra_GetGoalHelper = { type = Capitol inp = $inp$ return = $return$ val0 = 4 val1 = 8 val2 = 20 val3 = 38 val4 = 60 val5 = 84 val6 = 110 }
+    Infra_GetGoalHelper = { type = Capitol inp = $inp$ return = $return$ val0 = 8 val1 = 20 val2 = 40 val3 = 72 val4 = 120 val5 = 160 val6 = 240 }
 }
 Infra_GetGoalCourthouse = {
     Infra_GetGoalHelper = { type = Courthouse inp = $inp$ return = $return$ val0 = 1 val1 = 3 val2 = 6 val3 = 10 val4 = 15 val5 = 31 val6 = 45 }
 }
 Infra_GetGoalGarrison = {
-    Infra_GetGoalHelper = { type = Garrison inp = $inp$ return = $return$ val0 = 1 val1 = 5 val2 = 12 val3 = 24 val4 = 40 val5 = 60 val6 = 85 }
+    Infra_GetGoalHelper = { type = Garrison inp = $inp$ return = $return$ val0 = 2 val1 = 4 val2 = 7 val3 = 14 val4 = 28 val5 = 40 val6 = 55 }
     
     if = {
         limit = {
@@ -686,7 +559,8 @@ Infra_GetGoalGarrison = {
             }
         }
         set_key = { lhs = Tmp_9 which = Land_PRad }
-        divide_key = { lhs = Tmp_9 value = 25 }
+		multiply_key = { lhs = Tmp_9 value = 0.04 }
+        #divide_key = { lhs = Tmp_9 value = 25 }
         change_key = { lhs = Tmp_9 value = 1 }
 
         multiply_key = { lhs = $return$ which = Tmp_9 }
@@ -700,9 +574,9 @@ Infra_GetGoalGarrison = {
 # Modify this function to increase the amenities cap on city birthing
 # Dont use Public_Tmp0, Public_Tmp1, Public_Tmp2 as $return$
 Infra_GetAmenities_Cap = {
-    if = { limit = { is_key_equal = { lhs = Infra_Amenities value = 1 } } set_key = { lhs = $return$ value = 10 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Amenities value = 2 } } set_key = { lhs = $return$ value = 30 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Amenities value = 3 } } set_key = { lhs = $return$ value = 80 } }
+    if = { limit = { is_key_equal = { lhs = Infra_Amenities value = 1 } } set_key = { lhs = $return$ value = 15 } }
+	else_if = { limit = { is_key_equal = { lhs = Infra_Amenities value = 2 } } set_key = { lhs = $return$ value = 35 } }
+	else_if = { limit = { is_key_equal = { lhs = Infra_Amenities value = 3 } } set_key = { lhs = $return$ value = 100 } }
 	else_if = { limit = { is_key_equal = { lhs = Infra_Amenities value = 4 } } set_key = { lhs = $return$ value = 200 } }
 	else_if = { limit = { is_key_equal = { lhs = Infra_Amenities value = 5 } } set_key = { lhs = $return$ value = 500 } }
 	else_if = { limit = { is_key_equal = { lhs = Infra_Amenities value = 6 } } set_key = { lhs = $return$ value = 1000 } }

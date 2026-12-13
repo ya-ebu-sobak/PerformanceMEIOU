@@ -2547,12 +2547,12 @@ epicurianism_philosophy = {
 	land_morale = -0.10 #Avoidance of pain or fear
 	republican_tradition = -0.20 #Encourages people to not get involved in the state
 	global_unrest = -1 #Avoid that which causes pain and fear; all things in moderation
-	stability_cost_modifier = -0.025 #Encourages a content and uninvolved nobility
+	stability_cost_modifier = -0.1 #Encourages a content and uninvolved nobility
 	religion = yes
 }
 
 cynicism_philosophy = {
-	adm_tech_cost_modifier = -0.05 #Seekers after truth, regardless of the consequences; not afraid to criticize the government
+	technology_cost = -0.1 #Seekers after truth, regardless of the consequences; not afraid to criticize the government
 	diplomatic_reputation = -1 #Honesty valued above all things, even to rulers
 	prestige_decay = 0.05 #Criticism of everything
 	global_missionary_strength = -0.01 #Can be repellent even to those who admire it
@@ -2562,7 +2562,7 @@ cynicism_philosophy = {
 stoicism_philosophy = {
 	advisor_pool = 1 #Encourages people to devote themselves to others
 	tolerance_own = -1 #Virtue is stressed above enthusiasm or joy; a very pessimistic philosophy
-	global_unrest = -2 #Encourages people to keep doing their duty despite hardships
+	global_unrest = -4 #Encourages people to keep doing their duty despite hardships
 	religion = yes
 }
 
@@ -3060,4 +3060,25 @@ golden_bull_9_rivals = {
 
 golden_bull_10_everybody = {
 	administrative_efficiency = 0.025
+}
+
+Rally_the_faithful_1 = {
+	war_exhaustion = -0.01
+	global_unrest = -1 
+	land_morale = 0.025 
+}
+Rally_the_faithful_2 = {
+	war_exhaustion = -0.02
+	global_unrest = -1 
+	land_morale = 0.05
+}
+Rally_the_faithful_3 = {
+	war_exhaustion = -0.03
+	global_unrest = -1 
+	land_morale = 0.075 
+}
+Rally_the_faithful_4 = {
+	war_exhaustion = -0.05
+	global_unrest = -3 
+	land_morale = 0.1 
 }

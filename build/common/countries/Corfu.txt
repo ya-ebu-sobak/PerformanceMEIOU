@@ -5,9 +5,8 @@ graphical_culture = easterngfx
 color = { 0 82 86 }
 
 historical_idea_groups = {
-	aristocracy_ideas
 	fortification_ideas
-	naval_ideas
+	plutocracy_ideas
 }
 
 historical_units = { #Greek group

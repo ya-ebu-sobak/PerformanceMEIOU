@@ -4,7 +4,7 @@ controller = CND
 add_core = CND
 #add_permanent_claim = BYZ
 
-capital = "Bolu"
+#capital = "Bolu"
 trade_goods = lumber #naval_supplies
 culture = paphlagonian
 religion = zoroastrian
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Amenities value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -30,7 +33,7 @@ discovered_by = YUA
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
-	set_key = { lhs = NM_Ratio value = 5.000 }
+	set_key = { lhs = NM_Ratio value = 35.000 }
 	set_key = { lhs = Prov_TRPow value = 7.500 }
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
 	# Commercial

@@ -4,7 +4,7 @@ owner = CJM
 controller = CJM
 add_core = CJM
 
-capital = "Kasha Marka"
+#capital = "Kasha Marka"
 trade_goods = maize
 culture = culle
 religion = inti
@@ -77,7 +77,7 @@ discovered_by = south_american
 #	culture = castillian
 #	religion = catholic
 #	change_province_name = "Cajamarca"
-#	rename_capital = "Cajamarca"
+#	rename_#capital = "Cajamarca"
 #}
 #1537.1.1 = {
 #	unrest = 8

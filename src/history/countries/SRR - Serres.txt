@@ -12,7 +12,7 @@ primary_culture = serbian
 add_accepted_culture = greek
 add_accepted_culture = albanian
 religion = orthodox
-technology_group = eastern
+technology_group = chinese
 capital = 805 # Serres
 override_country_name = SRR_serbian
 

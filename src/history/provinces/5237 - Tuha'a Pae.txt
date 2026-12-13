@@ -1,6 +1,6 @@
 # 5237 - Pae
 
-capital = "Tuha'a Pae"
+#capital = "Tuha'a Pae"
 trade_goods = unknown
 culture = micronesian
 religion = polynesian_pagan

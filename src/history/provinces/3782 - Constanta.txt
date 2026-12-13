@@ -1,12 +1,12 @@
 # No previous file for Constanta
 
-owner = BUL
-controller = BUL
-add_core = BUL
+owner = KBZ
+controller = KBZ
+add_core = KBZ
 
-capital = "Constanta"
+#capital = "Constanta"
 trade_goods = wheat
-culture = odrysian
+culture = getean
 
 religion = confucianism
 
@@ -17,10 +17,12 @@ base_production = 0
 base_manpower = 0
 
 is_city = yes
-set_key = { lhs = Infra_Harbourage value = 1 }
 set_key = { lhs = Infra_Amenities value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -32,31 +34,27 @@ discovered_by = YUA
     add_province_triggered_modifier = land2x
 	# Commercial
 	set_key = { lhs = pop_level value = 3 }
-}
-1356.1.1 = {
-	#add_permanent_claim = WAL
-	##add_permanent_claim = BUL
-	add_core = BUL
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1388.1.1 = {
-#	owner = BUL
-#	controller = BUL
-#	add_core = BUL
-#	add_core = BUL
+#	owner = KBZ
+#	controller = KBZ
+#	add_core = KBZ
+#	add_core = KBZ
 #	remove_core = DOB
 #}
 #1419.1.1 = {
-#	owner = BUL
-#	controller = BUL
-#	add_core = BUL
-#	remove_core = WAL
-#	#add_permanent_claim = WAL
+#	owner = KBZ
+#	controller = KBZ
+#	add_core = KBZ
+#	remove_core = KBZ
+#	#add_permanent_claim = KBZ
 #}
 #1481.6.1 = {
-#	controller = BUL
+#	controller = KBZ
 #} # Civil war, Bayezid & Jem
 #1482.7.26 = {
-#	controller = BUL
+#	controller = KBZ
 #} # Jem escapes to Rhodes
 #1520.5.5 = {
 #	base_tax = 3

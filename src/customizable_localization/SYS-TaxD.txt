@@ -1,33 +1,4 @@
 defined_text = {
-	name = TaxD_Burden
-	random = no
-	
-	text = {
-		localisation_key = TaxD_BurdenTotal
-		
-		trigger = {
-			OR = {
-				AND = {
-					Rights_BUInd2HasGreater = no
-					Rights_BUDir2HasGreater = no
-				}
-				Rights_BUTax3HasGreater = yes
-			}
-		}
-	}
-	text = {
-		localisation_key = TaxD_BurdenSplit
-		
-		trigger = {
-			OR = {
-				Rights_BUInd2HasGreater = yes
-				Rights_BUDir2HasGreater = yes
-			}
-			Rights_BUTax3HasGreater = no
-		}
-	}
-}
-defined_text = {
 	name = TaxD_SF
 	random = no
 	
@@ -527,7 +498,7 @@ defined_text = {
 		localisation_key = TaxD_ObligationsCL
 		
 		trigger = {
-			NOT = { is_key_equal = { lhs = TaxD_CLObligations value = 0 } }
+			NOT = { is_key_equal = { lhs = TaxD_ObligationsCL value = 0 } }
 		}
 	}
 }
@@ -1171,26 +1142,6 @@ defined_text = {
 		
 		trigger = {
 			has_country_flag = Tax_ScopeNonOverseas
-		}
-	}
-}
-defined_text = {
-	name = Tax_DelegationS
-	random = no
-	
-	text = {
-		localisation_key = Tax_DelegationManual
-		
-		trigger = {
-			NOT = { has_country_flag = Tax_DelegationS }
-		}
-	}
-	
-	text = {
-		localisation_key = Tax_DelegationAuto
-		
-		trigger = {
-			has_country_flag = Tax_DelegationS
 		}
 	}
 }
@@ -2450,14 +2401,14 @@ defined_text = {
 		localisation_key = TaxD_ObligationsCL_prov
 		
 		trigger = {
-			NOT = { is_key_equal = { lhs = TaxD_CLObligations value = 0 } }
+			NOT = { is_key_equal = { lhs = TaxD_ObligationsCL value = 0 } }
 		}
 	}
 	text = {
 		localisation_key = TaxD_ObligationsCL_prov_empty
 		
 		trigger = {
-			is_key_equal = { lhs = TaxD_CLObligations value = 0 }
+			is_key_equal = { lhs = TaxD_ObligationsCL value = 0 }
 		}
 	}
 }

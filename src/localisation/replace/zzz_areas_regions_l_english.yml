@@ -1,0 +1,1144 @@
+﻿l_english:
+  france_superregion:1 "Gallia"
+  france_superregion_name:1 "Gallia"
+  france_superregion_adj:1 "Gallic"
+
+  iberia_superregion:1 "Hispania"
+  iberia_superregion_name:1 "Hispania"
+  iberia_superregion_adj:1 "Hispanic"
+
+  italy_superregion:1 "Italia"
+  italy_superregion_name:1 "Italia"
+  italy_superregion_adj:1 "Italian"
+
+  british_isles_superregion:1 "Britanniae"
+  british_isles_superregion_name:1 "Britanniae"
+  british_isles_superregion_adj:1 "Britannic"
+
+  balkan_superregion:1 "Illyria et Thracia"
+  balkan_superregion_name:1 "Illyria et Thracia"
+  balkan_superregion_adj:1 "Balkan"
+
+  european_steppe_superregion:1 "Scythia et Sarmatia"
+  european_steppe_superregion_name:1 "Scythia et Sarmatia"
+  european_steppe_superregion_adj:1 "Scythian"
+
+  west_india_superregion:1 "India Occidentalis"
+  west_india_superregion_name:1 "India Occidentalis"
+  west_india_superregion_adj:1 "Indian"
+
+  north_africa_superregion:1 "Africa Septentrionalis"
+  north_africa_superregion_name:1 "Africa Septentrionalis"
+  north_africa_superregion_adj:1 "African"
+
+  near_east_superregion:1 "Oriens"
+  near_east_superregion_name:1 "Oriens"
+  near_east_superregion_adj:1 "Oriental"
+
+  persia_superregion:1 "Persis"
+  persia_superregion_name:1 "Persis"
+  persia_superregion_adj:1 "Persian"
+
+  east_france_region:1 "Gallia Lugdunensis"
+  east_france_region_name:1 "Gallia Lugdunensis"
+  east_france_region_adj:1 "Lugdunensian"
+
+  provence_region:1 "Narbonensis"
+  provence_region_name:1 "Narbonensis"
+  provence_region_adj:1 "Narbonensian"
+
+  languedoc_region:1 "Septimania"
+  languedoc_region_name:1 "Septimania"
+  languedoc_region_adj:1 "Septimanian"
+
+  aquitaine_region:1 "Aquitania"
+  aquitaine_region_name:1 "Aquitania"
+  aquitaine_region_adj:1 "Aquitanian"
+
+  ouest_france_region:1 "Armorica"
+  ouest_france_region_name:1 "Armorica"
+  ouest_france_region_adj:1 "Armorican"
+
+  high_countries_region:1 "Belgica"
+  high_countries_region_name:1 "Belgica"
+  high_countries_region_adj:1 "Belgic"
+
+  belgii_region:1 "Belgica Secunda"
+  belgii_region_name:1 "Belgica Secunda"
+  belgii_region_adj:1 "Belgic"
+
+  low_countries_region:1 "Germania Inferior"
+  low_countries_region_name:1 "Germania Inferior"
+  low_countries_region_adj:1 "Germanician"
+
+  aragon_region:1 "Tarraconensis"
+  aragon_region_name:1 "Tarraconensis"
+  aragon_region_adj:1 "Tarraconensian"
+
+  castille_region:1 "Carthaginiensis"
+  castille_region_name:1 "Carthaginiensis"
+  castille_region_adj:1 "Carthaginian"
+
+  leon_region:1 "Gallaecia"
+  leon_region_name:1 "Gallaecia"
+  leon_region_adj:1 "Gallaecian"
+
+  andalucia_region:1 "Baetica"
+  andalucia_region_name:1 "Baetica"
+  andalucia_region_adj:1 "Baetican"
+
+  portugal_region:1 "Lusitania"
+  portugal_region_name:1 "Lusitania"
+  portugal_region_adj:1 "Lusitanian"
+
+  naples_region:1 "Campania et Apulia"
+  naples_region_name:1 "Campania et Apulia"
+  naples_region_adj:1 "Campanian"
+
+  sicily_region:1 "Sicilia"
+  sicily_region_name:1 "Sicilia"
+  sicily_region_adj:1 "Sicilian"
+
+  central_italy_region:1 "Etruria et Latium"
+  central_italy_region_name:1 "Etruria et Latium"
+  central_italy_region_adj:1 "Central Italian"
+
+  west_italy_region:1 "Liguria et Cisalpina"
+  west_italy_region_name:1 "Liguria et Cisalpina"
+  west_italy_region_adj:1 "Ligurian"
+
+  east_italy_region:1 "Venetia et Histria"
+  east_italy_region_name:1 "Venetia et Histria"
+  east_italy_region_adj:1 "Venetian"
+
+  south_england_region:1 "Britannia Superior"
+  south_england_region_name:1 "Britannia Superior"
+  south_england_region_adj:1 "Britannic"
+
+  north_england_region:1 "Britannia Inferior"
+  north_england_region_name:1 "Britannia Inferior"
+  north_england_region_adj:1 "Britannic"
+
+  scotland_region:1 "Caledonia"
+  scotland_region_name:1 "Caledonia"
+  scotland_region_adj:1 "Caledonian"
+
+  ireland_region:1 "Hibernia"
+  ireland_region_name:1 "Hibernia"
+  ireland_region_adj:1 "Hibernian"
+
+  west_balkan_region:1 "Illyricum"
+  west_balkan_region_name:1 "Illyricum"
+  west_balkan_region_adj:1 "Illyrian"
+
+  east_balkan_region:1 "Thracia"
+  east_balkan_region_name:1 "Thracia"
+  east_balkan_region_adj:1 "Thracian"
+
+  central_balkan_region:1 "Moesia Superior"
+  central_balkan_region_name:1 "Moesia Superior"
+  central_balkan_region_adj:1 "Moesian"
+
+  greece_region:1 "Hellas"
+  greece_region_name:1 "Hellas"
+  greece_region_adj:1 "Hellenic"
+
+  magyar_plains_region:1 "Pannonia"
+  magyar_plains_region_name:1 "Pannonia"
+  magyar_plains_region_adj:1 "Pannonian"
+
+  north_carpathia_region:1 "Dacia"
+  north_carpathia_region_name:1 "Dacia"
+  north_carpathia_region_adj:1 "Dacian"
+
+  south_carpathia_region:1 "Moesia Inferior"
+  south_carpathia_region_name:1 "Moesia Inferior"
+  south_carpathia_region_adj:1 "Moesian"
+
+  east_carpathia_region:1 "Dacia Mediterranea"
+  east_carpathia_region_name:1 "Dacia Mediterranea"
+  east_carpathia_region_adj:1 "Dacian"
+
+  crimea_region:1 "Taurica"
+  crimea_region_name:1 "Taurica"
+  crimea_region_adj:1 "Taurian"
+
+  steppes_region:1 "Scythia"
+  steppes_region_name:1 "Scythia"
+  steppes_region_adj:1 "Scythian"
+
+  north_caucasus_region:1 "Alania"
+  north_caucasus_region_name:1 "Alania"
+  north_caucasus_region_adj:1 "Alan"
+
+  volga_region:1 "Sarmatia"
+  volga_region_name:1 "Sarmatia"
+  volga_region_adj:1 "Sarmatian"
+
+  punjab_region:1 "Gandhara"
+  punjab_region_name:1 "Gandhara"
+  punjab_region_adj:1 "Gandharan"
+
+  hindusthan_region:1 "Sindhu"
+  hindusthan_region_name:1 "Sindhu"
+  hindusthan_region_adj:1 "Sindhian"
+
+  kashmir_region:1 "Kashyapamira"
+  kashmir_region_name:1 "Kashyapamira"
+  kashmir_region_adj:1 "Kashyapamiran"
+
+  west_maghreb_region:1 "Mauretania Tingitana"
+  west_maghreb_region_name:1 "Mauretania Tingitana"
+  west_maghreb_region_adj:1 "Tingitanian"
+
+  central_maghreb_region:1 "Mauretania Caesariensis"
+  central_maghreb_region_name:1 "Mauretania Caesariensis"
+  central_maghreb_region_adj:1 "Caesarian"
+
+  east_maghreb_region:1 "Africa Proconsularis"
+  east_maghreb_region_name:1 "Africa Proconsularis"
+  east_maghreb_region_adj:1 "African"
+
+  east_sahara_region:1 "Phazania"
+  east_sahara_region_name:1 "Phazania"
+  east_sahara_region_adj:1 "Phazanian"
+
+  west_sahara_region:1 "Gaetulia"
+  west_sahara_region_name:1 "Gaetulia"
+  west_sahara_region_adj:1 "Gaetulian"
+
+  egypt_region:1 "Aegyptus"
+  egypt_region_name:1 "Aegyptus"
+  egypt_region_adj:1 "Egyptian"
+
+  syria_region:1 "Syria"
+  syria_region_name:1 "Syria"
+  syria_region_adj:1 "Syrian"
+
+  lower_mesopotamia_region:1 "Babylonia"
+  lower_mesopotamia_region_name:1 "Babylonia"
+  lower_mesopotamia_region_adj:1 "Babylonian"
+
+  upper_mesopotamia_region:1 "Mesopotamia"
+  upper_mesopotamia_region_name:1 "Mesopotamia"
+  upper_mesopotamia_region_adj:1 "Mesopotamian"
+
+  arabia_region:1 "Arabia Petraea"
+  arabia_region_name:1 "Arabia Petraea"
+  arabia_region_adj:1 "Arabian"
+
+  hadhramaut_region:1 "Arabia Felix"
+  hadhramaut_region_name:1 "Arabia Felix"
+  hadhramaut_region_adj:1 "Hadhrami"
+
+  iran_region:1 "Media"
+  iran_region_name:1 "Media"
+  iran_region_adj:1 "Median"
+
+  fars_region:1 "Persis"
+  fars_region_name:1 "Persis"
+  fars_region_adj:1 "Persian"
+
+  khorasani_region:1 "Parthia"
+  khorasani_region_name:1 "Parthia"
+  khorasani_region_adj:1 "Parthian"
+
+  sistan_region:1 "Drangiana"
+  sistan_region_name:1 "Drangiana"
+  sistan_region_adj:1 "Drangianian"
+
+  picardy_area:1 "Bellovaci"
+  picardy_area_name:1 "Bellovaci"
+  picardy_area_adj:1 "Bellovacian"
+
+  artois_area:1 "Atrebates"
+  artois_area_name:1 "Atrebates"
+  artois_area_adj:1 "Atrebatian"
+
+  ile_de_france_area:1 "Parisii"
+  ile_de_france_area_name:1 "Parisii"
+  ile_de_france_area_adj:1 "Parisian"
+
+  val_de_loire_area:1 "Carnutes"
+  val_de_loire_area_name:1 "Carnutes"
+  val_de_loire_area_adj:1 "Carnutian"
+
+  provence_area:1 "Massalia"
+  provence_area_name:1 "Massalia"
+  provence_area_adj:1 "Massalian"
+
+  savoy_dauphine_area:1 "Allobroges"
+  savoy_dauphine_area_name:1 "Allobroges"
+  savoy_dauphine_area_adj:1 "Allobrogian"
+
+  lyonnais_area:1 "Segusiavi"
+  lyonnais_area_name:1 "Segusiavi"
+  lyonnais_area_adj:1 "Segusian"
+
+  languedoc_area:1 "Volcae"
+  languedoc_area_name:1 "Volcae"
+  languedoc_area_adj:1 "Volcian"
+
+  toulouse_area:1 "Tectosages"
+  toulouse_area_name:1 "Tectosages"
+  toulouse_area_adj:1 "Tectosagian"
+
+  massif_central_area:1 "Arverni"
+  massif_central_area_name:1 "Arverni"
+  massif_central_area_adj:1 "Arvernian"
+
+  saintonge_area:1 "Santones"
+  saintonge_area_name:1 "Santones"
+  saintonge_area_adj:1 "Santonian"
+
+  guyenne_area:1 "Bituriges Vivisci"
+  guyenne_area_name:1 "Bituriges Vivisci"
+  guyenne_area_adj:1 "Biturigian"
+
+  pyrenees_area:1 "Aquitani"
+  pyrenees_area_name:1 "Aquitani"
+  pyrenees_area_adj:1 "Aquitanian"
+
+  normandy_area:1 "Caletes"
+  normandy_area_name:1 "Caletes"
+  normandy_area_adj:1 "Caletian"
+
+  brittany_area:1 "Veneti"
+  brittany_area_name:1 "Veneti"
+  brittany_area_adj:1 "Venetian"
+
+  anjou_poitou_area:1 "Pictones"
+  anjou_poitou_area_name:1 "Pictones"
+  anjou_poitou_area_adj:1 "Pictonian"
+
+  bourgogne_area:1 "Aedui"
+  bourgogne_area_name:1 "Aedui"
+  bourgogne_area_adj:1 "Aeduan"
+
+  franc_comte_area:1 "Sequani"
+  franc_comte_area_name:1 "Sequani"
+  franc_comte_area_adj:1 "Sequanian"
+
+  lorraine_area:1 "Leuci"
+  lorraine_area_name:1 "Leuci"
+  lorraine_area_adj:1 "Leucian"
+
+  champagne_area:1 "Remi"
+  champagne_area_name:1 "Remi"
+  champagne_area_adj:1 "Remian"
+
+  ardennes_area:1 "Treveri"
+  ardennes_area_name:1 "Treveri"
+  ardennes_area_adj:1 "Treverian"
+
+  wallonia_area:1 "Nervii"
+  wallonia_area_name:1 "Nervii"
+  wallonia_area_adj:1 "Nervian"
+
+  flanders_area:1 "Menapii"
+  flanders_area_name:1 "Menapii"
+  flanders_area_adj:1 "Menapian"
+
+  south_brabant_area:1 "Tungri"
+  south_brabant_area_name:1 "Tungri"
+  south_brabant_area_adj:1 "Tungrian"
+
+  holland_area:1 "Batavi"
+  holland_area_name:1 "Batavi"
+  holland_area_adj:1 "Batavian"
+
+  gelderland_area:1 "Bructeri"
+  gelderland_area_name:1 "Bructeri"
+  gelderland_area_adj:1 "Bructerian"
+
+  frisia_area:1 "Frisii"
+  frisia_area_name:1 "Frisii"
+  frisia_area_adj:1 "Frisian"
+
+  north_brabant_area:1 "Cugerni"
+  north_brabant_area_name:1 "Cugerni"
+  north_brabant_area_adj:1 "Cugernian"
+
+  aragon_area:1 "Ilergetes"
+  aragon_area_name:1 "Ilergetes"
+  aragon_area_adj:1 "Ilergetian"
+
+  catalonia_area:1 "Lacetani"
+  catalonia_area_name:1 "Lacetani"
+  catalonia_area_adj:1 "Lacetian"
+
+  valencia_area:1 "Edetani"
+  valencia_area_name:1 "Edetani"
+  valencia_area_adj:1 "Edetanian"
+
+  baleares_area:1 "Gymnesiae"
+  baleares_area_name:1 "Gymnesiae"
+  baleares_area_adj:1 "Gymnesian"
+
+  castille_area:1 "Cantabria"
+  castille_area_name:1 "Cantabria"
+  castille_area_adj:1 "Cantabrian"
+
+  euskal_area:1 "Varduli"
+  euskal_area_name:1 "Varduli"
+  euskal_area_adj:1 "Vardulian"
+
+  extremadura_castilla_area:1 "Vettones"
+  extremadura_castilla_area_name:1 "Vettones"
+  extremadura_castilla_area_adj:1 "Vettonian"
+
+  toledo_area:1 "Oretani"
+  toledo_area_name:1 "Oretani"
+  toledo_area_adj:1 "Oretanian"
+
+  leon_area:1 "Astures"
+  leon_area_name:1 "Astures"
+  leon_area_adj:1 "Asturian"
+
+  galicia_area:1 "Gallaeci"
+  galicia_area_name:1 "Gallaeci"
+  galicia_area_adj:1 "Gallaecian"
+
+  extremadura_area:1 "Lusitani"
+  extremadura_area_name:1 "Lusitani"
+  extremadura_area_adj:1 "Lusitanian"
+
+  murcia_area:1 "Contestani"
+  murcia_area_name:1 "Contestani"
+  murcia_area_adj:1 "Contestanian"
+
+  upper_andalucia_area:1 "Bastetani"
+  upper_andalucia_area_name:1 "Bastetani"
+  upper_andalucia_area_adj:1 "Bastetanian"
+
+  lower_guadalquivir_area:1 "Turduli"
+  lower_guadalquivir_area_name:1 "Turduli"
+  lower_guadalquivir_area_adj:1 "Turdulian"
+
+  upper_guadalquivir_area:1 "Turdetani"
+  upper_guadalquivir_area_name:1 "Turdetani"
+  upper_guadalquivir_area_adj:1 "Turdetanian"
+
+  beieras_area:1 "Lusitani Boreales"
+  beieras_area_name:1 "Lusitani Boreales"
+  beieras_area_adj:1 "Northern Lusitanian"
+
+  alentejo_area:1 "Celtici"
+  alentejo_area_name:1 "Celtici"
+  alentejo_area_adj:1 "Celtician"
+
+  macaronesia_area:1 "Purpurariae Insulae"
+  macaronesia_area_name:1 "Purpurariae Insulae"
+  macaronesia_area_adj:1 "Purpurarian"
+
+  # italy_superregion
+  naples_area:1 "Campania"
+  naples_area_name:1 "Campania"
+  naples_area_adj:1 "Campanian"
+
+  abruzzi_area:1 "Samnium"
+  abruzzi_area_name:1 "Samnium"
+  abruzzi_area_adj:1 "Samnite"
+
+  apulia_area:1 "Apulia"
+  apulia_area_name:1 "Apulia"
+  apulia_area_adj:1 "Apulian"
+
+  calabria_area:1 "Bruttium"
+  calabria_area_name:1 "Bruttium"
+  calabria_area_adj:1 "Bruttian"
+
+  west_sicily_area:1 "Sicilia Occidentalis"
+  west_sicily_area_name:1 "Sicilia Occidentalis"
+  west_sicily_area_adj:1 "Sicilia Occidentalis"
+
+  east_sicily_area:1 "Syracusae"
+  east_sicily_area_name:1 "Syracusae"
+  east_sicily_area_adj:1 "Syracusean"
+
+  tuscany_area:1 "Etruria"
+  tuscany_area_name:1 "Etruria"
+  tuscany_area_adj:1 "Etruscan"
+
+  siena_area:1 "Clusium"
+  siena_area_name:1 "Clusium"
+  siena_area_adj:1 "Clusian"
+
+  corsica_sardinia_area:1 "Corsica et Sardinia"
+  corsica_sardinia_area_name:1 "Corsica et Sardinia"
+  corsica_sardinia_area_adj:1 "Corsican"
+
+  lazio_area:1 "Latium"
+  lazio_area_name:1 "Latium"
+  lazio_area_adj:1 "Latin"
+
+  lombardy_area:1 "Insubres"
+  lombardy_area_name:1 "Insubres"
+  lombardy_area_adj:1 "Insubrian"
+
+  piedmont_area:1 "Taurini"
+  piedmont_area_name:1 "Taurini"
+  piedmont_area_adj:1 "Taurinian"
+
+  liguria_area:1 "Liguria"
+  liguria_area_name:1 "Liguria"
+  liguria_area_adj:1 "Ligurian"
+
+  padan_area:1 "Padus Valley"
+  padan_area_name:1 "Padus Valley"
+  padan_area_adj:1 "Padanian"
+
+  venetia_area:1 "Venetia"
+  venetia_area_name:1 "Venetia"
+  venetia_area_adj:1 "Venetian"
+
+  emilia_romagna_area:1 "Aemilia"
+  emilia_romagna_area_name:1 "Aemilia"
+  emilia_romagna_area_adj:1 "Aemilian"
+
+  marche_area:1 "Picenum"
+  marche_area_name:1 "Picenum"
+  marche_area_adj:1 "Picenian"
+
+  friuli_area:1 "Forum Iulii"
+  friuli_area_name:1 "Forum Iulii"
+  friuli_area_adj:1 "Foroiulian"
+
+  # british_isles_superregion
+  east_anglia_area:1 "Iceni"
+  east_anglia_area_name:1 "Iceni"
+  east_anglia_area_adj:1 "Icenian"
+
+  home_counties_area:1 "Trinovantes"
+  home_counties_area_name:1 "Trinovantes"
+  home_counties_area_adj:1 "Trinovantian"
+
+  west_country_area:1 "Dumnonii"
+  west_country_area_name:1 "Dumnonii"
+  west_country_area_adj:1 "Dumnonian"
+
+  wales_area:1 "Silures"
+  wales_area_name:1 "Silures"
+  wales_area_adj:1 "Silurian"
+
+  east_midlands_area:1 "Corieltauvi"
+  east_midlands_area_name:1 "Corieltauvi"
+  east_midlands_area_adj:1 "Corieltauvian"
+
+  west_midlands_area:1 "Cornovii"
+  west_midlands_area_name:1 "Cornovii"
+  west_midlands_area_adj:1 "Cornovian"
+
+  northumbria_area:1 "Brigantes"
+  northumbria_area_name:1 "Brigantes"
+  northumbria_area_adj:1 "Brigantian"
+
+  lowlands_area:1 "Votadini"
+  lowlands_area_name:1 "Votadini"
+  lowlands_area_adj:1 "Votadinian"
+
+  north_lowlands_area:1 "Selgovae"
+  north_lowlands_area_name:1 "Selgovae"
+  north_lowlands_area_adj:1 "Selgovian"
+
+  highlands_area:1 "Caledonii"
+  highlands_area_name:1 "Caledonii"
+  highlands_area_adj:1 "Caledonian"
+
+  isles_area:1 "Ebudae"
+  isles_area_name:1 "Ebudae"
+  isles_area_adj:1 "Ebudian"
+
+  leinster_area:1 "Laigin"
+  leinster_area_name:1 "Laigin"
+  leinster_area_adj:1 "Laiginian"
+
+  munster_area:1 "Muma"
+  munster_area_name:1 "Muma"
+  munster_area_adj:1 "Muman"
+
+  ulaid_area:1 "Ulaid"
+  ulaid_area_name:1 "Ulaid"
+  ulaid_area_adj:1 "Ulaidian"
+
+  connacht_area:1 "Connachta"
+  connacht_area_name:1 "Connachta"
+  connacht_area_adj:1 "Connachtian"
+
+  # balkan_superregion
+  bosnia_area:1 "Daesitiates"
+  bosnia_area_name:1 "Daesitiates"
+  bosnia_area_adj:1 "Daesitian"
+
+  croatia_area:1 "Liburni"
+  croatia_area_name:1 "Liburni"
+  croatia_area_adj:1 "Liburnian"
+
+  east_adriatic_coast_area:1 "Delmatae"
+  east_adriatic_coast_area_name:1 "Delmatae"
+  east_adriatic_coast_area_adj:1 "Dalmatian"
+
+  carinthia_area:1 "Noricum"
+  carinthia_area_name:1 "Noricum"
+  carinthia_area_adj:1 "Noric"
+
+  north_bulgaria_area:1 "Triballi"
+  north_bulgaria_area_name:1 "Triballi"
+  north_bulgaria_area_adj:1 "Triballian"
+
+  south_bulgaria_area:1 "Odrysae"
+  south_bulgaria_area_name:1 "Odrysae"
+  south_bulgaria_area_adj:1 "Odrysian"
+
+  dobrogea_area:1 "Scythia Minor"
+  dobrogea_area_name:1 "Scythia Minor"
+  dobrogea_area_adj:1 "Scythian"
+
+  north_macedonia_area:1 "Paeonia"
+  north_macedonia_area_name:1 "Paeonia"
+  north_macedonia_area_adj:1 "Paeonian"
+
+  south_serbia_area:1 "Dardania"
+  south_serbia_area_name:1 "Dardania"
+  south_serbia_area_adj:1 "Dardanian"
+
+  north_serbia_area:1 "Scordisci"
+  north_serbia_area_name:1 "Scordisci"
+  north_serbia_area_adj:1 "Scordiscian"
+
+  east_serbia_area:1 "Moesi"
+  east_serbia_area_name:1 "Moesi"
+  east_serbia_area_adj:1 "Moesian"
+
+  west_serbia_area:1 "Autariatae"
+  west_serbia_area_name:1 "Autariatae"
+  west_serbia_area_adj:1 "Autariatian"
+
+  albania_area:1 "Taulantii"
+  albania_area_name:1 "Taulantii"
+  albania_area_adj:1 "Taulantian"
+
+  thrace_area:1 "Thracia"
+  thrace_area_name:1 "Thracia"
+  thrace_area_adj:1 "Thracian"
+
+  epirus_area:1 "Epirus"
+  epirus_area_name:1 "Epirus"
+  epirus_area_adj:1 "Epirote"
+
+  morea_area:1 "Achaea"
+  morea_area_name:1 "Achaea"
+  morea_area_adj:1 "Achaean"
+
+  thessalia_area:1 "Thessalia"
+  thessalia_area_name:1 "Thessalia"
+  thessalia_area_adj:1 "Thessalian"
+
+  aegean_area:1 "Cyclades"
+  aegean_area_name:1 "Cyclades"
+  aegean_area_adj:1 "Cycladic"
+
+  macedonia_area:1 "Macedonia"
+  macedonia_area_name:1 "Macedonia"
+  macedonia_area_adj:1 "Macedonian"
+
+  crete_area:1 "Creta"
+  crete_area_name:1 "Creta"
+  crete_area_adj:1 "Cretan"
+
+  transdanubia_area:1 "Pannonia Superior"
+  transdanubia_area_name:1 "Pannonia Superior"
+  transdanubia_area_adj:1 "Pannonian"
+
+  alfold_area:1 "Pannonia Inferior"
+  alfold_area_name:1 "Pannonia Inferior"
+  alfold_area_adj:1 "Pannonian"
+
+  kisalfold_area:1 "Pannonia Prima"
+  kisalfold_area_name:1 "Pannonia Prima"
+  kisalfold_area_adj:1 "Pannonian"
+
+  eszaki_area:1 "Pannonia Valeria"
+  eszaki_area_name:1 "Pannonia Valeria"
+  eszaki_area_adj:1 "Pannonian"
+
+  east_slovakia_area:1 "Cotini"
+  east_slovakia_area_name:1 "Cotini"
+  east_slovakia_area_adj:1 "Cotinian"
+
+  west_slovakia_area:1 "Quadi"
+  west_slovakia_area_name:1 "Quadi"
+  west_slovakia_area_adj:1 "Quadian"
+
+  rus_carpathian_area:1 "Bastarnae"
+  rus_carpathian_area_name:1 "Bastarnae"
+  rus_carpathian_area_adj:1 "Bastarnian"
+
+  muntenia_area:1 "Dacia Ripensis"
+  muntenia_area_name:1 "Dacia Ripensis"
+  muntenia_area_adj:1 "Dacian"
+
+  oltenia_area:1 "Dacia Mediterranea"
+  oltenia_area_name:1 "Dacia Mediterranea"
+  oltenia_area_adj:1 "Dacian"
+
+  moldavia_area:1 "Carpi"
+  moldavia_area_name:1 "Carpi"
+  moldavia_area_adj:1 "Carpian"
+
+  basarabia_area:1 "Tyragetae"
+  basarabia_area_name:1 "Tyragetae"
+  basarabia_area_adj:1 "Tyragetian"
+
+  west_muntenia_area:1 "Dacia Malvensis"
+  west_muntenia_area_name:1 "Dacia Malvensis"
+  west_muntenia_area_adj:1 "Dacian"
+
+  north_moldavia_area:1 "Costoboci"
+  north_moldavia_area_name:1 "Costoboci"
+  north_moldavia_area_adj:1 "Costobocian"
+
+  transylvania_area:1 "Dacia Apulensis"
+  transylvania_area_name:1 "Dacia Apulensis"
+  transylvania_area_adj:1 "Dacian"
+
+  north_transylvania_area:1 "Dacia Porolissensis"
+  north_transylvania_area_name:1 "Dacia Porolissensis"
+  north_transylvania_area_adj:1 "Dacian"
+
+  west_transylvania_area:1 "Dacia Superior"
+  west_transylvania_area_name:1 "Dacia Superior"
+  west_transylvania_area_adj:1 "Dacian"
+
+  # european_steppe_superregion
+  sloboda_ukraine_area:1 "Budini"
+  sloboda_ukraine_area_name:1 "Budini"
+  sloboda_ukraine_area_adj:1 "Budinian"
+
+  crimea_area:1 "Taurica Chersonesus"
+  crimea_area_name:1 "Taurica Chersonesus"
+  crimea_area_adj:1 "Taurian"
+
+  zaporizhia_area:1 "Hypanis"
+  zaporizhia_area_name:1 "Hypanis"
+  zaporizhia_area_adj:1 "Hypanian"
+
+  cherson_area:1 "Chersonesus"
+  cherson_area_name:1 "Chersonesus"
+  cherson_area_adj:1 "Chersonesian"
+
+  south_cherson_area: "Chersonesus Inferior"
+  south_cherson_area_name: "Chersonesus Inferior"
+  south_cherson_area_adj: "Chersonesus Inferior"
+
+  western_scythia_area: "Scythia Occidentalis"
+  western_scythia_area_name: "Scythia Occidentalis"
+  western_scythia_area_adj: "Scythia Occidentalis"
+
+  azov_area:1 "Maeotis"
+  azov_area_name:1 "Maeotis"
+  azov_area_adj:1 "Maeotian"
+
+  astrakhan_area:1 "Sindi"
+  astrakhan_area_name:1 "Sindi"
+  astrakhan_area_adj:1 "Sindian"
+
+  nogai_area:1 "Sarmatae"
+  nogai_area_name:1 "Sarmatae"
+  nogai_area_adj:1 "Sarmatian"
+
+  majar_area:1 "Aorsi"
+  majar_area_name:1 "Aorsi"
+  majar_area_adj:1 "Aorsian"
+
+  east_circassia_area:1 "Zichoi"
+  east_circassia_area_name:1 "Zichoi"
+  east_circassia_area_adj:1 "Zichian"
+
+  west_circassia_area:1 "Kerketae"
+  west_circassia_area_name:1 "Kerketae"
+  west_circassia_area_adj:1 "Kerketian"
+
+  derbant_area:1 "Caspian Gates"
+  derbant_area_name:1 "Caspian Gates"
+  derbant_area_adj:1 "Caspian"
+
+  lower_don_area:1 "Tanais"
+  lower_don_area_name:1 "Tanais"
+  lower_don_area_adj:1 "Tanaian"
+
+  kazan_area:1 "Thyssagetae"
+  kazan_area_name:1 "Thyssagetae"
+  kazan_area_adj:1 "Thyssagetian"
+
+  mordovia_area:1 "Mordens"
+  mordovia_area_name:1 "Mordens"
+  mordovia_area_adj:1 "Mordensian"
+
+  # west_india_superregion
+  shahpur_area:1 "Taxila"
+  shahpur_area_name:1 "Taxila"
+  shahpur_area_adj:1 "Taxilian"
+
+  lahore_area:1 "Lahur"
+  lahore_area_name:1 "Lahur"
+  lahore_area_adj:1 "Lahuri"
+
+  multan_area:1 "Malloi"
+  multan_area_name:1 "Malloi"
+  multan_area_adj:1 "Mallian"
+
+  sirhind_area:1 "Trigarta"
+  sirhind_area_name:1 "Trigarta"
+  sirhind_area_adj:1 "Trigartan"
+
+  lower_sindh_area:1 "Patalene"
+  lower_sindh_area_name:1 "Patalene"
+  lower_sindh_area_adj:1 "Patalenian"
+
+  upper_sindh_area:1 "Sogdoi"
+  upper_sindh_area_name:1 "Sogdoi"
+  upper_sindh_area_adj:1 "Sogdian"
+
+  cholistan_area:1 "Paradene"
+  cholistan_area_name:1 "Paradene"
+  cholistan_area_adj:1 "Paradenian"
+
+  khybyr_area:1 "Goryaea"
+  khybyr_area_name:1 "Goryaea"
+  khybyr_area_adj:1 "Goryaean"
+
+  kangra_area:1 "Kuluta"
+  kangra_area_name:1 "Kuluta"
+  kangra_area_adj:1 "Kulutan"
+
+  kashmir_area:1 "Kashyapapura"
+  kashmir_area_name:1 "Kashyapapura"
+  kashmir_area_adj:1 "Kashyapapuran"
+
+  # north_africa_superregion
+  marrekesh_area:1 "Mauretania Tingitana"
+  marrekesh_area_name:1 "Mauretania Tingitana"
+  marrekesh_area_adj:1 "Tingitanian"
+
+  fez_area:1 "Volubilis"
+  fez_area_name:1 "Volubilis"
+  fez_area_adj:1 "Volubilian"
+
+  elrif_area:1 "Rif"
+  elrif_area_name:1 "Rif"
+  elrif_area_adj:1 "Rifian"
+
+  anfa_area:1 "Anfa"
+  anfa_area_name:1 "Anfa"
+  anfa_area_adj:1 "Anfan"
+
+  tanja_area:1 "Tingis"
+  tanja_area_name:1 "Tingis"
+  tanja_area_adj:1 "Tingitan"
+
+  aures_area:1 "Aurasius Mons"
+  aures_area_name:1 "Aurasius Mons"
+  aures_area_adj:1 "Aurasian"
+
+  kabylia_area:1 "Kabylia"
+  kabylia_area_name:1 "Kabylia"
+  kabylia_area_adj:1 "Kabylian"
+
+  algiers_area:1 "Icosium"
+  algiers_area_name:1 "Icosium"
+  algiers_area_adj:1 "Icosian"
+
+  tlemcen_area:1 "Pomaria"
+  tlemcen_area_name:1 "Pomaria"
+  tlemcen_area_adj:1 "Pomarian"
+
+  atlas_area:1 "Atlas"
+  atlas_area_name:1 "Atlas"
+  atlas_area_adj:1 "Atlasian"
+
+  djerba_area:1 "Meninx"
+  djerba_area_name:1 "Meninx"
+  djerba_area_adj:1 "Meninxian"
+
+  kairwan_area:1 "Hadrumetum"
+  kairwan_area_name:1 "Hadrumetum"
+  kairwan_area_adj:1 "Hadrumetine"
+
+  tunis_area:1 "Carthago"
+  tunis_area_name:1 "Carthago"
+  tunis_area_adj:1 "Carthaginian"
+
+  tripolitania_area:1 "Tripolis"
+  tripolitania_area_name:1 "Tripolis"
+  tripolitania_area_adj:1 "Tripolitanian"
+
+  fezzan_area:1 "Phazania"
+  fezzan_area_name:1 "Phazania"
+  fezzan_area_adj:1 "Phazanian"
+
+  azbin_area:1 "Garamantes"
+  azbin_area_name:1 "Garamantes"
+  azbin_area_adj:1 "Garamantian"
+
+  djado_area:1 "Tibesti"
+  djado_area_name:1 "Tibesti"
+  djado_area_adj:1 "Tibestian"
+
+  north_saharan_area:1 "Desertum"
+  north_saharan_area_name:1 "Desertum"
+  north_saharan_area_adj:1 "Desertian"
+
+  western_sahara_area:1 "Gaetulia"
+  western_sahara_area_name:1 "Gaetulia"
+  western_sahara_area_adj:1 "Gaetulian"
+
+  arguin_area:1 "Arguin"
+  arguin_area_name:1 "Arguin"
+  arguin_area_adj:1 "Arguinian"
+
+  tafilalt_area:1 "Tafilalt"
+  tafilalt_area_name:1 "Tafilalt"
+  tafilalt_area_adj:1 "Tafilaltian"
+
+  sus_area:1 "Sus"
+  sus_area_name:1 "Sus"
+  sus_area_adj:1 "Susian"
+
+  # near_east_superregion
+  libyan_desert_area:1 "Libya Interior"
+  libyan_desert_area_name:1 "Libya Interior"
+  libyan_desert_area_adj:1 "Libyan"
+
+  gharbia_area:1 "Delta Occidentalis"
+  gharbia_area_name:1 "Delta Occidentalis"
+  gharbia_area_adj:1 "Deltaic"
+
+  sinai_area:1 "Sinai"
+  sinai_area_name:1 "Sinai"
+  sinai_area_adj:1 "Sinaitic"
+
+  central_egypt_area:1 "Aegyptus Media"
+  central_egypt_area_name:1 "Aegyptus Media"
+  central_egypt_area_adj:1 "Egyptian"
+
+  upper_egypt_area:1 "Thebais"
+  upper_egypt_area_name:1 "Thebais"
+  upper_egypt_area_adj:1 "Thebaic"
+
+  cyrenaica_area:1 "Cyrenaica"
+  cyrenaica_area_name:1 "Cyrenaica"
+  cyrenaica_area_adj:1 "Cyrenaican"
+
+  dimashq_area:1 "Damascus"
+  dimashq_area_name:1 "Damascus"
+  dimashq_area_adj:1 "Damascene"
+
+  lebanon_area:1 "Phoenice"
+  lebanon_area_name:1 "Phoenice"
+  lebanon_area_adj:1 "Phoenician"
+
+  aleppo_area:1 "Beroea"
+  aleppo_area_name:1 "Beroea"
+  aleppo_area_adj:1 "Beroean"
+
+  palestine_area:1 "Palaestina"
+  palestine_area_name:1 "Palaestina"
+  palestine_area_adj:1 "Palestinian"
+
+  jordan_area:1 "Arabia Petraea"
+  jordan_area_name:1 "Arabia Petraea"
+  jordan_area_adj:1 "Arabian"
+
+  badia_area:1 "Deserta"
+  badia_area_name:1 "Deserta"
+  badia_area_adj:1 "Desertan"
+
+  radhan_area:1 "Babylonia"
+  radhan_area_name:1 "Babylonia"
+  radhan_area_adj:1 "Babylonian"
+
+  tairahan_area:1 "Sippar"
+  tairahan_area_name:1 "Sippar"
+  tairahan_area_adj:1 "Sipparian"
+
+  sawad_area:1 "Seleucia"
+  sawad_area_name:1 "Seleucia"
+  sawad_area_adj:1 "Seleucian"
+
+  khuzestan_area:1 "Susiana"
+  khuzestan_area_name:1 "Susiana"
+  khuzestan_area_adj:1 "Susian"
+
+  diyar_bakir_area:1 "Amida"
+  diyar_bakir_area_name:1 "Amida"
+  diyar_bakir_area_adj:1 "Amidian"
+
+  malatya_area:1 "Melitene"
+  malatya_area_name:1 "Melitene"
+  malatya_area_adj:1 "Melitenian"
+
+  sophene_area:1 "Sophene"
+  sophene_area_name:1 "Sophene"
+  sophene_area_adj:1 "Sophenian"
+
+  hakkari_area:1 "Corduene"
+  hakkari_area_name:1 "Corduene"
+  hakkari_area_adj:1 "Corduenian"
+
+  diyar_mudar_area:1 "Edessa"
+  diyar_mudar_area_name:1 "Edessa"
+  diyar_mudar_area_adj:1 "Edessan"
+
+  diyar_rabia_area:1 "Nisibis"
+  diyar_rabia_area_name:1 "Nisibis"
+  diyar_rabia_area_adj:1 "Nisibian"
+
+  hejaz_area:1 "Hegra"
+  hejaz_area_name:1 "Hegra"
+  hejaz_area_adj:1 "Hegrian"
+
+  tabuk_area:1 "Tabuk"
+  tabuk_area_name:1 "Tabuk"
+  tabuk_area_adj:1 "Tabukian"
+
+  yamamah_area:1 "Yamama"
+  yamamah_area_name:1 "Yamama"
+  yamamah_area_adj:1 "Yamaman"
+
+  shammar_area:1 "Shammar"
+  shammar_area_name:1 "Shammar"
+  shammar_area_adj:1 "Shammarian"
+
+  nejd_area:1 "Najd"
+  nejd_area_name:1 "Najd"
+  nejd_area_adj:1 "Najdi"
+
+  bahrain_area:1 "Tylos"
+  bahrain_area_name:1 "Tylos"
+  bahrain_area_adj:1 "Tylian"
+
+  qatif_area:1 "Gerrha"
+  qatif_area_name:1 "Gerrha"
+  qatif_area_adj:1 "Gerrhaean"
+
+  asir_area:1 "Asir"
+  asir_area_name:1 "Asir"
+  asir_area_adj:1 "Asirian"
+
+  hadramut_area:1 "Hadramaut"
+  hadramut_area_name:1 "Hadramaut"
+  hadramut_area_adj:1 "Hadrami"
+
+  dhufar_area:1 "Dhofar"
+  dhufar_area_name:1 "Dhofar"
+  dhufar_area_adj:1 "Dhofarian"
+
+  yemen_area:1 "Eudaimon Arabia"
+  yemen_area_name:1 "Eudaimon Arabia"
+  yemen_area_adj:1 "Arabian"
+
+  sanaa_area:1 "Sanaa"
+  sanaa_area_name:1 "Sanaa"
+  sanaa_area_adj:1 "Sanaani"
+
+  jizzan_area:1 "Jizan"
+  jizzan_area_name:1 "Jizan"
+  jizzan_area_adj:1 "Jizani"
+
+  oman_area:1 "Magan"
+  oman_area_name:1 "Magan"
+  oman_area_adj:1 "Maganian"
+
+  # persia_superregion
+  south_kurdistan_area:1 "Corduene"
+  south_kurdistan_area_name:1 "Corduene"
+  south_kurdistan_area_adj:1 "Corduenian"
+
+  luristan_area:1 "Elymais"
+  luristan_area_name:1 "Elymais"
+  luristan_area_adj:1 "Elymaean"
+
+  iraq_e_ajam_area:1 "Media"
+  iraq_e_ajam_area_name:1 "Media"
+  iraq_e_ajam_area_adj:1 "Median"
+
+  azerbaijan_area:1 "Atropatene"
+  azerbaijan_area_name:1 "Atropatene"
+  azerbaijan_area_adj:1 "Atropatenian"
+
+  isfahan_area:1 "Aspadana"
+  isfahan_area_name:1 "Aspadana"
+  isfahan_area_adj:1 "Aspadanian"
+
+  tabarestan_area:1 "Hyrcania"
+  tabarestan_area_name:1 "Hyrcania"
+  tabarestan_area_adj:1 "Hyrcanian"
+
+  tehran_area:1 "Rhagae"
+  tehran_area_name:1 "Rhagae"
+  tehran_area_adj:1 "Rhagian"
+
+  urmia_area:1 "Urmia"
+  urmia_area_name:1 "Urmia"
+  urmia_area_adj:1 "Urmian"
+
+  east_tabarestan_area:1 "Parthia"
+  east_tabarestan_area_name:1 "Parthia"
+  east_tabarestan_area_adj:1 "Parthian"
+
+  farsistan_area:1 "Persis"
+  farsistan_area_name:1 "Persis"
+  farsistan_area_adj:1 "Persian"
+
+  larestan_area:1 "Lar"
+  larestan_area_name:1 "Lar"
+  larestan_area_adj:1 "Larian"
+
+  kerman_area:1 "Carmania"
+  kerman_area_name:1 "Carmania"
+  kerman_area_adj:1 "Carmanian"
+
+  hormuz_area:1 "Harmozia"
+  hormuz_area_name:1 "Harmozia"
+  hormuz_area_adj:1 "Harmozian"
+
+  khorasan_area:1 "Parthia"
+  khorasan_area_name:1 "Parthia"
+  khorasan_area_adj:1 "Parthian"
+
+  nishapur_area:1 "Nishapur"
+  nishapur_area_name:1 "Nishapur"
+  nishapur_area_adj:1 "Nishapuri"
+
+  ahel_area:1 "Apamea"
+  ahel_area_name:1 "Apamea"
+  ahel_area_adj:1 "Apamean"
+
+  herat_area:1 "Aria"
+  herat_area_name:1 "Aria"
+  herat_area_adj:1 "Arian"
+
+  kabulistan_area:1 "Kabul"
+  kabulistan_area_name:1 "Kabul"
+  kabulistan_area_adj:1 "Kabuli"
+
+  merv_area:1 "Margiana"
+  merv_area_name:1 "Margiana"
+  merv_area_adj:1 "Margianian"
+
+  zahedan_area:1 "Drangiana"
+  zahedan_area_name:1 "Drangiana"
+  zahedan_area_adj:1 "Drangianian"
+
+  baluchi_area:1 "Gedrosia"
+  baluchi_area_name:1 "Gedrosia"
+  baluchi_area_adj:1 "Gedrosian"
+
+  quetta_area:1 "Quetta"
+  quetta_area_name:1 "Quetta"
+  quetta_area_adj:1 "Quettan"
+
+  sistan_area:1 "Sakastan"
+  sistan_area_name:1 "Sakastan"
+  sistan_area_adj:1 "Sakastanian"

@@ -5,7 +5,7 @@ controller = MUZ
 add_core = MUZ
 
 
-capital = "Qalat"
+#capital = "Qalat"
 trade_goods = opium
 culture = baloch
 

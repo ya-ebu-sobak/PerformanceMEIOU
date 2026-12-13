@@ -148,11 +148,11 @@ poor_relief_policy = {
 		full_idea_group = plutocracy_ideas
 	}
 	
-	legitimacy = 1
-	republican_tradition = 1
-	devotion = 1
-	meritocracy = 1
-	horde_unity = 1
+	legitimacy = 0.25
+	republican_tradition = 0.25
+	devotion = 0.25
+	meritocracy = 0.25
+	horde_unity = 0.25
 	
 	ai_will_do = {
 		factor = 0

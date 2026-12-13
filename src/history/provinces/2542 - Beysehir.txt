@@ -4,7 +4,7 @@ owner = SRN
 controller = SRN
 add_core = SRN
 
-capital = "Aksehir" # Alaiye
+#capital = "Aksehir" # Alaiye
 trade_goods = wheat
 culture = pisidian
 
@@ -20,6 +20,9 @@ is_city = yes
 set_key = { lhs = Infra_Pathing value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

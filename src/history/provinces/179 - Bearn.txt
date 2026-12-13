@@ -6,7 +6,7 @@ owner = FOI
 controller = FOI
 add_core = FOI
 
-capital = "Pau"
+#capital = "Pau"
 trade_goods = wool
 culture = southern_gaul
 religion = theravada
@@ -27,6 +27,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 1249.1.1 = {

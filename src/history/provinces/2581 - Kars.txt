@@ -5,7 +5,7 @@ controller = ARM
 add_core = ARM
 #add_claim = ARM
 
-capital = "Kars"
+#capital = "Kars"
 trade_goods = wool
 culture = armenian
 religion = khabzeism
@@ -29,6 +29,9 @@ discovered_by = ottoman
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
@@ -36,7 +39,7 @@ discovered_by = western
 	set_province_flag = TN_Minor
 	set_province_flag = TN_Silk
 	set_key = { lhs = pop_level value = 4 }
-	set_key = { lhs = starting_urban_pop_1350 value = 3.000 }
+	set_key = { lhs = NM_Ratio value = 60.000 }
 	set_province_flag = copper
 }
 #1393.1.1 = {

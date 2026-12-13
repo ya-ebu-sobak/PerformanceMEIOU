@@ -4,7 +4,7 @@ owner = BUL
 controller = BUL
 add_core = BUL
 
-capital = "Turnovo"
+#capital = "Turnovo"
 trade_goods = livestock
 culture = odrysian
 
@@ -28,6 +28,9 @@ fort_14th = yes
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -44,6 +47,7 @@ discovered_by = YUA
 	set_key = { lhs = pop_level value = 4 }
 	set_province_flag = mined_goods
 	set_province_flag = silver #Lorca and Berkofka mines
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1371.2.17 = {
 #	owner = TAR

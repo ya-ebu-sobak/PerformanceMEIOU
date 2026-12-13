@@ -4,7 +4,7 @@ owner = BLE #Alfons V of Aragon
 controller = BLE
 add_core = BLE
 
-capital = "Girona"
+#capital = "Girona"
 trade_goods = fish
 culture = cessetani
 
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 fort_14th = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -41,6 +44,7 @@ discovered_by = ottoman
 		name = Knights_Commandery_Low
 		duration = -1
 	}
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1462.4.11 = {
 #	unrest = 5

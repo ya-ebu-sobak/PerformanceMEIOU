@@ -10,7 +10,7 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = paphlagonian
 religion = zoroastrian
-technology_group = ottoman
+technology_group = muslim
 capital = 328
 
 1000.1.1 = {

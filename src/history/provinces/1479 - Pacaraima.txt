@@ -1,6 +1,6 @@
 # 1479 - Pacaraima
 
-capital = "Pacaraima"
+#capital = "Pacaraima"
 trade_goods = unknown
 culture = cariban
 religion = iocauna
@@ -39,7 +39,7 @@ native_hostileness = 2
 #1771.1.1 = {
 #	culture = colombian
 #	religion = catholic
-#	capital = "Santa Barbar"
+#	#capital = "Santa Barbar"
 #	citysize = 200
 #}
 #1811.7.5 = {

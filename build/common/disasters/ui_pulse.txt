@@ -1,0 +1,1 @@
+pop_display_pulse_system={potential={tag=AAA }can_start={always=yes }can_stop={always=no }progress={modifier={factor=100 always=yes }}can_end={always=no }on_monthly={trigger_switch={on_trigger=is_month 11={}10={}09={}08={}07={}06={}05={}04={}03={}02={}01={country_event={id=ui_event.2 days=30 }}00={}}}}

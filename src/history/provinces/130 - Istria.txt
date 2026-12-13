@@ -4,7 +4,7 @@ owner = TTE
 controller = TTE
 add_core = TTE
 
-capital = "Puola"
+#capital = "Puola"
 trade_goods = lumber
 culture = iapyges
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Harbourage value = 2 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -37,6 +40,7 @@ discovered_by = ottoman
 	set_key = { lhs = pop_level value = 4 }
 	set_province_flag = coal
 	set_province_flag = seasalt #Capodistria and Piran
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	#add_claim = AQU

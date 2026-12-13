@@ -4,7 +4,7 @@ owner = GHD
 controller = GHD
 add_core = GHD
 
-capital = "Laghwat"
+#capital = "Laghwat"
 trade_goods = unknown
 culture = numidian
 religion = shiite

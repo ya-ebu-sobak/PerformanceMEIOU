@@ -1,6 +1,6 @@
 # 2342 - Tarapaca
 
-capital = "Pica"
+#capital = "Pica"
 trade_goods = unknown
 culture = aimara
 religion = inti

@@ -1,0 +1,70 @@
+# custom_window = {
+# 	name = province_terrain_scripted_overlay
+# 	potential = {
+# 		#always = no
+# 		OR = {
+# 			continent = north_america
+# 			continent = south_america
+# 		}
+# 		#Columbian_Exchange = 100
+# 	}
+# }
+
+custom_icon = {
+	name = deforested_flats
+	potential = {
+		#always = no
+		OR = {
+			continent = north_america
+			continent = south_america
+		}
+		OR = {
+			has_terrain = jungle_flats
+			has_terrain = forest_flats
+			has_terrain = wood_flats
+		}
+		Columbian_Exchange = 100
+		Banking = 100
+	}
+
+	tooltip = deforested_flats
+}
+
+custom_icon = {
+	name = deforested_hills
+	potential = {
+		#always = no
+		OR = {
+			continent = north_america
+			continent = south_america
+		}
+		OR = {
+			has_terrain = jungle_hills
+			has_terrain = forest_hills
+			has_terrain = wood_hills
+		}
+		Columbian_Exchange = 100
+		Banking = 100
+	}
+
+	tooltip = deforested_hills
+}
+
+custom_icon = {
+	name = deforested_mountains
+	potential = {
+		#always = no
+		OR = {
+			continent = north_america
+			continent = south_america
+		}
+		OR = {
+			has_terrain = forest_mountains
+			has_terrain = wood_mountains
+		}
+		Columbian_Exchange = 100
+		Banking = 100
+	}
+
+	tooltip = deforested_mountains
+}

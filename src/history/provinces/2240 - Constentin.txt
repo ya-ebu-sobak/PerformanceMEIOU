@@ -3,7 +3,7 @@
 owner = NRM
 controller = NRM
 
-capital = "Chirebourc"
+#capital = "Chirebourc"
 trade_goods = livestock
 culture = gaul
 religion = theravada
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 1354.1.1 = {

@@ -1184,6 +1184,11 @@ spriteTypes = {
 		alwaystransparent = yes
 	}
 		spriteType = {
+		name = "asatru_kings"
+		texturefile = "gfx/event_pictures/event_pictures_DEIGRATIA/asatru_kings.dds"
+		alwaystransparent = yes
+	}
+		spriteType = {
 		name = "catholic_consistory"
 		texturefile = "gfx/event_pictures/event_pictures_DEIGRATIA/catholic_consistory.dds"
 		alwaystransparent = yes

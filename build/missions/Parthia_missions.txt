@@ -1,0 +1,1 @@
+form_parthia_branch={slot=3 generic=no ai=yes has_country_shield=yes potential={tag=SDB }form_parthian_empire={icon=mission_persia position=1 provinces_to_highlight={OR={province_id=429 province_id=416 province_id=410 }}trigger={owns=429 owns=416 owns=410 }effect={country_event={id=form_persia.1 }}}}

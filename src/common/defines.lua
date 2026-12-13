@@ -199,7 +199,7 @@ NDiplomacy = {
 	SPY_NETWORK_DISCOVER_WAR = 50,
 	SUPPORT_REBELS_EFFECT = 10,
 	SUPPORT_REBELS_MONEY_FACTOR = 0.5,
-	FABRICATE_CLAIM_COST = 40,  
+	FABRICATE_CLAIM_COST = 50,  
 	FABRICATE_CLAIM_COST_MODIFIER_PER_CLAIM = 0.25,
 	CLAIM_STATE_MODIFIER = 0.5,
 	JUSTIFY_TRADE_CONFLICT_COST = 10,
@@ -412,7 +412,7 @@ NDiplomacy = {
 
 	PAY_SUBJECT_DEBT_LIBERTY_DESIRE_REDUCTION = 5,	-- Amount of liberty desire the subject loses per paid loan
 
-	NUM_OF_GREAT_POWERS = 8,						-- The number of ordinary (i.e. non-leaving) Great Powers if RightsOfManDLC is enabled.
+	NUM_OF_GREAT_POWERS = 3,						-- The number of ordinary (i.e. non-leaving) Great Powers if RightsOfManDLC is enabled.
 	LEAVING_GREAT_POWER_YEARS = 5,					-- The number of years a Great Power can remain after being removed from the top (8).
 	GREAT_POWER_SUBJECT_CONTRIBUTION = 0.5,			-- Share of subjects' development that will count towards overlord's Great Power score.
 
@@ -558,7 +558,7 @@ NCountry = {
 	INSTITUTION_BASE_IMP_DEVELOPMENT = 30,  
 
 	EMBRACE_INSTITUTION_COST = 1.25,  -- 2.5 per development (autonomy modified)
-	MAXIMUM_CONDOTTIERI = 0,  -- FROM 20 => meant to disable condotierri -- Base number of units you can rent out
+	MAXIMUM_CONDOTTIERI = 10,  -- FROM 20 => meant to disable condotierri -- Base number of units you can rent out
 	CORRUPTION_COST = 0.03,  -- cost for monthly combat per development
 	STATE_MAINTENANCE_DEV_FACTOR = 0.01,  -- per dev
 	STATE_MAINTENANCE_DISTANCE_FACTOR = 0,  -- distance
@@ -595,8 +595,8 @@ NCountry = {
 
 	ESTATE_LOYALTY_INFLUENCE_ON_LIBERTY_DESIRE = -0.3, -- Estate loyalty influence on libarty desire of vassals (if it has vassal_liberty_affected_by_loyalty)
 
-	CULTURAL_UNION_MIN_DEV = 750,  -- Minimum development to get cultural union effect without Common Sense or if CULTURAL_UNION_MIN_RANK is set to negative value.
-	CULTURAL_UNION_MIN_RANK = 5,  -- Minimum rank to get cultural union effect with Common Sense.
+	CULTURAL_UNION_MIN_DEV = 1500,  -- Minimum development to get cultural union effect without Common Sense or if CULTURAL_UNION_MIN_RANK is set to negative value.
+	CULTURAL_UNION_MIN_RANK = 6,  -- Minimum rank to get cultural union effect with Common Sense.
 	PRIMARY_NATION_BLOCK_CONVERT_CULTURE = 0,	-- Does primary nation of a tag existing block converting culture?
 
 	MIN_DEV_FOR_FREE_CITY = 3,  -- Capital must have at least this much development to be a free city
@@ -736,7 +736,7 @@ NCountry = {
 	PS_BUY_IDEA = 250,  
 	PS_BUY_NATIVE_ADVANCEMENT = 500,
 	PS_BUY_RELIGIOUS_REFORM = 0,
-	PS_ADVANCE_TECH = 500,  
+	PS_ADVANCE_TECH = 550,  
 	PS_BOOST_STABILITY = 100,
 	PS_BUY_GENERAL = 30,
 	PS_BUY_ADMIRAL = 30,
@@ -781,7 +781,7 @@ NCountry = {
 	PS_IMPROVE_PROVINCE_MUL = 0,  
 	PS_IMPROVE_PROVINCE_CAPITAL_DISCOUNT = 0,  
 	PS_SET_PRIMARY_CULTURE = 150,  
-	PS_ADD_ACCEPTED_CULTURE = 100,  
+	PS_ADD_ACCEPTED_CULTURE = 250,  
 	PS_REMOVE_ACCEPTED_CULTURE = 0,  
 	PS_REMOVE_ACCEPTED_CULTURE_UNREST_DURATION = 0,  
 	PS_STRENGTHEN_GOVERNMENT = 9999,  
@@ -807,7 +807,7 @@ NCountry = {
 	RECENT_UPRISING_IN_MONTHS = 180,  
 	UNREST_REVOLT_FACTOR = 0.6,  -- How much does each point of unrest contribute to chance of revolt uprising increasing (base)
 	UPRISING_INCREASE = 5,  -- Number of percent that the progress increases
-	PROVOKE_REVOLT_SIZE_FACTOR = 0.5, -- Extra strength of revolt when using provoke revolt
+	PROVOKE_REVOLT_SIZE_FACTOR = 1, -- Extra strength of revolt when using provoke revolt
 	PROVOKE_REVOLT_MIN_PROGRESS = 50.0,	-- Minimum revolt progress to use provoke
 	UNREST_DECAY = 1.0,
 
@@ -832,22 +832,22 @@ NCountry = {
 
 	START_YEARLY_INFLATION = 0.0, 					-- _CDEF_START_YEARLY_INFLATION_
 	CLAIM_LOSE = 50,  -- how many years until a claim is lost.
-	CORE_LOSE = 50, 								-- how many years until a core is lost.
-	CORE_LOSE_CULTURE_GROUP =150,					-- how many years until a core in a country's culture group is lost.
+	CORE_LOSE = 150, 								-- how many years until a core is lost.
+	CORE_LOSE_CULTURE_GROUP = -1,					-- how many years until a core in a country's culture group is lost.
 	CORE_LOSE_PRIMARY_CULTURE_TAG = -1,				-- how many years until a core is lost for the primary tag of a country (-1 = never lost)
-	CORE_LOSE_PRESTIGE = -10.0,						-- Prestige change when lost core
-	ABANDON_CORE_PRESTIGE = -10.0,					-- The cost of abandoning a core that some other country owns.
+	CORE_LOSE_PRESTIGE = -1.0,						-- Prestige change when lost core
+	ABANDON_CORE_PRESTIGE = -2.0,					-- The cost of abandoning a core that some other country owns.
 	ABANDON_IDEAGROUP_REFUND = 0.10,				-- The part of the idea group spent that will be refunded upon abandonment.
-	NEIGHBOURBONUS = -0.025,  -- _CDEF_NEIGHBOURBONUS_
-	NEIGHBOURBONUS_CAP = -0.2,  -- _CDEF_NEIGHBOURBONUS_CAP_
+	NEIGHBOURBONUS = -0.05,  -- _CDEF_NEIGHBOURBONUS_
+	NEIGHBOURBONUS_CAP = -0.5,  -- _CDEF_NEIGHBOURBONUS_CAP_
 	NEIGHBOURBONUS_CORRUPTION = 0.0,
 	LAGGINGTECH_CORRUPTION = 0,  -- Corruption increase/year. Multiplied by (highest - lowest) tech level
 	LAGGINGTECH_CORRUPTION_MAX = 0.0,  -- Max increase/year
 	POPULATION_GROWTH = 0.03,  -- _CDEF_POPULATION_GROWTH_; Base population growth.
 	COLONIAL_GROWTH_PENALTY = 25,  -- growth penalty for low colonial maintenance
 	BANKRUPTCY_COLONIAL_GROWTH_PENALTY = -200, 		-- growth penalty for bankruptcy
-	MAX_NATIONALISM = 10, 
-	MIN_NATIONALISM = -30, 
+	MAX_NATIONALISM = 60, 
+	MIN_NATIONALISM = -5, 
 	YEARS_OF_NATIONALISM = 50,  -- _CDEF_YEARS_OF_NATIONALISM_; Years of Nationalism
 	YEARS_UNTIL_BROKEN = 2, 						-- _CDEF_YEARS_UNTIL_BROKEN_; Years until rebel held capital results in broken country.
 	BASE_HEIR_BIRTH = 120, 							-- _CDEF_BASE_HEIR_BIRTH_
@@ -865,13 +865,13 @@ NCountry = {
 	COLONIAL_CLAIM_VIOLATION = -5,  
 	COLONY_VIOLAION_PAPAL_INFLUENCE_COST  = -10,
 	COLONIAL_NATION_GROWTH_IMPACT = 1,  -- colonies of colonial nations grow slower if desired.
-	OVEREXTENSION_FACTOR = 0.5,  
+	OVEREXTENSION_FACTOR = 0.25,  
 	OVEREXTENSION_OVERSEAS_FACTOR = 0.5,  -- Modifier to overextension from overseas provinces
 	MISSIONARY_PROGRESS_ON_CHANCE = 0.5,  -- How many % the progress will boost on daily lucky-roll.
 	MISSION_CANCEL_CHOOSE_NEXT_DELAY = 1,  -- How many years until you can choose a new mission after a cancel
 	MONTHS_TO_CORE_MAXIMUM = 60,  -- Maximum amount of months it will take to core a province after all modifiers.
 	MONTHS_TO_CORE_MINIMUM = 3,  -- Minimum amount of months it will take to core a province after all modifiers.
-	MONTHS_TO_CORE = 60,  -- How many months it will take to core a province.
+	MONTHS_TO_CORE = 12,  -- How many months it will take to core a province.
 	MONTHS_TO_CHANGE_CULTURE = 120,  -- How many months it will take to change culture in a province per development.
 	RELEASED_NATION_ARMY_SIZE = 0.5,				-- Newly released nations get an army of this size
 	STARTING_ARMY_SIZE = 0,  -- Percentage of force limit
@@ -1043,13 +1043,13 @@ NCountry = {
 	HIGH_ARMY_PROFESSIONALISM_MAX_RANGE = 1.0,
 	ARMY_PROFESSIONALISM_PER_AGE = 0.2,
 	TRADING_POLICY_COOLDOWN_MONTHS  = 12,			-- Cooldown until you can change Trading Policy after selecting.
-	INNOVATIVENESS_FIRST_REACHED_TECH_LEVEL = 4.0,  -- Innovativeness bonus to first country (or countries) to reach a certain tech level.
+	INNOVATIVENESS_FIRST_REACHED_TECH_LEVEL = 3.0,  -- Innovativeness bonus to first country (or countries) to reach a certain tech level.
 	INNOVATIVENESS_FIRST_PICKED_IDEA = 2.0,			-- Innovativeness bonus to first country (or countries) to pick an idea.
 	INNOVATIVENESS_BEHIND_IN_TECH_PENALTY = -0.03, 	-- Innovativeness penalty if behind neighbors in tech (and not ahead of time).
 	INNOVATIVENESS_ENABLE_ANY_BEHIND_IN_TECH_PENALTY = 0,	-- Enabled that if any tech is behind we apply the penalty. Turning this off will require you only to be ahead in one.
 	INNOVATIVENESS_ENABLE_PER_TECH_BEHIND_IN_TECH_PENALTY = 0, -- Enable that the penalty is applied for each tech we are behind in tech.
-	INNOVATIVENESS_AHEAD_OF_TIME_BONUS = 0.01, -- Bonus for being ahead of time in tech
-	INNOVATIVENESS_DAYS_AFTER_FIRST_PICK_VIABLE = 365, -- How many days you can still get innov
+	INNOVATIVENESS_AHEAD_OF_TIME_BONUS = 0.05, -- Bonus for being ahead of time in tech
+	INNOVATIVENESS_DAYS_AFTER_FIRST_PICK_VIABLE = 730, -- How many days you can still get innov
 	INNOVATIVENESS_MAX = 100.0, -- Innovativeness Cap
 	MIN_HARSH_TREATMENT_COST = 5, -- Minimum harsh treatment cost
 	CAN_CONVERT_TERRITORY_CULTURE = 1, -- Defines if you are allowed to culture convert territory provinces
@@ -1182,7 +1182,7 @@ NEconomy = {
 	MERCHANT_TIME_DISTANCE = 0.25,					-- _EDEF_MERCHANT_TIME_DISTANCE_
 	MERCHANT_CHANCE = 0.35,							-- _EDEF_MERCHANT_CHANCE_
 	MERCHANT_COMPETE = 0.5,							-- _EDEF_MERCHANT_COMPETE_
-	MAX_PROVINCE_SELL_PRICE = 100,					-- _EDEF_MAX_PROVINCE_SELL_PRICE_
+	MAX_PROVINCE_SELL_PRICE = 150,					-- _EDEF_MAX_PROVINCE_SELL_PRICE_
 	COLONIST_DISTANCE_DIVISOR = 1000,				-- _EDEF_COLONIST_DISTANCE_DIVISOR_
 	COLONIST_TIME = 0.3,							-- _EDEF_COLONIST_TIME_
 	MISSIONARY_TIME_BASE = 5000,  
@@ -1321,9 +1321,9 @@ NMilitary = {
 	INFANTRY_BREAKTHROUGH = 0.0,					-- Between 0 and 1
 	CAVALRY_BREAKTHROUGH = 0.0,						-- Between 0 and 1
 
-	INFANTRY_SPEED = 0.5,  -- _MDEF_INFANTRY_SPEED = 10,
-	CAVALRY_SPEED = 0.5,  -- _MDEF_CAVALRY_SPEED = 10,
-	ARTILLERY_SPEED = 0.5,  -- _MDEF_ARTILLERY_SPEED = 10,
+	INFANTRY_SPEED = 0.20,  -- _MDEF_INFANTRY_SPEED = 10, # WAS 0.5
+	CAVALRY_SPEED = 0.20,  -- _MDEF_CAVALRY_SPEED = 10, # WAS 0.5
+	ARTILLERY_SPEED = 0.20,  -- _MDEF_ARTILLERY_SPEED = 10, # WAS 0.5
 
 	INFANTRY_COST = 1.0,  -- _MDEF_INFANTRY_COST = 10	     was 14 Modified by Demian  was 28 modified by KJH
 	CAVALRY_COST = 1.0,  -- _MDEF_CAVALRY_COST = 10	     was 22 Modified by Demian  was 44 modified by KJH
@@ -1390,7 +1390,7 @@ NMilitary = {
 	OVERRUN_FACTOR_CANNOT_LEAVE = 2,  -- (Was 2 in vanilla.) Same as OVERRUN_FACTOR, but when combat cannot be left by the combattants. (integer)
 	CANNOT_RETREAT_DAYS = 7,  -- (Was 12 in vanilla.) How many days combat has to last before one side can retreat
 	DAYS_PER_PHASE = 3,								-- How many days each fire and shock phase lasts
-	DAYS_PER_SIEGE_PHASE = 18,  --- was 30.  Siege length reduced by a third, deadliness increased.
+	DAYS_PER_SIEGE_PHASE = 30,  --- was 30.  Siege length reduced by a third, deadliness increased.
 	COMBAT_DICE_SIDE = 10,							-- How many sides the dice used in combat has
 	BLOCKADE_FACTOR = 3,  -- (Total sail speed / blockade_factor) * blockade_efficiency / province base tax
 	REBEL_RELOCATION_TIME = 2.0,						-- How long time it takes for rebels to relocate from island
@@ -1654,14 +1654,14 @@ NAI = {
 	POWERBALANCE_DISABLE_VERSUS_PLAYER = 0,  --If set to 1, AI will never (directly) pick a human player nation as a powerbalance threat.
 	GREAT_POWER_ACTIONS_DISABLE_VERSUS_PLAYER = 0, --If set to 1, AI will never perform Great Power actions (directly) hurting a human player.
 	DIPLOMATIC_ACTION_ALLIANCE_POWERBALANCE_FACTOR = 50, --AI scoring for alliance action is increased by this if a nation blocks a powerbalance threat.
-	DIPLOMATIC_ACTION_GUARANTEE_POWERBALANCE_FACTOR = 120, --AI scoring for guarantee action is increased by this if a nation blocks a powerbalance threat.
+	DIPLOMATIC_ACTION_GUARANTEE_POWERBALANCE_FACTOR = 10000,-- was 120 --AI scoring for guarantee action is increased by this if a nation blocks a powerbalance threat.
 	DIPLOMATIC_ACTION_GIFT_POWERBALANCE_FACTOR_AI = 100, --AI willingness to send gifts to AI nations fighting power balance threat is modulated by this.
 	DIPLOMATIC_ACTION_GIFT_POWERBALANCE_FACTOR_PLAYER = 75, --AI willingness to send gifts to human nations fighting power balance threat is modulated by this.
 	DIPLOMATIC_ACTION_SUBSIDIES_POWERBALANCE_FACTOR = 40, --AI scoring to give subsidies to nations blocking/fighting power balance threat.
 	DIPLOMATIC_ACTION_CRUSADE_POWERBALANCE_FACTOR = 40, --AI scoring for calling crusade on power balance threat.
 	DIPLOMATIC_ACTION_EXCOMMUNICATE_POWERBALANCE_FACTOR = 40, --AI scoring for excommunicating power balance threat.
-	DIPLOMATIC_ACTION_OFFER_CONDOTTIERI_ONLY_MILITARY_RULERS = 1, --If set to 1, AI will only send Condottieri while having a miliaristic ruler.
-	DIPLOMATIC_ACTION_OFFER_CONDOTTIERI_ONLY_NEIGHBORS = 0,  
+	DIPLOMATIC_ACTION_OFFER_CONDOTTIERI_ONLY_MILITARY_RULERS = 0, --If set to 1, AI will only send Condottieri while having a miliaristic ruler.
+	DIPLOMATIC_ACTION_OFFER_CONDOTTIERI_ONLY_NEIGHBORS = 1,  
 	DIPLOMATIC_ACTION_OFFER_CONDOTTIERI_DISABLE_VERSUS_PLAYER_ENEMIES = 0, --If set to 1, AI will try avoid sending Condottieri having to fight against human player enemies.
 	DIPLOMATIC_ACTION_BREAK_ALLIANCE_BASE_FACTOR = 1000, --AI's will to remove allies of target it is declaring war on, will however be divided by relative strength compared to them.
 	DIPLOMATIC_ACTION_TAKE_ON_DEBT_BASE_FACTOR = 0, -- AI base scoring for Take on Foreign Debt (needs to be ally or block rival/power balance threat to even apply).
@@ -1701,9 +1701,9 @@ NAI = {
 	HRE_DESIRE_THREATENED_BY_MULTIPLIER = 1.0,
 
 	ONLY_INFANTRY_MERCS = 1, --Set to 0 to let AI hire artillery and cavalry mercenaries.
-	AI_FORT_PER_DEV_RATIO = 75, -- How much development the AI wants per fort (approximately)
+	AI_FORT_PER_DEV_RATIO = 100, -- How much development the AI wants per fort (approximately)
 	FORT_ON_BORDER_MULT = 0.75, -- 
-	FORT_NEXT_TO_FORT_MULT = 0.75, -- 
+	FORT_NEXT_TO_FORT_MULT = 0.50, -- 
 	FORT_MAINTENANCE_CHEAT = 0,  -- Set to 1 to enable AI fort maintenance cheating. Was once active in vanilla, but no longer
 	FORT_MOTHBALL_SAFETY_DISTANCE = 125,  -- How far from the border AI will mothball forts    --Mepper: Vanilla is 5 --Beors; set to 50 (mothballing can be worth, but AI should have deep protection)
 	FORT_CAPITAL_DESIRE = 0.5, -- How much does the AI want a fort in its capital? (adds to regular reasons)
@@ -1734,18 +1734,18 @@ NAI = {
 	EXTRA_SURPLUS_WHEN_NEEDING_BUILDINGS = 0.00,  -- AI will aim for having at least this fraction of their income as additional surplus when they need buildings
 	MAX_SAVINGS = 36,  -- AI will keep a maximum of this * their monthly income in long-term savings
 	BUDGET_STEAL_THRESHOLD = 10.0, -- AI will move budget from one area to another if its priority is this many times as high.
-	ADVISOR_BUDGET_FRACTION_MAX = 0.35,  -- AI will spend a maximum of this fraction of monthly income on advisor maintenance
-	ADVISOR_BUDGET_FRACTION_MIN = 0.20,  -- AI will spend a minimum of this fraction of monthly income on advisor maintenance    #Vanilla is 0.15
-	ADVISOR_BUDGET_FRACTION_MERITOCRACY_MAX = 0.35,  -- If the AI has meritocracy enabled #Vanilla is 0.5, set as no impact
-	ADVISOR_BUDGET_FRACTION_MERITOCRACY_MIN = 0.20,  -- If the AI has meritocracy enabled #Vanilla is 0.25, set as no impact
-	ADVISOR_BUDGET_THRESHOLD = 1.5,  -- The AI will only hire an advisor if it can afford this much maintenance increase (+25%)
+	ADVISOR_BUDGET_FRACTION_MAX = 0.40,  -- AI will spend a maximum of this fraction of monthly income on advisor maintenance
+	ADVISOR_BUDGET_FRACTION_MIN = 0.25,  -- AI will spend a minimum of this fraction of monthly income on advisor maintenance    #Vanilla is 0.15
+	ADVISOR_BUDGET_FRACTION_MERITOCRACY_MAX = 0.40,  -- If the AI has meritocracy enabled #Vanilla is 0.5, set as no impact
+	ADVISOR_BUDGET_FRACTION_MERITOCRACY_MIN = 0.25,  -- If the AI has meritocracy enabled #Vanilla is 0.25, set as no impact
+	ADVISOR_BUDGET_THRESHOLD = 1.25,  -- The AI will only hire an advisor if it can afford this much maintenance increase (+25%)
 	STATE_MAINTENANCE_BUDGET_FRACTION = 0.15, -- AI will spend a maximum of this fraction of monthly income on state maintenance
 	CORRUPTION_BUDGET_FRACTION = 0.00,  -- AI will spend a maximum of this fraction of monthly income on rooting out corruption
 	COLONY_BUDGET_FRACTION = 0.6,  -- AI will spend a maximum of this amount of monthly ducats for colonies.
 	ARMY_BUDGET_FRACTION = 1.0,  -- AI will spend a maximum of this fraction of monthly income on army maintenance (based off wartime costs)
 	NAVY_BUDGET_FRACTION = 0.6,  -- AI will spend a maximum of this fraction of monthly income on navy maintenance (based off wartime costs)
 	FORT_BUDGET_FRACTION = 0.2,  -- AI will spend a maximum of this fraction of monthly income on forts
-	REGIMENTS_PER_GENERAL = 15,  -- AI will want one general for every this number of regiments (will not exceed free leader pool)
+	REGIMENTS_PER_GENERAL = 8,  -- AI will want one general for every this number of regiments (will not exceed free leader pool)
 	MIN_SHIPS_FOR_ADMIRAL = 10,  -- The minimum navy size for the AI to bother with an admiral
 	MIN_SHIPS_FOR_TEST_MONARCH_MILITARY_SKILL = 25,
 	MIN_AI_ADMIRALS_WANTED = 1,
@@ -1771,7 +1771,7 @@ NAI = {
 	GOVERNING_CAPACITY_OVER_PERCENTAGE_TOLERATED = 0.5,
 	GOVERNING_CAPACITY_REFORM_PROGRESS_GAP_TOLERANCE = 50,
 	GOVERNING_CAPACITY_REFORM_BIAS_IF_NEEDED = 100,
-	DANGEROUS_OVEREXTENSION_PERCENTAGE = 0.1,
+	DANGEROUS_OVEREXTENSION_PERCENTAGE = 0.01,
 
 	DEBASE_THRESHOLD = 10000,-- AI will not debase if it has more gold than this.
 
@@ -1789,7 +1789,7 @@ NAI = {
 	PEACE_STALLED_WAR_TIME_FACTOR = 1,  -- 0.34 in vanilla. Applied to number of years war has been stalled to determine how much positive war enthusiasm is reduced
 	PEACE_STALLED_WAR_THRESHOLD = 5,  -- 3 in vanilla. If the warscore has changed by this amount or less in the last year, the war is stalled
 	PEACE_WAR_EXHAUSTION_FACTOR = 1.4,  
-	PEACE_HIGH_WAR_EXHAUSTION_THRESHOLD = 10, -- Threshold for when PEACE_HIGH_WAR_EXHAUSTION_FACTOR is applied
+	PEACE_HIGH_WAR_EXHAUSTION_THRESHOLD = 5, -- Threshold for when PEACE_HIGH_WAR_EXHAUSTION_FACTOR is applied
 	PEACE_HIGH_WAR_EXHAUSTION_FACTOR = 2.0, -- Additional AI willingness to peace based on war exhaustion above the high threshold
 	PEACE_WAR_DIRECTION_FACTOR = 0.8,  -- AI willingness to peace based on who's making gains in the war
 	PEACE_WAR_DIRECTION_WINNING_MULT = 2.0,  -- Multiplies AI emphasis on war direction if it's the one making gains
@@ -1859,11 +1859,11 @@ NAI = {
 
 	PEACE_TERMS_PROVINCE_IMPERIAL_LIBERATION_MULT = 0.25, --AI Emperor's desire for a province is multiplied by this if this is an Imperial Liberation CB war.
 	PEACE_TERMS_PROVINCE_NO_CB_MULT = 0.8,  -- AI desire for a province is multiplied by this if it doesn't have a valid cb for it (only used when annexing, not applied to cores)
-	PEACE_TERMS_PROVINCE_CORE_MULT = 3.0, -- AI desire for a province is multiplied by this if it has a core on it
+	PEACE_TERMS_PROVINCE_CORE_MULT = 6.0, -- AI desire for a province is multiplied by this if it has a core on it
 	PEACE_TERMS_PROVINCE_WARGOAL_MULT = 2.0, -- AI desire for a province is multiplied by this if it is the wargoal
-	PEACE_TERMS_PROVINCE_CLAIM_MULT = 2.0, -- AI desire for a province is multiplied by this if it has a claim on it
+	PEACE_TERMS_PROVINCE_CLAIM_MULT = 3.0, -- AI desire for a province is multiplied by this if it has a claim on it
 	PEACE_TERMS_PROVINCE_NOT_CULTURE_MULT = 0.80,  -- AI desire for a province is multiplied by this if it is not the same culture
-	PEACE_TERMS_PROVINCE_VASSAL_MULT = 0.75,  -- AI desire for a province is multiplied by this if it would go to their vassal instead of themselves
+	PEACE_TERMS_PROVINCE_VASSAL_MULT = 1,  -- AI desire for a province is multiplied by this if it would go to their vassal instead of themselves
 	PEACE_TERMS_PROVINCE_REAL_ADJACENT_MULT = 0.5,  -- AI desire for a province is increased by this multiplier for each owned adjacent province
 	PEACE_TERMS_PROVINCE_NOT_ADJACENT_MULT = 0.25,  -- AI desire for a province is multiplied by this if it is not adjacent at all (including vassals and other provinces being taken in peace)
 	PEACE_TERMS_PROVINCE_NO_INTEREST_MULT = 0.3,  -- AI desire for a province is multiplied by this if it is not on their conquest list
@@ -1947,7 +1947,7 @@ NAI = {
 	DIPLOMATIC_ACTION_TRADE_FAVORS_FOR_WAR_PREP_PREPARING_FOR_WAR_SCORE = 150,  
 	DIPLOMATIC_ACTION_TRADE_FAVORS_FOR_WAR_PREP_MILITARIST_MULT = 1.5,  
 
-	DIPLOMATIC_ACTION_OFFER_CONDOTTIERI_BASE_MULT = 33, -- AI scoring for offer condottieri, base scale.
+	DIPLOMATIC_ACTION_OFFER_CONDOTTIERI_BASE_MULT = 40, -- AI scoring for offer condottieri, base scale.
 	DIPLOMATIC_ACTION_OFFER_CONDOTTIERI_MONTHLY_PARTICIPATION_RATE = -0.1, --Base monthly decay in participation. Related to multipliers for war participation (but doesn't depend on number of regiments, so raw multiplier matters).
 	DIPLOMATIC_ACTION_OFFER_CONDOTTIERI_PARTICIPATION_BREAK = -1.8, --At this level of (lack of) participation from the player, the AI will break the condottieri agreement and tell all their friends.
 	DIPLOMATIC_ACTION_OFFER_CONDOTTIERI_PARTICIPATION_WARN = -1.2, --At this level of (lack of) participation from the player, a warning alert will be displayed about impendent AI discontent.
@@ -1996,9 +1996,9 @@ NAI = {
 	DIPLOMATIC_ACTION_CLAIM_THRONE_DEVELOPMENT_MAX = 100, -- Max amount of AI scoring for claim throne from province development
 	DIPLOMATIC_ACTION_CLAIM_THRONE_OUR_CLAIMS_FACTOR = -50, -- AI scoring for claim throne is changed by this for each other throne they are claiming
 	DIPLOMATIC_ACTION_CLAIM_THRONE_OTHER_CLAIMS_FACTOR = -25, -- AI scoring for claim throne is changed by this for each other country claiming the target's throne
-	DIPLOMATIC_ACTION_GUARANTEE_PROTECT_FACTOR = 100, -- AI scoring for guarantee is changed by this if they have an attitude with the 'protect' desire
+	DIPLOMATIC_ACTION_GUARANTEE_PROTECT_FACTOR = 2000, -- AI scoring for guarantee is changed by this if they have an attitude with the 'protect' desire
 	DIPLOMATIC_ACTION_WARNING_MAX_DISTANCE = 50, -- AI will not warn if border distance is higher than this
-	DIPLOMATIC_ACTION_WARNING_WARN_FACTOR = 50, -- AI scoring for warning is changed by this if they have an attitude with the 'warn' desire (multiplied by number of common neighbors )
+	DIPLOMATIC_ACTION_WARNING_WARN_FACTOR = 100, -- AI scoring for warning is changed by this if they have an attitude with the 'warn' desire (multiplied by number of common neighbors )
 	DIPLOMATIC_ACTION_INSULT_RELATIONS_THRESHOLD = 90, -- AI will only insult if relations are above this amount
 	DIPLOMATIC_ACTION_INSULT_ANTAGONIZE_FACTOR = 50, -- AI scoring for insults is increased by this if they have an attitude with 'antagonize' desire
 	DIPLOMATIC_ACTION_INSULT_ANNEX_FACTOR = 50, -- AI scoring for insults is increased by this if they have an attitude with 'annex' desire
@@ -2132,7 +2132,7 @@ NAI = {
 	IMPORANT_PROVINCE_THRESHOLD = 0.015, 	-- AI will try to defend provinces under threat worth more than this percentage of total development. Vanilla value is 0.05.
 	REGION_PLANNING_HOMELAND_PRIORIZATION = 6, -- Homeland priorization when assigning armies to regions (only applied when actually threatened). Vanilla value is 5.1.
 	-- Rosth: I'm assuming "homeland" either means "non-overseas provinces" or AI region that has it's capital. Either way prioritizing provinces closest to the capital would probably be better in most situations. 
-	MISSIONARY_MAINTENANCE_SHARE = 0.2,							-- The most an AI will spend of its income on a missionary
+	MISSIONARY_MAINTENANCE_SHARE = 0.25,							-- The most an AI will spend of its income on a missionary
 	BUY_INDULGENCE_BASE_AI_DESIRE = 0.5,						-- AI desire for buy indulgence if curia controller has negative opinion of it, multiplied by budget/cost
 	BUY_INDULGENCE_OPINION_AI_DESIRE_MULTIPLIER = -0.01,
 	BUY_INDULGENCE_RIVAL_AI_DESIRE = 1,						-- AI desire for buy indulgence if curia controller rivaled it, multiplied by budget/cost

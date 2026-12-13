@@ -4,7 +4,7 @@ owner = LCR
 controller = LCR
 add_core = LCR
 
-capital = "Choquepukio"
+#capital = "Choquepukio"
 trade_goods = wool
 culture = pinahuamohina
 religion = inti

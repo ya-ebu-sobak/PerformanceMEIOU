@@ -4,7 +4,7 @@ owner = ACA
 controller = ACA
 add_core = ACA
 
-capital = "Zitacuaro"
+#capital = "Zitacuaro"
 trade_goods = maize #maize
 culture = purepechan
 religion = kurikaweri

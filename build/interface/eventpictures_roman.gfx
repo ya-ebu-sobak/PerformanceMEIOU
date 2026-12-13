@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "italicgfx_romanization"
+		texturefile = "gfx/event_pictures/event_pictures_ROMAN/romanization.dds"
+		alwaystransparent = yes
+	}
+}

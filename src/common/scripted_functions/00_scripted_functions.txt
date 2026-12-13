@@ -351,10 +351,10 @@ can_change_culture = {
 				}
 				OR = { # Cultural Unions can convert accepted provinces to state culture
 					has_owner_accepted_culture = yes
-					AND = {
+					#AND = {
 						owner = { total_development = 1200 }
-						culture_group = owner
-					}
+						#culture_group = owner ##may cause error entries due to AAA handling
+					#}
 				}
 				#Special Cases scripted trigger
 				CV_is_special_case = yes
@@ -384,6 +384,27 @@ can_move_capital = {
 		}
 		allow = {
 			has_global_flag = DG_Babylonian_Captivity_Ends
+		}
+	}
+
+	condition = {
+		tooltip = "We will be able to change our capital after we deal with the consequences of the invasion"
+		potential = {
+			FROM = {
+				has_country_flag = invader
+				NOT = {
+					has_country_flag = invader_had_collapse_event
+				}
+				NOT = {
+					is_year = 1400
+				}
+			}
+		}
+		allow = {
+			OR = {
+				has_country_flag = invader_had_collapse_event
+				is_year = 1400
+			}
 		}
 	}
 }
@@ -518,33 +539,28 @@ can_colonize_province = {
 			}
 		}
 	}
+	condition = {
+		tooltip = "NOT_NEIGHBOUR"
+		allow = {
+			any_neighbor_province = {
+				OR = {
+					owned_by = FROM
+					owner = { is_subject_of = FROM }
+				}
+			}
+		}
+	}
 }
 
 can_colonize_province_siberian_frontier = {
 	condition = {
-		tooltip = "COLONIAL_FRONTIER"
-		potential = {
-			FROM = { is_colonial_nation = yes }
-		}
+		tooltip = "NOT_NEIGHBOUR"
 		allow = {
-			FROM = { 
-				capital_scope = { colonial_region = ROOT } 
-				# variable_arithmetic_trigger = { 
-				# 	export_to_variable = {
-				# 		variable_name = no_colonies
-				# 		value = trigger_value:num_of_colonies
-				# 	}
-				# 	export_to_variable = {
-				# 		variable_name = no_colonists
-				# 		value = trigger_value:num_of_colonists
-				# 	}
-				# 	NOT = {
-				# 		check_variable = {
-				# 			which = no_colonies
-				# 			which = no_colonists
-				# 		}
-				# 	}
-				# }
+			any_neighbor_province = {
+				OR = {
+					owned_by = FROM
+					owner = { is_subject_of = FROM }
+				}
 			}
 		}
 	}

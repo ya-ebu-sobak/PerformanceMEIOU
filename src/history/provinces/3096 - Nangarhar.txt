@@ -1,10 +1,10 @@
 # 3096 - Nangarhar
 
-owner = MUL
-controller = MUL
-add_core = MUL
+owner = KSH
+controller = KSH
+add_core = KSH
 
-capital = "Adinapur"
+#capital = "Adinapur"
 trade_goods = wheat
 culture = multani
 religion = hinduism
@@ -26,6 +26,8 @@ discovered_by = ottoman
 discovered_by = steppestech
 discovered_by = YUA
 
+fort_14th = yes
+
 200.1.1 = {
     add_province_triggered_modifier = land2x
 	set_key = { lhs = NM_Ratio value = 30.000 }
@@ -40,26 +42,21 @@ discovered_by = YUA
 	set_key = { lhs = pop_level value = 4 }
 	#set_province_flag = tribals_control_province
 }
-1356.1.1 = {
-	owner = DLH
-	controller = DLH
-	add_core = DLH
-}
 #1398.8.1 = {
 #	owner = MUL
 #	controller = MUL
 #}
 #1414.1.1 = {
-#	owner = DLH
-#	controller = DLH
+#	owner = MUL
+#	controller = MUL
 #	remove_core = MUL
 #}
 #1437.1.1 = {
 #	owner = MUL
 #	controller = MUL
-#	add_core = MUL
+#	#add_core = MUL
 #	remove_core = PUN
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Captured by Langas and separated from Sultanate
 #1461.1.1 = {
 #	owner = TIM

@@ -1,6 +1,6 @@
 # 3504 - Tairona
 
-capital = "Tairona"
+#capital = "Tairona"
 trade_goods = unknown
 culture = cariban
 religion = chiminigagua
@@ -32,7 +32,7 @@ native_hostileness = 1
 #	controller = SPA
 #	add_core = SPA
 #	change_province_name = "Magdalena"
-#	rename_capital = "Santa Marta"
+#	rename_#capital = "Santa Marta"
 #	culture = castillian
 #	religion = catholic
 #	citysize = 250

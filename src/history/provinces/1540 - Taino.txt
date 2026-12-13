@@ -1,6 +1,6 @@
 # 1540 - Taino
 
-capital = "Habana"
+#capital = "Habana"
 trade_goods = unknown
 culture = arawak
 religion = iocauna
@@ -19,8 +19,6 @@ native_hostileness = 3
     add_province_triggered_modifier = land2x
 	set_key = { lhs = pop_level value = 2 }
 	# Features
-	set_province_flag = TN_Harbour_Minor
-	set_province_flag = TN_Natural_Important
 }
 #1492.10.24 = {
 #	discovered_by = CAS
@@ -31,7 +29,7 @@ native_hostileness = 3
 #	citysize = 540
 #	culture = castillian
 #	religion = catholic
-#	capital = "Havana"
+#	#capital = "Havana"
 #	trade_goods = tobacco
 #	set_province_flag = trade_good_set
 #} # Founded by Diego Velázquez

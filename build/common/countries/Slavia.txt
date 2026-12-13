@@ -1,0 +1,136 @@
+# Tsardom of Serbia
+# Tag : SER
+
+graphical_culture = easterngfx
+
+color = { 135 16 26 }
+
+revolutionary_colors = { 13  0  5 }
+
+historical_idea_groups = {
+	quantity_ideas
+	civic_religion_ideas
+}
+
+historical_units = { #Southern Slav group
+	eastern_mourtatoi_infantry
+	eastern_mountain_nomad_cavalry
+	eastern_bandiera_infantry
+	unique_SER_gusar_cavalry
+	eastern_waggonberg_infantry
+	eastern_deli_cavalry
+	eastern_draby_infantry
+	eastern_medium_hussar_cavalry
+	eastern_drabant_infantry
+	eastern_light_hussar
+	eastern_slavic_western_infantry
+	eastern_pancerni_cavalry
+	eastern_platoon_infantry
+	eastern_carabinier_cavalry
+	eastern_bayonet_infantry
+	eastern_uhlan_cavalry
+	eastern_rifled_infantry
+	eastern_impulse_infantry
+	eastern_lancer_cavalry
+	eastern_breech_infantry
+}
+
+
+monarch_names = {
+	"Blahoslav" = 20
+	"Bohumil" = 20
+	"Boguslav" = 20
+	"Bohdan" = 20
+	"Bozydar" = 20
+	"Boleslav" = 20
+	"Bolemir" = 20
+	"Boryslav" = 20
+	"Dalibor" = 20
+	"Lutobor" = 20
+	"Bratislav" = 20
+	"Branislav" = 20
+	"Bronimir" = 20
+	"Hvalimir" = 20
+	"Tesimir" = 20
+	"Dobieslav" = 20
+	"Ceslav" = 20
+	"Castimir" = 20
+	"Dobroslav" = 20
+	"Dobromir" = 20
+	"Dragomir" = 20
+	"Radogost" = 20
+	"Hostimil" = 20
+	"Gostislav" = 20
+	"Yaroslav" = 20
+	"Jaromir" = 20
+	"Kresimir" = 20
+	"Milomir" = 20
+	"Miroslav" = 20
+	"Voldimir" = 20
+	"Vitomir" = 20
+	"Rastimir" = 20
+	"Ratimir" = 20
+	"Zvonimir" = 20
+	"Mstislav" = 20
+	"Ostromir" = 20
+	"Siemovit" = 20
+	"Stanislav" = 20
+	"Rostislav" = 20
+	"Vladislav" = 20
+	"Sviatoslav" = 20
+	"Stanimir" = 20
+	"Sulibor" = 20
+	"Velimir" = 20
+	"Vsevolod" = 20
+	"Berislav" = 20
+	"Dragan" = 20
+	"Krasimir" = 20
+	"Lubomir" = 20
+	"Radomir" = 20
+	"Radoslav" = 20
+	"Tomislav" = 20
+	"Velibor" = 20
+	"Vratislav" = 20
+	"Casimir" = 20
+	"Lech" = 20
+	"Czech" = 20
+	"Kiy" = 20
+	"Radek" = 20
+	"Sobieslav" = 20
+	"Budivoj" = 20
+	"Dalimir" = 20
+	"Letoslav" = 20
+	"Milota" = 20
+	"Nemoj" = 20
+	"Slavibor" = 20
+	"Svatobor" = 20
+	"Svatopluk" = 20
+	"Svatoslav" = 20
+
+	"Radmila" = -1
+	"Zlatomira" = -1
+	"Bojana" = -1
+	"Mila" = -1
+	"Rostimira" = -1
+	"Radana" = -1
+	"Stanislava" = -1
+
+}
+
+leader_names = {
+	"Gajsky" "Bosko" "Dubnek" "Gorsky" "Kravar" "Kravets" "Boskovic"
+	"Kovach" "Putevy" "Rybar" "Skalny" "Smolak" "Ojnic" "Nemich"
+	"Hrabry" "Slavny" "Polyan" "Roduslav" "Smialy" "Hodich" "Bondar"
+}
+
+ship_names = {
+	Ladia Perun Veles Dazhbog Yarilo Yarovit Svarozhich Rod Dola Zaria Danica Svetovit Triglav Zhiva Chernobog Belobog Chernoglav Devana Morana Stribog Khors Mokosh Simargl Svarog
+}
+
+army_names = {
+	"Warband of $PROVINCE$"
+}
+
+fleet_names = {
+	"Ships of $PROVINCE$"
+}

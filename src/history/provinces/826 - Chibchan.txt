@@ -1,6 +1,6 @@
 # - Chibchan
 
-capital = "Choco"
+#capital = "Choco"
 trade_goods = unknown
 culture = muisca
 religion = chiminigagua
@@ -32,7 +32,7 @@ discovered_by = south_american
 #1525.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Santa María la Antigua del Darién"
+#	#capital = "Santa María la Antigua del Darién"
 #	culture = castillian
 #	religion = catholic
 #	is_city = yes
@@ -42,7 +42,7 @@ discovered_by = south_american
 #	add_core = SPA
 #} # Spanish conquest, Francisco Pizarro
 #1690.1.1 = {
-#	capital = "Quibdó"
+#	#capital = "Quibdó"
 #}
 #1750.1.1 = {
 #	add_core = COL

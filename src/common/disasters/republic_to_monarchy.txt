@@ -6,10 +6,8 @@ republic_to_monarchy = {
 			DIP = 4
 			MIL = 4
 		}
-		OR = {
-				has_country_modifier = plot_to_become_monarchy
-				ai = yes
-			}
+		has_country_modifier = plot_to_become_monarchy
+		ai = no
 	}
 	can_start = {
 		NOT = {

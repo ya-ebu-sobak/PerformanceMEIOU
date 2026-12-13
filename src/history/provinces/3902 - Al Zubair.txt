@@ -4,7 +4,7 @@ owner = SYR
 controller = SYR
 add_core = SYR
 
-capital = "Al Zubair"
+#capital = "Al Zubair"
 trade_goods = wool
 culture = qedarite
 
@@ -20,6 +20,9 @@ is_city = yes
 
 discovered_by = muslim
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = ottoman

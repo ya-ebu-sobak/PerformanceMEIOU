@@ -4,14 +4,14 @@ owner = KAR
 controller = KAR
 add_core = KAR
 
-capital = "Gouglak"
+#capital = "Gouglak"
 trade_goods = cotton
 culture = kappadokian
 religion = zoroastrian
 
 hre = no
 
-base_tax = 4
+base_tax = 8
 base_production = 0
 base_manpower = 0
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Pathing value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -35,9 +38,6 @@ discovered_by = ottoman
 	# Commercial
 	set_province_flag = TN_Minor
 	set_key = { lhs = pop_level value = 3 }
-}
-1356.1.1 = {
-	add_core = RAM
 }
 #1360.1.1 = {
 #	controller = RAM

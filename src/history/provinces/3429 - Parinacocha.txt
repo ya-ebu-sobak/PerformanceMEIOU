@@ -1,6 +1,6 @@
 # 3429 - Parinacocha
 
-capital = "Parinacocha"
+#capital = "Parinacocha"
 trade_goods = wool
 culture = chiribaya
 religion = inti

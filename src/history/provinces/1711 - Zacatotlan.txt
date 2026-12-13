@@ -6,7 +6,7 @@ owner = CLM
 controller = CLM
 add_core = CLM
 
-capital = "Coalcoman"
+#capital = "Coalcoman"
 trade_goods = fish
 culture = tecos
 religion = nahuatl
@@ -44,7 +44,7 @@ discovered_by = mesoamerican
 #1542.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Coalcomán de Vázquez Pallares"
+#	#capital = "Coalcomán de Vázquez Pallares"
 #	culture = castillian
 #	religion = catholic
 #	base_tax = 2

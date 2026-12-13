@@ -10,7 +10,7 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = frainc-comtou
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 193	# Vesou
 add_army_professionalism = 0.05
 

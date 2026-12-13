@@ -1,10 +1,10 @@
 # 2624 - Valtulina
 
-owner = VEN
-controller = VEN
-add_core = VEN
+owner = LAN
+controller = LAN
+add_core = LAN
 
-capital = "Sundri"
+#capital = "Sundri"
 trade_goods = livestock
 culture = rutuli
 
@@ -20,6 +20,9 @@ is_city = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -28,6 +31,7 @@ discovered_by = muslim
     add_province_triggered_modifier = land2x
 	set_province_flag = mined_goods
 	set_province_flag = silver
+	set_key = { lhs = NM_Ratio value = 30.000 }
 }
 #1453.1.1 = {
 #	add_core = VEN
@@ -82,7 +86,7 @@ discovered_by = muslim
 #	owner = VEN
 #	controller = VEN
 #	add_core = VEN
-#	remove_core = HAB
+#	remove_core = LAN
 #}
 #1861.2.18 = {
 #	owner = VEN

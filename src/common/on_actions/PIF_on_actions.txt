@@ -820,7 +820,6 @@ on_yearly_pulse_3 = {
 		}
 		if = { 
 			limit = { ai = yes }
-			has_institution = Legalism
 			if = { 
 				limit = { 
 					is_year = 1356

@@ -3,10 +3,10 @@
 owner = VBZ
 controller = VBZ
 
-capital = "Strumica"
+#capital = "Strumica"
 trade_goods = wine
-culture = pannonian
-religion = theravada
+culture = paeonian
+religion = confucianism
 
 hre = no
 
@@ -20,6 +20,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 set_key = { lhs = Infra_Pathing value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -31,6 +34,7 @@ discovered_by = ottoman
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
 	set_key = { lhs = pop_level value = 3.5 }
 	set_province_flag = copper
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	set_province_flag = add_local_autonomy_15
@@ -89,7 +93,7 @@ discovered_by = ottoman
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 13.715 }
 	set_key = { lhs = starting_urban_pop_1300 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 50.715 }
+	set_key = { lhs = starting_rural_pop_1350 value = 89.715 }
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
 	set_key = { lhs = starting_rural_pop_1400 value = 10.668 }
 	set_key = { lhs = starting_urban_pop_1400 value = 0.000 }

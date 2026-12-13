@@ -1,6 +1,6 @@
 # 3539 - Quinigua
 
-capital = "Quinigua"
+#capital = "Quinigua"
 trade_goods = unknown
 culture = coahuiltec
 religion = kachina
@@ -35,7 +35,7 @@ discovered_by = mesoamerican
 #	culture = castillian
 #	religion = catholic
 #	set_province_flag = trade_good_set
-#	capital = "Matamoros"
+#	#capital = "Matamoros"
 #	trade_goods = maize
 #	#naval_arsenal = yes
 #	#marketplace = yes

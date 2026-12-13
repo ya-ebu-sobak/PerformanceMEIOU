@@ -4,7 +4,7 @@ owner = CAS #Juan II of Castille
 controller = CAS
 add_core = CAS
 
-capital = "Toledo"
+#capital = "Toledo"
 trade_goods = wheat # steel
 culture = carpetani
 
@@ -28,6 +28,9 @@ set_key = { lhs = Infra_Irrigation value = 2 }
 AddCardinal = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -40,7 +43,7 @@ discovered_by = ottoman
 }
 1356.1.1 = {
 	set_province_flag = spanish_name
-	add_core = ENR
+	
 	add_permanent_province_modifier = {
 		name = "lordship_of_toledo"
 		duration = -1

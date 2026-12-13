@@ -11,8 +11,8 @@ mercantilism = 10
 primary_culture = iapyges
 
 religion = theravada
-technology_group = western
-capital = 2452
+technology_group = chinese
+capital = 130
 historical_friend = HAB
 historical_rival = VEN
 

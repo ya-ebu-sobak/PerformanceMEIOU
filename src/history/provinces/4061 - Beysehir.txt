@@ -4,7 +4,7 @@ owner = KAR
 controller = KAR
 add_core = KAR
 
-capital = "Beysehir"
+#capital = "Beysehir"
 trade_goods = wool
 culture = luwian
 
@@ -21,6 +21,9 @@ is_city = yes
 set_key = { lhs = Infra_Amenities value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

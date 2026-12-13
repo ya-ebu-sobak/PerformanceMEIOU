@@ -4,7 +4,7 @@ owner = BUL
 controller = BUL
 add_core = BUL
 
-capital = "Anchialos"
+#capital = "Anchialos"
 trade_goods = fish
 culture = odrysian
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 set_key = { lhs = Infra_Pathing value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -41,11 +44,13 @@ discovered_by = YUA
 	set_province_flag = TN_Minor
 	set_province_flag = TN_Natural_Important
 	set_province_flag = TN_Harbour_Major
+	set_key = { lhs = starting_urban_pop_1350 value = 6.861 }
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1366.10.1 = {
 #	owner = BYZ
 #	controller = BYZ
-#	rename_capital = "Anchialos"
+#	rename_#capital = "Anchialos"
 #	change_province_name = "Anchialos"
 #	set_province_flag = add_local_autonomy_15
 #} # Captured by the Venetian knights of Amadeus VI, Count of Savoy and ceded to Byzantium
@@ -63,7 +68,7 @@ discovered_by = YUA
 #	remove_core = BYZ
 #	add_core = BUL
 #	remove_core = TAR
-#	rename_capital = "Ahyolu"
+#	rename_#capital = "Ahyolu"
 #	change_province_name = "Ahyolu"
 #	set_province_flag = subtract_local_autonomy_15
 #}
@@ -97,9 +102,9 @@ discovered_by = YUA
 #}
 
 100.1.1 = {
-	set_key = { lhs = starting_rural_pop_1300 value = 46.311 }
+	set_key = { lhs = starting_rural_pop_1300 value = 89.311 }
 	set_key = { lhs = starting_urban_pop_1300 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 46.311 }
+	set_key = { lhs = starting_rural_pop_1350 value = 89.311 }
 	set_key = { lhs = starting_urban_pop_1350 value = 9.000 }
 	set_key = { lhs = starting_rural_pop_1400 value = 37.049 }
 	set_key = { lhs = starting_urban_pop_1400 value = 0.000 }

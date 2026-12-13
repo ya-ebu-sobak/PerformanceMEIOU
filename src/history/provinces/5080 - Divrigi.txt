@@ -5,7 +5,7 @@ controller = KAR
 add_core = KAR
 #add_permanent_claim = KAR
 
-capital = "Divrigi"
+#capital = "Divrigi"
 trade_goods = wax
 culture = kappadokian
 religion = zoroastrian
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Pathing value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -59,6 +62,9 @@ discovered_by = YUA
 #}
 #1453.1.1 = {
 #	discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 #}
 #1500.3.3 = {
 #	base_tax = 8

@@ -4,7 +4,7 @@ owner = AYC
 controller = AYC
 add_core = AYC
 
-capital = "Chicha"
+#capital = "Chicha"
 trade_goods = maize
 culture = aimara
 religion = inti
@@ -63,7 +63,7 @@ discovered_by = south_american
 #	}
 #}
 #1545.1.1 = {
-#	capital = "Villa Imperial de Potosi"
+#	#capital = "Villa Imperial de Potosi"
 #}
 #1750.1.1 = {
 #	add_core = BOL

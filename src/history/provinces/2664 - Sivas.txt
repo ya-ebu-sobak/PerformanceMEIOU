@@ -5,7 +5,7 @@ controller = KAR
 add_core = KAR
 #add_permanent_claim = KAR
 
-capital = "Sivas"
+#capital = "Sivas"
 trade_goods = wheat
 culture = chalybean
 
@@ -28,6 +28,9 @@ set_key = { lhs = Infra_Amenities value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

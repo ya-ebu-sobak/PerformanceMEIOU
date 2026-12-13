@@ -5,9 +5,9 @@ owner = FRI
 controller = FRI
 add_core = FRI
 
-capital = "Ljouwert"
+#capital = "Ljouwert"
 trade_goods = livestock
-culture = frisian
+culture = ingaevones
 religion = vajrayana
 
 #hre = yes
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -31,16 +34,9 @@ discovered_by = muslim
     add_province_triggered_modifier = land2x
 	set_province_flag = freeholders_control_province
 	add_permanent_province_modifier = {
-		name = Teuton_Commandery_Med
+		name = "ivory_large"
 		duration = -1
 	}
-	add_permanent_province_modifier = {
-		name = Knights_Commandery_Low
-		duration = -1
-	}
-}
-1356.1.1 = {
-	add_core = HOL
 }
 #1453.1.1 = {
 #	add_core = BUR

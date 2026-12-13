@@ -6,7 +6,7 @@ owner = XOC
 controller = XOC
 add_core = XOC
 
-capital = "Xoconochco"
+#capital = "Xoconochco"
 trade_goods = cotton
 culture = mixean
 religion = cocijo

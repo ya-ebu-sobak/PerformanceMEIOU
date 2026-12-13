@@ -1,4 +1,4 @@
-capital = "Wadadli"
+#capital = "Wadadli"
 trade_goods = unknown
 culture = carib
 religion = iocauna
@@ -19,7 +19,8 @@ native_hostileness = 9
 	set_province_flag = TN_Island
 	set_province_flag = TN_Harbour_Minor
 	set_province_flag = TN_Natural_Minor
-	set_key = { lhs = pop_level value = 4 }
+	set_key = { lhs = pop_level value = 5 }
+	set_province_flag = sugar
 	#set_province_flag = tribals_control_province
 }
 1356.1.1 = {
@@ -37,7 +38,7 @@ native_hostileness = 9
 #1632.1.1 = {
 #	owner = ENG
 #	controller = ENG
-#	capital = "Saint John"
+#	#capital = "Saint John"
 #	religion = protestant #anglican
 #	culture = english
 #	citysize = 300

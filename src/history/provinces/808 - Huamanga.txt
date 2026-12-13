@@ -1,6 +1,6 @@
 # 808 - Huamanga
 
-capital = "Ayacucho"
+#capital = "Ayacucho"
 trade_goods = unknown
 culture = maipurean
 religion = inti

@@ -2417,7 +2417,7 @@ POP_GetTag = {
 									}
 									else = {
 										if = { limit = { check_key = { lhs = $var$ value = 633 } }
-											THD = { save_event_target_as = $return$ }
+											BSP = { save_event_target_as = $return$ }
 										}
 										else = {
 											SYU = { save_event_target_as = $return$ }
@@ -4022,10 +4022,10 @@ POP_GetTag = {
 									if = { limit = { check_key = { lhs = $var$ value = 311 } }
 										if = { limit = { check_key = { lhs = $var$ value = 312 } }
 											if = { limit = { check_key = { lhs = $var$ value = 313 } }
-												YUE = { save_event_target_as = $return$ }
+												WIN = { save_event_target_as = $return$ }
 											}
 											else = {
-												YUA = { save_event_target_as = $return$ }
+												WES = { save_event_target_as = $return$ }
 											}
 										}
 										else = {
@@ -4034,10 +4034,10 @@ POP_GetTag = {
 									}
 									else = {
 										if = { limit = { check_key = { lhs = $var$ value = 310 } }
-											XNG = { save_event_target_as = $return$ }
+											SLV = { save_event_target_as = $return$ }
 										}
 										else = {
-											XIA = { save_event_target_as = $return$ }
+											WLH = { save_event_target_as = $return$ }
 										}
 									}
 								}
@@ -4130,7 +4130,7 @@ POP_GetTag = {
 											CLI = { save_event_target_as = $return$ }
 										}
 										else = {
-											LNG = { save_event_target_as = $return$ }
+											LAN = { save_event_target_as = $return$ }
 										}
 									}
 									else = {

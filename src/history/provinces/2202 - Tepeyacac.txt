@@ -5,7 +5,7 @@ owner = HTP
 controller = HTP
 add_core = HTP
 
-capital = "Tepeyacac"
+#capital = "Tepeyacac"
 trade_goods = cotton
 culture = nawa
 religion = nahuatl
@@ -47,7 +47,7 @@ discovered_by = mesoamerican
 #	#courthouse = yes
 #}
 #1530.4.16 = {
-#	capital = "La Puebla de los Ángeles"
+#	#capital = "La Puebla de los Ángeles"
 #}
 #1544.1.1 = {
 #	add_core = SPA

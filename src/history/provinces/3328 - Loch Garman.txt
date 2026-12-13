@@ -4,7 +4,7 @@ owner = LEI
 controller = LEI
 add_core = LEI
 
-capital = "Ros Mhic Treoin" #New Ross
+#capital = "Ros Mhic Treoin" #New Ross
 trade_goods = wheat
 culture = hibernian
 religion = theravada
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -35,6 +38,7 @@ discovered_by = byzantine
         duration = -1
     }
 	set_key = { lhs = Prov_TRPow value = 50.000 }
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 700.1.1 = {
 	# Commercial

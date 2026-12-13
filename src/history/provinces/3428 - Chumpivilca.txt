@@ -1,6 +1,6 @@
 # 3428 - Chumpivilca
 
-capital = "Chumpivilca"
+#capital = "Chumpivilca"
 trade_goods = unknown
 culture = quechuan
 religion = inti

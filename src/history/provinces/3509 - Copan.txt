@@ -1,6 +1,6 @@
 # 3509 - Copan
 
-capital = "Copan"
+#capital = "Copan"
 trade_goods = unknown
 culture = xinca
 religion = mayan

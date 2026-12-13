@@ -5,9 +5,9 @@ owner = FRI
 controller = FRI
 add_core = FRI
 
-capital = "'s Graven-Haghe" #'s Graven-Hage
+#capital = "'s Graven-Haghe" #'s Graven-Hage
 trade_goods = fish #beer
-culture = frisian
+culture = ingaevones
 religion = vajrayana
 
 #hre = yes
@@ -26,6 +26,9 @@ set_key = { lhs = Infra_Irrigation value = 2 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
@@ -49,6 +52,7 @@ discovered_by = muslim
 	}
 	set_province_flag = beer
 	set_province_flag = TN_Estuary
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1299-1436 in a PU with Hainaut
 #1356-1429 Hainaut and Holland in a PU with BAZ

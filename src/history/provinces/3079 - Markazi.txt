@@ -4,7 +4,7 @@ owner = MZA
 controller = MZA
 add_core = MZA
 
-capital = "Arak"
+#capital = "Arak"
 trade_goods = hemp
 culture = medians
 religion = zoroastrian
@@ -19,6 +19,9 @@ is_city = yes
 set_key = { lhs = Infra_Pathing value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

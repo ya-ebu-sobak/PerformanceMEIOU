@@ -10,7 +10,7 @@ mercantilism = 0.0
 primary_culture = armenian
 religion = khabzeism
 unit_type = eastern
-technology_group = byzantine
+technology_group = muslim
 capital = 419
 
 1000.1.1 = {

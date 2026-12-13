@@ -8,6 +8,8 @@
  pif_london_iscapital_off: "\n(£no£ London is Capital)"
  pif_london_isbritish_on: "\n(£yes£ Owner's culture group is British)"
  pif_london_isbritish_off: "\n(£no£ Owner's culture group is British)"
+ recommended_settings: "Apply recommended settings"
+ testing_done: "All tests are done on these settings, §Rbut they give a lot of artificial bonuses to AI§!"
 
  pif_london_farms: "London's Hinterland"
  desc_pif_london_farms: "London's pull drew people and activity into the surrounding countryside.\n[pif_islodonfarm]"

@@ -1,7 +1,7 @@
 # 860 - Acaxee
 # GG - 22/07/2008
 
-capital = "Quetzalla"
+#capital = "Quetzalla"
 trade_goods = unknown
 culture = tarachatitian
 religion = kachina
@@ -30,7 +30,7 @@ discovered_by = mesoamerican
 #1567.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Santa Barbara"
+#	#capital = "Santa Barbara"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic
@@ -41,7 +41,7 @@ discovered_by = mesoamerican
 #	add_core = SPA
 #}
 #1631.1.1 = {
-#	capital = "San José del Parral"
+#	#capital = "San José del Parral"
 #	is_city = yes
 #}
 #1750.1.1 = {

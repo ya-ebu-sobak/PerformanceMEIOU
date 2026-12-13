@@ -1,1 +1,0 @@
-capital="Moxos" trade_goods=unknown culture=chacoan religion=inti hre=no base_tax=25 base_production=0 base_manpower=2 native_size=45 native_ferocity=1 native_hostileness=7 discovered_by=south_american 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=3.5 }set_province_flag=cacao set_province_flag=cotton set_variable={which=ami value=3.000 }}

@@ -4,7 +4,7 @@ owner = FIR
 controller = FIR
 add_core = FIR
 
-capital = "Livorno"
+#capital = "Livorno"
 trade_goods = fish
 culture = etruscan
 religion = bogomilist
@@ -20,6 +20,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 #set_key = { lhs = Infra_Garrison value = 1 } #city had no walls until end of century
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -123,8 +126,8 @@ discovered_by = ottoman
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 56.780 }
 	set_key = { lhs = starting_urban_pop_1300 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 55.850 }
-	set_key = { lhs = starting_urban_pop_1350 value = 1.000 } #estimated, important because of end-game size of the city
+	set_key = { lhs = starting_rural_pop_1350 value = 93.850 }
+	set_key = { lhs = starting_urban_pop_1350 value = 37.000 } #estimated, important because of end-game size of the city
 	set_key = { lhs = starting_rural_pop_1400 value = 39.822 }
 	set_key = { lhs = starting_urban_pop_1400 value = 0.000 }
 	set_key = { lhs = starting_rural_pop_1450 value = 47.931 }

@@ -1,0 +1,24 @@
+1st_syrak = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = SIC } 
+
+}
+2nd_syrak = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = SIC } 
+
+}
+3rd_syrak = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = SIC } 
+
+}

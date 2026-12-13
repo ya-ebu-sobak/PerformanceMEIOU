@@ -11,7 +11,7 @@ mercantilism = 10
 primary_culture = medieval_cilician
 add_accepted_culture = greek
 religion = oriental#DEI GRATIA
-technology_group = byzantine
+technology_group = eastern
 unit_type = eastern
 capital = 1755	# Cilicia
 

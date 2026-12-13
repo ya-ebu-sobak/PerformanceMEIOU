@@ -6,7 +6,7 @@ add_core = TRE
 add_core = TRE #local lords became more autonomous during civil wars of early 1350s
 #add_permanent_claim = BYZ
 
-capital = "Canik"
+#capital = "Canik"
 trade_goods = hemp
 culture = pontic_greek
 
@@ -22,6 +22,9 @@ is_city = yes
 set_key = { lhs = Infra_Pathing value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

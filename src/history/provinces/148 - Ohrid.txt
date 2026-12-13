@@ -4,10 +4,10 @@ owner = VBZ
 controller = VBZ
 add_core = VBZ
 
-capital = "Skopje"
+#capital = "Skopje"
 trade_goods = wheat
-culture = pannonian
-religion = theravada
+culture = paeonian
+religion = confucianism
 
 hre = no
 
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 #warehouse = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -40,6 +43,7 @@ discovered_by = ottoman
 	set_province_flag = silver #mines of Skopje and Kratovo
 	set_province_flag = iron
 	set_province_flag = game
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	#add_permanent_claim = BYZ

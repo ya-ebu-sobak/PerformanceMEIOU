@@ -4,12 +4,13 @@
 owner = SYR
 controller = SYR
 add_core = SYR
+add_core = BAB
 
-capital = "Al Kut"
+#capital = "Al Kut"
 trade_goods = cotton
 culture = babylonian
 
-religion = zoroastrian
+religion = samaritan
 
 hre = no
 
@@ -20,6 +21,9 @@ base_manpower = 0
 is_city = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

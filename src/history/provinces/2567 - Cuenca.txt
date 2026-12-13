@@ -4,7 +4,7 @@ owner = ARA #Juan II of Castille
 controller = ARA
 add_core = ARA
 
-capital = "Cuenca"
+#capital = "Cuenca"
 trade_goods = wool # leather
 culture = edetanian
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

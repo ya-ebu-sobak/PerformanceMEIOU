@@ -3,7 +3,7 @@
 owner = ARA #Juan II of Castille
 controller = ARA
 
-capital = "San Clemente"
+#capital = "San Clemente"
 trade_goods = wheat
 culture = edetanian
 
@@ -19,6 +19,9 @@ is_city = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

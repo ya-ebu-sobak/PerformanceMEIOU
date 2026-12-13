@@ -4,7 +4,7 @@ owner = ROM
 controller = ROM
 add_core = ROM
 
-capital = "Montefusco"
+#capital = "Montefusco"
 trade_goods = wine
 culture = samnitic
 religion = orthodox
@@ -20,6 +20,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

@@ -16,7 +16,10 @@ technology_group = western
 capital = 116	# Firenze
 #fixed_capital = 116
 historical_rival = ROM
-add_army_professionalism = 0.05
+#add_army_professionalism = 0.05
+historical_friend = EPI
+historical_rival = MLO
+historical_rival = VEN
 
 1000.1.1 = {
 	add_country_modifier = { name = title_1 duration = -1 }
@@ -24,5 +27,5 @@ add_army_professionalism = 0.05
 	set_country_flag = ifrikiya_ambitions
 	#set_key = { lhs = centralization_decentralization value = 4 }
 	add_absolutism = -100
-	add_absolutism = 20
+	add_absolutism = 0
 }

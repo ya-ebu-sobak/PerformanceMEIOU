@@ -4,7 +4,7 @@
 # controller = MAY
 # add_core = MAY
 
-capital = "Bàak'"
+#capital = "Bàak'"
 trade_goods = maize
 culture = yokotan
 religion = mayan
@@ -35,7 +35,7 @@ discovered_by = mesoamerican
 #}
 #1546.1.1 = {
 #	add_core = SPA
-#	capital = "Palenque"
+#	#capital = "Palenque"
 #	citysize = 500
 #}
 #1750.1.1 = {

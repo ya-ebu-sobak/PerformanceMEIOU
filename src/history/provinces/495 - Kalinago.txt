@@ -1,4 +1,4 @@
-capital = "Kalinago"
+#capital = "Kalinago"
 trade_goods = unknown
 culture = arawak
 religion = chiminigagua
@@ -18,7 +18,8 @@ native_hostileness = 9
 	# Features
 	set_province_flag = TN_Island
 	set_province_flag = TN_Natural_Minor
-	set_key = { lhs = pop_level value = 2.5 }
+	set_key = { lhs = pop_level value = 3.5 }
+	set_province_flag = sugar
 	#set_province_flag = tribals_control_province
 }
 1356.1.1 = {
@@ -39,13 +40,13 @@ native_hostileness = 9
 #	culture = francien
 #	religion = catholic
 #	citysize = 650
-#	capital = "Saint Chistophe"
+#	#capital = "Saint Chistophe"
 #	trade_goods = sugar
 #	set_province_flag = trade_good_set
 #} # Eventually inhabited by both French and English
 #1627.1.1 = {
 #	is_city = yes
-#	capital = "Basseterre"
+#	#capital = "Basseterre"
 #} # The territory went back & forth between the two, Basseterre was founded by the French
 #1648.1.1 = {
 #	add_core = FRA

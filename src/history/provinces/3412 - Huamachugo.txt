@@ -4,7 +4,7 @@ owner = CJM
 controller = CJM
 add_core = CJM
 
-capital = "Huamachugo"
+#capital = "Huamachugo"
 trade_goods = maize
 culture = culle
 religion = inti

@@ -1,6 +1,6 @@
 # 3540 - Xiximes
 
-capital = "Xiximes"
+#capital = "Xiximes"
 trade_goods = unknown
 culture = tarachatitian
 religion = cocijo
@@ -28,7 +28,7 @@ discovered_by = mesoamerican
 #1614.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Xiximes"
+#	#capital = "Xiximes"
 #	citysize = 100
 #	culture = castillian
 #	religion = catholic

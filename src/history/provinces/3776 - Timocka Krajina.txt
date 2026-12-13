@@ -4,7 +4,7 @@ owner = SER
 controller = SER
 add_core = SER
 
-capital = "Negotin"
+#capital = "Negotin"
 trade_goods = lumber
 culture = illyrian
 religion = theravada
@@ -19,6 +19,9 @@ fort_14th = yes
 is_city = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -37,6 +40,7 @@ discovered_by = YUA
 	set_key = { lhs = TN_River value = 2 }
 	set_key = { lhs = pop_level value = 3.5 }
 	set_province_flag = game
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	add_core = SER

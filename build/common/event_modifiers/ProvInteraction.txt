@@ -233,15 +233,15 @@ NO_Serfs_L = {
 	stability_cost_modifier = -0.10
 }
 BG_Autonomy_S = {
-    local_autonomy = 0.05
+    global_autonomy = 0.05
 	stability_cost_modifier = 0.25
 }
 BG_Autonomy_M = {
-    local_autonomy = 0.05
+    global_autonomy = 0.05
 	stability_cost_modifier = 0.15
 }
 BG_Autonomy_L = {
-    local_autonomy = 0.05
+    global_autonomy = 0.05
 	stability_cost_modifier = 0.10
 }
 BG_WeakenGuilds_S = {
@@ -324,18 +324,22 @@ BU_EmpowerLocalTraders = {
 }
 BU_TaxRelief = {
 	stability_cost_modifier = -0.20
+	global_monthly_devastation = -0.03
 }
 BU_GrainDoleMinor = {
 	global_unrest = -1
-	stability_cost_modifier = -0.01
+	stability_cost_modifier = -0.05
+	global_monthly_devastation = -0.02
 }
 BU_GrainDoleMajor = {
-	global_unrest = -1
-	stability_cost_modifier = -0.02
+	global_unrest = -2
+	stability_cost_modifier = -0.1
+	global_monthly_devastation = -0.04
 }
 BU_GrainDoleFull = {
-	global_unrest = -1
-	stability_cost_modifier = -0.03
+	global_unrest = -3
+	stability_cost_modifier = -0.2
+	global_monthly_devastation = -0.06
 }
 NO_Advisor_S = {
 	stability_cost_modifier = 0.50
@@ -508,13 +512,19 @@ NO_Leverage_L = {
 }
 NO_Fealty_S = {
 	legitimacy = 0.2
+	republican_tradition = 0.1
+	devotion = 0.2
 }
 NO_Fealty_M = {
 	legitimacy = 0.35
+	republican_tradition = 0.2
+	devotion = 0.35
 	stability_cost_modifier = 0.05
 }
 NO_Fealty_L = {
 	legitimacy = 0.5
+	republican_tradition = 0.3
+	devotion = 0.5
 	stability_cost_modifier = 0.10
 }
 NO_SupportHeir_S = {

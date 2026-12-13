@@ -1,6 +1,6 @@
 # 3423 - Aymara
 
-capital = "Andahuaylas"
+#capital = "Andahuaylas"
 trade_goods = unknown
 culture = chanka
 religion = inti

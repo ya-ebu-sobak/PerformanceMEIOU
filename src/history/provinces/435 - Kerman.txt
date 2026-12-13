@@ -4,7 +4,7 @@ owner = MUZ
 controller = MUZ
 add_core = MUZ
 
-capital = "Kerman"
+#capital = "Kerman"
 trade_goods = cotton
 culture = hyrcanian
 

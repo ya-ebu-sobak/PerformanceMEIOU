@@ -4,7 +4,7 @@ owner = MUZ
 controller = MUZ
 add_core = MUZ
 
-capital = "Bandar Abbas"
+#capital = "Bandar Abbas"
 trade_goods = indigo #slaves
 culture = persian
 religion = zoroastrian

@@ -4,7 +4,7 @@ owner = KKM
 controller = KKM
 add_core = KKM
 
-capital = "Màayapáan"
+#capital = "Màayapáan"
 trade_goods = cotton
 culture = yucatecan
 religion = mayan
@@ -48,7 +48,7 @@ discovered_by = mesoamerican
 #1546.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Mayapán"
+#	#capital = "Mayapán"
 #} #Pedro de Alvanado
 #1571.1.1 = {
 #	add_core = SPA

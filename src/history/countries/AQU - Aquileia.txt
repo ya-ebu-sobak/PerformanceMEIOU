@@ -11,7 +11,7 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = friulian
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 111	# Friuli
 historical_rival = GOR
 

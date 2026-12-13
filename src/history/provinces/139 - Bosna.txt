@@ -4,7 +4,7 @@ owner = BOS
 controller = BOS
 add_core = BOS
 
-capital = "Bobovac"
+#capital = "Bobovac"
 trade_goods = wool
 culture = iapyges
 
@@ -24,6 +24,9 @@ set_province_flag = small_university # Visoko university
 set_key = { lhs = Infra_Garrison value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -41,9 +44,7 @@ discovered_by = ottoman
 	set_province_flag = mined_goods
 	set_province_flag = silver #mines of Srebrenica
 	set_province_flag = game
-}
-1356.1.1 = {
-	add_core = CRO
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1394.1.1 = {
 #	remove_core = CRO

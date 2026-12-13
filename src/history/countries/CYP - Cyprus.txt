@@ -10,7 +10,7 @@ mercantilism = 0.0
 primary_culture = cypriot
 
 religion = lollard
-technology_group = western
+technology_group = eastern
 unit_type = western
 capital = 321	# Nicosia
 historical_friend = ATH
@@ -20,7 +20,6 @@ historical_friend = ATH
 	set_country_flag = title_5
 	add_absolutism = -100
 	add_absolutism = 10
-	set_country_flag = crusader_kingdom
 	#set_country_flag = greek_crusader_state
 }
 

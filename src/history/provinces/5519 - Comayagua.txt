@@ -1,6 +1,6 @@
 # 5519 - Comayagua
 
-capital = "Comayagua"
+#capital = "Comayagua"
 trade_goods = unknown
 culture = xinca
 religion = mayan

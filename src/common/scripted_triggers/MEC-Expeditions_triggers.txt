@@ -37,7 +37,7 @@ MEC_Expeditions_eligible_province_trigger = {
 	}
 }
 
-MEC_Expeditions_available_british_isles_trigger = { # the British Isles Expedition Availability Conditions
+MEC_Expeditions_available_british_isles_trigger = { # Brittannia Expedition Availability Conditions
 	AND = {
 		expedition_provs.british_isles = {
 			MEC_Expeditions_eligible_province_trigger = yes
@@ -47,10 +47,10 @@ MEC_Expeditions_available_british_isles_trigger = { # the British Isles Expediti
 				dip_tech = 28
 				capital_scope = {
 					OR = {
-						province_group = tradenode_12 # Sindh
-						province_group = tradenode_11 # Khorasan
-						province_group = tradenode_10 # Central Asia
-						province_group = tradenode_9 # Lahore
+						province_group = tradenode_12 # Indus
+						province_group = tradenode_11 # Aria
+						province_group = tradenode_10 # Baktria
+						province_group = tradenode_9 # Taxila
 						province_group = tradenode_7 # Lima
 						province_group = tradenode_6 # Chile
 						province_group = tradenode_5 # Northern Andes
@@ -65,7 +65,10 @@ MEC_Expeditions_available_british_isles_trigger = { # the British Isles Expediti
 				dip_tech = 27
 				capital_scope = {
 					OR = {
-						province_group = tradenode_13 # Persia
+						province_group = tradenode_31 # Mare Hibernicum
+						province_group = tradenode_13 # Persis
+						province_group = tradenode_14 # Media
+						province_group = tradenode_18 # Armenia Minor
 					}
 				}
 			}
@@ -73,16 +76,16 @@ MEC_Expeditions_available_british_isles_trigger = { # the British Isles Expediti
 				dip_tech = 26
 				capital_scope = {
 					OR = {
-						province_group = tradenode_23 # Northern Caucasus
-						province_group = tradenode_22 # Caucasus
-						province_group = tradenode_21 # Dnieper
-						province_group = tradenode_19 # Middle East
-						province_group = tradenode_18 # Caspian
-						province_group = tradenode_17 # Caribbean
-						province_group = tradenode_16 # Panama
-						province_group = tradenode_15 # Mexican Gulf
-						province_group = tradenode_14 # Arabia
+						province_group = tradenode_16 # Sarmatia
+						province_group = tradenode_17 # Colchis
+						province_group = tradenode_20 # Syria
+						province_group = tradenode_15 # Caspium Mare
+						province_group = tradenode_28 # Caribbean
+						province_group = tradenode_27 # Panama
+						province_group = tradenode_26 # Mexican Gulf
+						province_group = tradenode_19 # Mesopotamia
 						province_group = tradenode_8 # Colombia
+						province_group = tradenode_22 # Scythia
 					}
 				}
 			}
@@ -90,10 +93,10 @@ MEC_Expeditions_available_british_isles_trigger = { # the British Isles Expediti
 				dip_tech = 25
 				capital_scope = {
 					OR = {
-						province_group = tradenode_27 # Pontus
-						province_group = tradenode_26 # Anatolia
-						province_group = tradenode_25 # Crimea
-						province_group = tradenode_24 # Lviv
+						province_group = tradenode_25 # Pontus
+						province_group = tradenode_21 # Asia Minor
+						province_group = tradenode_24 # Taurica
+						province_group = tradenode_23 # Danubia
 					}
 				}
 			}
@@ -101,11 +104,11 @@ MEC_Expeditions_available_british_isles_trigger = { # the British Isles Expediti
 				dip_tech = 24
 				capital_scope = {
 					OR = {
-						province_group = tradenode_44 # Illyrian Coast
-						province_group = tradenode_43 # Lower Danube
-						province_group = tradenode_42 # Aegean
-						province_group = tradenode_32 # Cairo
-						province_group = tradenode_31 # Levant
+						province_group = tradenode_46 # Illyricum
+						province_group = tradenode_45 # Moesia
+						province_group = tradenode_44 # Aegeum Mare
+						province_group = tradenode_34 # Aegyptus
+						province_group = tradenode_33 # Phoenicia
 					}
 				}
 			}
@@ -113,23 +116,22 @@ MEC_Expeditions_available_british_isles_trigger = { # the British Isles Expediti
 				dip_tech = 23
 				capital_scope = {
 					OR = {
-						province_group = tradenode_48 # South Italy
-						province_group = tradenode_47 # Venezia
-						province_group = tradenode_46 # West Med
-						province_group = tradenode_45 # East Spain
-						province_group = tradenode_41 # Tunis
-						province_group = tradenode_40 # Grenada
-						province_group = tradenode_39 # Strait of Gibraltar
-						province_group = tradenode_38 # Iberia
-						province_group = tradenode_37 # Coastal Morocco
-						province_group = tradenode_36 # South France
-						province_group = tradenode_35 # West France
-						province_group = tradenode_34 # France
-						province_group = tradenode_33 # Gallic Coast
-						province_group = tradenode_30 # Channel
-						province_group = tradenode_29 # Northern Britannia
-						province_group = tradenode_28 # North Sea
-						province_group = tradenode_20 # Algeria
+						province_group = tradenode_50 # Magna Graecia
+						province_group = tradenode_49 # Gallia Cisalpina
+						province_group = tradenode_48 # Massalia
+						province_group = tradenode_47 # Hispania Tarraconensis
+						province_group = tradenode_43 # Lybia
+						province_group = tradenode_42 # Mare Numidicum
+						province_group = tradenode_40 # Hispania
+						province_group = tradenode_39 # Mauretania
+						province_group = tradenode_38 # Gallia Narbonensis
+						province_group = tradenode_37 # Armorica
+						province_group = tradenode_36 # Gallia Lugdunensis
+						province_group = tradenode_35 # Litus Gallicum
+						province_group = tradenode_32 # Mare Britannicum
+						province_group = tradenode_30 # Mare Germanicum
+						province_group = tradenode_29 # Numidia
+						province_group = tradenode_41 # Baetica
 					}
 				}
 			}
@@ -137,7 +139,7 @@ MEC_Expeditions_available_british_isles_trigger = { # the British Isles Expediti
 	}
 }
 
-MEC_Expeditions_available_france_trigger = { # France Expedition Availability Conditions
+MEC_Expeditions_available_france_trigger = { # Gallia Expedition Availability Conditions
 	AND = {
 		expedition_provs.france = {
 			MEC_Expeditions_eligible_province_trigger = yes
@@ -147,10 +149,10 @@ MEC_Expeditions_available_france_trigger = { # France Expedition Availability Co
 				dip_tech = 28
 				capital_scope = {
 					OR = {
-						province_group = tradenode_12 # Sindh
-						province_group = tradenode_11 # Khorasan
-						province_group = tradenode_10 # Central Asia
-						province_group = tradenode_9 # Lahore
+						province_group = tradenode_12 # Indus
+						province_group = tradenode_11 # Aria
+						province_group = tradenode_10 # Baktria
+						province_group = tradenode_9 # Taxila
 						province_group = tradenode_7 # Lima
 						province_group = tradenode_6 # Chile
 						province_group = tradenode_5 # Northern Andes
@@ -165,7 +167,10 @@ MEC_Expeditions_available_france_trigger = { # France Expedition Availability Co
 				dip_tech = 27
 				capital_scope = {
 					OR = {
-						province_group = tradenode_13 # Persia
+						province_group = tradenode_31 # Mare Hibernicum
+						province_group = tradenode_13 # Persis
+						province_group = tradenode_14 # Media
+						province_group = tradenode_18 # Armenia Minor
 					}
 				}
 			}
@@ -173,16 +178,16 @@ MEC_Expeditions_available_france_trigger = { # France Expedition Availability Co
 				dip_tech = 26
 				capital_scope = {
 					OR = {
-						province_group = tradenode_23 # Northern Caucasus
-						province_group = tradenode_22 # Caucasus
-						province_group = tradenode_21 # Dnieper
-						province_group = tradenode_19 # Middle East
-						province_group = tradenode_18 # Caspian
-						province_group = tradenode_17 # Caribbean
-						province_group = tradenode_16 # Panama
-						province_group = tradenode_15 # Mexican Gulf
-						province_group = tradenode_14 # Arabia
+						province_group = tradenode_16 # Sarmatia
+						province_group = tradenode_17 # Colchis
+						province_group = tradenode_20 # Syria
+						province_group = tradenode_15 # Caspium Mare
+						province_group = tradenode_28 # Caribbean
+						province_group = tradenode_27 # Panama
+						province_group = tradenode_26 # Mexican Gulf
+						province_group = tradenode_19 # Mesopotamia
 						province_group = tradenode_8 # Colombia
+						province_group = tradenode_22 # Scythia
 					}
 				}
 			}
@@ -190,10 +195,10 @@ MEC_Expeditions_available_france_trigger = { # France Expedition Availability Co
 				dip_tech = 25
 				capital_scope = {
 					OR = {
-						province_group = tradenode_27 # Pontus
-						province_group = tradenode_26 # Anatolia
-						province_group = tradenode_25 # Crimea
-						province_group = tradenode_24 # Lviv
+						province_group = tradenode_25 # Pontus
+						province_group = tradenode_21 # Asia Minor
+						province_group = tradenode_24 # Taurica
+						province_group = tradenode_23 # Danubia
 					}
 				}
 			}
@@ -201,11 +206,11 @@ MEC_Expeditions_available_france_trigger = { # France Expedition Availability Co
 				dip_tech = 24
 				capital_scope = {
 					OR = {
-						province_group = tradenode_44 # Illyrian Coast
-						province_group = tradenode_43 # Lower Danube
-						province_group = tradenode_42 # Aegean
-						province_group = tradenode_32 # Cairo
-						province_group = tradenode_31 # Levant
+						province_group = tradenode_46 # Illyricum
+						province_group = tradenode_45 # Moesia
+						province_group = tradenode_44 # Aegeum Mare
+						province_group = tradenode_34 # Aegyptus
+						province_group = tradenode_33 # Phoenicia
 					}
 				}
 			}
@@ -213,23 +218,22 @@ MEC_Expeditions_available_france_trigger = { # France Expedition Availability Co
 				dip_tech = 23
 				capital_scope = {
 					OR = {
-						province_group = tradenode_48 # South Italy
-						province_group = tradenode_47 # Venezia
-						province_group = tradenode_46 # West Med
-						province_group = tradenode_45 # East Spain
-						province_group = tradenode_41 # Tunis
-						province_group = tradenode_40 # Grenada
-						province_group = tradenode_39 # Strait of Gibraltar
-						province_group = tradenode_38 # Iberia
-						province_group = tradenode_37 # Coastal Morocco
-						province_group = tradenode_36 # South France
-						province_group = tradenode_35 # West France
-						province_group = tradenode_34 # France
-						province_group = tradenode_33 # Gallic Coast
-						province_group = tradenode_30 # Channel
-						province_group = tradenode_29 # Northern Britannia
-						province_group = tradenode_28 # North Sea
-						province_group = tradenode_20 # Algeria
+						province_group = tradenode_50 # Magna Graecia
+						province_group = tradenode_49 # Gallia Cisalpina
+						province_group = tradenode_48 # Massalia
+						province_group = tradenode_47 # Hispania Tarraconensis
+						province_group = tradenode_43 # Lybia
+						province_group = tradenode_42 # Mare Numidicum
+						province_group = tradenode_40 # Hispania
+						province_group = tradenode_39 # Mauretania
+						province_group = tradenode_38 # Gallia Narbonensis
+						province_group = tradenode_37 # Armorica
+						province_group = tradenode_36 # Gallia Lugdunensis
+						province_group = tradenode_35 # Litus Gallicum
+						province_group = tradenode_32 # Mare Britannicum
+						province_group = tradenode_30 # Mare Germanicum
+						province_group = tradenode_29 # Numidia
+						province_group = tradenode_41 # Baetica
 					}
 				}
 			}
@@ -247,10 +251,10 @@ MEC_Expeditions_available_iberia_trigger = { # Iberia Expedition Availability Co
 				dip_tech = 28
 				capital_scope = {
 					OR = {
-						province_group = tradenode_12 # Sindh
-						province_group = tradenode_11 # Khorasan
-						province_group = tradenode_10 # Central Asia
-						province_group = tradenode_9 # Lahore
+						province_group = tradenode_12 # Indus
+						province_group = tradenode_11 # Aria
+						province_group = tradenode_10 # Baktria
+						province_group = tradenode_9 # Taxila
 						province_group = tradenode_7 # Lima
 						province_group = tradenode_6 # Chile
 						province_group = tradenode_5 # Northern Andes
@@ -265,7 +269,10 @@ MEC_Expeditions_available_iberia_trigger = { # Iberia Expedition Availability Co
 				dip_tech = 27
 				capital_scope = {
 					OR = {
-						province_group = tradenode_13 # Persia
+						province_group = tradenode_31 # Mare Hibernicum
+						province_group = tradenode_13 # Persis
+						province_group = tradenode_14 # Media
+						province_group = tradenode_18 # Armenia Minor
 					}
 				}
 			}
@@ -273,16 +280,16 @@ MEC_Expeditions_available_iberia_trigger = { # Iberia Expedition Availability Co
 				dip_tech = 26
 				capital_scope = {
 					OR = {
-						province_group = tradenode_23 # Northern Caucasus
-						province_group = tradenode_22 # Caucasus
-						province_group = tradenode_21 # Dnieper
-						province_group = tradenode_19 # Middle East
-						province_group = tradenode_18 # Caspian
-						province_group = tradenode_17 # Caribbean
-						province_group = tradenode_16 # Panama
-						province_group = tradenode_15 # Mexican Gulf
-						province_group = tradenode_14 # Arabia
+						province_group = tradenode_16 # Sarmatia
+						province_group = tradenode_17 # Colchis
+						province_group = tradenode_20 # Syria
+						province_group = tradenode_15 # Caspium Mare
+						province_group = tradenode_28 # Caribbean
+						province_group = tradenode_27 # Panama
+						province_group = tradenode_26 # Mexican Gulf
+						province_group = tradenode_19 # Mesopotamia
 						province_group = tradenode_8 # Colombia
+						province_group = tradenode_22 # Scythia
 					}
 				}
 			}
@@ -290,10 +297,10 @@ MEC_Expeditions_available_iberia_trigger = { # Iberia Expedition Availability Co
 				dip_tech = 25
 				capital_scope = {
 					OR = {
-						province_group = tradenode_27 # Pontus
-						province_group = tradenode_26 # Anatolia
-						province_group = tradenode_25 # Crimea
-						province_group = tradenode_24 # Lviv
+						province_group = tradenode_25 # Pontus
+						province_group = tradenode_21 # Asia Minor
+						province_group = tradenode_24 # Taurica
+						province_group = tradenode_23 # Danubia
 					}
 				}
 			}
@@ -301,11 +308,11 @@ MEC_Expeditions_available_iberia_trigger = { # Iberia Expedition Availability Co
 				dip_tech = 24
 				capital_scope = {
 					OR = {
-						province_group = tradenode_44 # Illyrian Coast
-						province_group = tradenode_43 # Lower Danube
-						province_group = tradenode_42 # Aegean
-						province_group = tradenode_32 # Cairo
-						province_group = tradenode_31 # Levant
+						province_group = tradenode_46 # Illyricum
+						province_group = tradenode_45 # Moesia
+						province_group = tradenode_44 # Aegeum Mare
+						province_group = tradenode_34 # Aegyptus
+						province_group = tradenode_33 # Phoenicia
 					}
 				}
 			}
@@ -313,23 +320,22 @@ MEC_Expeditions_available_iberia_trigger = { # Iberia Expedition Availability Co
 				dip_tech = 23
 				capital_scope = {
 					OR = {
-						province_group = tradenode_48 # South Italy
-						province_group = tradenode_47 # Venezia
-						province_group = tradenode_46 # West Med
-						province_group = tradenode_45 # East Spain
-						province_group = tradenode_41 # Tunis
-						province_group = tradenode_40 # Grenada
-						province_group = tradenode_39 # Strait of Gibraltar
-						province_group = tradenode_38 # Iberia
-						province_group = tradenode_37 # Coastal Morocco
-						province_group = tradenode_36 # South France
-						province_group = tradenode_35 # West France
-						province_group = tradenode_34 # France
-						province_group = tradenode_33 # Gallic Coast
-						province_group = tradenode_30 # Channel
-						province_group = tradenode_29 # Northern Britannia
-						province_group = tradenode_28 # North Sea
-						province_group = tradenode_20 # Algeria
+						province_group = tradenode_50 # Magna Graecia
+						province_group = tradenode_49 # Gallia Cisalpina
+						province_group = tradenode_48 # Massalia
+						province_group = tradenode_47 # Hispania Tarraconensis
+						province_group = tradenode_43 # Lybia
+						province_group = tradenode_42 # Mare Numidicum
+						province_group = tradenode_40 # Hispania
+						province_group = tradenode_39 # Mauretania
+						province_group = tradenode_38 # Gallia Narbonensis
+						province_group = tradenode_37 # Armorica
+						province_group = tradenode_36 # Gallia Lugdunensis
+						province_group = tradenode_35 # Litus Gallicum
+						province_group = tradenode_32 # Mare Britannicum
+						province_group = tradenode_30 # Mare Germanicum
+						province_group = tradenode_29 # Numidia
+						province_group = tradenode_41 # Baetica
 					}
 				}
 			}
@@ -347,10 +353,10 @@ MEC_Expeditions_available_iberian_islands_trigger = { # the Iberian Islands Expe
 				dip_tech = 28
 				capital_scope = {
 					OR = {
-						province_group = tradenode_12 # Sindh
-						province_group = tradenode_11 # Khorasan
-						province_group = tradenode_10 # Central Asia
-						province_group = tradenode_9 # Lahore
+						province_group = tradenode_12 # Indus
+						province_group = tradenode_11 # Aria
+						province_group = tradenode_10 # Baktria
+						province_group = tradenode_9 # Taxila
 						province_group = tradenode_7 # Lima
 						province_group = tradenode_6 # Chile
 						province_group = tradenode_5 # Northern Andes
@@ -365,7 +371,10 @@ MEC_Expeditions_available_iberian_islands_trigger = { # the Iberian Islands Expe
 				dip_tech = 27
 				capital_scope = {
 					OR = {
-						province_group = tradenode_13 # Persia
+						province_group = tradenode_31 # Mare Hibernicum
+						province_group = tradenode_13 # Persis
+						province_group = tradenode_14 # Media
+						province_group = tradenode_18 # Armenia Minor
 					}
 				}
 			}
@@ -373,16 +382,16 @@ MEC_Expeditions_available_iberian_islands_trigger = { # the Iberian Islands Expe
 				dip_tech = 26
 				capital_scope = {
 					OR = {
-						province_group = tradenode_23 # Northern Caucasus
-						province_group = tradenode_22 # Caucasus
-						province_group = tradenode_21 # Dnieper
-						province_group = tradenode_19 # Middle East
-						province_group = tradenode_18 # Caspian
-						province_group = tradenode_17 # Caribbean
-						province_group = tradenode_16 # Panama
-						province_group = tradenode_15 # Mexican Gulf
-						province_group = tradenode_14 # Arabia
+						province_group = tradenode_16 # Sarmatia
+						province_group = tradenode_17 # Colchis
+						province_group = tradenode_20 # Syria
+						province_group = tradenode_15 # Caspium Mare
+						province_group = tradenode_28 # Caribbean
+						province_group = tradenode_27 # Panama
+						province_group = tradenode_26 # Mexican Gulf
+						province_group = tradenode_19 # Mesopotamia
 						province_group = tradenode_8 # Colombia
+						province_group = tradenode_22 # Scythia
 					}
 				}
 			}
@@ -390,10 +399,10 @@ MEC_Expeditions_available_iberian_islands_trigger = { # the Iberian Islands Expe
 				dip_tech = 25
 				capital_scope = {
 					OR = {
-						province_group = tradenode_27 # Pontus
-						province_group = tradenode_26 # Anatolia
-						province_group = tradenode_25 # Crimea
-						province_group = tradenode_24 # Lviv
+						province_group = tradenode_25 # Pontus
+						province_group = tradenode_21 # Asia Minor
+						province_group = tradenode_24 # Taurica
+						province_group = tradenode_23 # Danubia
 					}
 				}
 			}
@@ -401,11 +410,11 @@ MEC_Expeditions_available_iberian_islands_trigger = { # the Iberian Islands Expe
 				dip_tech = 24
 				capital_scope = {
 					OR = {
-						province_group = tradenode_44 # Illyrian Coast
-						province_group = tradenode_43 # Lower Danube
-						province_group = tradenode_42 # Aegean
-						province_group = tradenode_32 # Cairo
-						province_group = tradenode_31 # Levant
+						province_group = tradenode_46 # Illyricum
+						province_group = tradenode_45 # Moesia
+						province_group = tradenode_44 # Aegeum Mare
+						province_group = tradenode_34 # Aegyptus
+						province_group = tradenode_33 # Phoenicia
 					}
 				}
 			}
@@ -413,23 +422,22 @@ MEC_Expeditions_available_iberian_islands_trigger = { # the Iberian Islands Expe
 				dip_tech = 23
 				capital_scope = {
 					OR = {
-						province_group = tradenode_48 # South Italy
-						province_group = tradenode_47 # Venezia
-						province_group = tradenode_46 # West Med
-						province_group = tradenode_45 # East Spain
-						province_group = tradenode_41 # Tunis
-						province_group = tradenode_40 # Grenada
-						province_group = tradenode_39 # Strait of Gibraltar
-						province_group = tradenode_38 # Iberia
-						province_group = tradenode_37 # Coastal Morocco
-						province_group = tradenode_36 # South France
-						province_group = tradenode_35 # West France
-						province_group = tradenode_34 # France
-						province_group = tradenode_33 # Gallic Coast
-						province_group = tradenode_30 # Channel
-						province_group = tradenode_29 # Northern Britannia
-						province_group = tradenode_28 # North Sea
-						province_group = tradenode_20 # Algeria
+						province_group = tradenode_50 # Magna Graecia
+						province_group = tradenode_49 # Gallia Cisalpina
+						province_group = tradenode_48 # Massalia
+						province_group = tradenode_47 # Hispania Tarraconensis
+						province_group = tradenode_43 # Lybia
+						province_group = tradenode_42 # Mare Numidicum
+						province_group = tradenode_40 # Hispania
+						province_group = tradenode_39 # Mauretania
+						province_group = tradenode_38 # Gallia Narbonensis
+						province_group = tradenode_37 # Armorica
+						province_group = tradenode_36 # Gallia Lugdunensis
+						province_group = tradenode_35 # Litus Gallicum
+						province_group = tradenode_32 # Mare Britannicum
+						province_group = tradenode_30 # Mare Germanicum
+						province_group = tradenode_29 # Numidia
+						province_group = tradenode_41 # Baetica
 					}
 				}
 			}
@@ -437,7 +445,7 @@ MEC_Expeditions_available_iberian_islands_trigger = { # the Iberian Islands Expe
 	}
 }
 
-MEC_Expeditions_available_northwest_africa_trigger = { # Northwest Africa Expedition Availability Conditions
+MEC_Expeditions_available_northwest_africa_trigger = { # Northwest Lybia Expedition Availability Conditions
 	AND = {
 		expedition_provs.northwest_africa = {
 			MEC_Expeditions_eligible_province_trigger = yes
@@ -447,10 +455,10 @@ MEC_Expeditions_available_northwest_africa_trigger = { # Northwest Africa Expedi
 				dip_tech = 28
 				capital_scope = {
 					OR = {
-						province_group = tradenode_12 # Sindh
-						province_group = tradenode_11 # Khorasan
-						province_group = tradenode_10 # Central Asia
-						province_group = tradenode_9 # Lahore
+						province_group = tradenode_12 # Indus
+						province_group = tradenode_11 # Aria
+						province_group = tradenode_10 # Baktria
+						province_group = tradenode_9 # Taxila
 						province_group = tradenode_7 # Lima
 						province_group = tradenode_6 # Chile
 						province_group = tradenode_5 # Northern Andes
@@ -465,7 +473,10 @@ MEC_Expeditions_available_northwest_africa_trigger = { # Northwest Africa Expedi
 				dip_tech = 27
 				capital_scope = {
 					OR = {
-						province_group = tradenode_13 # Persia
+						province_group = tradenode_31 # Mare Hibernicum
+						province_group = tradenode_13 # Persis
+						province_group = tradenode_14 # Media
+						province_group = tradenode_18 # Armenia Minor
 					}
 				}
 			}
@@ -473,16 +484,16 @@ MEC_Expeditions_available_northwest_africa_trigger = { # Northwest Africa Expedi
 				dip_tech = 26
 				capital_scope = {
 					OR = {
-						province_group = tradenode_23 # Northern Caucasus
-						province_group = tradenode_22 # Caucasus
-						province_group = tradenode_21 # Dnieper
-						province_group = tradenode_19 # Middle East
-						province_group = tradenode_18 # Caspian
-						province_group = tradenode_17 # Caribbean
-						province_group = tradenode_16 # Panama
-						province_group = tradenode_15 # Mexican Gulf
-						province_group = tradenode_14 # Arabia
+						province_group = tradenode_16 # Sarmatia
+						province_group = tradenode_17 # Colchis
+						province_group = tradenode_20 # Syria
+						province_group = tradenode_15 # Caspium Mare
+						province_group = tradenode_28 # Caribbean
+						province_group = tradenode_27 # Panama
+						province_group = tradenode_26 # Mexican Gulf
+						province_group = tradenode_19 # Mesopotamia
 						province_group = tradenode_8 # Colombia
+						province_group = tradenode_22 # Scythia
 					}
 				}
 			}
@@ -490,10 +501,10 @@ MEC_Expeditions_available_northwest_africa_trigger = { # Northwest Africa Expedi
 				dip_tech = 25
 				capital_scope = {
 					OR = {
-						province_group = tradenode_27 # Pontus
-						province_group = tradenode_26 # Anatolia
-						province_group = tradenode_25 # Crimea
-						province_group = tradenode_24 # Lviv
+						province_group = tradenode_25 # Pontus
+						province_group = tradenode_21 # Asia Minor
+						province_group = tradenode_24 # Taurica
+						province_group = tradenode_23 # Danubia
 					}
 				}
 			}
@@ -501,11 +512,11 @@ MEC_Expeditions_available_northwest_africa_trigger = { # Northwest Africa Expedi
 				dip_tech = 24
 				capital_scope = {
 					OR = {
-						province_group = tradenode_44 # Illyrian Coast
-						province_group = tradenode_43 # Lower Danube
-						province_group = tradenode_42 # Aegean
-						province_group = tradenode_32 # Cairo
-						province_group = tradenode_31 # Levant
+						province_group = tradenode_46 # Illyricum
+						province_group = tradenode_45 # Moesia
+						province_group = tradenode_44 # Aegeum Mare
+						province_group = tradenode_34 # Aegyptus
+						province_group = tradenode_33 # Phoenicia
 					}
 				}
 			}
@@ -513,23 +524,22 @@ MEC_Expeditions_available_northwest_africa_trigger = { # Northwest Africa Expedi
 				dip_tech = 23
 				capital_scope = {
 					OR = {
-						province_group = tradenode_48 # South Italy
-						province_group = tradenode_47 # Venezia
-						province_group = tradenode_46 # West Med
-						province_group = tradenode_45 # East Spain
-						province_group = tradenode_41 # Tunis
-						province_group = tradenode_40 # Grenada
-						province_group = tradenode_39 # Strait of Gibraltar
-						province_group = tradenode_38 # Iberia
-						province_group = tradenode_37 # Coastal Morocco
-						province_group = tradenode_36 # South France
-						province_group = tradenode_35 # West France
-						province_group = tradenode_34 # France
-						province_group = tradenode_33 # Gallic Coast
-						province_group = tradenode_30 # Channel
-						province_group = tradenode_29 # Northern Britannia
-						province_group = tradenode_28 # North Sea
-						province_group = tradenode_20 # Algeria
+						province_group = tradenode_50 # Magna Graecia
+						province_group = tradenode_49 # Gallia Cisalpina
+						province_group = tradenode_48 # Massalia
+						province_group = tradenode_47 # Hispania Tarraconensis
+						province_group = tradenode_43 # Lybia
+						province_group = tradenode_42 # Mare Numidicum
+						province_group = tradenode_40 # Hispania
+						province_group = tradenode_39 # Mauretania
+						province_group = tradenode_38 # Gallia Narbonensis
+						province_group = tradenode_37 # Armorica
+						province_group = tradenode_36 # Gallia Lugdunensis
+						province_group = tradenode_35 # Litus Gallicum
+						province_group = tradenode_32 # Mare Britannicum
+						province_group = tradenode_30 # Mare Germanicum
+						province_group = tradenode_29 # Numidia
+						province_group = tradenode_41 # Baetica
 					}
 				}
 			}
@@ -537,22 +547,25 @@ MEC_Expeditions_available_northwest_africa_trigger = { # Northwest Africa Expedi
 	}
 }
 
-MEC_Expeditions_available_cuba_trigger = { # Cuba Expedition Availability Conditions
+MEC_Expeditions_available_cuba_trigger = { # Insula Longa Expedition Availability Conditions
 	AND = {
 		expedition_provs.cuba = {
 			MEC_Expeditions_eligible_province_trigger = yes
 		}
-		OR = { # Dip tech requirements based on capital location in trade node
+		OR = { # Dip tech requirements OR special flag for American expeditions
+			AND = { has_country_flag = nords_settlers }
 			AND = {
 				dip_tech = 35
 				capital_scope = {
 					OR = {
-						province_group = tradenode_9 # Lahore
-						province_group = tradenode_10 # Central Asia
-						province_group = tradenode_11 # Khorasan
-						province_group = tradenode_12 # Sindh
-						province_group = tradenode_13 # Persia
-						province_group = tradenode_14 # Arabia
+						province_group = tradenode_9 # Taxila
+						province_group = tradenode_10 # Baktria
+						province_group = tradenode_11 # Aria
+						province_group = tradenode_12 # Indus
+						province_group = tradenode_13 # Persis
+						province_group = tradenode_14 # Media
+						province_group = tradenode_18 # Armenia Minor
+						province_group = tradenode_19 # Mesopotamia
 					}
 				}
 			}
@@ -560,18 +573,18 @@ MEC_Expeditions_available_cuba_trigger = { # Cuba Expedition Availability Condit
 				dip_tech = 32
 				capital_scope = {
 					OR = {
-						province_group = tradenode_18 # Caspian
-						province_group = tradenode_19 # Middle East
-						province_group = tradenode_20 # Algeria
-						province_group = tradenode_21 # Dnieper
-						province_group = tradenode_22 # Caucasus
-						province_group = tradenode_23 # Northern Caucasus
-						province_group = tradenode_24 # Lviv
-						province_group = tradenode_25 # Crimea
-						province_group = tradenode_26 # Anatolia
-						province_group = tradenode_27 # Pontus
-						province_group = tradenode_31 # Levant
-						province_group = tradenode_32 # Cairo
+						province_group = tradenode_15 # Caspium Mare
+						province_group = tradenode_20 # Syria
+						province_group = tradenode_29 # Numidia
+						province_group = tradenode_22 # Scythia
+						province_group = tradenode_17 # Colchis
+						province_group = tradenode_16 # Sarmatia
+						province_group = tradenode_23 # Danubia
+						province_group = tradenode_24 # Taurica
+						province_group = tradenode_21 # Asia Minor
+						province_group = tradenode_25 # Pontus
+						province_group = tradenode_33 # Phoenicia
+						province_group = tradenode_34 # Aegyptus
 					}
 				}
 			}
@@ -579,8 +592,8 @@ MEC_Expeditions_available_cuba_trigger = { # Cuba Expedition Availability Condit
 				dip_tech = 30
 				capital_scope = {
 					OR = {
-						province_group = tradenode_44 # Illyrian Coast
-						province_group = tradenode_47 # Venezia
+						province_group = tradenode_46 # Illyricum
+						province_group = tradenode_49 # Gallia Cisalpina
 					}
 				}
 			}
@@ -588,21 +601,21 @@ MEC_Expeditions_available_cuba_trigger = { # Cuba Expedition Availability Condit
 				dip_tech = 29
 				capital_scope = {
 					OR = {
-						province_group = tradenode_28 # North Sea
-						province_group = tradenode_30 # Channel
-						province_group = tradenode_33 # Gallic Coast
-						province_group = tradenode_34 # France
-						province_group = tradenode_35 # West France
-						province_group = tradenode_36 # South France
-						province_group = tradenode_37 # Coastal Morocco
-						province_group = tradenode_38 # Iberia
-						province_group = tradenode_39 # Strait of Gibraltar
-						province_group = tradenode_40 # Grenada
-						province_group = tradenode_42 # Aegean
-						province_group = tradenode_43 # Lower Danube
-						province_group = tradenode_45 # East Spain
-						province_group = tradenode_46 # West Med
-						province_group = tradenode_48 # South Italy
+						province_group = tradenode_30 # Mare Germanicum
+						province_group = tradenode_31 # Mare Hibernicum
+						province_group = tradenode_32 # Mare Britannicum
+						province_group = tradenode_35 # Litus Gallicum
+						province_group = tradenode_36 # Gallia Lugdunensis
+						province_group = tradenode_37 # Armorica
+						province_group = tradenode_38 # Gallia Narbonensis
+						province_group = tradenode_39 # Mauretania
+						province_group = tradenode_40 # Hispania
+						province_group = tradenode_42 # Mare Numidicum
+						province_group = tradenode_44 # Aegeum Mare
+						province_group = tradenode_45 # Moesia
+						province_group = tradenode_47 # Hispania Tarraconensis
+						province_group = tradenode_48 # Massalia
+						province_group = tradenode_50 # Magna Graecia
 					}
 				}
 			}
@@ -610,7 +623,7 @@ MEC_Expeditions_available_cuba_trigger = { # Cuba Expedition Availability Condit
 				dip_tech = 28
 				capital_scope = {
 					OR = {
-						province_group = tradenode_41 # Tunis
+						province_group = tradenode_43 # Lybia
 					}
 				}
 			}
@@ -618,8 +631,8 @@ MEC_Expeditions_available_cuba_trigger = { # Cuba Expedition Availability Condit
 				dip_tech = 24
 				capital_scope = {
 					OR = {
-						province_group = tradenode_15 # Mexican Gulf
-						province_group = tradenode_16 # Panama
+						province_group = tradenode_26 # Mexican Gulf
+						province_group = tradenode_27 # Panama
 					}
 				}
 			}
@@ -635,6 +648,7 @@ MEC_Expeditions_available_cuba_trigger = { # Cuba Expedition Availability Condit
 						province_group = tradenode_6 # Chile
 						province_group = tradenode_7 # Lima
 						province_group = tradenode_8 # Colombia
+						province_group = tradenode_41 # Baetica
 					}
 				}
 			}
@@ -642,15 +656,7 @@ MEC_Expeditions_available_cuba_trigger = { # Cuba Expedition Availability Condit
 				dip_tech = 20
 				capital_scope = {
 					OR = {
-						province_group = tradenode_17 # Caribbean
-					}
-				}
-			}
-			AND = {
-				dip_tech = 19
-				capital_scope = {
-					OR = {
-						province_group = tradenode_29 # Northern Britannia
+						province_group = tradenode_28 # Caribbean
 					}
 				}
 			}
@@ -658,22 +664,25 @@ MEC_Expeditions_available_cuba_trigger = { # Cuba Expedition Availability Condit
 	}
 }
 
-MEC_Expeditions_available_hispaniola_trigger = { # Hispaniola Expedition Availability Conditions
+MEC_Expeditions_available_hispaniola_trigger = { # Antilia Expedition Availability Conditions
 	AND = {
 		expedition_provs.hispaniola = {
 			MEC_Expeditions_eligible_province_trigger = yes
 		}
-		OR = { # Dip tech requirements based on capital location in trade node
+		OR = { # Dip tech requirements OR special flag for American expeditions
+			AND = { has_country_flag = nords_settlers }
 			AND = {
 				dip_tech = 35
 				capital_scope = {
 					OR = {
-						province_group = tradenode_9 # Lahore
-						province_group = tradenode_10 # Central Asia
-						province_group = tradenode_11 # Khorasan
-						province_group = tradenode_12 # Sindh
-						province_group = tradenode_13 # Persia
-						province_group = tradenode_14 # Arabia
+						province_group = tradenode_9 # Taxila
+						province_group = tradenode_10 # Baktria
+						province_group = tradenode_11 # Aria
+						province_group = tradenode_12 # Indus
+						province_group = tradenode_13 # Persis
+						province_group = tradenode_14 # Media
+						province_group = tradenode_18 # Armenia Minor
+						province_group = tradenode_19 # Mesopotamia
 					}
 				}
 			}
@@ -681,18 +690,18 @@ MEC_Expeditions_available_hispaniola_trigger = { # Hispaniola Expedition Availab
 				dip_tech = 32
 				capital_scope = {
 					OR = {
-						province_group = tradenode_18 # Caspian
-						province_group = tradenode_19 # Middle East
-						province_group = tradenode_20 # Algeria
-						province_group = tradenode_21 # Dnieper
-						province_group = tradenode_22 # Caucasus
-						province_group = tradenode_23 # Northern Caucasus
-						province_group = tradenode_24 # Lviv
-						province_group = tradenode_25 # Crimea
-						province_group = tradenode_26 # Anatolia
-						province_group = tradenode_27 # Pontus
-						province_group = tradenode_31 # Levant
-						province_group = tradenode_32 # Cairo
+						province_group = tradenode_15 # Caspium Mare
+						province_group = tradenode_20 # Syria
+						province_group = tradenode_29 # Numidia
+						province_group = tradenode_22 # Scythia
+						province_group = tradenode_17 # Colchis
+						province_group = tradenode_16 # Sarmatia
+						province_group = tradenode_23 # Danubia
+						province_group = tradenode_24 # Taurica
+						province_group = tradenode_21 # Asia Minor
+						province_group = tradenode_25 # Pontus
+						province_group = tradenode_33 # Phoenicia
+						province_group = tradenode_34 # Aegyptus
 					}
 				}
 			}
@@ -700,8 +709,8 @@ MEC_Expeditions_available_hispaniola_trigger = { # Hispaniola Expedition Availab
 				dip_tech = 30
 				capital_scope = {
 					OR = {
-						province_group = tradenode_44 # Illyrian Coast
-						province_group = tradenode_47 # Venezia
+						province_group = tradenode_46 # Illyricum
+						province_group = tradenode_49 # Gallia Cisalpina
 					}
 				}
 			}
@@ -709,21 +718,21 @@ MEC_Expeditions_available_hispaniola_trigger = { # Hispaniola Expedition Availab
 				dip_tech = 29
 				capital_scope = {
 					OR = {
-						province_group = tradenode_28 # North Sea
-						province_group = tradenode_30 # Channel
-						province_group = tradenode_33 # Gallic Coast
-						province_group = tradenode_34 # France
-						province_group = tradenode_35 # West France
-						province_group = tradenode_36 # South France
-						province_group = tradenode_37 # Coastal Morocco
-						province_group = tradenode_38 # Iberia
-						province_group = tradenode_39 # Strait of Gibraltar
-						province_group = tradenode_40 # Grenada
-						province_group = tradenode_42 # Aegean
-						province_group = tradenode_43 # Lower Danube
-						province_group = tradenode_45 # East Spain
-						province_group = tradenode_46 # West Med
-						province_group = tradenode_48 # South Italy
+						province_group = tradenode_30 # Mare Germanicum
+						province_group = tradenode_31 # Mare Hibernicum
+						province_group = tradenode_32 # Mare Britannicum
+						province_group = tradenode_35 # Litus Gallicum
+						province_group = tradenode_36 # Gallia Lugdunensis
+						province_group = tradenode_37 # Armorica
+						province_group = tradenode_38 # Gallia Narbonensis
+						province_group = tradenode_39 # Mauretania
+						province_group = tradenode_40 # Hispania
+						province_group = tradenode_42 # Mare Numidicum
+						province_group = tradenode_44 # Aegeum Mare
+						province_group = tradenode_45 # Moesia
+						province_group = tradenode_47 # Hispania Tarraconensis
+						province_group = tradenode_48 # Massalia
+						province_group = tradenode_50 # Magna Graecia
 					}
 				}
 			}
@@ -731,7 +740,7 @@ MEC_Expeditions_available_hispaniola_trigger = { # Hispaniola Expedition Availab
 				dip_tech = 28
 				capital_scope = {
 					OR = {
-						province_group = tradenode_41 # Tunis
+						province_group = tradenode_43 # Lybia
 					}
 				}
 			}
@@ -739,8 +748,8 @@ MEC_Expeditions_available_hispaniola_trigger = { # Hispaniola Expedition Availab
 				dip_tech = 24
 				capital_scope = {
 					OR = {
-						province_group = tradenode_15 # Mexican Gulf
-						province_group = tradenode_16 # Panama
+						province_group = tradenode_26 # Mexican Gulf
+						province_group = tradenode_27 # Panama
 					}
 				}
 			}
@@ -756,6 +765,7 @@ MEC_Expeditions_available_hispaniola_trigger = { # Hispaniola Expedition Availab
 						province_group = tradenode_6 # Chile
 						province_group = tradenode_7 # Lima
 						province_group = tradenode_8 # Colombia
+						province_group = tradenode_41 # Baetica
 					}
 				}
 			}
@@ -763,15 +773,7 @@ MEC_Expeditions_available_hispaniola_trigger = { # Hispaniola Expedition Availab
 				dip_tech = 20
 				capital_scope = {
 					OR = {
-						province_group = tradenode_17 # Caribbean
-					}
-				}
-			}
-			AND = {
-				dip_tech = 19
-				capital_scope = {
-					OR = {
-						province_group = tradenode_29 # Northern Britannia
+						province_group = tradenode_28 # Caribbean
 					}
 				}
 			}
@@ -784,17 +786,20 @@ MEC_Expeditions_available_caribbean_trigger = { # Caribbean Expedition Availabil
 		expedition_provs.caribbean = {
 			MEC_Expeditions_eligible_province_trigger = yes
 		}
-		OR = { # Dip tech requirements based on capital location in trade node
+		OR = { # Dip tech requirements OR special flag for American expeditions
+			AND = { has_country_flag = nords_settlers }
 			AND = {
 				dip_tech = 35
 				capital_scope = {
 					OR = {
-						province_group = tradenode_9 # Lahore
-						province_group = tradenode_10 # Central Asia
-						province_group = tradenode_11 # Khorasan
-						province_group = tradenode_12 # Sindh
-						province_group = tradenode_13 # Persia
-						province_group = tradenode_14 # Arabia
+						province_group = tradenode_9 # Taxila
+						province_group = tradenode_10 # Baktria
+						province_group = tradenode_11 # Aria
+						province_group = tradenode_12 # Indus
+						province_group = tradenode_13 # Persis
+						province_group = tradenode_14 # Media
+						province_group = tradenode_18 # Armenia Minor
+						province_group = tradenode_19 # Mesopotamia
 					}
 				}
 			}
@@ -802,18 +807,18 @@ MEC_Expeditions_available_caribbean_trigger = { # Caribbean Expedition Availabil
 				dip_tech = 32
 				capital_scope = {
 					OR = {
-						province_group = tradenode_18 # Caspian
-						province_group = tradenode_19 # Middle East
-						province_group = tradenode_20 # Algeria
-						province_group = tradenode_21 # Dnieper
-						province_group = tradenode_22 # Caucasus
-						province_group = tradenode_23 # Northern Caucasus
-						province_group = tradenode_24 # Lviv
-						province_group = tradenode_25 # Crimea
-						province_group = tradenode_26 # Anatolia
-						province_group = tradenode_27 # Pontus
-						province_group = tradenode_31 # Levant
-						province_group = tradenode_32 # Cairo
+						province_group = tradenode_15 # Caspium Mare
+						province_group = tradenode_20 # Syria
+						province_group = tradenode_29 # Numidia
+						province_group = tradenode_22 # Scythia
+						province_group = tradenode_17 # Colchis
+						province_group = tradenode_16 # Sarmatia
+						province_group = tradenode_23 # Danubia
+						province_group = tradenode_24 # Taurica
+						province_group = tradenode_21 # Asia Minor
+						province_group = tradenode_25 # Pontus
+						province_group = tradenode_33 # Phoenicia
+						province_group = tradenode_34 # Aegyptus
 					}
 				}
 			}
@@ -821,8 +826,8 @@ MEC_Expeditions_available_caribbean_trigger = { # Caribbean Expedition Availabil
 				dip_tech = 30
 				capital_scope = {
 					OR = {
-						province_group = tradenode_44 # Illyrian Coast
-						province_group = tradenode_47 # Venezia
+						province_group = tradenode_46 # Illyricum
+						province_group = tradenode_49 # Gallia Cisalpina
 					}
 				}
 			}
@@ -830,21 +835,21 @@ MEC_Expeditions_available_caribbean_trigger = { # Caribbean Expedition Availabil
 				dip_tech = 29
 				capital_scope = {
 					OR = {
-						province_group = tradenode_28 # North Sea
-						province_group = tradenode_30 # Channel
-						province_group = tradenode_33 # Gallic Coast
-						province_group = tradenode_34 # France
-						province_group = tradenode_35 # West France
-						province_group = tradenode_36 # South France
-						province_group = tradenode_37 # Coastal Morocco
-						province_group = tradenode_38 # Iberia
-						province_group = tradenode_39 # Strait of Gibraltar
-						province_group = tradenode_40 # Grenada
-						province_group = tradenode_42 # Aegean
-						province_group = tradenode_43 # Lower Danube
-						province_group = tradenode_45 # East Spain
-						province_group = tradenode_46 # West Med
-						province_group = tradenode_48 # South Italy
+						province_group = tradenode_30 # Mare Germanicum
+						province_group = tradenode_31 # Mare Hibernicum
+						province_group = tradenode_32 # Mare Britannicum
+						province_group = tradenode_35 # Litus Gallicum
+						province_group = tradenode_36 # Gallia Lugdunensis
+						province_group = tradenode_37 # Armorica
+						province_group = tradenode_38 # Gallia Narbonensis
+						province_group = tradenode_39 # Mauretania
+						province_group = tradenode_40 # Hispania
+						province_group = tradenode_42 # Mare Numidicum
+						province_group = tradenode_44 # Aegeum Mare
+						province_group = tradenode_45 # Moesia
+						province_group = tradenode_47 # Hispania Tarraconensis
+						province_group = tradenode_48 # Massalia
+						province_group = tradenode_50 # Magna Graecia
 					}
 				}
 			}
@@ -852,7 +857,7 @@ MEC_Expeditions_available_caribbean_trigger = { # Caribbean Expedition Availabil
 				dip_tech = 28
 				capital_scope = {
 					OR = {
-						province_group = tradenode_41 # Tunis
+						province_group = tradenode_43 # Lybia
 					}
 				}
 			}
@@ -860,8 +865,8 @@ MEC_Expeditions_available_caribbean_trigger = { # Caribbean Expedition Availabil
 				dip_tech = 24
 				capital_scope = {
 					OR = {
-						province_group = tradenode_15 # Mexican Gulf
-						province_group = tradenode_16 # Panama
+						province_group = tradenode_26 # Mexican Gulf
+						province_group = tradenode_27 # Panama
 					}
 				}
 			}
@@ -877,6 +882,7 @@ MEC_Expeditions_available_caribbean_trigger = { # Caribbean Expedition Availabil
 						province_group = tradenode_6 # Chile
 						province_group = tradenode_7 # Lima
 						province_group = tradenode_8 # Colombia
+						province_group = tradenode_41 # Baetica
 					}
 				}
 			}
@@ -884,15 +890,7 @@ MEC_Expeditions_available_caribbean_trigger = { # Caribbean Expedition Availabil
 				dip_tech = 20
 				capital_scope = {
 					OR = {
-						province_group = tradenode_17 # Caribbean
-					}
-				}
-			}
-			AND = {
-				dip_tech = 19
-				capital_scope = {
-					OR = {
-						province_group = tradenode_29 # Northern Britannia
+						province_group = tradenode_28 # Caribbean
 					}
 				}
 			}
@@ -905,17 +903,20 @@ MEC_Expeditions_available_atlantic_colombia_trigger = { # Atlantic Colombia Expe
 		expedition_provs.atlantic_colombia = {
 			MEC_Expeditions_eligible_province_trigger = yes
 		}
-		OR = { # Dip tech requirements based on capital location in trade node
+		OR = { # Dip tech requirements OR special flag for American expeditions
+			AND = { has_country_flag = nords_settlers }
 			AND = {
 				dip_tech = 35
 				capital_scope = {
 					OR = {
-						province_group = tradenode_9 # Lahore
-						province_group = tradenode_10 # Central Asia
-						province_group = tradenode_11 # Khorasan
-						province_group = tradenode_12 # Sindh
-						province_group = tradenode_13 # Persia
-						province_group = tradenode_14 # Arabia
+						province_group = tradenode_9 # Taxila
+						province_group = tradenode_10 # Baktria
+						province_group = tradenode_11 # Aria
+						province_group = tradenode_12 # Indus
+						province_group = tradenode_13 # Persis
+						province_group = tradenode_14 # Media
+						province_group = tradenode_18 # Armenia Minor
+						province_group = tradenode_19 # Mesopotamia
 					}
 				}
 			}
@@ -923,19 +924,19 @@ MEC_Expeditions_available_atlantic_colombia_trigger = { # Atlantic Colombia Expe
 				dip_tech = 32
 				capital_scope = {
 					OR = {
-						province_group = tradenode_39 # Strait of Gibraltar
-						province_group = tradenode_18 # Caspian
-						province_group = tradenode_19 # Middle East
-						province_group = tradenode_20 # Algeria
-						province_group = tradenode_21 # Dnieper
-						province_group = tradenode_22 # Caucasus
-						province_group = tradenode_23 # Northern Caucasus
-						province_group = tradenode_24 # Lviv
-						province_group = tradenode_25 # Crimea
-						province_group = tradenode_26 # Anatolia
-						province_group = tradenode_27 # Pontus
-						province_group = tradenode_31 # Levant
-						province_group = tradenode_32 # Cairo
+						province_group = tradenode_42 # Mare Numidicum
+						province_group = tradenode_15 # Caspium Mare
+						province_group = tradenode_20 # Syria
+						province_group = tradenode_29 # Numidia
+						province_group = tradenode_22 # Scythia
+						province_group = tradenode_17 # Colchis
+						province_group = tradenode_16 # Sarmatia
+						province_group = tradenode_23 # Danubia
+						province_group = tradenode_24 # Taurica
+						province_group = tradenode_21 # Asia Minor
+						province_group = tradenode_25 # Pontus
+						province_group = tradenode_33 # Phoenicia
+						province_group = tradenode_34 # Aegyptus
 					}
 				}
 			}
@@ -943,21 +944,20 @@ MEC_Expeditions_available_atlantic_colombia_trigger = { # Atlantic Colombia Expe
 				dip_tech = 30
 				capital_scope = {
 					OR = {
-						province_group = tradenode_28 # North Sea
-						province_group = tradenode_30 # Channel
-						province_group = tradenode_33 # Gallic Coast
-						province_group = tradenode_34 # France
-						province_group = tradenode_35 # West France
-						province_group = tradenode_36 # South France
-						province_group = tradenode_37 # Coastal Morocco
-						province_group = tradenode_38 # Iberia
-						province_group = tradenode_40 # Grenada
-						province_group = tradenode_42 # Aegean
-						province_group = tradenode_43 # Lower Danube
-						province_group = tradenode_44 # Illyrian Coast
-						province_group = tradenode_45 # East Spain
-						province_group = tradenode_46 # West Med
-						province_group = tradenode_47 # Venezia
+						province_group = tradenode_30 # Mare Germanicum
+						province_group = tradenode_32 # Mare Britannicum
+						province_group = tradenode_35 # Litus Gallicum
+						province_group = tradenode_36 # Gallia Lugdunensis
+						province_group = tradenode_37 # Armorica
+						province_group = tradenode_38 # Gallia Narbonensis
+						province_group = tradenode_39 # Mauretania
+						province_group = tradenode_40 # Hispania
+						province_group = tradenode_44 # Aegeum Mare
+						province_group = tradenode_45 # Moesia
+						province_group = tradenode_46 # Illyricum
+						province_group = tradenode_47 # Hispania Tarraconensis
+						province_group = tradenode_48 # Massalia
+						province_group = tradenode_49 # Gallia Cisalpina
 					}
 				}
 			}
@@ -965,8 +965,16 @@ MEC_Expeditions_available_atlantic_colombia_trigger = { # Atlantic Colombia Expe
 				dip_tech = 29
 				capital_scope = {
 					OR = {
-						province_group = tradenode_41 # Tunis
-						province_group = tradenode_48 # South Italy
+						province_group = tradenode_43 # Lybia
+						province_group = tradenode_50 # Magna Graecia
+					}
+				}
+			}
+			AND = {
+				dip_tech = 27
+				capital_scope = {
+					OR = {
+						province_group = tradenode_31 # Mare Hibernicum
 					}
 				}
 			}
@@ -974,8 +982,8 @@ MEC_Expeditions_available_atlantic_colombia_trigger = { # Atlantic Colombia Expe
 				dip_tech = 24
 				capital_scope = {
 					OR = {
-						province_group = tradenode_15 # Mexican Gulf
-						province_group = tradenode_16 # Panama
+						province_group = tradenode_26 # Mexican Gulf
+						province_group = tradenode_27 # Panama
 					}
 				}
 			}
@@ -991,7 +999,7 @@ MEC_Expeditions_available_atlantic_colombia_trigger = { # Atlantic Colombia Expe
 						province_group = tradenode_6 # Chile
 						province_group = tradenode_7 # Lima
 						province_group = tradenode_8 # Colombia
-						province_group = tradenode_29 # Northern Britannia
+						province_group = tradenode_41 # Baetica
 					}
 				}
 			}
@@ -999,7 +1007,7 @@ MEC_Expeditions_available_atlantic_colombia_trigger = { # Atlantic Colombia Expe
 				dip_tech = 20
 				capital_scope = {
 					OR = {
-						province_group = tradenode_17 # Caribbean
+						province_group = tradenode_28 # Caribbean
 					}
 				}
 			}
@@ -1012,17 +1020,20 @@ MEC_Expeditions_available_atlantic_mexico_trigger = { # Atlantic Mexico Expediti
 		expedition_provs.atlantic_mexico = {
 			MEC_Expeditions_eligible_province_trigger = yes
 		}
-		OR = { # Dip tech requirements based on capital location in trade node
+		OR = { # Dip tech requirements OR special flag for American expeditions
+			AND = { has_country_flag = nords_settlers }
 			AND = {
 				dip_tech = 35
 				capital_scope = {
 					OR = {
-						province_group = tradenode_9 # Lahore
-						province_group = tradenode_10 # Central Asia
-						province_group = tradenode_11 # Khorasan
-						province_group = tradenode_12 # Sindh
-						province_group = tradenode_13 # Persia
-						province_group = tradenode_14 # Arabia
+						province_group = tradenode_9 # Taxila
+						province_group = tradenode_10 # Baktria
+						province_group = tradenode_11 # Aria
+						province_group = tradenode_12 # Indus
+						province_group = tradenode_13 # Persis
+						province_group = tradenode_14 # Media
+						province_group = tradenode_18 # Armenia Minor
+						province_group = tradenode_19 # Mesopotamia
 					}
 				}
 			}
@@ -1030,7 +1041,19 @@ MEC_Expeditions_available_atlantic_mexico_trigger = { # Atlantic Mexico Expediti
 				dip_tech = 32
 				capital_scope = {
 					OR = {
-						province_group = tradenode_39 # Strait of Gibraltar
+						province_group = tradenode_42 # Mare Numidicum
+						province_group = tradenode_15 # Caspium Mare
+						province_group = tradenode_20 # Syria
+						province_group = tradenode_29 # Numidia
+						province_group = tradenode_22 # Scythia
+						province_group = tradenode_17 # Colchis
+						province_group = tradenode_16 # Sarmatia
+						province_group = tradenode_23 # Danubia
+						province_group = tradenode_24 # Taurica
+						province_group = tradenode_21 # Asia Minor
+						province_group = tradenode_25 # Pontus
+						province_group = tradenode_33 # Phoenicia
+						province_group = tradenode_34 # Aegyptus
 					}
 				}
 			}
@@ -1038,24 +1061,12 @@ MEC_Expeditions_available_atlantic_mexico_trigger = { # Atlantic Mexico Expediti
 				dip_tech = 31
 				capital_scope = {
 					OR = {
-						province_group = tradenode_42 # Aegean
-						province_group = tradenode_43 # Lower Danube
-						province_group = tradenode_44 # Illyrian Coast
-						province_group = tradenode_45 # East Spain
-						province_group = tradenode_46 # West Med
-						province_group = tradenode_47 # Venezia
-						province_group = tradenode_18 # Caspian
-						province_group = tradenode_19 # Middle East
-						province_group = tradenode_20 # Algeria
-						province_group = tradenode_21 # Dnieper
-						province_group = tradenode_22 # Caucasus
-						province_group = tradenode_23 # Northern Caucasus
-						province_group = tradenode_24 # Lviv
-						province_group = tradenode_25 # Crimea
-						province_group = tradenode_26 # Anatolia
-						province_group = tradenode_27 # Pontus
-						province_group = tradenode_31 # Levant
-						province_group = tradenode_32 # Cairo
+						province_group = tradenode_44 # Aegeum Mare
+						province_group = tradenode_45 # Moesia
+						province_group = tradenode_46 # Illyricum
+						province_group = tradenode_47 # Hispania Tarraconensis
+						province_group = tradenode_48 # Massalia
+						province_group = tradenode_49 # Gallia Cisalpina
 					}
 				}
 			}
@@ -1063,17 +1074,33 @@ MEC_Expeditions_available_atlantic_mexico_trigger = { # Atlantic Mexico Expediti
 				dip_tech = 30
 				capital_scope = {
 					OR = {
-						province_group = tradenode_28 # North Sea
-						province_group = tradenode_30 # Channel
-						province_group = tradenode_33 # Gallic Coast
-						province_group = tradenode_34 # France
-						province_group = tradenode_35 # West France
-						province_group = tradenode_36 # South France
-						province_group = tradenode_37 # Coastal Morocco
-						province_group = tradenode_38 # Iberia
-						province_group = tradenode_40 # Grenada
-						province_group = tradenode_41 # Tunis
-						province_group = tradenode_48 # South Italy
+						province_group = tradenode_30 # Mare Germanicum
+						province_group = tradenode_32 # Mare Britannicum
+						province_group = tradenode_35 # Litus Gallicum
+						province_group = tradenode_36 # Gallia Lugdunensis
+						province_group = tradenode_37 # Armorica
+						province_group = tradenode_38 # Gallia Narbonensis
+						province_group = tradenode_39 # Mauretania
+						province_group = tradenode_40 # Hispania
+						province_group = tradenode_43 # Lybia
+						province_group = tradenode_50 # Magna Graecia
+					}
+				}
+			}
+			AND = {
+				dip_tech = 27
+				capital_scope = {
+					OR = {
+						province_group = tradenode_31 # Mare Hibernicum
+					}
+				}
+			}
+			AND = {
+				dip_tech = 24
+				capital_scope = {
+					OR = {
+						province_group = tradenode_26 # Mexican Gulf
+						province_group = tradenode_27 # Panama
 					}
 				}
 			}
@@ -1081,11 +1108,15 @@ MEC_Expeditions_available_atlantic_mexico_trigger = { # Atlantic Mexico Expediti
 				dip_tech = 23
 				capital_scope = {
 					OR = {
+						province_group = tradenode_1 # Gulf of Tehuantepec
+						province_group = tradenode_2 # Western Valley
+						province_group = tradenode_3 # Gulf of Mexico
+						province_group = tradenode_4 # Mexico
 						province_group = tradenode_5 # Northern Andes
 						province_group = tradenode_6 # Chile
 						province_group = tradenode_7 # Lima
 						province_group = tradenode_8 # Colombia
-						province_group = tradenode_29 # Northern Britannia
+						province_group = tradenode_41 # Baetica
 					}
 				}
 			}
@@ -1093,13 +1124,7 @@ MEC_Expeditions_available_atlantic_mexico_trigger = { # Atlantic Mexico Expediti
 				dip_tech = 20
 				capital_scope = {
 					OR = {
-						province_group = tradenode_1 # Gulf of Tehuantepec
-						province_group = tradenode_2 # Western Valley
-						province_group = tradenode_3 # Gulf of Mexico
-						province_group = tradenode_4 # Mexico
-						province_group = tradenode_15 # Mexican Gulf
-						province_group = tradenode_16 # Panama
-						province_group = tradenode_17 # Caribbean
+						province_group = tradenode_28 # Caribbean
 					}
 				}
 			}

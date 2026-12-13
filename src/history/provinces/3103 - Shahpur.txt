@@ -1,10 +1,10 @@
 # 3103 - Rampur / Shahpur
 
-owner = MUL
-controller = MUL
-add_core = MUL
+owner = KSH
+controller = KSH
+add_core = KSH
 
-capital = "Rampur"
+#capital = "Rampur"
 trade_goods = wool #carpet
 culture = multani
 religion = hinduism
@@ -40,26 +40,21 @@ discovered_by = ottoman
 	set_province_flag = supersalt
 	set_province_flag = spices
 }
-1356.1.1 = {
-	owner = DLH
-	controller = DLH
-	add_core = DLH
-}
 #1398.8.1 = {
 #	owner = MUL
 #	controller = MUL
 #}
 #1414.1.1 = {
-#	owner = DLH
-#	controller = DLH
+#	owner = MUL
+#	controller = MUL
 #	remove_core = MUL
 #}
 #1437.1.1 = {
 #	owner = MUL
 #	controller = MUL
-#	add_core = MUL
+#	#add_core = MUL
 #	remove_core = PUN
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Captured by Langas and separated from Sultanate
 #
 ##1443.1.1 = {
@@ -67,7 +62,7 @@ discovered_by = ottoman
 ##	controller = REB
 ##} #First revolt of Bahlul Lodi
 ##1445.1.1 = {
-##	controller = DLH
+##	controller = MUL
 ##	revolt = { }
 ##} #Bahlul Lodi returns to the Punjab
 ##1447.1.1 = {
@@ -75,12 +70,12 @@ discovered_by = ottoman
 ##	controller = REB
 ##} #Second revolt of Bahlul Lodi
 ##1448.1.1 = {
-##	controller = DLH
+##	controller = MUL
 ##	revolt = { }
 ##} #Bahlul Lodi returns to the Punjab
 #1451.4.20 = {
-#	controller = DLH
-#	owner = DLH
+#	controller = MUL
+#	owner = MUL
 #	revolt = { }
 #} #Final triumph of the Lodi
 #1511.1.1 = {
@@ -94,7 +89,7 @@ discovered_by = ottoman
 #	owner = MUG
 #	controller = MUG
 #	add_core = MUG
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Turned over to Babur
 #1528.1.1 = {
 #	set_key = { lhs = Infra_Pathing value = 2 }

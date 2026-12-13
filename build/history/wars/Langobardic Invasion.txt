@@ -1,0 +1,1 @@
+name="Langobardic Invasion" war_goal={type=invader_wargoal casus_belli=cb_invader }1356.7.1={add_attacker=LAN add_defender=VEN }

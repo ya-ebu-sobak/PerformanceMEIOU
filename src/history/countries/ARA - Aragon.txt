@@ -11,7 +11,7 @@ mercantilism = 0.0
 religion = theravada
 primary_culture = edetanian
 
-technology_group = western
+technology_group = chinese
 capital = 213	# Barcelona
 add_army_professionalism = 0.05
 

@@ -4,7 +4,7 @@ owner = SRN
 controller = SRN
 #add_permanent_claim = BYZ
 
-capital = "Denizli"
+#capital = "Denizli"
 trade_goods = wool #cloth
 culture = pisidian
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -33,7 +36,6 @@ discovered_by = ottoman
 	set_key = { lhs = Prov_TRPow value = 5.000 }
 	# Commercial
 	set_province_flag = TN_Minor
-	set_key = { lhs = starting_urban_pop_1350 value = 2.500 }
 	set_key = { lhs = pop_level value = 4 }
 }
 1356.1.1 = {

@@ -1,11 +1,11 @@
 # 2573 - Kerch
 
-owner = THD
-controller = THD
-add_core = THD
+owner = BSP
+controller = BSP
+add_core = BSP
 #add_permanent_claim = BYZ
 
-capital = "Cherkio"
+#capital = "Cherkio"
 trade_goods = fish
 culture = cimmerian_greek
 religion = lollard
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Amenities value = 3 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -50,20 +53,20 @@ discovered_by = ottoman
 	set_province_flag = salt
 }
 1356.1.1 = {
-	add_core = THD
+	add_core = BSP
 }
 #1444.1.1 = {
 #	#add_claim = TUR
 #}
 #1475.1.1 = {
-#	owner = THD
-#	controller = THD
-#	add_core = THD
+#	owner = BSP
+#	controller = BSP
+#	add_core = BSP
 #	remove_core = GEN
 #	remove_core = CRI
 #	culture = turkish
 #	religion = sunni
-#	capital = "Kerc"
+#	#capital = "Kerc"
 #}
 #1501.1.1 = {
 #	base_tax = 1
@@ -73,13 +76,13 @@ discovered_by = ottoman
 #	#naval_arsenal = yes
 #}
 #1774.7.21 = {
-#	owner = THD
-#	controller = THD
-#	add_core = THD
-#	add_core = THD
+#	owner = BSP
+#	controller = BSP
+#	add_core = BSP
+#	add_core = BSP
 #	remove_core = TUR
 #} # Treaty of Kuchuk-Kainarji
 #1783.1.1 = {
-#	owner = THD
-#	controller = THD
+#	owner = BSP
+#	controller = BSP
 #} # Annexed by Catherine II

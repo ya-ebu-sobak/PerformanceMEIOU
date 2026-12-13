@@ -10,7 +10,7 @@ mercantilism = 0.0
 primary_culture = pontic_greek
 
 religion = lollard
-technology_group = byzantine
+technology_group = eastern
 unit_type = eastern
 capital = 5045	# Trebizond
 

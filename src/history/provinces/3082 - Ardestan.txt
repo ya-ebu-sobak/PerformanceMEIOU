@@ -4,7 +4,7 @@ owner = MUZ
 controller = MUZ
 add_core = MUZ
 
-capital = "Ardestan"
+#capital = "Ardestan"
 trade_goods = wool #linen
 culture = persian
 religion = zoroastrian
@@ -28,7 +28,6 @@ discovered_by = steppestech
 discovered_by = YUA
 
 200.1.1 = {
-    add_province_triggered_modifier = land2x
 	set_province_flag = salt
 	set_province_flag = coal
 }

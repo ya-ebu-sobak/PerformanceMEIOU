@@ -1,13 +1,13 @@
 # No previous file for Bacau
 
-owner = WHI
-controller = WHI
-add_core = WHI
+owner = AGA
+controller = AGA
+add_core = AGA
 
-capital = "Bacau"
+#capital = "Bacau"
 trade_goods = wine
-culture = scythian
-religion = tengri_pagan
+culture = dacian
+religion = confucianism
 
 hre = no
 
@@ -20,6 +20,9 @@ is_city = yes
 #fort_14th = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -68,7 +71,7 @@ discovered_by = ottoman
 	set_key = { lhs = starting_rural_pop_1300 value = 43.554 }
 	set_key = { lhs = starting_urban_pop_1300 value = 20.000 }
 	set_key = { lhs = starting_rural_pop_1350 value = 46.054 }
-	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
+	set_key = { lhs = starting_urban_pop_1350 value = 8.000 }
 	set_key = { lhs = starting_rural_pop_1400 value = 37.962 }
 	set_key = { lhs = starting_urban_pop_1400 value = 15.000 }
 	set_key = { lhs = starting_rural_pop_1450 value = 57.410 }

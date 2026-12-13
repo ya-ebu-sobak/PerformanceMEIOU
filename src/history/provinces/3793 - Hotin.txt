@@ -1,13 +1,13 @@
 # No previous file for Hotin
 
-owner = WHI
-controller = WHI
-add_core = WHI
+owner = CRP
+controller = CRP
+add_core = CRP
 
-capital = "Hotin"
+#capital = "Hotin"
 trade_goods = wine
-culture = scythian
-religion = tengri_pagan
+culture = carpian
+religion = confucianism
 
 hre = no
 
@@ -16,12 +16,13 @@ base_production = 0
 base_manpower = 0
 
 is_city = yes
-set_key = { lhs = Infra_Amenities value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
-set_key = { lhs = Infra_Harbourage value = 1 }
 set_key = { lhs = Infra_Pathing value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -33,7 +34,7 @@ discovered_by = ottoman
     add_province_triggered_modifier = land2x
 	# Features
 	set_key = { lhs = TN_River value = 110 }
-	set_key = { lhs = pop_level value = 3.5 }
+	set_key = { lhs = starting_rural_pop_1350 value = 56.751 }
 	# Commercial
 	set_province_flag = TN_Port
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }

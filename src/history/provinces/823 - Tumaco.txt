@@ -1,6 +1,6 @@
 # 823 - Calima
 
-capital = "Calima"
+#capital = "Calima"
 trade_goods = unknown
 culture = muisca
 religion = chiminigagua
@@ -40,7 +40,7 @@ discovered_by = mesoamerican
 #	culture = castillian
 #	religion = catholic
 #	change_province_name = "Cali"
-#	rename_capital = "Santiago"
+#	rename_#capital = "Santiago"
 #	is_city = yes
 #	trade_goods = coffee
 #}

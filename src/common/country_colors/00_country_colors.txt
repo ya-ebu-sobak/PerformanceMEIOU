@@ -127,7 +127,7 @@ MOE = {
 
 
 # Theodoro
-THD = {
+BSP = {
 	color1= { 132 24 24 }
 	color2= { 255 255 255 }
 	color3= { 255 255 255 }
@@ -731,7 +731,7 @@ GER = {
 
 
 # Austria
-HAB = {
+LAN = {
 	color1= { 255 255 255 }
 	color2= { 255 255 255 }
 	color3= { 255 255 255 }

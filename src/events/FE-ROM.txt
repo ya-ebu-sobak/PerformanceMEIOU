@@ -1,9 +1,13 @@
+namespace = fe_rom
+
 country_event = { ### FALL OF CARTHAGE
-	id = flavor_rom.001
+	id = fe_rom.1
 	title = "flavor_rom.001.name"
 	desc = "flavor_rom.001.desc"
 	picture = IMPALED_SOLDIERS_eventPicture
 	major = yes
+	fire_only_once = yes
+	is_triggered_only = yes
 
 	trigger = {
 		tag = ROM
@@ -17,17 +21,13 @@ country_event = { ### FALL OF CARTHAGE
 		}
 	}
 	
-	mean_time_to_happen = {
-		days = 1
-	}
-	
 	option = {
 		name = "EXCELLENT"
 		every_subject_country = {
 			limit = {
 				is_subject_of = HAF
-				}
-				HAF = { free_vassal = HAF }
+			}
+			HAF = { free_vassal = HAF }
 		}
 		every_province = {
 		    limit = { owned_by = HAF }
@@ -37,5 +37,1308 @@ country_event = { ### FALL OF CARTHAGE
 			name = defeated_carthage
 			duration = -1
 		}
+	}
+}
+
+country_event = {
+	id = fe_rom.2 # make city-state an ally
+	title = fe_rom.2.t
+	desc = fe_rom.2.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		tag = ROM
+		any_country = {
+			capital_scope = {
+				superregion = italy_superregion
+			}
+			religion = lollard
+			alliance_with = ROM
+			trust = { who = ROM value = 75 }
+			ai = yes
+		}
+	}
+
+	immediate = {
+		random_country = {
+			limit = {
+				capital_scope = {
+					superregion = italy_superregion
+				}
+				religion = lollard
+				alliance_with = ROM
+				trust = { who = ROM value = 75 }
+				ai = yes
+			}
+			save_event_target_as = target_city_state
+		}
+	}
+
+	option = {
+		name = fe_rom.a # annex with privileges
+		ai_chance = { 
+			factor = 60
+		}
+		event_target:target_city_state = {
+			every_owned_province = {
+				add_permanent_province_modifier = { 
+					name = ally_privileges
+					duration = -1  
+				}
+			}
+		}
+		ROM = {
+			inherit = event_target:target_city_state
+		}
+		custom_tooltip = diadochi_decision
+	}
+	option = {
+		name = fe_rom.b # vassalize
+		ROM = {
+			vassalize = event_target:target_city_state
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.3 # epirus joins against us
+	title = fe_rom.3.t
+	desc = fe_rom.3.d
+	picture = turmoil_holy_war
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = ROM
+		NOT = {
+			OR = {
+				is_in_war = {
+					defender_leader = EPI
+				}
+				is_in_war = {
+					attacker_leader = EPI
+				}
+			}
+			has_country_flag = had_pyrrhic_war
+		}
+		war_with = EPI
+		EPI = {
+			has_country_flag = italy_commitment
+		}
+	}
+
+	option = {
+		name = fe_rom.3.a # curses!
+		add_country_modifier = {
+			name = protect_the_republic
+			duration = 3650
+		}
+		set_country_flag = had_pyrrhic_war
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=CL Amount=10 }
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=10 }
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=10 }
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BU Amount=-10 }
+		country_event = {
+			id = fe_rom.16
+			days = 15
+		}
+	}
+
+	option = {
+		name = 123
+		trigger = {
+			always = no
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.4 # etruria joins against us
+	title = fe_rom.4.t
+	desc = fe_rom.4.d
+	picture = turmoil_holy_war
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+
+	trigger = {
+		war_with = FIR
+		NOT = {has_country_flag = had_pyrrhic_war}
+		war_with = EPI
+		EPI = {
+			has_country_flag = italy_commitment
+		}
+	}
+
+	option = {
+		name = fe_rom.3.a # curses!
+		add_country_modifier = {
+			name = protect_the_republic
+			duration = 3650
+		}
+		set_country_flag = had_pyrrhic_war
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=CL Amount=25 }
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=25 }
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=25 }
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BU Amount=-25 }
+		country_event = {
+			id = fe_rom.16
+			days = 15
+		}
+	}
+	option = {
+		name = 123
+		trigger = {
+			always = no
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.5 # samnites support epirus
+	title = fe_rom.5.t
+	desc = fe_rom.5.d
+	picture = romuva_army
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = fe_rom.5.a
+		add_country_modifier = {
+			name = samnitic_resistance
+			duration = 3650
+		}
+		every_owned_province = {
+			limit = {
+				culture = samnitic
+			}
+			add_local_autonomy = 25
+			add_nationalism = 25
+			add_devastation = 30
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.6 # declare on etruria
+	title = fe_rom.4.t
+	desc = fe_rom.4.d
+	picture = CONQUEST_eventPicture
+	is_triggered_only = yes
+	hidden = yes
+
+	trigger = {
+		ai = yes
+		exists = FIR
+		tag = ROM
+		FIR = {
+			owns = 116
+		}
+		is_at_war = no
+		is_year = 1375
+		NOT = {
+			war_exhaustion = 1
+		}
+		army_size = 15
+	}
+
+	option = {
+		name = fe_rom.6.a
+		declare_war_with_cb = {
+			who = FIR
+			casus_belli = cb_conquest
+		}
+	}
+}
+
+
+country_event = {
+	id = fe_rom.7 # dealing with samnites after war
+	title = fe_rom.7.t
+	desc = fe_rom.7.d
+	picture = all_rebels_crushed
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = ROM
+		EPI = {
+			NOT = {
+				has_country_flag = italy_commitment
+			}
+		}
+		any_known_country = {
+			has_country_flag = samnitic_promise
+		}
+		is_at_war = no
+	}
+
+	option = {
+		name = fe_rom.7.a # try to integrate them properly
+		every_owned_province = {
+			limit = {
+				culture = samnitic
+			}
+			add_nationalism = -15
+			add_local_autonomy = -20
+			add_unrest = -20
+		}
+		add_dip_power = -50
+		remove_country_modifier = samnitic_resistance
+	}
+
+	option = {
+		name = fe_rom.7.b # in the name of the republic, let none survive
+		every_owned_province = {
+			limit = {
+				culture = samnitic
+			}
+			add_devastation = 50
+			change_culture = latin
+			hidden_effect = {
+				subtract_key = { lhs = SF_Total value = 23 }	
+				subtract_key = { lhs = Class_Total value = 23 }
+				multiply_key = { lhs = SF_Wealth value = 0.6 }
+			}
+		}
+		remove_country_modifier = samnitic_resistance
+	}
+}
+
+country_event = {
+	id = fe_rom.71 # victory over epirus
+	title = fe_rom.71.t
+	desc = fe_rom.71.d
+	picture = pagan_herocult
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			remove_country_modifier = protect_the_republic
+            remove_country_modifier = syrakusean_support
+            remove_country_modifier = carthaginian_support
+            remove_country_modifier = neapolitan_support
+            remove_country_modifier = krotonian_support
+            remove_country_modifier = samnitic_support
+			country_event = {
+				id = fe_rom.7
+				days = 50
+			}
+		}
+	}
+
+	trigger = {
+		tag = ROM
+		owns = 2533
+	}
+
+	option = {
+		name = fe_rom.71.a # a great triumph!
+		add_prestige_or_monarch_power = {
+			amount = 50
+		}
+		add_republican_tradition = 10
+		add_war_exhaustion = -5
+	}
+	option = {
+		name = fe_rom.71.b # a great triumph! we should reconcile with megales hellas
+		add_prestige_or_monarch_power = {
+			amount = 50
+		}
+		add_republican_tradition = 10
+		add_war_exhaustion = -5
+		add_dip_power = -50
+		CEP = {
+			add_opinion = {
+				who = FROM
+				modifier = reconcilation
+			}
+			reverse_add_opinion = {
+				who = FROM
+				modifier = reconcilation
+			}
+		}
+		KNP = {
+			add_opinion = {
+				who = FROM
+				modifier = reconcilation
+			}
+			reverse_add_opinion = {
+				who = FROM
+				modifier = reconcilation
+			}
+		}
+		SYB = {
+			add_opinion = {
+				who = FROM
+				modifier = reconcilation
+			}
+			reverse_add_opinion = {
+				who = FROM
+				modifier = reconcilation
+			}
+		}
+		RHE = {
+			add_opinion = {
+				who = FROM
+				modifier = reconcilation
+			}
+			reverse_add_opinion = {
+				who = FROM
+				modifier = reconcilation
+			}
+		}
+		add_country_modifier = {
+			name = successful_diplomacy
+			duration = 18250
+		}
+		force_remove_rival = CEP
+		force_remove_rival = KNP
+		force_remove_rival = SYB
+		force_remove_rival = RHE
+		custom_tooltip = still_could_annex
+	}
+	option = {
+		name = fe_rom.71.c # celebrate it and send the ultimatum to megales hellas
+		add_prestige_or_monarch_power = {
+			amount = 50
+		}
+		add_republican_tradition = 10
+		add_war_exhaustion = -5
+		add_mil_power = -50
+		CEP = {
+			country_event = {
+				id = fe_rom.8
+				days = 10
+			}
+		}
+		KNP = {
+			country_event = {
+				id = fe_rom.8
+				days = 20
+			}
+		}
+		RHE = {
+			country_event = {
+				id = fe_rom.8
+				days = 40
+			}
+		}
+		SYB = {
+			country_event = {
+				id = fe_rom.8
+				days = 30
+			}
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.72 # lost the pyrrhic war
+	title = fe_rom.72.t
+	desc = fe_rom.72.d
+	picture = ANGRY_MOB_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			remove_country_modifier = protect_the_republic
+			if = {
+				limit = {
+					EPI = {
+						ai = yes
+					}
+				}
+				if = {
+					limit = {
+						exists = EPI
+					}
+					2531 = {
+						cede_province = EPI
+					}
+					121 = {
+						cede_province = EPI
+					}
+					122 = {
+						cede_province = EPI
+					}
+				}
+				if = {
+					limit = {
+						exists = EP2
+					}
+					2531 = {
+						cede_province = EP2
+					}
+					121 = {
+						cede_province = EP2
+					}
+					122 = {
+						cede_province = EP2
+					}
+				}
+				remove_country_modifier = syrakusean_support
+				remove_country_modifier = carthaginian_support
+				remove_country_modifier = neapolitan_support
+				remove_country_modifier = krotonian_support
+				remove_country_modifier = samnitic_support
+			}
+			if = {
+				limit = {
+					FIR = {
+						has_won_war_against = {
+							who = PREV
+							max_years_since = 1
+						}
+					}
+				}
+				118 = {
+					cede_province = FIR
+				}
+			}
+		}
+	}
+
+	trigger = {
+		tag = ROM
+	}
+
+	option = {
+		name = fe_rom.72.a # this is a disaster!
+		capital_scope = {
+			spawn_rebels = {
+				type = pretender_rebels
+				size = 6
+			}
+			# spawn_rebels = {
+			# 	type = pretender_rebels
+			# 	size = 2
+			# }
+		}
+		random_owned_province = {
+            limit = {
+                NOT = {
+                    is_capital = yes
+                }
+            }
+            spawn_rebels = {
+                type = pretender_rebels
+                size = 3
+            }
+        }
+		add_war_exhaustion = 5
+		add_republican_tradition = -25
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=-50 }
+		add_manpower = -10
+		hidden_effect = {
+			country_event = { id = fe_rom.721 days = 15}
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.721 # the return of the king?
+	title = fe_rom.721.t
+	desc = fe_rom.721.d
+	picture = asatru_kings
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # continue the fight for the republic
+		name = fe_rom.721.a
+		add_republican_tradition = 5
+	}
+	option = { # there is no hope
+		name = fe_rom.721.b
+		country_event = {
+			id = fe_rom.73
+			days = 5
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.73 # the fall of the republic
+	title = fe_rom.73.t
+	desc = fe_rom.73.d
+	picture = BURNING_CITY_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			add_country_modifier = {
+				name = needs_reforms
+				duration = 365
+				hidden = yes
+			}
+			disband_rebels = pretender_rebels
+		}
+	}
+
+	trigger = {
+		tag = ROM
+	}
+
+	option = {
+		name = fe_rom.73.a # a republic is no more
+		add_prestige = -100
+		change_government = monarchy
+		override_country_name = rom_monarchy
+		add_stability = -3
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=100 }
+		hidden_effect = {
+			add_government_reform = Pol_Assembly1
+			add_government_reform = Pol_Nobility2
+			add_government_reform = Pol_Centralisation2
+			add_government_reform = Pol_Family1
+			add_government_reform = Pol_Military1
+			add_government_reform = Pol_Provincial1
+			add_government_reform = Pol_Structure2
+		}
+	}
+	after = {
+		kill_ruler = yes
+	}
+}
+
+country_event = {
+	id = fe_rom.74 # proclaim the imperium
+	title = fe_rom.74.t
+	desc = fe_rom.74.d
+	picture = asatru_kings
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+
+
+	trigger = {
+		total_development = 1200
+		tag = ROM
+		government = monarchy
+		is_female = no # no sexism i just cant be bothered with writing different loc and want a proper warhammer reference
+		has_regency = no
+	}
+
+	option = {
+		name = fe_rom.74.a
+		override_country_name = rom_imperium
+		add_prestige_or_monarch_power = {
+			amount = 50
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.8 # woe to the conquered
+	title = fe_rom.8.t
+	desc = fe_rom.8.d
+	picture = NOBLE_ESTATE_DEMANDS_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		is_subject = no
+	}
+
+	option = {
+		name = fe_rom.8.a # accept our fate, hoping that the conqueror will be merciful
+		FROM = {
+			country_event = { id = fe_rom.9 days = 10 }
+		}
+	}
+	option = {
+		name = fe_rom.8.b # refuse!
+		FROM = {
+			country_event = { id = fe_rom.10 days = 10 }
+		}
+		add_historical_rival = FROM
+		add_prestige = 15
+	}
+}	
+
+country_event = {
+	id = fe_rom.9 # [From.GetName] bows
+	title = fe_rom.9.t
+	desc = fe_rom.9.d
+	picture = all_news
+	is_triggered_only = yes
+
+	option = { # annex them
+		name = fe_rom.9.a
+		inherit = FROM
+		add_dip_power = -30
+	}
+	option = { # vassalize them
+		name = fe_rom.9.b
+		vassalize = FROM
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.10 # [From.GetName] refuses to bow
+	title = fe_rom.10.t
+	desc = fe_rom.10.d
+	picture = all_news
+	is_triggered_only = yes
+
+	option = { # we will make them!
+		name = fe_rom.10.a
+		add_prestige = -5
+		FROM = {
+			every_owned_province = {
+				add_claim = ROM
+			}
+		}
+		add_historical_rival = FROM
+	}
+}
+
+country_event = {
+	id = fe_rom.11 # megales hellas abandons epirus
+	title = fe_rom.11.t
+	desc = fe_rom.11.d
+	picture = turmoil_holy_war
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		EPI = {
+			ai = yes
+			war_with = ROM
+			war_exhaustion = 4
+			has_country_flag = italy_commitment
+		}
+		tag = ROM
+		ROM = {
+			OR = {
+				AND = {
+					NOT = {
+						any_owned_province = {
+							NOT = { controlled_by = ROOT }
+						}
+					}
+					ai = no
+				}
+				AND = {
+					ai = yes
+					war_score = 75
+				}
+			}
+		}
+	}
+
+	option = { # victory!
+		name = fe_rom.11.a
+		EPI = {
+			every_owned_province = {
+				limit = {
+					superregion = italy_superregion
+				}
+				cede_province = ROM
+			}
+			white_peace = ROM
+		}
+		FIR = {
+			if = {
+				limit = {
+					capital_scope = { controlled_by = ROM }
+				}
+				every_owned_province = {
+					cede_province = ROM
+				}
+			}
+			else = {
+				every_owned_province = {
+					limit = {
+						controlled_by = ROM
+					}
+					cede_province = ROM
+				}
+			}
+		}
+		CEP = {
+			if = {
+				limit = {
+					capital_scope = { controlled_by = ROM }
+				}
+				every_owned_province = {
+					cede_province = ROM
+				}
+			}
+			else = {
+				every_owned_province = {
+					limit = {
+						controlled_by = ROM
+					}
+					cede_province = ROM
+				}
+			}
+		}
+		KNP = {
+			if = {
+				limit = {
+					capital_scope = { controlled_by = ROM }
+				}
+				every_owned_province = {
+					cede_province = ROM
+				}
+			}
+			else = {
+				every_owned_province = {
+					limit = {
+						controlled_by = ROM
+					}
+					cede_province = ROM
+				}
+			}
+		}
+		PEA = {
+			if = {
+				limit = {
+					capital_scope = { controlled_by = ROM }
+				}
+				every_owned_province = {
+					cede_province = ROM
+				}
+			}
+			else = {
+				every_owned_province = {
+					limit = {
+						controlled_by = ROM
+					}
+					cede_province = ROM
+				}
+			}
+		}
+		RHE = {
+			if = {
+				limit = {
+					capital_scope = { controlled_by = ROM }
+				}
+				every_owned_province = {
+					cede_province = ROM
+				}
+			}
+			else = {
+				every_owned_province = {
+					limit = {
+						controlled_by = ROM
+					}
+					cede_province = ROM
+				}
+			}
+		}
+		SYB = {
+			if = {
+				limit = {
+					capital_scope = { controlled_by = ROM }
+				}
+				every_owned_province = {
+					cede_province = ROM
+				}
+			}
+			else = {
+				every_owned_province = {
+					limit = {
+						controlled_by = ROM
+					}
+					cede_province = ROM
+				}
+			}
+		}
+		hidden_effect = {
+			country_event = {
+				id = fe_rom.71
+				days = 5
+			}
+			EPI = {
+				country_event = {
+					id = perflavour.162
+					days = 8
+				}
+			}
+		}
+	}
+}
+
+# 12-13 reserved for massalian events
+
+country_event = {
+	id = fe_rom.14 # improving ostian harbour
+	title = fe_rom.14.t
+	desc = fe_rom.14.d
+	picture = TRADING_PORT_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = ROM
+		5641 = {
+			check_key = { lhs = RE_Total value = 30 }
+			owned_by = ROOT
+		}
+		treasury = 750
+	}
+
+	option = { # implement these massive projects. tiberis will bow!
+		name = fe_rom.14.a
+		5641 = {
+			hidden_effect = {
+				set_province_flag = TN_Harbour_Major
+				set_province_flag = TN_Natural_Major
+				Public_ChangeClassWealthVal = { class=RE type=value inp=100 }
+				Public_ChangeClassWealthVal = { class=SF type=value inp=100 }
+				Public_ChangeClassWealthVal = { class=BG type=value inp=300 }
+			}
+			NaturalFeaturesHelper = yes
+			custom_tooltip = gain_natural_harbour_major_tt
+			custom_tooltip = gain_natural_features_major_tt
+		}
+		add_treasury = -500
+		add_dip_power = -50
+		add_adm_power = -25
+	}
+
+	option = { # small works will suffice
+		name = fe_rom.14.b
+		5641 = {
+			add_province_modifier = {
+				name = tiberis_works
+				duration = 3650
+			}
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.15 # a dictator
+	title = fe_rom.15.t
+	desc = fe_rom.15.d
+	picture = asatru_justice
+	is_triggered_only = yes
+
+	trigger = {
+		tag = ROM
+		government = republic
+		war_exhaustion = 2
+		OR = {
+			is_in_war = {
+				attacker_leader = ROOT
+			}
+			is_in_war = {
+				defender_leader = ROOT
+			}
+		}
+		war_score = -25
+		any_country = {
+			war_with = ROM
+			army_size = ROM
+			war_score = 20
+		}
+		NOT = {
+			has_ruler_flag = no_dictator
+			has_country_modifier = war_dictator
+		}
+	}
+
+	option = { # appoint a dictator
+		name = fe_rom.15.a
+		add_country_modifier = {
+			name = war_dictator
+			duration = 720
+		}
+		add_republican_tradition = -5
+		add_mil_power = 100
+		country_event = {
+			id = fe_rom.17
+			days = 721
+		}
+		hidden_effect = {
+			country_event = {
+				id = fe_rom.18
+				days = 721
+			}
+		}
+	}
+
+	option = { # we can deal without it
+		add_prestige = 5
+		set_ruler_flag = no_dictator
+		custom_tooltip = dictator_tt
+	}
+}
+
+country_event = {
+	id = fe_rom.16 # a dictator(scripted version with less triggers for events)
+	title = fe_rom.15.t
+	desc = fe_rom.15.d
+	picture = asatru_justice
+	is_triggered_only = yes
+	major = yes
+
+	option = { # appoint a dictator
+		name = fe_rom.15.a
+		add_country_modifier = {
+			name = war_dictator
+			duration = 720
+		}
+		add_republican_tradition = -5
+		add_mil_power = 100
+		country_event = {
+			id = fe_rom.17
+			days = 719
+		}
+		hidden_effect = {
+			country_event = {
+				id = fe_rom.18
+				days = 719
+			}
+		}
+		ai_chance = {
+			factor = 70
+		}
+	}
+
+	option = { # we can deal without it
+		name = fe_rom.15.b
+		add_prestige = 5
+		set_ruler_flag = no_dictator
+		custom_tooltip = dictator_tt
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.17 # prolong a dictator
+	title = fe_rom.17.t
+	desc = fe_rom.17.d
+	picture = asatru_justice
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = {
+			war_score = 30
+		}
+	}
+
+	option = { # prolong a dictator
+		name = fe_rom.15.a
+		add_country_modifier = {
+			name = war_dictator
+			duration = 720
+		}
+		add_republican_tradition = -10
+		add_war_exhaustion = 2
+		hidden_effect = {
+			country_event = {
+				id = fe_rom.17
+				days = 721
+			}
+		}
+		hidden_effect = {
+			country_event = {
+				id = fe_rom.18
+				days = 719
+			}
+		}
+	}
+
+	option = { # we can deal without it
+		name = fe_rom.15.b
+		add_prestige = 5
+		set_ruler_flag = no_dictator
+		custom_tooltip = dictator_tt
+	}
+}
+
+country_event = {
+	id = fe_rom.18 # end of dictator's term
+	title = fe_rom.18.t
+	desc = fe_rom.18.d
+	picture = NOBLE_ESTATE_DEMANDS_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_modifier = war_dictator
+		OR = {
+			is_at_war = no
+			war_score = 30
+			NOT = {
+				any_country = {
+					war_with = ROM
+					war_score = 30
+				}
+			}
+		}
+	}
+
+	option = { # good
+		name = fe_rom.18.a
+		add_republican_tradition = 2
+		remove_country_modifier = war_dictator
+	}
+}
+
+country_event = {
+	id = fe_rom.19 # future of our regnum
+	title = fe_rom.19.t
+	desc = fe_rom.19.d
+	picture = asatru_kings
+	is_triggered_only = yes
+
+	trigger = { 
+		government = monarchy
+		tag = ROM
+	}
+
+	option = { # the old soldier will lead us
+		name = fe_rom.19.a
+		Rights_NOSer3Apply = yes
+		Rights_NOTen1Apply = yes
+		Rights_BUSer3Apply = yes
+		Rights_BGCom5Apply = yes
+		add_country_modifier = {
+			name = age_of_strife
+			duration = -1
+		}
+		custom_tooltip = roman_reconquista
+		add_stability = -6
+		set_country_flag = unification_wars
+		add_idea_group = professional_army_ideas
+	}
+
+	option = { # just focus on defending what is left
+		name = fe_rom.19.b
+		add_country_modifier = {
+			name = defense_of_roma
+			duration = 36500
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.20 # civilising of cisalpinia
+	title = fe_rom.20.t
+	desc = fe_rom.20.d
+	picture = romanisation_gfx
+	is_triggered_only = yes
+
+	trigger = {
+		west_italy_region = {
+			type = all
+			owned_by = ROOT
+		}
+		east_italy_region = {
+			type = all
+			owned_by = ROOT
+		}
+		tag = ROM
+		any_owned_province = {
+			OR = {
+				region = east_italy_region
+				region = west_italy_region
+			}
+			check_key = { lhs = RE_Total value = 150 }
+			culture = ROOT
+		}
+		num_of_owned_provinces_with = {
+			value = 10
+			OR = {
+				region = east_italy_region
+				region = west_italy_region
+			}
+			culture = ROOT
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				OR = {
+					region = east_italy_region
+					region = west_italy_region
+				}
+				check_key = { lhs = RE_Total value = 150 }
+				culture = ROOT
+				NOT = {
+					any_province = {
+						OR = {
+							region = east_italy_region
+							region = west_italy_region
+						}
+						culture = ROOT
+						NOT = { province_id = ROOT }
+						check_key = { lhs = RE_Total which = ROOT }
+					}
+				}
+			}
+			save_event_target_as = target_cisalpinian_heart
+		}
+	}
+
+	option = {
+		name = fe_rom.20.a # a true achievement of roman civilisation!
+		add_legitimacy_or_mil_power = {
+			amount = 5
+		}
+		add_prestige_or_monarch_power = {
+			amount = 15
+		}
+		event_target:target_cisalpinian_heart = {
+			add_province_modifier = {
+				name = heart_of_cisalpinia
+				duration = -1
+			}
+		}
+		goto = event_target:target_cisalpinian_heart
+	}
+}
+
+country_event = {
+	id = fe_rom.21 # cessetanian allies?
+	title = fe_rom.21.t
+	desc = fe_rom.21.d
+	picture = romanisation_gfx
+	is_triggered_only = yes
+
+	trigger = {
+		tag = ROM
+		owns = 2530
+		num_of_owned_provinces_with = {
+			superregion = italy_superregion
+			value = 60
+		}
+		is_at_war = no
+		BLE = {
+			is_subject = no
+			OR = {
+				owns = 212
+				owns = 213
+				owns = 181
+			}
+			any_neighbor_country = {
+				OR = {
+					has_country_flag = carthage
+					overlord = {
+						has_country_flag = carthage
+					}
+				}
+			}
+		}
+		HAF = {
+			owns = 341
+			any_owned_province = {
+				superregion = iberia_superregion
+			}
+		}
+		OR = {
+			HAF = {
+				is_enemy = ROOT
+			}
+			NOT = {
+				has_opinion = {
+					who = HAF
+					value = 30
+				}
+			}
+		}
+	}
+
+	option = { # we share a common enemy
+		name = fe_rom.21.a
+		add_dip_power = -50
+		BLE = {
+			country_event = {
+				id = fe_rom.22
+				days = 15
+			}
+		}
+	}
+	option = { # we have no interest in iberia
+		name = fe_rom.21.b
+		Stab_Add25Percent = yes
+	}
+}
+
+country_event = {
+	id = fe_rom.22 # cessetanian answer
+	title = fe_rom.22.t
+	desc = fe_rom.22.d
+	picture = romanisation_gfx
+	is_triggered_only = yes
+
+	option = {
+		name = fe_rom.22.a # agree
+		ROM = {
+			country_event = {
+				id = fe_rom.23
+			}
+		}
+		ai_chance = {
+			factor = 80
+		}
+	}
+
+	option = {
+		name = fe_rom.22.b # never!
+		add_prestige = 25
+		ai_chance = {
+			factor = 20
+		}
+		ROM = {
+			country_event = {
+				id = fe_rom.24
+				days = 15
+			}
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.23 # cessetani agree
+	title = fe_rom.23.t
+	desc = fe_rom.23.d
+	picture = romanisation_gfx
+	is_triggered_only = yes
+
+	option = {
+		name = fe_rom.23.a # perfect
+		add_prestige = 10
+		if = {
+			limit = {
+				BLE = {
+					ai = yes
+				}
+			}
+			inherit = BLE
+		}
+		else = {
+			vassalize = BLE
+		}
+	}
+}
+
+country_event = {
+	id = fe_rom.24 # cessetani refuse
+	title = fe_rom.24.t
+	desc = fe_rom.24.d
+	picture = romanisation_gfx
+	is_triggered_only = yes
+
+	option = {
+		name = fe_rom.24.a # dissapointing
+		add_prestige = -10
 	}
 }

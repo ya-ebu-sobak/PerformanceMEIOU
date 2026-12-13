@@ -4,7 +4,7 @@ owner = CRN
 controller = CRN
 add_core = CRN
 
-capital = "Bristol"
+#capital = "Bristol"
 trade_goods = cheese
 culture = britannic
 religion = theravada
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 set_key = { lhs = Infra_Pathing value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -38,6 +41,7 @@ discovered_by = byzantine
 	set_province_flag = TN_Natural_Minor
 	set_province_flag = coal
 	set_province_flag = TN_Estuary
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1453.1.1 = {
 #	unrest = 5

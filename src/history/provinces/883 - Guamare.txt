@@ -4,7 +4,7 @@ owner = GMR
 controller = GMR
 add_core = GMR
 
-capital = "Quanaxhuato"
+#capital = "Quanaxhuato"
 trade_goods = unknown
 culture = chichimecha
 religion = cocijo
@@ -35,7 +35,7 @@ discovered_by = mesoamerican
 #	controller = SPA
 ##	citysize = 20
 #	culture = castillian
-#	capital = "Guanajuato"
+#	#capital = "Guanajuato"
 #}
 #1715.1.1 = {
 #	add_core = SPA

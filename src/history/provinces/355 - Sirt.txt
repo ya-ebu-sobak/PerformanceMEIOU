@@ -4,7 +4,7 @@ owner = HAF
 controller = HAF
 add_core = HAF
 
-capital = "Sirt"
+#capital = "Sirt"
 trade_goods = wool
 culture = lybian
 religion = sunni
@@ -22,6 +22,9 @@ discovered_by = eastern
 discovered_by = byzantine
 discovered_by = ottoman
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = soudantech
 discovered_by = MAL
 

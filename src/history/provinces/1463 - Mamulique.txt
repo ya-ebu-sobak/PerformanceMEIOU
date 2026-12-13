@@ -1,6 +1,6 @@
 # 1463 - Mamulique
 
-capital = "Mamulique"
+#capital = "Mamulique"
 trade_goods = unknown
 culture = coahuiltec
 religion = kachina
@@ -32,7 +32,7 @@ discovered_by = mesoamerican
 #	owner = SPA
 #	controller = SPA
 #	citysize = 200
-#	capital = "Monterrey"
+#	#capital = "Monterrey"
 #	culture = castillian
 #	religion = catholic
 #	set_province_flag = trade_good_set
@@ -42,7 +42,7 @@ discovered_by = mesoamerican
 #	add_core = SPA
 #}
 #1750.1.1 = {
-#	capital = "Ciudad Victoria"
+#	#capital = "Ciudad Victoria"
 #	add_core = MEX
 #	culture = mexican
 #	citysize = 2000

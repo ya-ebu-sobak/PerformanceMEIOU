@@ -4,7 +4,7 @@ owner = PUR
 controller = PUR
 add_core = PUR
 
-capital = "Tizapan"
+#capital = "Tizapan"
 trade_goods = maize
 culture = purepechan
 religion = kurikaweri

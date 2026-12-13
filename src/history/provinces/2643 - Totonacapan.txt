@@ -4,7 +4,7 @@ owner = TOT
 controller = TOT
 add_core = TOT
 
-capital = "Cempohuallan"
+#capital = "Cempohuallan"
 trade_goods = cotton
 culture = totonac
 religion = cocijo

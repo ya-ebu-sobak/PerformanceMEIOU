@@ -4,7 +4,7 @@ owner = TEE
 controller = TEE
 add_core = TEE
 
-capital = "Papantla"
+#capital = "Papantla"
 trade_goods = maize
 culture = huastec
 religion = cocijo
@@ -38,7 +38,7 @@ discovered_by = mesoamerican
 #	owner = AZT
 #	controller = AZT
 #	add_core = AZT
-#	capital = "Tuxpan"
+#	#capital = "Tuxpan"
 #	set_key = { lhs = Infra_Pathing value = 2 }
 #}
 #1519.3.13 = {

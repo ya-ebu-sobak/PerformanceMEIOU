@@ -4,7 +4,7 @@ owner = QAR
 controller = QAR
 add_core = SHI
 
-capital = "Khachen"
+#capital = "Khachen"
 trade_goods = wool
 culture = lezgi_rutul_tsakh
 
@@ -19,6 +19,9 @@ base_manpower = 0
 is_city = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -30,6 +33,7 @@ discovered_by = ottoman
     add_province_triggered_modifier = land2x
 	set_key = { lhs = pop_level value = 3 }
 	set_province_flag = qanat
+	set_key = { lhs = NM_Ratio value = 60.000 }
 }
 1356.1.1 = {
 	add_core = QAR

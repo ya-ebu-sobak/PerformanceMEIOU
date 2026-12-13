@@ -4,7 +4,7 @@ owner = NAV #Juan II of Castille
 controller = NAV
 add_core = NAV
 
-capital = "Burgos"
+#capital = "Burgos"
 trade_goods = wheat
 culture = cantabri
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Amenities value = 2 }
 #workshop = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -36,6 +39,7 @@ discovered_by = muslim
 	# Commercial
 	set_province_flag = mined_goods
 	set_province_flag = iron
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 1356.1.1 = {
 	add_core = NAV

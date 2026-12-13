@@ -1,0 +1,43 @@
+namespace = srevent
+
+country_event = {
+    id = srevent.1
+    title = srevent.t
+    desc = srevent.d
+    is_triggered_only = yes
+    picture = NOBLE_ESTATE_DEMANDS_eventPicture
+	hidden = yes
+
+	trigger = {
+		tag = AAA
+	}
+
+	immediate = {
+		every_country = {
+            every_owned_province = {
+				limit = {
+					NOT = {
+						is_capital = yes
+						check_key = { lhs = Prov_BUPow which = capital }
+						is_key_equal = { lhs = Prov_BUPow which = capital }
+					}
+                }
+                change_key = { lhs = Prov_BUPow value = 0.5 }
+			}
+			every_owned_province = {
+				limit = {
+					NOT = {
+						is_capital = yes
+					}
+					check_key = { lhs = Prov_BUPow which = capital }
+					NOT = { is_key_equal = { lhs = Prov_BUPow which = capital } }
+                }
+                subtract_key = { lhs = Prov_BUPow value = 0.5 }
+			}
+        }
+	}
+
+	option = {
+		name = 123
+	}
+}

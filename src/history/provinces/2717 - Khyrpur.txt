@@ -4,7 +4,7 @@ owner = SND
 controller = SND
 add_core = SND
 
-capital = "Khairpur"
+#capital = "Khairpur"
 trade_goods = cotton
 culture = sindhi
 religion = hinduism
@@ -34,8 +34,8 @@ discovered_by = ottoman
 	set_key = { lhs = pop_level value = 5 }
 }
 #1362.1.1 = {
-#	owner = DLH
-#	controller = DLH
+#	owner = MUL
+#	controller = MUL
 #}
 #1388.1.1 = {
 #	owner = SND

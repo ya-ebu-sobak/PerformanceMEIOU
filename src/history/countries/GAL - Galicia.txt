@@ -10,8 +10,8 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = callaeci
 religion = theravada
-technology_group = western
-capital = 206	# Galicia
+technology_group = chinese
+capital = 143	# Galicia
 
 historical_rival = CAS
 historical_rival = LEO

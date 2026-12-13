@@ -4,7 +4,7 @@ owner = POR
 controller = POR
 add_core = POR
 
-capital = "vora"
+#capital = "vora"
 trade_goods = livestock # could be olive
 culture = lusitani
 religion = theravada
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Amenities value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -37,6 +40,7 @@ discovered_by = ottoman
 		name = Knights_Commandery_Low
 		duration = -1
 	}
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1372.5.5 = {
 #	unrest = 1

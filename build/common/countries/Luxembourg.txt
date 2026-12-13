@@ -81,7 +81,7 @@ monarch_names = {
 }
 
 leader_names = {
-	"the Marcomanni" "the Suebi" "" "" "" "" "" "" "" "" "" "the Lame" "the Wise" "the Ferocious" "the Strong" "the Wolf" "the Older" "the Younger" "the Good"
+	"the Marcomanni" "the Suebi" "the Lame" "the Wise" "the Ferocious" "the Strong" "the Wolf" "the Older" "the Younger" "the Good"
 }
 
 ship_names = {

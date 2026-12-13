@@ -4,7 +4,7 @@ owner = KHO
 controller = KHO
 add_core = KHO
 
-capital = "Kuryk"
+#capital = "Kuryk"
 trade_goods = wool
 culture = chorasmian
 religion = tengri_pagan

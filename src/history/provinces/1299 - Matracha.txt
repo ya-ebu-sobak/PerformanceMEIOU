@@ -1,11 +1,11 @@
 # No previous file for Matracha
 
-owner = THD
-controller = THD
-add_core = THD
+owner = BSP
+controller = BSP
+add_core = BSP
 #add_permanent_claim = BYZ
 
-capital = "Matracha"
+#capital = "Matracha"
 trade_goods = fish
 culture = cimmerian_greek
 religion = lollard
@@ -13,7 +13,7 @@ religion = lollard
 hre = no
 
 base_tax = 3
-base_production = 0
+base_production = 1
 base_manpower = 0
 fort_14th = yes
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -40,22 +43,20 @@ discovered_by = ottoman
 	set_key = { lhs = starting_urban_pop_1350 value = 9.267 }
 	set_province_flag = mined_goods
 	set_province_flag = salt
-}
-1356.1.1 = {
-	add_core = THD
-	add_core = THD
+	set_province_flag = TN_Harbour_Minor
+	set_province_flag = TN_Natural_Minor
 }
 #1390.1.1 = {
-#	owner = THD
-#	controller = THD
+#	owner = BSP
+#	controller = BSP
 #}
 #1444.1.1 = {
 #	#add_claim = TUR
 #}
 #1471.1.1 = {
-#	owner = THD
-#	controller = THD
-#	add_core = THD
+#	owner = BSP
+#	controller = BSP
+#	add_core = BSP
 #	remove_core = CRI
 #	remove_core = TRE
 #	remove_core = GEN

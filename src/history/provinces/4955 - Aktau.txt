@@ -6,7 +6,7 @@ controller = BLU
 add_core = BLU
 add_core = BLU
 
-capital = "Aktau"
+#capital = "Aktau"
 trade_goods = wool #cloth
 culture = east_scythian
 religion = tengri_pagan

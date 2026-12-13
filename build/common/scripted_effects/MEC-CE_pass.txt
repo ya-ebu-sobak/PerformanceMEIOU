@@ -8,98 +8,25 @@ TN_PassApply = {
 		set_key = { lhs = TN_Pass value = 0 }
 	}
 	# Via militaris
-	1402 = {
-		set_key = { lhs = TN_Pass value = 1 }
-		set_province_flag = TN_PassJoint
-	}
-	151 = {
-		set_key = { lhs = TN_Pass value = 1 }
-	}
-	3876 = {
-		set_key = { lhs = TN_Pass value = 1 }
-		set_province_flag = TN_PassJoint
-	}
 	#5557 = {
 	#	set_key = { lhs = TN_Pass value = 1 }
 	#}
-	1591 = {
-		set_key = { lhs = TN_Pass value = 1 }
-	}
-	1426 = {
-		set_key = { lhs = TN_Pass value = 1 }
-	}
-	156 = {
-		set_key = { lhs = TN_Pass value = 1 }
-	}
-	3775 = {
-		set_key = { lhs = TN_Pass value = 1 }
-	}
 	#4532 = {
 	#	set_key = { lhs = TN_Pass value = 1 }
 	#}
-	141 = {
-		set_key = { lhs = TN_Pass value = 1 }
-	}
-	4524 = {
-		set_key = { lhs = TN_Pass value = 1 }
-	}
-	2612 = {
-		set_key = { lhs = TN_Pass value = 1 }
-	}
 	#4804 = {
 	#	set_key = { lhs = TN_Pass value = 2 }
 	#}
-	3877 = {
-		set_key = { lhs = TN_Pass value = 2 }
-		set_province_flag = TN_PassJoint
-	}
 	# Via egnatia
-	2501 = {
-		set_key = { lhs = TN_Pass value = 3 }
-	}
 	#4806 = {
 	#	set_key = { lhs = TN_Pass value = 3 }
 	#}
 	#4805 = {
 	#	set_key = { lhs = TN_Pass value = 3 }
 	#}
-	147 = {
-		set_key = { lhs = TN_Pass value = 3 }
-	}
-	2387 = {
-		set_key = { lhs = TN_Pass value = 3 }
-	}
-	3871 = {
-		set_key = { lhs = TN_Pass value = 3 }
-	}
-	155 = {
-		set_key = { lhs = TN_Pass value = 3 }
-	}
 	#5560 = {
 	#	set_key = { lhs = TN_Pass value = 3 }
 	#}
-	1401 = {
-		set_key = { lhs = TN_Pass value = 3 }
-	}
-	2374 = {
-		set_key = { lhs = TN_Pass value = 3 }
-		set_province_flag = TN_PassJoint
-	}
-	2373 = {
-		set_key = { lhs = TN_Pass value = 3 }
-	}
-	805 = {
-		set_key = { lhs = TN_Pass value = 4 }
-	}
-	3778 = {
-		set_key = { lhs = TN_Pass value = 4 }
-	}
-	5081 = {
-		set_key = { lhs = TN_Pass value = 5 }
-	}
-	1446 = {
-		set_key = { lhs = TN_Pass value = 5 }
-	}
 	# persian roads
 	410 = {
 		set_key = { lhs = TN_Pass value = 6 }
@@ -770,57 +697,6 @@ TN_PassApply = {
 		set_key = { lhs = TN_Pass value = 39 }
 	}
 	# North Africa
-	358 = {
-		set_key = { lhs = TN_Pass value = 40 }
-	}
-	1339 = {
-		set_key = { lhs = TN_Pass value = 40 }
-	}
-	1526 = {
-		set_key = { lhs = TN_Pass value = 40 }
-	}
-	356 = {
-		set_key = { lhs = TN_Pass value = 40 }
-	}
-	355 = {
-		set_key = { lhs = TN_Pass value = 40 }
-	}
-	2662 = {
-		set_key = { lhs = TN_Pass value = 40 }
-	}
-	354 = {
-		set_key = { lhs = TN_Pass value = 40 }
-		set_province_flag = TN_PassJoint
-	}
-	2859 = {
-		set_key = { lhs = TN_Pass value = 41 }
-	}
-	2663 = {
-		set_key = { lhs = TN_Pass value = 41 }
-	}
-	2315 = {
-		set_key = { lhs = TN_Pass value = 41 }
-	}
-	2862 = {
-		set_key = { lhs = TN_Pass value = 41 }
-		set_province_flag = TN_PassJoint
-	}
-	341 = {
-		set_key = { lhs = TN_Pass value = 41 }
-	}
-	2860 = {
-		set_key = { lhs = TN_Pass value = 42 }
-	}
-	2865 = {
-		set_key = { lhs = TN_Pass value = 42 }
-		set_province_flag = TN_PassJoint
-	}
-	1515 = {
-		set_key = { lhs = TN_Pass value = 43 }
-	}
-	339 = {
-		set_key = { lhs = TN_Pass value = 43 }
-	}
 	#4657 = {
 	#	set_key = { lhs = TN_Pass value = 43 }
 	#}
@@ -886,147 +762,7 @@ TN_PassApply = {
 		set_key = { lhs = TN_Pass value = 47 }
 	}
 	#Granada
-	226 = {
-		set_key = { lhs = TN_Pass value = 48 }
-	}
-	223 = {
-		set_key = { lhs = TN_Pass value = 48 }
-	}
-	227 = {
-		set_key = { lhs = TN_Pass value = 48 }
-		set_province_flag = TN_PassJoint
-	}
-	225 = {
-		set_key = { lhs = TN_Pass value = 48 }
-	}
-	2311 = {
-		set_key = { lhs = TN_Pass value = 48 }
-	}
 	#Italy
-	2531 = {
-		set_key = { lhs = TN_Pass value = 47 }
-	}
-	2562 = {
-		set_key = { lhs = TN_Pass value = 47 }
-	}
-	2531 = {
-		set_key = { lhs = TN_Pass value = 47 }
-	}
-	3869 = {
-		set_key = { lhs = TN_Pass value = 47 }
-	}
-	5641 = {
-		set_key = { lhs = TN_Pass value = 47 }
-	}
-	2530 = {
-		set_key = { lhs = TN_Pass value = 47 }
-		set_province_flag = TN_PassJoint
-	}
-	118 = {
-		set_key = { lhs = TN_Pass value = 47 }
-	}
-	1379 = {
-		set_key = { lhs = TN_Pass value = 48 }
-		set_province_flag = TN_PassJoint
-	}
-	3699 = {
-		set_key = { lhs = TN_Pass value = 48 }
-	}
-	1414 = {
-		set_key = { lhs = TN_Pass value = 48 }
-	}
-	2453 = {
-		set_key = { lhs = TN_Pass value = 48 }
-	}
-	3867 = {
-		set_key = { lhs = TN_Pass value = 48 }
-		set_province_flag = TN_PassJoint
-	}
-	1378 = {
-		set_key = { lhs = TN_Pass value = 49 }
-	}
-	113 = {
-		set_key = { lhs = TN_Pass value = 49 }
-		set_province_flag = TN_PassJoint
-	}
-	106 = {
-		set_key = { lhs = TN_Pass value = 49 }
-	}
-	3866 = {
-		set_key = { lhs = TN_Pass value = 49 }
-	}
-	1346 = {
-		set_key = { lhs = TN_Pass value = 49 }
-	}
-	1347 = {
-		set_key = { lhs = TN_Pass value = 49 }
-		set_province_flag = TN_PassJoint
-	}
-	103 = {
-		set_key = { lhs = TN_Pass value = 49 }
-	}
-	68 = {
-		set_key = { lhs = TN_Pass value = 49 }
-		set_province_flag = TN_PassJoint
-	}
-	185 = {
-		set_key = { lhs = TN_Pass value = 49 }
-	}
-	1389 = {
-		set_key = { lhs = TN_Pass value = 49 }
-	}
-	2334 = {
-		set_key = { lhs = TN_Pass value = 49 }
-	}
-	1378 = {
-		set_key = { lhs = TN_Pass value = 50 }
-	}
-	108 = {
-		set_key = { lhs = TN_Pass value = 50 }
-	}
-	110 = {
-		set_key = { lhs = TN_Pass value = 50 }
-	}
-	2625 = {
-		set_key = { lhs = TN_Pass value = 50 }
-	}
-	73 = {
-		set_key = { lhs = TN_Pass value = 50 }
-	}
-	2614 = {
-		set_key = { lhs = TN_Pass value = 50 }
-	}
-	82 = {
-		set_key = { lhs = TN_Pass value = 50 }
-	}
-	104 = {
-		set_key = { lhs = TN_Pass value = 51 }
-	}
-	2624 = {
-		set_key = { lhs = TN_Pass value = 51 }
-	}
-	166 = {
-		set_key = { lhs = TN_Pass value = 51 }
-	}
-	1254 = {
-		set_key = { lhs = TN_Pass value = 51 }
-	}
-	165 = {
-		set_key = { lhs = TN_Pass value = 51 }
-	}
-	2359 = {
-		set_key = { lhs = TN_Pass value = 51 }
-	}
-	205 = {
-		set_key = { lhs = TN_Pass value = 52 }
-	}
-	204 = {
-		set_key = { lhs = TN_Pass value = 52 }
-	}
-	976 = {
-		set_key = { lhs = TN_Pass value = 52 }
-		set_province_flag = TN_PassJoint
-	}
 	#North Silk Road entry point
 	4598 = {
 		set_key = { lhs = TN_Pass value = 53 }
@@ -1061,34 +797,7 @@ TN_PassApply = {
 		set_key = { lhs = TN_Pass value = 55 }
 	}
 	# Erbo
-	181 = {
-		set_key = { lhs = TN_Pass value = 56 }
-	}
-	214 = {
-		set_key = { lhs = TN_Pass value = 56 }
-	}
-	3369 = {
-		set_key = { lhs = TN_Pass value = 56 }
-	}
-	3370 = {
-		set_key = { lhs = TN_Pass value = 56 }
-	}
 	# Fuenfria Pass
-	215 = {
-		set_key = { lhs = TN_Pass value = 57 }
-	}
-	2313 = {
-		set_key = { lhs = TN_Pass value = 57 }
-	}
-	217 = {
-		set_key = { lhs = TN_Pass value = 57 }
-	}
-	2312 = {
-		set_key = { lhs = TN_Pass value = 57 }
-	}
-	219 = {
-		set_key = { lhs = TN_Pass value = 57 }
-	}
 	# Andes South Coastal Road
 	2346 = {
 		set_key = { lhs = TN_Pass value = 58 }

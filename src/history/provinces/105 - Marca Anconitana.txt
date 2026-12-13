@@ -4,7 +4,7 @@ owner = ROM
 controller = ROM
 add_core = ROM
 
-capital = "Ancona"
+#capital = "Ancona"
 trade_goods = wool
 culture = latin
 religion = orthodox
@@ -28,6 +28,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 fort_14th = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

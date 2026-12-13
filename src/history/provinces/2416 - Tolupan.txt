@@ -1,7 +1,7 @@
 # 2416 - Tolupan
 # GG - 22/07/2008
 
-capital = "Tehuacan"
+#capital = "Tehuacan"
 trade_goods = unknown
 culture = pech
 religion = mayan
@@ -31,7 +31,7 @@ discovered_by = mesoamerican
 #	controller = SPA
 #	culture = castillian
 #	religion = catholic
-#	capital = "Trujillo"
+#	#capital = "Trujillo"
 #	base_tax = 4
 #	is_city = yes
 #	#marketplace = yes

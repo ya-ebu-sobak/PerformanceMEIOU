@@ -11,7 +11,7 @@ mercantilism = 0.0
 primary_culture = iapyges
 
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 131
 
 historical_friend = HAB

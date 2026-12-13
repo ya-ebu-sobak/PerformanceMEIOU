@@ -4,7 +4,7 @@ owner = CHM
 controller = CHM
 add_core = CHM
 
-capital = "Tumbez"
+#capital = "Tumbez"
 trade_goods = fish
 culture = chimu
 religion = inti

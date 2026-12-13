@@ -133,19 +133,7 @@ royal_marriage = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -287,19 +275,7 @@ declarewar = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -488,7 +464,31 @@ declarewar = {
 			FROM = { ai = yes }
 		}
 		allow = {
-			NOT = { average_home_autonomy = 75 }
+            OR = {
+                tag = SDB
+                NOT = { average_home_autonomy = 95 }
+                AND = {
+                    ROOT = {
+                        has_country_modifier = invasion
+                    }
+                    FROM = {
+                        OR = {
+                            tag = NOL
+                            tag = HOL
+                        }
+                    }
+                }
+                AND = {
+                    ROOT = {
+                        has_country_modifier = invasion
+                    }
+                    FROM = {
+                        capital_scope = {
+                            superregion = france_superregion
+                        }
+                    }
+                }
+            }
 		}
 	}
 	condition = {
@@ -614,6 +614,53 @@ declarewar = {
         }
         allow = {
             always = no
+        }
+    }
+    condition = {
+        tooltip = block_war_epirus
+
+        potential = {
+            has_country_flag = italy_commitment
+        }
+        allow = {
+            FROM = { capital_scope = { superregion = italy_superregion }}
+        }
+    }
+    condition = {
+        tooltip = invader_italy
+        potential = {
+            ai = yes
+            tag = LAN
+        }
+        allow = {
+            FROM = {
+                capital_scope = {
+                    superregion = italy_superregion
+                }
+            }
+        }
+    }
+
+    condition = {
+        tooltip = invader_slavic
+        potential = {
+            ai = yes
+            tag = SER
+        }
+        allow = {
+            FROM = {
+                OR = {
+                    capital_scope = {
+                        region = west_balkan_region
+                    }
+                    capital_scope = {
+                        region = central_balkan_region
+                    }
+                    capital_scope = {
+                        region = greece_region
+                    }
+                }
+            }
         }
     }
  	effect = {
@@ -815,6 +862,32 @@ declarewar = {
 			}
 		}
 	}
+    condition = {
+        potential = {
+            ai = yes
+            capital_scope = {
+                region = greece_region
+            }
+        }
+        tooltip = block_war_greece
+        allow = {
+            OR = {
+                FROM = {
+                    NOT = {
+                        OR = {
+                            capital_scope = {
+                                region = central_balkan
+                            }
+                            capital_scope = {
+                                region = east_balkan
+                            }
+                        }
+                    }
+                }
+                is_year = 1525
+            }
+        }
+    }
 }
 
 requestpeace = {
@@ -849,8 +922,6 @@ requestpeace = {
                     }
                 }
             }
-
-
         }
     }
     condition = {
@@ -936,19 +1007,7 @@ support_independence_action = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -1129,9 +1188,37 @@ support_independence_action = {
             }
         }
     }
+    condition = {
+        tooltip = "Nominal Subject"
+        potential = {
+            OR = {
+                FROM = {
+                    is_subject_of_type = nominal_subject
+                }
+                is_subject_of_type = nominal_subject
+            }
+        }
+        allow = {
+            always = no
+        }
+    }
 }
 
 allianceaction = {
+    condition = {
+        tooltip = "Nominal Subject"
+        potential = {
+            OR = {
+                is_subject_of_type = nominal_subject
+                FROM = {
+                    is_subject_of_type = nominal_subject
+                }
+            }
+        }
+        allow = {
+            always = no
+        }
+    }
     condition = {
         tooltip = OUTSIDE_DIPLOMATIC_RANGE
         potential = {
@@ -1179,19 +1266,7 @@ allianceaction = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -1556,6 +1631,63 @@ allianceaction = {
         }
         allow = { always = no }
     }
+    condition = {
+        potential = {
+            tag = EPI
+            ai = yes
+            NOT = {
+                any_owned_province = {
+                    superregion = italy_superregion
+                }
+            }
+        }
+
+        allow = {
+            OR = {
+                ai = no
+                FROM = {
+                    NOT = {
+                        capital_scope = {
+                            superregion = italy_superregion
+                        }
+                    }
+                }
+            }
+        }
+    }
+    condition = {
+        tooltip = "We cannot ally Italian states since we lost all our holdings there!"
+
+        potential = {
+            has_country_flag = lost_italy
+        }
+        allow = {
+            OR = {
+                any_owned_province = {
+                    superregion = italy_superregion
+                }
+                NOT = {
+                    FROM = { capital_scope = { superregion = italy_superregion }}
+                }
+            }
+        }
+    }
+    condition = {
+        tooltip = "We cannot ally this country since they lost all their holdings in Italy!"
+        potential = {
+            FROM = { has_country_flag = lost_italy }
+        }
+        allow = {
+            OR = {
+                NOT = { capital_scope = { superregion = italy_superregion } }
+                FROM = {
+                    any_owned_province = {
+                        superregion = italy_superregion
+                    }
+                }
+            }
+        }
+    }
 	#condition = {
 		#tooltip = NOMINALNOPE
 		#potential = {
@@ -1597,7 +1729,7 @@ allianceaction = {
 
 embargoaction = {
     condition = {
-        tooltip = FUCK_YOU
+        tooltip = NO
         potential = {
             always = yes
         }
@@ -1852,19 +1984,7 @@ vassalaction = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -2095,19 +2215,7 @@ guaranteeaction = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -2347,19 +2455,7 @@ warningaction = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -2468,19 +2564,7 @@ threaten_war = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -2563,7 +2647,7 @@ threaten_war = {
 
 milaccess = { 
     condition = {
-        tooltip = FUCK_YOU
+        tooltip = NO
         potential = {
             always = yes
         }
@@ -2577,8 +2661,8 @@ milaccess = {
 				is_subject = no
 			}
         }
-    }}
-
+    }
+}
 fleet_access = {
     condition = {
         tooltip = OUTSIDE_DIPLOMATIC_RANGE
@@ -2627,19 +2711,7 @@ fleet_access = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -2693,19 +2765,7 @@ offer_fleet_access = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -2759,19 +2819,7 @@ offermilaccess = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -2825,19 +2873,7 @@ insultaction = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -2891,19 +2927,7 @@ giftaction = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -2957,19 +2981,7 @@ claimaction = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3023,19 +3035,7 @@ offerloan = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }	
@@ -3089,19 +3089,7 @@ warsubsidy = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3155,19 +3143,7 @@ sellprov = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3283,19 +3259,7 @@ enforce_peace = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3407,19 +3371,7 @@ improve_relation = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3473,19 +3425,7 @@ fabricate_claim = { # Already range limited to neighboring provinces
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3539,19 +3479,7 @@ justify_trade_conflict = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3605,19 +3533,7 @@ transfer_trade_power = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3689,19 +3605,7 @@ form_coalition = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3778,19 +3682,7 @@ infiltrate_administration = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3844,19 +3736,7 @@ sabotage_reputation = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3910,19 +3790,7 @@ support_rebels = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -3976,19 +3844,7 @@ sow_discontent = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -4042,19 +3898,7 @@ study_technology = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -4108,19 +3952,7 @@ agitate_for_liberty = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -4173,19 +4005,7 @@ request_to_join_federation = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -4239,19 +4059,7 @@ invite_to_federation = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -4305,19 +4113,7 @@ support_heir = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -4378,19 +4174,7 @@ tributary_state_action = { #automatically checks the same triggers but reversed 
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -4585,6 +4369,15 @@ tributary_state_action = { #automatically checks the same triggers but reversed 
             FROM = { is_neighbor_of = ROOT }
         }
     }
+    condition = {
+		tooltip = NOINDIA
+		potential = {
+            technology_group = indian
+		}
+		allow = {
+			ai = no
+		}
+	}
 }
 
 #ask_for_tributary_state_action = { #not necessarily to check for the reverse of the above conditions, game checks automatically and will double up on tooltips if you try
@@ -4645,19 +4438,7 @@ knowledge_sharing = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -4793,19 +4574,7 @@ request_to_join_trade_league = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -4821,6 +4590,16 @@ request_to_join_trade_league = {
 			always = no
 		}
 	}
+    condition = {
+        tooltip = "Our cities refuse to subdue to foreign traders!"
+        potential = {
+            culture_group = hellenic_group
+            Rights_BGGov4HasGreater = yes
+        }
+        allow = {
+            always = no
+        }
+    }
 }
 
 invite_to_trade_league = {
@@ -4871,19 +4650,7 @@ invite_to_trade_league = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -4899,6 +4666,18 @@ invite_to_trade_league = {
 			always = no
 		}
 	}
+    condition = {
+        tooltip = "Hellenic cities refuse to subdue to foreign traders!"
+        potential = {
+            FROM = {
+                culture_group = hellenic_group
+                Rights_BGGov4HasGreater = yes
+            }
+        }
+        allow = {
+            always = no
+        }
+    }
 }
 
 condottieri_action = {
@@ -4949,20 +4728,20 @@ condottieri_action = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
+        }
+    }
+    condition = {
+        tooltip = NO
+        allow = {
+            #OR = {
+                #ai = no
+                has_opinion = {
+                    who = FROM
+                    value = 50
+                }
+            #}
         }
     }
 }
@@ -5015,19 +4794,7 @@ sell_ships_action = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -5094,19 +4861,7 @@ steer_trade = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -5160,19 +4915,7 @@ influence_nation = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -5226,19 +4969,7 @@ break_alliance = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -5292,19 +5023,7 @@ takeondebt = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -5358,19 +5077,7 @@ intervene_in_war = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -5424,19 +5131,7 @@ claim_states = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -5489,19 +5184,7 @@ spy_network = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -5555,19 +5238,7 @@ counterespionage = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -5621,19 +5292,7 @@ stealmap = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }
@@ -5686,19 +5345,7 @@ sharemap = {
                         }
                     }
                 }
-                variable_arithmetic_trigger = {
-                    custom_tooltip = DIPLOMATIC_RANGE
-                    export_to_variable = {
-                        variable_name = border_distance
-                        value = border_distance
-                        who = FROM
-                        with = ROOT
-                    }
-                    check_variable = {
-                        which = oko
-                        which = border_distance
-                    }
-                }
+                is_in_diplo_range = yes
             }
         }
     }

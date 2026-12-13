@@ -4,10 +4,10 @@ owner = PEA
 controller = PEA
 add_core = PEA
 
-capital = "Rmin"
+#capital = "Rmin"
 trade_goods = fish
 culture = umbri
-religion = theravada
+religion = orthodox
 
 hre = no
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -66,9 +69,9 @@ discovered_by = ottoman
 #}
 
 100.1.1 = {
-	set_key = { lhs = starting_rural_pop_1300 value = 14.634 }
+	set_key = { lhs = starting_rural_pop_1300 value = 76.634 }
 	set_key = { lhs = starting_urban_pop_1300 value = 21.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 17.258 }
+	set_key = { lhs = starting_rural_pop_1350 value = 89.258 }
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
 	set_key = { lhs = starting_rural_pop_1400 value = 5.404 }
 	set_key = { lhs = starting_urban_pop_1400 value = 19.000 }
@@ -88,6 +91,6 @@ discovered_by = ottoman
 	set_key = { lhs = starting_urban_pop_1750 value = 16.000 }
 	set_key = { lhs = starting_rural_pop_1800 value = 31.197 }
 	set_key = { lhs = starting_urban_pop_1800 value = 22.000 }
-	set_key = { lhs = starting_rural_pop_1850 value = 55.005 }
+	set_key = { lhs = starting_rural_pop_1850 value = 120.005 }
 	set_key = { lhs = starting_urban_pop_1850 value = 24.000 }
 }

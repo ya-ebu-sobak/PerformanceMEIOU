@@ -4,7 +4,7 @@ owner = GRA #Juan II of Castille
 controller = GRA
 add_core = GRA
 
-capital = "Crdoba"
+#capital = "Crdoba"
 trade_goods = olive
 culture = turdetani
 
@@ -27,6 +27,9 @@ set_key = { lhs = Infra_Irrigation value = 2 }
 #warehouse = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -35,10 +38,11 @@ discovered_by = ottoman
 450.1.1 = {
     add_province_triggered_modifier = land2x
 	# Commercial
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 1356.1.1 = {
 	set_province_flag = spanish_name
-	add_core = ENR
+	
 	add_permanent_province_modifier = {
 		name = "lordship_of_cordoba"
 		duration = -1

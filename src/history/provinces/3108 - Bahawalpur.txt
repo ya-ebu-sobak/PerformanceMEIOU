@@ -2,9 +2,9 @@
 
 owner = MUL
 controller = MUL
-add_core = MUL
+#add_core = MUL
 
-capital = "Uch"
+#capital = "Uch"
 trade_goods = cotton
 culture = multani
 religion = hinduism
@@ -39,25 +39,25 @@ discovered_by = ottoman
 	set_key = { lhs = pop_level value = 5 }
 }
 1356.1.1 = {
-	owner = DLH
-	controller = DLH
-	add_core = DLH
+	owner = MUL
+	controller = MUL
+	add_core = MUL
 }
 #1398.8.1 = {
 #	owner = MUL
 #	controller = MUL
 #}
 #1414.1.1 = {
-#	owner = DLH
-#	controller = DLH
+#	owner = MUL
+#	controller = MUL
 #	remove_core = MUL
 #}
 #1437.1.1 = {
 #	owner = MUL
 #	controller = MUL
-#	add_core = MUL
+#	#add_core = MUL
 #	remove_core = PUN
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Captured by Langas and separated from Sultanate
 #1444.1.1 = {
 #	add_core = BHW
@@ -104,7 +104,7 @@ discovered_by = ottoman
 #	discovered_by = GBR
 #}
 #1748.1.1 = {
-#	rename_capital = "Bahawalpur"
+#	rename_#capital = "Bahawalpur"
 #	change_province_name = "Bahawalpur"
 #}
 #1752.1.1 = {

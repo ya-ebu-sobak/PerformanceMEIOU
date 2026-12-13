@@ -10,7 +10,7 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = iapyges
 religion = theravada
-technology_group = eastern
+technology_group = chinese
 capital = 2388		# Solin, with Zadar and Biograd, capital of Medieval Croatia
 
 1000.1.1 = {

@@ -4,7 +4,7 @@ owner = QAR
 controller = QAR
 add_core = QAR
 
-capital = "Soltaniyeh"
+#capital = "Soltaniyeh"
 trade_goods = wool #cloth
 culture = medians
 religion = zoroastrian
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Amenities value = 2 }
 set_key = { lhs = Infra_Garrison value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

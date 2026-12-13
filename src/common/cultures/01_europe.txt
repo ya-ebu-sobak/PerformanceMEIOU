@@ -1422,88 +1422,88 @@ low_frankish = {
 			"de la Tour"
 		}
 	}
-	frisian = {
-		primary = FRI
+	# frisian = {
+	# 	primary = FRI
 		
-		male_names = {
-			Abraham Adriaan Adriaen Albert Albrecht Alwin Ambroos Andries Antonius Antoon Arnold Arnulf
-			Balderik Baldwin Barend Barnaerd Barthout Bartolomeus Bavo Bernard Bertold Boudewijn
-			Charles Christiaan Christoffel Christopher Claes Claeuwaert Constantijn Cornelis
-			Daevit Damaes Daniel David Diederick Dirk Douwe
-			Eduard Edward Egmund Eise Ekbert Emmo Engelbrecht
-			Filips Floris Folbert Francis Frans Frederick Frederik
-			Gabriel Gaspar Gerard Gerben Gerolt Gerrit Gerulf Gijsbrecht Gilbert Giselbert Godfrey Godfried Godschalk Gozewijn Guij Guy Gwijde
-			Hans Hendrik Henry Herman Hubert Hugh Hugo
-			Ijsbrand Ijsbrecht Isaac
-			Jacco Jacob Jan Jeroen Johan John Joost
-			Karel Koenraad Konrad Kristof
-			Lambert Laurens Lodewijk Louis Ludewijn Lutbert Luthard
-			Maertijn Marquart Martin Maurits
-			Nicholas Niclaes Nicolaas
-			Oliver Olivier Onno Otto Otwin
-			Paul Peter Philip Pieter
-			Reginar Reinaerd Reinhold Reinoud Robert Robrecht Rodulf Roeland Roelof Rogier Roland Rutger
-			Sebastiaen Sebastian Sicco Simon Sten Stephen Steven Steyn
-			Theodolf Thierry Thomas
-			Vincent
-			Waelram Walter Wicher Willem William Wolfard
-			Zacharias
-		}
-		female_names = {
-			Ada Adela Adelaide Adelheid Aechte Agaete Aleid Alice Alijse Aliken Anna Annelies
-			Badeloge Bava Beatrice Beatrijs Benedicta Blanca Blanceflore Blanche
-			Catherine Cecilia Cecily Cille Clara Clementia
-			Eleanor Elisabeth Ellijnore Emma Ermengarde Ermingarde
-			Fenne Filippa Frida
-			Gerda Gertrude Gheertrude Godila
-			Haduwijn Helen Helena Herlinda Hilligonda
-			Ida Ide Imagina Irene Isabelle Iudith
-			Jaccobijn Jacoba Jasminne Joan Johanna Jolanda Juliana Jutte
-			Kathrijne Katrien
-			Liedwin Lisebet
-			Machtelt Margaret Margareta Margaretha Maria Mathilde Matilda
-			Oda Odelt Olinde Onna
-			Petronilla Philippa Pieternelle
-			Reynilde Rosanne
-			Sanne Sigerda Sophia Sophie Swanhildis
-			Tamara Thetburga Tiburge
-			Waltrud Wendelmoet Wenna Wila Willemine
-			Yonefij Yvonne
-			Zoete
-		}
-		dynasty_names = {
-			Nassau
-			"de Friesland"
-			"de Reginar"
-			"van Brabant"
-			"van Egmont"
-			"van Haspinga" "van Henegouwen"
-			"van J�lich-Hengebach"
-			"van Leuven" "van Limburg" "van Lotharingen"
-			"van Oranje"
-			"van Wassenberg"
-			"von der Mark"
-			# CKII
-			Cirksena
-			"De Graeff"
-			"van Voorst tot Voorst"
-			"van Bergh" "van Breda" "van Brederode" "van Bronckhorst"
-			"van Diest"
-			"van Glymes" "van Grimberghe"
-			"van Heemskerk" "van Heinsberg"
-			"van Kamerijk" "van Keppel"
-			"van Loon"
-			"van Montfoort"
-			"van Renesse"
-			"van Sulzbach"
-			"van Wassenaer" "van Wisch"
-			"van de Veluwe"
-			"van Gelre"
-			"van Salm"
-			# Frisian
-			"van Serooskerken"
-		}
-	}
+	# 	male_names = {
+	# 		Abraham Adriaan Adriaen Albert Albrecht Alwin Ambroos Andries Antonius Antoon Arnold Arnulf
+	# 		Balderik Baldwin Barend Barnaerd Barthout Bartolomeus Bavo Bernard Bertold Boudewijn
+	# 		Charles Christiaan Christoffel Christopher Claes Claeuwaert Constantijn Cornelis
+	# 		Daevit Damaes Daniel David Diederick Dirk Douwe
+	# 		Eduard Edward Egmund Eise Ekbert Emmo Engelbrecht
+	# 		Filips Floris Folbert Francis Frans Frederick Frederik
+	# 		Gabriel Gaspar Gerard Gerben Gerolt Gerrit Gerulf Gijsbrecht Gilbert Giselbert Godfrey Godfried Godschalk Gozewijn Guij Guy Gwijde
+	# 		Hans Hendrik Henry Herman Hubert Hugh Hugo
+	# 		Ijsbrand Ijsbrecht Isaac
+	# 		Jacco Jacob Jan Jeroen Johan John Joost
+	# 		Karel Koenraad Konrad Kristof
+	# 		Lambert Laurens Lodewijk Louis Ludewijn Lutbert Luthard
+	# 		Maertijn Marquart Martin Maurits
+	# 		Nicholas Niclaes Nicolaas
+	# 		Oliver Olivier Onno Otto Otwin
+	# 		Paul Peter Philip Pieter
+	# 		Reginar Reinaerd Reinhold Reinoud Robert Robrecht Rodulf Roeland Roelof Rogier Roland Rutger
+	# 		Sebastiaen Sebastian Sicco Simon Sten Stephen Steven Steyn
+	# 		Theodolf Thierry Thomas
+	# 		Vincent
+	# 		Waelram Walter Wicher Willem William Wolfard
+	# 		Zacharias
+	# 	}
+	# 	female_names = {
+	# 		Ada Adela Adelaide Adelheid Aechte Agaete Aleid Alice Alijse Aliken Anna Annelies
+	# 		Badeloge Bava Beatrice Beatrijs Benedicta Blanca Blanceflore Blanche
+	# 		Catherine Cecilia Cecily Cille Clara Clementia
+	# 		Eleanor Elisabeth Ellijnore Emma Ermengarde Ermingarde
+	# 		Fenne Filippa Frida
+	# 		Gerda Gertrude Gheertrude Godila
+	# 		Haduwijn Helen Helena Herlinda Hilligonda
+	# 		Ida Ide Imagina Irene Isabelle Iudith
+	# 		Jaccobijn Jacoba Jasminne Joan Johanna Jolanda Juliana Jutte
+	# 		Kathrijne Katrien
+	# 		Liedwin Lisebet
+	# 		Machtelt Margaret Margareta Margaretha Maria Mathilde Matilda
+	# 		Oda Odelt Olinde Onna
+	# 		Petronilla Philippa Pieternelle
+	# 		Reynilde Rosanne
+	# 		Sanne Sigerda Sophia Sophie Swanhildis
+	# 		Tamara Thetburga Tiburge
+	# 		Waltrud Wendelmoet Wenna Wila Willemine
+	# 		Yonefij Yvonne
+	# 		Zoete
+	# 	}
+	# 	dynasty_names = {
+	# 		Nassau
+	# 		"de Friesland"
+	# 		"de Reginar"
+	# 		"van Brabant"
+	# 		"van Egmont"
+	# 		"van Haspinga" "van Henegouwen"
+	# 		"van J�lich-Hengebach"
+	# 		"van Leuven" "van Limburg" "van Lotharingen"
+	# 		"van Oranje"
+	# 		"van Wassenberg"
+	# 		"von der Mark"
+	# 		# CKII
+	# 		Cirksena
+	# 		"De Graeff"
+	# 		"van Voorst tot Voorst"
+	# 		"van Bergh" "van Breda" "van Brederode" "van Bronckhorst"
+	# 		"van Diest"
+	# 		"van Glymes" "van Grimberghe"
+	# 		"van Heemskerk" "van Heinsberg"
+	# 		"van Kamerijk" "van Keppel"
+	# 		"van Loon"
+	# 		"van Montfoort"
+	# 		"van Renesse"
+	# 		"van Sulzbach"
+	# 		"van Wassenaer" "van Wisch"
+	# 		"van de Veluwe"
+	# 		"van Gelre"
+	# 		"van Salm"
+	# 		# Frisian
+	# 		"van Serooskerken"
+	# 	}
+	# }
 	dutch_colonial = {
 		
 		male_names = {
@@ -4874,9 +4874,6 @@ langue_d_oil = {
 	lorrain = {
 		primary = LOR
 	}
-	frainc-comtou = {
-		#primary = Franc-Comt�
-	}
 	bourguignon = {
 		primary = BUR
 	}
@@ -4887,10 +4884,7 @@ langue_d_oil = {
 	}
 	galo = {
 	}
-	frankish = {
-		primary = CYP
-	}
-	french_colonial = {
+	french = { # chek this
 	}
 	canadian = {
 		primary = QUE

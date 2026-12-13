@@ -4,7 +4,7 @@ owner = CBC
 controller = CBC
 add_core = CBC
 
-capital = "Kuélap"
+#capital = "Kuélap"
 trade_goods = cotton
 culture = chachapoyan
 religion = inti

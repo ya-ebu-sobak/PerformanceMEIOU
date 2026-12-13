@@ -4,7 +4,7 @@ owner = TEO
 controller = TEO
 add_core = TEO
 
-capital = "Teotitlan"
+#capital = "Teotitlan"
 trade_goods = cotton #carpet
 culture = cuicatec
 religion = nahuatl

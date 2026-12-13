@@ -1,0 +1,1487 @@
+namespace = fehaf
+
+country_event = {
+    id = fehaf.2 # desert communications
+    title = fehaf.2.t
+    desc = fehaf.2.d
+    picture = arab_caravan
+    is_triggered_only = yes
+
+    trigger = {
+        is_year = 1365
+        has_country_flag = carthage
+        num_of_owned_provinces_with = {
+            region = central_maghreb_region
+            NOT = {
+                has_port = yes
+            }
+            value = 10
+        }
+        NOT = {
+            has_country_flag = desert_communications
+        }
+    }
+
+    option = { # build up emporiums
+        name = fehaf.2.a
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        region = central_maghreb_region
+                        region = west_maghreb_region
+                    }
+					NOT = {
+						has_port = yes
+					}
+                }
+                add_province_modifier = {
+                    name = punic_emporiums
+                    duration = -1
+                }
+            }
+        }
+        custom_tooltip = punic_emporiums_tt
+        add_adm_power = -200
+        set_country_flag = desert_communications
+    }
+
+    option = { # hire the locals officially
+        name = fehaf.2.b
+        trigger = {
+            OR = {
+                accepted_culture = numidian
+                accepted_culture = mauretanian
+            }
+        }
+        highlight = yes
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        region = central_maghreb_region
+                        region = west_maghreb_region
+                    }
+					NOT = {
+						has_port = yes
+					}
+                }
+                add_province_modifier = {
+                    name = local_terrain_specialists
+                    duration = -1
+                }
+            }
+        }
+        custom_tooltip = local_terrain_specialists_tt
+        add_dip_power = -100
+        set_country_flag = desert_communications
+    }
+
+    option = { # hire the locals officially(not available)
+        name = fehaf.2.f
+        trigger = {
+            NOT = {
+                OR = {
+                    accepted_culture = numidian
+                    accepted_culture = mauretanian
+                }
+            }
+        }
+        country_event = {
+            id = fehaf.2
+            days = 1
+        }
+        custom_tooltip = needs_accepted_numidian_or_mauretanian
+    }
+
+    option = { # plan long-term infrastructure projects
+        name = fehaf.2.c
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        region = central_maghreb_region
+                        region = west_maghreb_region
+                    }
+                }
+                add_province_modifier = {
+                    name = local_infra_investments
+                    duration = 36500
+                }
+            }
+        }
+        custom_tooltip = local_infra_investments_tt
+        add_adm_power = -100
+        set_country_flag = desert_communications
+    }
+
+    option = { # its fine as it is
+        name = fehaf.2.e
+        set_country_flag = desert_communications
+    }
+}
+
+country_event = {
+    id = fehaf.3 # privileged cities
+    title = fehaf.3.t
+    desc = fehaf.3.d
+    picture = TRADING_PORT_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = { # give extensive privileges to cities to foster their growth
+        name = fehaf.3.a
+        add_absolutism = -10
+        add_dip_power = -150
+        every_owned_province = {
+            limit = {
+                OR = {
+                    province_id = 351
+                    province_id = 2863
+                    province_id = 350
+                    province_id = 353
+                    province_id = 2867
+                    province_id = 2868
+                    province_id = 340
+                    province_id = 354
+                }
+            }
+            add_province_modifier = {
+                name = privileged_city
+                duration = -1
+            }
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=20 }
+    }
+
+    option = { # small concessions are enough for prosperity
+        name = fehaf.3.b
+        add_dip_power = -50
+        every_owned_province = {
+            limit = {
+                OR = {
+                    province_id = 351
+                    province_id = 2863
+                    province_id = 350
+                    province_id = 353
+                    province_id = 2867
+                    province_id = 2868
+                    province_id = 340
+                    province_id = 354
+                }
+            }
+            add_province_modifier = {
+                name = light_privileges # bad name, shouldnt be used in loc
+                duration = -1
+            }
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=10 }
+    }
+
+    option = { # their rights are already extensive enough
+        name = fehaf.3.c
+    }
+}
+
+country_event = {
+	id = fehaf.4 # massalia recognizes our sphere of influence
+	title = fehaf.4.t
+	desc = fehaf.4.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+
+}
+
+country_event = {
+	id = fehaf.5 # massalia denounces our claim on western mediterranean
+	title = fehaf.5.t
+	desc = fehaf.5.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+
+}
+
+country_event = {
+    id = fehaf.6 # improving mahdia 2868
+    title = fehaf.6.t
+    desc = fehaf.6.d
+    picture = TRADING_PORT_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = { # make a military wharf(better military wharf)
+        name = fehaf.6.a
+        2868 = {
+            add_permanent_province_modifier = {
+                name = military_wharf
+                duration = -1
+            }
+            hidden_effect = {
+                set_province_flag = TN_Harbour_Important
+                set_province_flag = TN_Natural_Minor
+            }
+            NaturalFeaturesHelper = yes
+            custom_tooltip = gain_natural_harbour_important_tt
+            custom_tooltip = gain_natural_features_minor_tt
+            change_key = { lhs = Infra_Wealth value = 150 }
+            Public_ChangeClassWealthVal = { class=RE type=value inp=100 }
+        }
+        add_mil_power = -50
+        add_treasury = -250
+        highlight = yes
+		goto = 2868
+    }
+
+    option = { # improve the port
+        name = fehaf.6.b
+        2868 = {
+            hidden_effect = {
+                set_province_flag = TN_Harbour_Important
+                set_province_flag = TN_Natural_Important
+            }
+            NaturalFeaturesHelper = yes
+            custom_tooltip = gain_natural_harbour_important_tt
+            custom_tooltip = gain_natural_features_important_tt
+            change_key = { lhs = Infra_Wealth value = 150 }
+            Public_ChangeClassWealthVal = { class=RE type=value inp=100 }
+        }
+        add_adm_power = -50
+        add_treasury = -250
+		goto = 2868
+    }
+}
+
+country_event = {
+    id = fehaf.7 # improving 353 hadrumetum
+    title = fehaf.7.t
+    desc = fehaf.7.d
+    picture = HARBOUR_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = { # make a port(better port)
+        name = fehaf.7.a
+        353 = {
+            hidden_effect = {
+                set_province_flag = TN_Harbour_Major
+                set_province_flag = TN_Natural_Major
+            }
+            NaturalFeaturesHelper = yes
+            custom_tooltip = gain_natural_harbour_major_tt
+            custom_tooltip = gain_natural_features_major_tt
+            change_key = { lhs = Infra_Wealth value = 150 }
+            Public_ChangeClassWealthVal = { class=RE type=value inp=100 }
+        }
+        add_mil_power = -50
+        add_treasury = -250
+        highlight = yes
+		goto = 353
+    }
+
+    option = { # make a military wharf
+        name = fehaf.7.b
+        353 = {
+            add_permanent_province_modifier = {
+                name = military_wharf
+                duration = -1
+            }
+            hidden_effect = {
+                set_province_flag = TN_Harbour_Important
+                set_province_flag = TN_Natural_Important
+            }
+            NaturalFeaturesHelper = yes
+            custom_tooltip = gain_natural_harbour_important_tt
+            custom_tooltip = gain_natural_features_important_tt
+            change_key = { lhs = Infra_Wealth value = 150 }
+            Public_ChangeClassWealthVal = { class=RE type=value inp=100 }
+        }
+        add_mil_power = -50
+        add_treasury = -250
+		goto = 353
+    }
+}
+
+country_event = {
+    id = fehaf.8 # relations with iberians
+    title = fehaf.8.t
+    desc = fehaf.8.d
+    picture = FORT_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = { # give privileges to cities
+		trigger = {
+			Rights_BGGov4Has = yes
+		}
+        name = fehaf.8.a
+        set_country_flag = iberia_policy_cities
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    superregion = iberia_superregion
+                    check_key = { lhs = RE_Total value = 0.001 }
+                }
+                add_province_modifier = {
+                    name = privileged_city
+                    duration = -1
+                }
+            }
+        }
+        custom_tooltip = iberian_cities
+        add_dip_power = -200
+    }
+
+    option = { # secure the loyalty of the tribes
+        name = fehaf.8.b
+        set_country_flag = iberia_policy_tribes
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    superregion = iberia_superregion
+                    NOT = {
+                        has_port = yes
+                    }
+                }
+                add_province_modifier = {
+                    name = loyal_tribes
+                    duration = -1
+                }
+            }
+        }
+        custom_tooltip = iberian_tribes
+        add_dip_power = -100
+        add_adm_power = -50
+    }
+
+    option = { # foster hybrid culture
+        name = fehaf.8.c
+        set_country_flag = iberia_policy_culture
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    superregion = iberia_superregion
+                    NOT = { culture_group = owner }
+                }
+                add_province_modifier = {
+                    name = ibero_punism
+                    duration = -1
+                }
+            }
+        }
+        custom_tooltip = ibero_punism_tt
+        add_dip_power = 50
+    }
+
+    option = { # extract resources
+        name = fehaf.8.e
+        set_country_flag = iberia_policy_extraction
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    superregion = iberia_superregion
+                }
+                add_province_modifier = {
+                    name = extraction_economy
+                    duration = -1
+                }
+            }
+        }
+        custom_tooltip = extraction_economy_tt
+        add_adm_power = -150
+    }
+
+    option = { # its fine as it is
+        name = fehaf.8.f
+        add_stability = 1
+    }
+}
+
+province_event = {
+    id = fehaf.9 # destruction of mahdian military wharf (for invader)
+    title = fehaf.9.t
+    desc = fehaf.9.d
+    picture = BURNING_CITY_eventPicture
+    is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+
+	trigger = {
+		2868 = {
+			has_province_modifier = military_wharf
+			NOT = {
+				controlled_by = owner
+			}
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			owner = {
+				country_event = {
+					id = fehaf.10
+				}
+			}
+		}
+	}
+
+	option = {
+		name = fehaf.9.a # a great victory!
+		add_prestige = 20
+		remove_province_modifier = military_wharf
+	}
+}
+
+country_event = {
+    id = fehaf.10 # destruction of mahdian military wharf (for carthage)
+    title = fehaf.10.t
+    desc = fehaf.10.d
+    picture = BURNING_CITY_eventPicture
+    is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = fehaf.10.a # this is a disaster!
+		add_prestige = -20
+		add_republican_tradition = -5
+		add_legitimacy = -5
+		2868 = {
+			remove_province_modifier = military_wharf
+		}
+	}
+}
+
+province_event = {
+    id = fehaf.11 # destruction of hadrumetum military wharf (for invader)
+    title = fehaf.11.t
+    desc = fehaf.11.d
+    picture = BURNING_CITY_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+	major = yes
+
+    trigger = {
+        353 = {
+            has_province_modifier = military_wharf
+            NOT = {
+                controlled_by = owner
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            owner = {
+                country_event = {
+                    id = fehaf.12
+                }
+            }
+        }
+    }
+
+    option = {
+        name = fehaf.11.a # a great victory!
+        add_prestige = 20
+        remove_province_modifier = military_wharf
+    }
+}
+
+country_event = {
+    id = fehaf.12 # destruction of hadrumetum military wharf (for carthage)
+    title = fehaf.12.t
+    desc = fehaf.12.d
+    picture = BURNING_CITY_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = fehaf.12.a # this is a disaster!
+        add_prestige = -20
+        add_republican_tradition = -5
+        add_legitimacy = -5
+        353 = {
+            remove_province_modifier = military_wharf
+        }
+    }
+}
+
+country_event = {
+    id = fehaf.13 # hidden effect to remove the ibero-punic modifier from converted provinces
+    title = fehaf.12.t
+    desc = fehaf.12.d
+    picture = BURNING_CITY_eventPicture
+    is_triggered_only = yes
+	hidden = yes
+
+	trigger = {
+		has_country_flag = carthage
+		any_owned_province = {
+			has_province_modifier = ibero_punism
+			culture_group = owner
+		}
+	}
+
+	option = {
+		name = 123
+		every_owned_province = {
+			limit = {
+				has_province_modifier = ibero_punism
+				culture_group = owner
+			}
+			remove_province_modifier = ibero_punism
+		}
+	}
+}
+
+country_event = {
+    id = fehaf.14 # hidden effect to remove the loyal tribes modifier
+    title = fehaf.12.t
+    desc = fehaf.12.d
+    picture = BURNING_CITY_eventPicture
+    is_triggered_only = yes
+	hidden = yes
+
+	trigger = {
+		has_country_flag = carthage
+		any_owned_province = {
+			has_province_modifier = loyal_tribes
+			NOT = {check_key = { lhs = Prov_TRPow value = 30 }}
+		}
+	}
+
+	option = {
+		name = 123
+		every_owned_province = {
+			limit = {
+				has_province_modifier = loyal_tribes
+				NOT = {check_key = { lhs = Prov_TRPow value = 30 }}
+			}
+			remove_province_modifier = loyal_tribes
+		}
+	}
+}
+
+country_event = {
+    id = fehaf.15 # apply iberian policy to newly acquired provinces
+    title = fehaf.12.t
+    desc = fehaf.12.d
+    picture = BURNING_CITY_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+
+    trigger = {
+        has_country_flag = carthage
+        OR = {
+            has_country_flag = iberia_policy_cities
+            has_country_flag = iberia_policy_tribes
+            has_country_flag = iberia_policy_culture
+            has_country_flag = iberia_policy_extraction
+        }
+        any_owned_province = {
+            superregion = iberia_superregion
+            NOT = {
+                OR = {
+                    has_province_modifier = privileged_city
+                    has_province_modifier = loyal_tribes
+                    has_province_modifier = ibero_punism
+                    has_province_modifier = extraction_economy
+                }
+            }
+        }
+    }
+
+    option = {
+        name = 123
+        if = {
+            limit = {
+                has_country_flag = iberia_policy_cities
+            }
+            every_owned_province = {
+                limit = {
+                    superregion = iberia_superregion
+                    check_key = { lhs = RE_Total value = 0.001 }
+                    NOT = { has_province_modifier = privileged_city }
+                }
+                add_province_modifier = {
+                    name = privileged_city
+                    duration = -1
+                }
+            }
+        }
+        if = {
+            limit = {
+                has_country_flag = iberia_policy_tribes
+            }
+            every_owned_province = {
+                limit = {
+                    superregion = iberia_superregion
+                    NOT = { has_port = yes }
+                    NOT = { has_province_modifier = loyal_tribes }
+                    check_key = { lhs = Prov_TRPow value = 30 }
+                }
+                add_province_modifier = {
+                    name = loyal_tribes
+                    duration = -1
+                }
+            }
+        }
+        if = {
+            limit = {
+                has_country_flag = iberia_policy_culture
+            }
+            every_owned_province = {
+                limit = {
+                    superregion = iberia_superregion
+                    NOT = { culture_group = owner }
+                    NOT = { has_province_modifier = ibero_punism }
+                }
+                add_province_modifier = {
+                    name = ibero_punism
+                    duration = -1
+                }
+            }
+        }
+        if = {
+            limit = {
+                has_country_flag = iberia_policy_extraction
+            }
+            every_owned_province = {
+                limit = {
+                    superregion = iberia_superregion
+                    NOT = { has_province_modifier = extraction_economy }
+                }
+                add_province_modifier = {
+                    name = extraction_economy
+                    duration = -1
+                }
+            }
+        }
+        if = {
+            limit = {
+                mission_completed = iberian_outposts
+            }
+            iberia_superregion = {
+                limit = {
+                    OR = {
+                        owned_by = ROOT
+                        owner = {
+                            is_subject_of = ROOT
+                        }
+                    }
+                }
+                add_province_modifier = {
+                    name = "iberian_prosperity"
+                    duration = -1
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = fehaf.16 # remove city privileges when urban governance is no longer dictated by burghers
+    title = fehaf.16.t
+    desc = fehaf.16.d
+    picture = ECONOMY_eventPicture
+    is_triggered_only = yes
+	fire_only_once = yes
+
+    trigger = {
+        has_country_flag = carthage
+        any_owned_province = {
+            OR = {
+                has_province_modifier = privileged_city
+                has_province_modifier = light_privileges
+            }
+        }
+		NOT = {Rights_BGGov3HasGreater = yes}
+    }
+
+    option = {
+        name = fehaf.16.a
+        every_owned_province = {
+            remove_province_modifier = privileged_city
+			remove_province_modifier = light_privileges
+        }
+		clr_country_flag = iberia_policy_cities
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=-10 }
+		add_absolutism = 5
+    }
+}
+
+country_event = {
+    id = fehaf.17 # iberian qart hadasht grows
+    title = fehaf.17.t
+    desc = fehaf.17.d
+    picture = HARBOUR_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = { # focus on extracting resources around the city
+        name = fehaf.17.a
+        221 = {
+            add_province_modifier = {
+                name = resource_based_carthage
+                duration = -1
+            }
+        }
+        add_adm_power = -50
+        goto = 221
+    }
+
+    option = { # prioritize it as a trade hub of iberian trade
+        name = fehaf.17.b
+        221 = {
+            add_province_modifier = {
+                name = trade_based_carthage
+                duration = -1
+            }
+        }
+        add_dip_power = -50
+        goto = 221
+    }
+
+    option = { # build it up as a fortress, military shipyard and military base for our operations in iberia
+        name = fehaf.17.c
+        221 = {
+            add_province_modifier = {
+                name = military_carthage
+                duration = -1
+            }
+        }
+        add_mil_power = -50
+        goto = 221
+    }
+
+    option = { # develop illiberi instead
+        name = fehaf.17.e
+        223 = {
+            hidden_effect = {
+                set_province_flag = TN_Harbour_Major
+                set_province_flag = TN_Natural_Major
+                clr_province_flag = Natural_Important
+            }
+            NaturalFeaturesHelper = yes
+            custom_tooltip = gain_natural_harbour_major_tt
+            custom_tooltip = gain_natural_features_major_tt
+            add_province_modifier = {
+                name = illiberi_port
+                duration = -1
+            }
+        }
+        add_adm_power = -25
+        add_dip_power = -25
+        add_mil_power = -25
+        goto = 223
+    }
+}
+
+country_event = {
+    id = fehaf.18 # industrialising the elephant hunt
+    title = fehaf.18.t
+    desc = fehaf.18.d
+    picture = INDIANREN_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        is_year = 1361
+        has_institution = Banking
+        num_of_owned_provinces_with = {
+            OR = {
+                region = west_maghreb_region
+                region = central_maghreb_region
+                region = east_maghreb_region
+            }
+            NOT = {
+                has_port = yes
+            }
+            value = 15
+        }
+    }
+
+    option = { # squeeze it all at any cost
+        name = fehaf.18.a
+        hidden_effect = {
+            every_province = {
+                limit = {
+                    OR = {
+                        region = west_maghreb_region
+                        region = central_maghreb_region
+                        region = east_maghreb_region
+                    }
+                    NOT = {
+                        has_port = yes
+                    }
+                }
+                add_permanent_province_modifier = {
+                    name = ivory_hunt
+                    duration = -1
+                }
+            }
+        }
+        custom_tooltip = ivory_hunt_tt
+    }
+
+    option = { # just invest into suitable infrastructure to reduce risks
+        name = fehaf.18.b
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        region = west_maghreb_region
+                        region = central_maghreb_region
+                        region = east_maghreb_region
+                    }
+                    NOT = {
+                        has_port = yes
+                    }
+                }
+                add_permanent_province_modifier = {
+                    name = limited_ivory_hunt
+                    duration = -1
+                }
+            }
+        }
+        custom_tooltip = limited_ivory_hunt_tt
+    }
+
+    option = { # leave it as it is, we cant risk losing elephants
+        name = fehaf.18.c
+    }
+}
+
+country_event = {
+    id = fehaf.19 # AAA decides to kill elephants
+    title = fehaf.18.t
+    desc = fehaf.18.d
+    picture = TRADING_PORT_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        NOT = {
+            any_province = {
+                has_province_modifier = elephants_extinct
+            }
+        }
+        is_year = 1500
+        tag = AAA
+    }
+
+    option = { # kill
+        name = 123
+        ai_chance = {
+            modifier = {
+                factor = 40
+                any_province = { has_province_modifier = ivory_hunt }
+            }
+            modifier = {
+                factor = 10
+                NOT = {
+                    OR = {
+                        any_province = { has_province_modifier = limited_ivory_hunt }
+                        any_province = { has_province_modifier = ivory_hunt }
+                    }
+                }
+            }
+            modifier = {
+                factor = 20
+                any_province = { has_province_modifier = limited_ivory_hunt }
+            }
+        }
+        every_country = {
+            limit = {
+                any_province = {
+                    OR = {
+                        superregion = france_superregion
+                        superregion = iberia_superregion
+                        superregion = italy_superregion
+                        region = egypt_region
+                    }
+                }
+            }
+            country_event = {
+                id = fehaf.20
+            }
+        }
+        every_province = {
+            limit = {
+                OR = {
+                    region = west_maghreb_region
+                    region = central_maghreb_region
+                    region = east_maghreb_region
+                }
+                NOT = {
+                    has_port = yes
+                }
+            }
+            remove_province_modifier = ivory_hunt
+            remove_province_modifier = limited_ivory_hunt
+            add_permanent_province_modifier = {
+                name = elephants_extinct
+                duration = -1
+            }
+        }
+    }
+
+    option = { # no kill
+        name = 123
+        ai_chance = {
+            modifier = {
+                factor = 60
+                any_province = { has_province_modifier = ivory_hunt }
+            }
+            modifier = {
+                factor = 80
+                any_province = { has_province_modifier = limited_ivory_hunt }
+            }
+            modifier = {
+                factor = 90
+                NOT = {
+                    OR = {
+                        any_province = { has_province_modifier = limited_ivory_hunt }
+                        any_province = { has_province_modifier = ivory_hunt }
+                    }
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = fehaf.20 # elephants are ded rip
+    title = fehaf.20.t
+    desc = fehaf.20.d
+    picture = ACCUSATION_eventPicture
+    is_triggered_only = yes
+
+    option = { #but... the ivory?
+        name = fehaf.20.a
+    }
+}
+
+country_event = {
+    id = fehaf.21 # cessetani defy carthage
+    title = fehaf.21.t
+    desc = fehaf.21.d
+    picture = romuva_army
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    trigger = {
+        # subject close to cessetani
+        tag = BLE
+        any_country = {
+            has_country_flag = carthage
+            num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                value = 1
+                is_neighbor_of = ROOT
+            }
+        }
+    }
+
+    option = { # we shall not bow!
+        name = fehaf.20.a
+        add_prestige = 30
+        every_country = {
+            limit = {
+                has_country_flag = carthage
+            }
+            country_event = {
+                id = fehaf.22
+                days = 15
+            }
+        }
+    }
+
+    option = { # they're too strong...
+        name = fehaf.20.b
+    }
+}
+
+country_event = {
+    id = fehaf.22 # cessetani defy us!
+    title = fehaf.22.t
+    desc = fehaf.22.d
+    picture = NOBLE_ESTATE_DEMANDS_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    option = {
+        name = fehaf.22.a # damned savages!
+        add_prestige = -15
+    }
+
+    option = {
+        name = fehab.22.b # we shall teach them a lesson
+        add_opinion = {
+            who = BLE
+            modifier = 123
+        }
+    }
+
+}
+
+country_event = {
+    id = fehaf.23 # ports of Gader Masasili
+    title = fehaf.23.t
+    desc = fehaf.23.d
+    picture = NOBLE_ESTATE_DEMANDS_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+}
+
+country_event = {
+    id = fehaf.24 # question of mauretania
+    title = fehaf.24.t
+    desc = fehaf.24.d
+    picture = arab_caravan
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = { # we'll protect them as our sphere of influence
+        name = fehaf.24.a
+        reverse_add_opinion = {
+            who = FEZ
+            modifier = protecting
+        }
+        add_opinion = {
+            who = FEZ
+            modifier = protecting
+        }
+        add_dip_power = 50
+    }
+
+    option = { # we can just conquer them
+        name = fehaf.24.b
+        if = {
+            limit = {
+                FEZ = {
+                    NOT = {
+                        is_subject_of = ROOT
+                    }
+                }
+            }
+            west_maghreb_region = {
+                add_permanent_claim = ROOT
+            }
+            reverse_add_opinion = {
+                who = FEZ
+                modifier = opportunistic
+            }
+            add_mil_power = 50
+        }
+        if = {
+            limit = {
+                FEZ = {
+                    is_subject_of = ROOT
+                }
+            }
+            inherit = FEZ
+            Stab_Subtract50Percent = yes
+            add_adm_power = -50
+            add_dip_power = -50
+            add_mil_power = -50
+            every_subject_country = {
+                add_liberty_desire = 75
+            }
+        }
+    }
+}
+
+country_event = {
+    id = fehaf.25 # question of massalia
+    title = fehaf.25.t
+    desc = fehaf.25.d
+    picture = TRADING_POST_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = fehaf.25.a # trade is paramount
+        reverse_add_opinion = {
+            who = PRO
+            modifier = trade_agreements
+        }
+        add_opinion = {
+            who = PRO
+            modifier = trade_agreements
+        }
+        add_dip_power = 50
+        Public_ChangePowerbrokerLoyaltyTooltipProv = {
+            Powerbroker = BG
+            Amount = 10
+        }
+        add_country_modifier = {
+            name = successful_diplomacy
+            duration = 9125
+        }
+    }
+
+    option = {
+        name = fehaf.25.b # their position is too valuable
+        PRO = {
+            every_owned_province = {
+                add_permanent_claim = ROOT
+            }
+        }
+        if = {
+            limit = {
+                has_guaranteed = PRO
+            }
+            remove_guarantee = PRO
+        }
+        if = {
+            limit = {
+                alliance_with = PRO
+            }
+            break_alliance = PRO
+        }
+        add_mil_power = 50
+        add_republican_tradition = -5
+        reverse_add_opinion = {
+            who = PRO
+            modifier = opportunistic
+        }
+        add_opinion = {
+            who = PRO
+            modifier = opportunistic
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = {
+            Powerbroker = BG
+            Amount = -25
+        }
+        Stab_Subtract50Percent = yes
+    }
+}
+
+country_event = {
+    id = fehaf.26 # question of gallia
+    title = fehaf.26.t
+    desc = fehaf.26.d
+    picture = romuva_army
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = fehaf.26.a # we can just trade
+        every_country = {
+            limit = {
+                capital_scope = {
+                    superregion = france_superregion
+                }
+            }
+            reverse_add_opinion = {
+                who = ROOT
+                modifier = trade_agreements
+            }
+            add_opinion = {
+                who = ROOT
+                modifier = trade_agreements
+            }
+        }
+        add_country_modifier = {
+            name = successful_diplomacy
+            duration = 9125
+        }
+        add_dip_power = 50
+    }
+
+    option = {
+        name = fehaf.26.b # they will bow
+        france_superregion = {
+            add_permanent_claim = ROOT
+        }
+        add_mil_power = 50
+    }
+}
+
+country_event = {
+    id = fehaf.27 # the future of carthage
+    title = fehaf.27.t
+    desc = fehaf.27.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+    major = yes
+
+    immediate = {
+        hidden_effect = {
+            add_country_modifier = {
+                name = needs_reforms
+                duration = 10
+                hidden = yes
+            }
+        }
+    }
+
+    option = {
+        name = fehaf.27.a # current path is just fine
+        custom_tooltip = carthage_new_ideas_later
+        add_stability = 1
+        add_adm_power = 100
+        add_dip_power = 100
+        add_mil_power = 100
+        add_republican_tradition = 10
+        set_country_flag = stable_carthage
+    }
+
+    option = {
+        name = fehaf.27.b # expanding the rights of people will be beneficial
+        custom_tooltip = carthage_new_ideas_later
+        add_government_reform = Pol_Assembly3
+        add_government_reform = Pol_Mandate2
+        add_stability = -1
+        set_country_flag = democratic_carthage
+        override_country_name = HAF_DEMOCRACY
+    }
+
+    option = {
+        name = fehaf.27.c # only the iron fist can handle the issues at hand
+        custom_tooltip = carthage_new_ideas_later
+        set_country_flag = autocratic_carthage
+        add_stability = -1
+        add_adm_power = -50
+        add_dip_power = -50
+        add_mil_power = -50
+        custom_tooltip = carthage_monarchy
+        add_government_reform = Pol_ExtraPowers2
+        add_government_reform = Pol_TermOfOffice1
+        every_subject_country = {
+            add_liberty_desire = 50
+        }
+        country_event = {
+            id = fehaf.29
+            days = 90
+        }
+    }
+}
+
+country_event = {
+    id = fehaf.28 # carthaginian dictatorship
+    title = fehaf.28.t
+    desc = fehaf.28.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            add_country_modifier = {
+                name = needs_reforms
+                duration = 3
+                hidden = yes
+            }
+        }
+    }
+
+    trigger = {
+        had_country_flag = {
+            flag = autocratic_carthage
+            days = 3650
+        }
+        NOT = {
+            OR = {
+                has_country_flag = carthage_dictatorship
+                has_country_flag = carthage_monarchy
+            }
+        }
+    }
+
+    option = {
+        name = fehaf.28.a # keep it a dictatorship
+        set_country_flag = carthage_dictatorship
+        custom_tooltip = carthage_new_ideas_later
+        override_country_name = HAF_DICTATORSHIP
+    }
+
+    option = {
+        name = fehaf.28.b # crown the ruler officially
+        set_country_flag = carthage_monarchy
+        Pol_ChangeGovMonarchy = { Succession=1 Assembly=1 }
+        custom_tooltip = carthage_new_ideas_later
+        override_country_name = HAF_MONARCHY
+    }
+
+    option = {
+        name = fehaf.28.c # postpone the decision
+        clr_country_flag = autocratic_carthage
+        add_prestige = -10
+    }
+
+    after = {
+        set_country_flag = autocratic_carthage
+    }
+}
+
+country_event = {
+    id = fehaf.29 # carthaginian subjects
+    title = fehaf.29.t
+    desc = fehaf.29.d
+    picture = NOBLE_ESTATE_DEMANDS_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = fehaf.29.a # demand their submission
+        every_subject_country = {
+            limit = {
+                NOT = {
+                    OR = {
+                        capital_scope = {
+                            continent = north_america
+                        }
+                        capital_scope = {
+                            continent = south_america
+                        }
+                    }
+                }
+            }
+            country_event = {
+                id = fehaf.30
+                days = 15
+            }
+        }
+        add_absolutism = 5
+    }
+
+    option = {
+        name = fehaf.29.b # we cant risk our stability
+        add_prestige = -25
+        add_absolutism = -5
+    }
+}
+
+country_event = {
+    id = fehaf.30 # demand of $FROM$
+    title = fehaf.30.t
+    desc = fehaf.30.d
+    picture = OVEREXTENSION_eventPicture
+    is_triggered_only = yes
+
+    option = {
+        name = fehaf.30.a # Submit
+        ai_chance = {
+            factor = 100
+
+            # Liberty desire
+            modifier = {
+                factor = 0.8
+                liberty_desire = 50
+                NOT = { liberty_desire = 75 }
+            }
+            modifier = {
+                factor = 0
+                liberty_desire = 75
+            }
+            modifier = {
+                factor = 1000
+                NOT = {
+                    liberty_desire = 40
+                }
+            }
+
+            # Total development
+            modifier = {
+                factor = 0.5
+                total_development = 200
+            }
+
+            # Tributary states are less willing to submit
+            modifier = {
+                factor = 0.5
+                is_subject_of_type = tributary_state
+            }
+        }
+
+        FROM = {
+            inherit = ROOT
+        }
+    }
+
+    option = {
+        name = fehaf.30.b # Refuse
+        ai_chance = {
+            factor = 100
+
+            # Liberty desire
+            modifier = {
+                factor = 1.2
+                liberty_desire = 50
+                NOT = { liberty_desire = 75 }
+            }
+            modifier = {
+                factor = 1.4
+                liberty_desire = 75
+            }
+        }
+
+        overlord = {
+            free_vassal = ROOT
+            country_event = {
+                id = fehaf.31
+                days = 15
+            }
+        }
+    }
+}
+
+country_event = { # $FROM$ refuses
+    id = fehaf.31
+    title = fehaf.31.t
+    desc = fehaf.31.d
+    picture = NOBLE_ESTATE_DEMANDS_eventPicture
+    is_triggered_only = yes
+
+    option = {
+        name = fehaf.31.a # traitors!
+        declare_war_with_cb = {
+            who = FROM
+            casus_belli = cb_annex
+        }
+    }
+}
+
+# country_event = {
+#     id = fehaf.24 # rome attacks sicily
+#     title = fehaf.24.t
+#     desc = fehaf.24.d
+#     picture = CONQUEST_eventPicture
+#     is_triggered_only = yes
+#     major = yes
+
+#     trigger = {
+#         has_country_flag = carthage
+#         OR = {
+#             any_owned_province = {
+#                 region = sicily_region
+#             }
+#             any_province = {
+#                 owner = {
+#                     is_subject_of = FROM
+#                 }
+#                 region = sicily_region
+#             }
+#         }
+#         ROM = {
+#             is_in_war = {
+#                 attacker_leader = ROM
+#                 defender_leader = SIC
+#             }
+#         }
+#         NOT = {
+#             OR = {
+#                 war_with = SIC
+#                 war_with = ROM
+#             }
+#         }
+#     }
+
+#     option = { # intervene immediately!
+
+#     }
+# }

@@ -40,18 +40,6 @@ revolutionary_rebels = {
 			}
 		}
 		modifier = {
-			factor = 2
-			is_year = 1700
-		}
-		modifier = {
-			factor = 2
-			is_year = 1740
-		}
-		modifier = {
-			factor = 2
-			is_year = 1780
-		}
-		modifier = {
 			factor = 0.05
 			is_overseas = yes
 		}
@@ -60,24 +48,11 @@ revolutionary_rebels = {
 			NOT = { is_year = 1600 }
 		}
 		modifier = {
-			factor = 10
-			has_revolution_in_province = yes
-		}
-		modifier = {
 			factor = 0.5
 			owner = {
 				has_disaster = aspiration_for_liberty
 			}
 		}
-		modifier = {
-			factor = 50
-			owner = { has_disaster = revolution }
-		}
-		modifier = {
-			factor = 50
-			owner = { has_disaster = french_revolution }
-		}
-		
 		modifier = {
 			factor = 0.25
 			owner = {
@@ -125,6 +100,31 @@ revolutionary_rebels = {
 					superregion = east_india_superregion
 				}
 			}
+		}
+		
+		modifier = {
+			factor = 2
+			is_year = 1700
+		}
+		modifier = {
+			factor = 2
+			is_year = 1740
+		}
+		modifier = {
+			factor = 2
+			is_year = 1780
+		}
+		modifier = {
+			factor = 10
+			has_revolution_in_province = yes
+		}
+		modifier = {
+			factor = 50
+			owner = { has_disaster = revolution }
+		}
+		modifier = {
+			factor = 50
+			owner = { has_disaster = french_revolution }
 		}
 		# revolutionary_organizing doesn't exist anywhere else
 		# modifier = {

@@ -4,7 +4,7 @@ owner = CRN
 controller = CRN
 add_core = CRN
 
-capital = "Exeter"
+#capital = "Exeter"
 trade_goods = livestock
 culture = britannic
 religion = theravada
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Harbourage value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -33,6 +36,7 @@ discovered_by = byzantine
 	set_province_flag = TN_Port
 	
 	set_province_flag = tin
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1453.1.1 = {
 #	unrest = 5
@@ -88,7 +92,7 @@ discovered_by = byzantine
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 115.071 }
 	set_key = { lhs = starting_urban_pop_1300 value = 16.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 99.004 }
+	set_key = { lhs = starting_rural_pop_1350 value = 160.004 }
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
 	set_key = { lhs = starting_rural_pop_1400 value = 68.575 }
 	set_key = { lhs = starting_urban_pop_1400 value = 12.500 }

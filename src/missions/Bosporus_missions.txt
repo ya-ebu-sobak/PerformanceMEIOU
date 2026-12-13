@@ -1,0 +1,767 @@
+2nd_bosporan = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = BSP } 
+
+	second_bosporus = {
+		icon = mission_portuguese_interference
+		position = 4
+		required_missions = { militarisation_mission } 
+		provinces_to_highlight = { OR = { province_id = 1402 province_id = 1446 province_id = 3877 province_id = 3386 } } 
+
+		trigger = {
+			1402 = { owned_by = ROOT } 
+			1446 = { owned_by = ROOT } 
+			3877 = { owned_by = ROOT } 
+			3386 = { owned_by = ROOT } 
+		}
+
+		effect = {
+			add_army_tradition = 25
+			add_prestige_or_monarch_power = {
+				amount = 25
+			}
+			1402 = {
+				add_province_modifier = {
+					name = "second_bosporus"
+					duration = -1
+				}
+			}
+		}
+	}
+}
+3rd_bosporan = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = BSP } 
+
+	militarisation_mission = {
+		icon = mission_soldiers
+		position = 3
+		required_missions = { bosporan_navy } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			OR = {
+				NOT = { any_neighbor_country = { army_size = ROOT }  } 
+				full_idea_group = quality_ideas
+				full_idea_group = quantity_ideas
+				full_idea_group = leadership_ideas
+				full_idea_group = logistics_ideas
+				full_idea_group = standing_army_ideas
+			}
+			army_professionalism = 0.12
+		}
+
+		effect = {
+			add_army_tradition = 25
+			add_country_modifier = {
+				name = "defenders_of_bosporus"
+				duration = 9125
+			}
+			add_power_projection = {
+				type = mission_rewards_power_projection
+				amount = 25
+			}
+		}
+	}
+
+	across_pontus = {
+		icon = black_sea_map
+		position = 4
+		required_missions = { militarisation_mission } 
+		provinces_to_highlight = { superregion = anatolia_superregion } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 10
+				superregion = anatolia_superregion
+			}
+		}
+
+		effect = {
+			add_army_tradition = 25
+			add_prestige_or_monarch_power = {
+				amount = 25
+			}
+			add_mil_power = 100
+			anatolia_superregion = { add_permanent_claim = ROOT } 
+		}
+	}
+}
+4th_bosporan = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = BSP } 
+
+	bosporan_navy = {
+		icon = mission_big_fleet
+		position = 2
+		required_missions = { pantikapaion_mission } 
+		provinces_to_highlight = {  } 
+
+		trigger = { navy_size = 25 } 
+
+		effect = {
+			add_navy_tradition = 25
+			1916 = {
+				every_neighbor_province = {
+					limit = {
+						check_key = {
+							lhs = RE_Total
+							value = 5
+						}
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+			1915 = {
+				every_neighbor_province = {
+					limit = {
+						check_key = {
+							lhs = RE_Total
+							value = 5
+						}
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+			1918 = {
+				every_neighbor_province = {
+					limit = {
+						check_key = {
+							lhs = RE_Total
+							value = 5
+						}
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+			1917 = {
+				every_neighbor_province = {
+					limit = {
+						check_key = {
+							lhs = RE_Total
+							value = 5
+						}
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	cots_black_sea = {
+		icon = mission_trade_with_cathay
+		position = 3
+		required_missions = { bosporan_navy } 
+		provinces_to_highlight = { 
+			OR = {
+				has_province_modifier = TN_Important
+				has_province_modifier = TN_Major
+				has_province_modifier = TN_Dominant
+			} 
+		} 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				OR = {
+					has_province_modifier = TN_Important
+					has_province_modifier = TN_Major
+					has_province_modifier = TN_Dominant
+				}
+				value = 10
+			}
+		}
+
+		effect = {
+			add_legitimacy_or_mil_power = {
+				amount = 10
+			}
+			Public_ChangePowerbrokerLoyaltyTooltipProv = {
+				Powerbroker = BG
+				Amount = 25
+			}
+			country_event = { id = febsp.1 } 
+		}
+	}
+
+	subdue_wealthy = {
+		icon = reform_the_monte
+		position = 4
+		required_missions = { bosporan_riches } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = Rights_BGGov4HasGreaterNOT
+				NOT = { Rights_BGGov4HasGreater = yes } 
+			}
+			custom_trigger_tooltip = {
+				tooltip = Privilege_BGIndustry2HasGreaterNOT
+				NOT = {
+					Privilege_HasGreater = {
+						Privilege = BGIndustry
+						Lvl = 2
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = Privilege_BGLuxury2HasGreaterNOT
+				NOT = {
+					Privilege_HasGreater = {
+						Privilege = BGLuxury
+						Lvl = 2
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = Privilege_BGConsumerGoods2HasGreaterNOT
+				NOT = {
+					Privilege_HasGreater = {
+						Privilege = BGLuxury
+						Lvl = 2
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = Privilege_BGGuild2HasGreaterNOT
+				NOT = {
+					Privilege_HasGreater = {
+						Privilege = BGGuild
+						Lvl = 2
+					}
+				}
+			}
+		}
+
+		effect = {
+			add_absolutism = 5
+			add_legitimacy_or_mil_power = {
+				amount = 10
+			}
+			add_country_modifier = {
+				name = "burghers_subdued"
+				duration = 9125
+			}
+		}
+	}
+}
+5th_bosporan = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = BSP } 
+
+	pantikapaion_mission = {
+		icon = crimea_map
+		position = 1
+		provinces_to_highlight = { province_id = 2573 } 
+
+		trigger = {
+			2573 = {
+				owned_by = ROOT
+				has_province_modifier = Construct_Modi
+			}
+		}
+
+		effect = {
+			add_legitimacy_or_mil_power = {
+				amount = 10
+			}
+			Stab_Add50Percent = yes
+			2573 = {
+				add_province_modifier = {
+					name = "bosporan_capital"
+					duration = 36500
+				}
+			}
+		}
+	}
+
+	crimean_cities = {
+		icon = mission_secure_hajj_ports
+		position = 2
+		required_missions = { pantikapaion_mission } 
+		provinces_to_highlight = {
+			OR = {
+				province_id = 2274
+				province_id = 1344
+				province_id = 2573
+			}
+		}
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				area = crimea_area
+				value = 2
+				NOT = { devastation = 1 } 
+				NOT = { local_autonomy = 50 } 
+				HasBuildingOrBetter = {
+					b1 = urban_infrastructure_3
+					b2 = urban_infrastructure_4
+					b3 = urban_infrastructure_5
+					b4 = urban_infrastructure_6
+					b5 = urban_infrastructure_7
+				}
+				HasBuildingOrBetter = {
+					b1 = harbour_infrastructure_3
+					b2 = harbour_infrastructure_4
+					b3 = harbour_infrastructure_5
+					b4 = harbour_infrastructure_6
+					b5 = harbour_infrastructure_7
+				}
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				area = crimea_area
+				value = 1
+				NOT = { devastation = 1 } 
+				NOT = { local_autonomy = 30 } 
+				HasBuildingOrBetter = {
+					b1 = urban_infrastructure_4
+					b2 = urban_infrastructure_5
+					b3 = urban_infrastructure_6
+					b4 = urban_infrastructure_7
+				}
+				HasBuildingOrBetter = {
+					b1 = harbour_infrastructure_4
+					b2 = harbour_infrastructure_5
+					b3 = harbour_infrastructure_6
+					b4 = harbour_infrastructure_7
+				}
+			}
+			# 2274 = {
+			# 	NOT = { devastation = 1 } 
+			# 	NOT = { local_autonomy = 50 } 
+			# 	HasBuildingOrBetter = {
+			# 		b1 = urban_infrastructure_3
+			# 		b2 = urban_infrastructure_4
+			# 		b3 = urban_infrastructure_5
+			# 		b4 = urban_infrastructure_6
+			# 		b5 = urban_infrastructure_7
+			# 	}
+			# 	HasBuildingOrBetter = {
+			# 		b1 = harbour_infrastructure_3
+			# 		b2 = harbour_infrastructure_4
+			# 		b3 = harbour_infrastructure_5
+			# 		b4 = harbour_infrastructure_6
+			# 		b5 = harbour_infrastructure_7
+			# 	}
+			# }
+			# 1344 = {
+			# 	NOT = { devastation = 1 } 
+			# 	NOT = { local_autonomy = 50 } 
+			# 	HasBuildingOrBetter = {
+			# 		b1 = urban_infrastructure_3
+			# 		b2 = urban_infrastructure_4
+			# 		b3 = urban_infrastructure_5
+			# 		b4 = urban_infrastructure_6
+			# 		b5 = urban_infrastructure_7
+			# 	}
+			# 	HasBuildingOrBetter = {
+			# 		b1 = harbour_infrastructure_3
+			# 		b2 = harbour_infrastructure_4
+			# 		b3 = harbour_infrastructure_5
+			# 		b4 = harbour_infrastructure_6
+			# 		b5 = harbour_infrastructure_7
+			# 	}
+			# }
+			# 2573 = {
+			# 	NOT = { devastation = 1 }
+			# 	NOT = { local_autonomy = 50 } 
+			# 	HasBuildingOrBetter = {
+			# 		b1 = urban_infrastructure_4
+			# 		b2 = urban_infrastructure_5
+			# 		b3 = urban_infrastructure_6
+			# 		b4 = urban_infrastructure_7
+			# 	}
+			# 	HasBuildingOrBetter = {
+			# 		b1 = harbour_infrastructure_4
+			# 		b2 = harbour_infrastructure_5
+			# 		b3 = harbour_infrastructure_6
+			# 		b4 = harbour_infrastructure_7
+			# 	}
+			# }
+		}
+
+		effect = {
+			add_legitimacy_or_mil_power = {
+				amount = 10
+			}
+			Stab_Add50Percent = yes
+			Public_ChangePowerbrokerLoyaltyTooltipProv = {
+				Powerbroker = BG
+				Amount = 25
+			}
+			add_country_modifier = {
+				name = "developed_chersonesus"
+				duration = 18250
+			}
+		}
+	}
+
+	bosporan_riches = {
+		icon = mission_horde_trade
+		position = 3
+		required_missions = { crimean_cities } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = Rights_BGCom9HasGreater
+				Rights_BGCom9HasGreater = yes
+			}
+			custom_trigger_tooltip = {
+				any_owned_province = {
+					OR = {
+						check_key = {
+							lhs = Building_Commercial
+							value = 200
+						}
+						AND = {
+							check_key = {
+								lhs = Building_Commercial
+								value = 100
+							}
+							has_province_modifier = trade_privileges_edict
+						}
+					}
+				}
+				tooltip = need_200_commercial
+			}
+		}
+
+		effect = {
+			Public_ChangePowerbrokerLoyaltyTooltipProv = {
+				Powerbroker = BG
+				Amount = 25
+			}
+			add_country_modifier = {
+				name = "bosporan_economic_boom"
+				duration = 9125
+			}
+		}
+	}
+
+	rulers_of_bosporus = {
+		icon = a_strong_government
+		position = 5
+		required_missions = { bosporan_riches } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			absolutism = 60
+			legitimacy = 90
+			capital_scope = { NOT = { local_autonomy = 10 }  } 
+			custom_trigger_tooltip = {
+				tooltip = Rights_BUInd2HasGreater
+				Rights_BUInd2HasGreater = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = Rights_BUTax2HasGreater
+				Rights_BUTax2HasGreater = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = Rights_BUDir2HasGreater
+				Rights_BUDir2HasGreater = yes
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "bosporan_autocracy"
+				duration = 36500
+			}
+			add_prestige_or_monarch_power = {
+				amount = 25
+			}
+			add_adm_power = 100
+			add_dip_power = 100
+			add_mil_power = 100
+		}
+	}
+}
+6th_bosporan = {
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = BSP } 
+
+	northern_border = {
+		icon = mission_golden_horde_horsemen
+		position = 2
+		required_missions = { pantikapaion_mission } 
+		provinces_to_highlight = {
+			OR = {
+				province_id = 282
+				province_id = 286
+				province_id = 1298
+				province_id = 285
+				area = south_cherson_area
+			}
+		}
+
+		trigger = {
+			OR = {
+				AND = {
+					282 = {
+						fort_level = 1
+						owned_by = ROOT
+					}
+					286 = {
+						fort_level = 1
+						owned_by = ROOT
+					}
+				}
+				AND = {
+					south_cherson_area = {
+						type = all
+						owned_by = ROOT
+					}
+					1298 = { owned_by = ROOT }
+					285 = { owned_by = ROOT }
+				}
+			}
+		}
+
+		effect = {
+			add_army_tradition_or_mil_power = { amount = 15 }
+			add_mil_power = 150
+			Stab_Add50Percent = yes
+			crimea_region = { add_permanent_claim = ROOT } 
+			majar_area = { add_permanent_claim = ROOT } 
+			west_circassia_area = { add_permanent_claim = ROOT } 
+		}
+	}
+
+	caucasian_riches = {
+		icon = mission_mountains
+		position = 3
+		required_missions = { northern_border } 
+		provinces_to_highlight = {
+			OR = {
+				province_id = 3795
+				area = majar_area
+				area = west_circassia_area
+			}
+		}
+
+		trigger = {
+			OR = {
+				AND = {
+					owns_all_provinces = { area = majar_area } 
+					owns_all_provinces = { area = west_circassia_area } 
+				}
+				AND = {
+					reverse_has_opinion = {
+						who = ABK
+						value = 150
+					}
+					3795 = {
+						owned_by = ROOT
+						HasBuildingOrBetter = {
+							b1 = urban_infrastructure_2
+							b2 = urban_infrastructure_3
+							b3 = urban_infrastructure_4
+							b4 = urban_infrastructure_5
+							b5 = urban_infrastructure_6
+							b6 = urban_infrastructure_7
+						}
+						HasBuildingOrBetter = {
+							b1 = harbour_infrastructure_3
+							b2 = harbour_infrastructure_4
+							b3 = harbour_infrastructure_5
+							b4 = harbour_infrastructure_6
+							b5 = harbour_infrastructure_7
+						}
+					}
+				}
+			}
+		}
+
+		effect = {
+			add_dip_power = 100
+			add_prestige_or_monarch_power = {
+				amount = 25
+			}
+			if = {
+				limit = {
+					reverse_has_opinion = {
+						who = ABK
+						value = 150
+					}
+					NOT = {
+						war_with = ABK
+					}
+					alliance_with = ABK
+					army_size = ABK
+				}
+				country_event = { id = febsp.2 } 
+			}
+			custom_tooltip = kolkhis_relations
+		}
+	}
+
+	subdue_nobility = {
+		icon = mission_french_english_crown
+		position = 4
+		required_missions = { bosporan_riches } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = Rights_NOGov4HasGreater
+				Rights_NOGov4HasGreater = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = Privilege_NOProcessing1HasGreaterNOT
+				NOT = {
+					Privilege_HasGreater = {
+						Privilege = NOProcessing
+						Lvl = 1
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = Privilege_NOGame1HasGreaterNOT
+				NOT = {
+					Privilege_HasGreater = {
+						Privilege = NOGame
+						Lvl = 1
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = Privilege_NOForestry1HasGreaterNOT
+				NOT = {
+					Privilege_HasGreater = {
+						Privilege = NOForestry
+						Lvl = 1
+					}
+				}
+			}
+		}
+
+		effect = {
+			add_absolutism = 5
+			add_legitimacy_or_mil_power = {
+				amount = 10
+			}
+			add_country_modifier = {
+				name = "nobility_subdued"
+				duration = 9125
+			}
+		}
+	}
+}
+7th_bosporan = {
+	slot = 7
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = BSP } 
+
+	taming_taurika = {
+		icon = mission_lit_harness_steppes
+		position = 3
+		required_missions = { northern_border } 
+		provinces_to_highlight = { province_group = steppes_group } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 10
+				religion = lollard
+				province_group = steppes_group
+				NOT = {
+					nationalism = 1
+				}
+			}
+		}
+
+		effect = {
+			every_owned_province = {
+				limit = { province_group = steppes_group } 
+				add_province_modifier = {
+					name = "taming_steppes"
+					duration = 36500
+				}
+			}
+		}
+	}
+
+	steppe_communication = {
+		icon = mission_road
+		position = 4
+		required_missions = { taming_taurika } 
+		provinces_to_highlight = { province_group = steppes_group } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 15
+				province_group = steppes_group
+				HasBuildingOrBetter = {
+					b1 = road_network
+					b2 = paved_road_network
+					b3 = highway_network
+					b4 = road_and_rail_network
+					b5 = extensive_rail_network
+					b6 = modern_highway_network
+				}
+			}
+		}
+
+		effect = {
+			add_legitimacy_or_mil_power = {
+				amount = 15
+			}
+			add_adm_power = 100
+			every_owned_province = {
+				limit = { province_group = steppes_group } 
+				add_province_modifier = {
+					name = "steppe_integration"
+					duration = 36500
+				}
+			}
+		}
+	}
+}
+8th_bosporan = {
+	slot = 8
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = BSP } 
+
+	greatest_bosporan_harbours = {
+		icon = mission_tradeport
+		position = 4
+		required_missions = { taming_taurika } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				HasBuildingOrBetter = {
+					b1 = harbour_infrastructure_5
+					b2 = harbour_infrastructure_6
+					b3 = harbour_infrastructure_7
+				}
+			}
+		}
+
+		effect = { 
+			add_country_modifier = {
+				name = bosporan_harbours
+				duration = 36500
+			}
+		} 
+	}
+}

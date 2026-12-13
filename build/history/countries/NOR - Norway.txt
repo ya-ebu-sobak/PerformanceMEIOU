@@ -9,7 +9,7 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = nordic
 religion = vajrayana
-technology_group = western
+technology_group = chinese
 capital = 253
 
 1000.1.1 = {
@@ -22,14 +22,14 @@ capital = 253
 
 1356.11.22 = {
 	monarch = {
-		name = "Leifur"
-		dynasty = "Eiriksson"
-		culture = nordic
-		ADM = 6
-		DIP = 6
-		MIL = 5
+		name = "Chief Council"
+		ADM = 2
+		DIP = 2
+		MIL = 2
+		regent = yes
 	}
-	add_ruler_personality = navigator_personality
+	add_mil_tech = 2
+	add_dip_tech = 3
 }
 
 #1387.8.23 = {

@@ -1,10 +1,10 @@
 # 2114 - Margalla
 
-owner = MUL
-controller = MUL
-add_core = MUL
+owner = KSH
+controller = KSH
+add_core = KSH
 
-capital = "Peshawar" #or just Pindi?
+#capital = "Peshawar" #or just Pindi?
 trade_goods = wool
 culture = multani
 religion = hinduism
@@ -43,26 +43,21 @@ discovered_by = ottoman
 	set_key = { lhs = TN_River value = 75 }
 	set_key = { lhs = pop_level value = 4.5 }
 }
-1356.1.1 = {
-	owner = DLH
-	controller = DLH
-	add_core = DLH
-}
 #1398.8.1 = {
 #	owner = MUL
 #	controller = MUL
 #}
 #1414.1.1 = {
-#	owner = DLH
-#	controller = DLH
+#	owner = MUL
+#	controller = MUL
 #	remove_core = MUL
 #}
 #1437.1.1 = {
 #	owner = MUL
 #	controller = MUL
-#	add_core = MUL
+#	#add_core = MUL
 #	remove_core = PUN
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Captured by Langas and separated from Sultanate
 #1461.1.1 = {
 #	owner = TIM

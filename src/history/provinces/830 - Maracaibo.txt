@@ -1,4 +1,4 @@
-capital = "Maracaibo"
+#capital = "Maracaibo"
 trade_goods = unknown
 culture = guajiro
 religion = jungle_spiritism
@@ -31,7 +31,7 @@ native_hostileness = 7
 #	culture = castillian
 #	religion = catholic
 #	trade_goods = coffee
-#	capital = "Altamira de Cáceres"
+#	#capital = "Altamira de Cáceres"
 #	set_province_flag = trade_good_set
 #}
 #1596.1.1 = {

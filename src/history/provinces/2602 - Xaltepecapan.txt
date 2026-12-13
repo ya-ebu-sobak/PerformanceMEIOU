@@ -4,7 +4,7 @@ owner = COY
 controller = COY
 add_core = COY
 
-capital = "Texistepec"
+#capital = "Texistepec"
 trade_goods = maize
 culture = zoque
 religion = cocijo
@@ -32,7 +32,7 @@ discovered_by = mesoamerican
 #	owner = SPA
 #	controller = SPA
 #	add_core = SPA
-#	capital = "Chiapas de Corzo"
+#	#capital = "Chiapas de Corzo"
 #	base_tax = 4
 #	base_production = 4
 #	base_manpower = 3

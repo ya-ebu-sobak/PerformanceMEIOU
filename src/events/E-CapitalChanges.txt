@@ -75,6 +75,7 @@ country_event = {
 		NOT = { 
 			is_colonial_nation = yes 
 			has_country_flag = civil_war_rebel_tag
+			ai = no
 		}
 		capital_scope = { NOT = { check_key = { lhs = RE_Total value = 120 } } }
 		OR = { 

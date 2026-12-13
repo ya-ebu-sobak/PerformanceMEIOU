@@ -1,1 +1,1 @@
-owner=AYM controller=AYM add_core=AYM capital="Paria" trade_goods=maize culture=colla religion=inti hre=no base_tax=7 base_production=0 base_manpower=0 is_city=yes discovered_by=south_american 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=3 }set_province_flag=coca }
+owner=AYM controller=AYM add_core=AYM trade_goods=maize culture=colla religion=inti hre=no base_tax=7 base_production=0 base_manpower=0 is_city=yes discovered_by=south_american 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acq value=3 }set_province_flag=coca }

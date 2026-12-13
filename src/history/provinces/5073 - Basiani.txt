@@ -6,7 +6,7 @@ add_core = ARM
 #add_claim = ARM
 #add_claim = QAR
 
-capital = "Basiani"
+#capital = "Basiani"
 trade_goods = wool
 culture = armenian
 religion = khabzeism
@@ -28,6 +28,9 @@ discovered_by = ottoman
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
@@ -35,6 +38,7 @@ discovered_by = western
 	set_province_flag = TN_Silk
 	set_key = { lhs = pop_level value = 3 }
 	set_key = { lhs = starting_rural_pop_1350 value = 70.861 }
+	set_key = { lhs = NM_Ratio value = 60.000 }
 }
 #1393.1.1 = {
 #	owner = ARM

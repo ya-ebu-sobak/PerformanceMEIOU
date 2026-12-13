@@ -4,7 +4,7 @@
 # controller = MAY
 # add_core = MAY
 
-capital = "Oxchuc"
+#capital = "Oxchuc"
 #nahuatl : Huitzlan
 trade_goods = maize
 culture = tzeltal

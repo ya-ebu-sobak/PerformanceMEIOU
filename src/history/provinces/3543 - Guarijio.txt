@@ -1,6 +1,6 @@
 # 3543 - Guarijio
 
-capital = "Guarijio"
+#capital = "Guarijio"
 trade_goods = unknown
 culture = tarahumaran
 religion = kachina
@@ -29,7 +29,7 @@ discovered_by = mesoamerican
 #1641.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Hermosillo"
+#	#capital = "Hermosillo"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic

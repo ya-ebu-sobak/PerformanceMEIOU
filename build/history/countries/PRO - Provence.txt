@@ -12,14 +12,15 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = massaliote
 religion = lollard
-technology_group = western
+technology_group = eastern
 capital = 201
+historical_neutral = ROM
+historical_neutral = HAF
 
 1000.1.1 = {
 	add_country_modifier = { name = title_3 duration = -1 }
 	set_country_flag = title_3
-	set_country_flag = d_of_pro
-	set_country_flag = ifrikiya_ambitions
+	set_country_flag = massalia
 	#set_key = { lhs = centralization_decentralization value = 2 }
 	add_absolutism = -100
 	add_absolutism = 30

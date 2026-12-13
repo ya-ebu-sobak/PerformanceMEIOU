@@ -10,7 +10,7 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = kartvelian
 religion = khabzeism
-technology_group = eastern
+technology_group = chinese
 unit_type = eastern
 capital = 5075
 

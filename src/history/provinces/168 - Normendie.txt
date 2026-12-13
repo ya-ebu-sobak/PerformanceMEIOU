@@ -4,7 +4,7 @@ owner = NRM
 controller = NRM
 add_core = NRM
 
-capital = "Caen"
+#capital = "Caen"
 trade_goods = cheese
 culture = gaul
 religion = theravada
@@ -27,6 +27,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 500.1.1 = {
@@ -38,10 +41,7 @@ discovered_by = muslim
 	}
 	set_province_flag = mined_goods
 	set_province_flag = iron
-}
-1343.1.1 = {
-	add_core = NRM
-	add_core = NRM
+	set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1378.4.20 = {
 #	owner = NRM

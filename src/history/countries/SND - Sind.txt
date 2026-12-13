@@ -11,9 +11,6 @@ technology_group = indian
 primary_culture = sindhi
 religion = hinduism
 capital = 2716
-historical_neutral = BAL
-historical_neutral = GUJ
-historical_neutral = JSL
 
 1000.1.1 = {
 	add_country_modifier = { name = title_3 duration = -1 }
@@ -23,34 +20,6 @@ historical_neutral = JSL
 	add_absolutism = 20
 	#set_country_flag = indian_sunni_state
 }
-
-1353.1.1 = {
-	monarch = {
-		name = "Banhabina"
-		dynasty = "Samma"
-		culture = mawari
-		ADM = 4
-		DIP = 2
-		MIL = 5
-	}
-	heir = {
-		name = "Tamachi"
-		monarch_name = "Tamachi"
-		dynasty = "Samma"
-		culture = sindhi
-		birth_date = 1340.1.1
-		death_date = 1394.1.1
-		claim = 95
-		ADM = 2
-		DIP = 1
-		MIL = 2
-	}
-	add_mutual_opinion_modifier_effect = {
-		scope_country = DLH
-		opinion_modifier = delhi_crushed_rebellion
-	}
-}
-
 #1367.1.1 = {
 #	monarch = {
 #		name = "Tamachi"

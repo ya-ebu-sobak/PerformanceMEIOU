@@ -1,7 +1,7 @@
 # 862 - Comcaac
 # GG - 22/07/2008
 
-capital = "Haxol Iihom"
+#capital = "Haxol Iihom"
 trade_goods = unknown
 culture = mayo
 religion = kachina
@@ -31,7 +31,7 @@ discovered_by = north_american
 #1641.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Puerto Peñasco"
+#	#capital = "Puerto Peñasco"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic

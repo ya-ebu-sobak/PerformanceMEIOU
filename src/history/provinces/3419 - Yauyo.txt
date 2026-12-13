@@ -4,7 +4,7 @@ owner = HUA
 controller = HUA
 add_core = HUA
 
-capital = "Yauyo"
+#capital = "Yauyo"
 trade_goods = wool
 culture = huaylas
 religion = inti

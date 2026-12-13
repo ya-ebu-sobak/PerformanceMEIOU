@@ -619,10 +619,10 @@ boh_slot_4 = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 				value = 8
 				region = bohemia_region
-				custom_trigger_tooltip = { 
-					tooltip = processed_material_present
-					has_province_flag = Industry_28Present
-				}
+				# custom_trigger_tooltip = { 
+				# 	tooltip = processed_material_present
+				# 	has_province_flag = Industry_28Present
+				# }
 				HasBuildingOrBetter = { b1=urban_infrastructure_2 b2=urban_infrastructure_3 b3=urban_infrastructure_4 b4=urban_infrastructure_5 b5=urban_infrastructure_6 }
 			}
 		}
@@ -630,7 +630,7 @@ boh_slot_4 = {
 			every_owned_province = {
 				limit = {
 					region = bohemia_region
-					has_province_flag = Industry_28Present				
+					HasBuildingOrBetter = { b1=urban_infrastructure_2 b2=urban_infrastructure_3 b3=urban_infrastructure_4 b4=urban_infrastructure_5 b5=urban_infrastructure_6 }			
 				}
 				add_or_extend_province_modifier_effect = { NAME = urban_development_efforts	DURATION = 9125 }
 			    custom_tooltip = urban_development_efforts_tt

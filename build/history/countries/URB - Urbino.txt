@@ -8,12 +8,12 @@ add_government_reform = Pol_Centralisation1
 
 government_rank = 1
 mercantilism = 0.0
-technology_group = western
+technology_group = chinese
 primary_culture = piceni
-religion = theravada
-capital = 1414	# Urbino
+religion = orthodox
+capital = 3867	# Urbino
 #fixed_capital = 1414
-add_army_professionalism = 0.05
+historial_rival = ROM
 
 1000.1.1 = {
 	add_country_modifier = { name = title_1 duration = -1 }
@@ -21,10 +21,6 @@ add_army_professionalism = 0.05
 	#set_key = { lhs = centralization_decentralization value = 4 }
 	add_absolutism = -100
 	add_absolutism = 20
-}
-
-#Counts of Urbino
-1322.1.1 = {
 }
 
 #1360.1.1 = {

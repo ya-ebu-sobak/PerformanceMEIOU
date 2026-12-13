@@ -1,4 +1,8 @@
 From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
+2852;2851;sea;1897;-1;-1;-1;-1;Europe - Italy - Gallura-Pumonte
+123;124;sea;1901;-1;-1;-1;-1;Europe - Italy - Calabria-Missina
+1436;1399;sea;1906;-1;-1;-1;-1;Europe - Greece - Inioi-Angelokastron
+144;142;sea;1904;-1;-1;-1;-1;Europe - Greece - Epieros-Corfu
 2973;2974;sea;5364;-1;-1;-1;-1;Central Africa - Congo_Crossing
 1562;2974;sea;5364;-1;-1;-1;-1;Central Africa - Congo_Crossing
 1562;2976;sea;5364;-1;-1;-1;-1;Central Africa - Congo_Crossing
@@ -46,7 +50,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 717;3210;sea;4188;-1;-1;-1;-1;Central Asia - Lop-Bayingol
 717;2119;sea;4188;-1;-1;-1;-1;Central Asia - Lop-Gansu
 445;456;sea;4573;-1;-1;-1;-1;Central Asia - Merv Routes
-445;387;sea;4573;-1;-1;-1;-1;Central Asia - Merv Routes
+#445;387;sea;4573;-1;-1;-1;-1;Central Asia - Merv Routes
 #445;4607;sea;4573;-1;-1;-1;-1;Central Asia - Merv Routes
 445;3281;sea;4573;-1;-1;-1;-1;Central Asia - Merv Routes
 4232;3284;sea;438;-1;-1;-1;-1;Central Asia - Parthian Gates
@@ -54,7 +58,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 405;4232;sea;4233;-1;-1;-1;-1;Central Asia - Persia - Kopet Dagh
 2235;431;sea;1928;-1;-1;-1;-1;Central Asia - Persia - Kuh e Ormoz-Qishm
 480;430;sea;1928;-1;-1;-1;-1;Central Asia - Persia - Kish-Bastak
-3080;414;sea;3673;-1;-1;-1;-1;Central Asia - Persia - Shahr e Kord-Isfahan
+#3080;414;sea;3673;-1;-1;-1;-1;Central Asia - Persia - Shahr e Kord-Isfahan
 390;435;sea;4501;-1;-1;-1;-1;Central Asia - Persia - Yazd-Kerman
 390;3836;sea;4501;-1;-1;-1;-1;Central Asia - Persia - Yazd-Eqlid
 390;3099;sea;4501;-1;-1;-1;-1;Central Asia - Persia - Yazd-Sirjan
@@ -76,7 +80,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 1565;1188;sea;4317;-1;-1;-1;-1;East Africa - Pemba
 2987;1176;sea;2034;-1;-1;-1;-1;East Africa - Sofala
 1178;4253;sea;1152;-1;-1;-1;-1;East Africa - Barwe-Lamba
-1191;1187;sea;2026;-1;-1;-1;-1;East africa ) Zanzibar
+1191;1187;sea;2026;-1;-1;-1;-1;East africa - Zanzibar
 5457;672;sea;5128;-1;-1;-1;-1;East Asia - Baoqing-Gveilinz
 5456;5457;sea;5495;-1;-1;-1;-1;East Asia - China
 2613;5435;sea;5361;-1;-1;-1;-1;East Asia - China - Juijiang-Anqing (Yangtse Jiang)
@@ -120,46 +124,46 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 3848;3300;sea;3212;-1;-1;-1;-1;East Asia - Tienshan
 2252;5488;sea;5495;-1;-1;-1;-1;East Asia - Xi'an-Shangzhou
 2083;661;sea;4053;-1;-1;-1;-1;East Asia - Yunnan
-366;2751;sea;2049;-1;-1;-1;-1;Europe - Achinet-Maxorata (Canarias)
+#366;2751;sea;2049;-1;-1;-1;-1;Europe - Achinet-Maxorata (Canarias)
 16;22;sea;2333;-1;-1;-1;-1;Europe - Akerhus-Trondelag
-1382;1376;sea;2798;-1;-1;-1;-1;Europe - Alpes
-103;205;sea;2798;-1;-1;-1;-1;Europe - Alpes
-205;68;sea;2798;-1;-1;-1;-1;Europe - Alpes
-68;185;sea;2798;-1;-1;-1;-1;Europe - Alpes
-1390;185;sea;2798;-1;-1;-1;-1;Europe - Alpes
+#1382;1376;sea;2798;-1;-1;-1;-1;Europe - Alpes
+#103;205;sea;2798;-1;-1;-1;-1;Europe - Alpes
+#205;68;sea;2798;-1;-1;-1;-1;Europe - Alpes
+#68;185;sea;2798;-1;-1;-1;-1;Europe - Alpes
+#1390;185;sea;2798;-1;-1;-1;-1;Europe - Alpes
 #1448;2611;sea;2798;-1;-1;-1;-1;Europe - Alpes
 #166;2611;sea;2798;-1;-1;-1;-1;Europe - Alpes
 104;2624;sea;2798;-1;-1;-1;-1;Europe - Alpes
-110;108;sea;2798;-1;-1;-1;-1;Europe - Alpes
-110;3382;sea;2798;-1;-1;-1;-1;Europe - Alpes
-111;128;sea;2798;-1;-1;-1;-1;Europe - Alpes
+#110;108;sea;2798;-1;-1;-1;-1;Europe - Alpes
+#110;3382;sea;2798;-1;-1;-1;-1;Europe - Alpes
+#111;128;sea;2798;-1;-1;-1;-1;Europe - Alpes
 185;1448;sea;2798;-1;-1;-1;-1;Europe - Alpes
 73;2625;sea;2798;-1;-1;-1;-1;Europe - Alpes
 73;166;sea;2798;-1;-1;-1;-1;Europe - Alpes
 62;76;sea;5194;-1;-1;-1;-1;Europe - Alpes
 #185;2611;sea;5194;-1;-1;-1;-1;Europe - Alpes
-104;2624;sea;5194;-1;-1;-1;-1;Europe - Alpes
-166;2624;sea;5194;-1;-1;-1;-1;Europe - Alpes
+#104;2624;sea;5194;-1;-1;-1;-1;Europe - Alpes
+#166;2624;sea;5194;-1;-1;-1;-1;Europe - Alpes
 166;73;sea;5194;-1;-1;-1;-1;Europe - Alpes
 185;1374;sea;5194;-1;-1;-1;-1;Europe - Alpes
 97;1371;sea;1867;-1;-1;-1;-1;Europe - Amsterdam-Frisl�n
-113;116;sea;4126;-1;-1;-1;-1;Europe - Appennino
-106;115;sea;4126;-1;-1;-1;-1;Europe - Appennino
-101;1346;sea;4126;-1;-1;-1;-1;Europe - Appennino
-101;1347;sea;4126;-1;-1;-1;-1;Europe - Appennino
-1513;1377;sea;4126;-1;-1;-1;-1;Europe - Appennino
-1848;1426;sea;5144;-1;-1;-1;-1;Europe - Balkans
+#113;116;sea;4126;-1;-1;-1;-1;Europe - Appennino
+#106;115;sea;4126;-1;-1;-1;-1;Europe - Appennino
+#101;1346;sea;4126;-1;-1;-1;-1;Europe - Appennino
+#101;1347;sea;4126;-1;-1;-1;-1;Europe - Appennino
+#1513;1377;sea;4126;-1;-1;-1;-1;Europe - Appennino
+#1848;1426;sea;5144;-1;-1;-1;-1;Europe - Balkans
 2124;3779;sea;4088;-1;-1;-1;-1;Europe - Balkans
 147;149;sea;4088;-1;-1;-1;-1;Europe - Balkans
 130;2571;sea;1902;-1;-1;-1;-1;Europe - Balkans - Istria-Dalmacija
-138;137;sea;1904;-1;-1;-1;-1;Europe - Balkans - Kotor-Ragusa
+#138;137;sea;1904;-1;-1;-1;-1;Europe - Balkans - Kotor-Ragusa
 4034;2571;sea;1902;-1;-1;-1;-1;Europe - Balkans - Rijeka
-136;137;sea;1903;-1;-1;-1;-1;Europe - Balkans - Split-Ragusa
+#136;137;sea;1903;-1;-1;-1;-1;Europe - Balkans - Split-Ragusa
 1354;3767;sea;1854;-1;-1;-1;-1;Europe - Baltic - Moonsund-Rovala
 14;15;sea;1856;-1;-1;-1;-1;Europe - Baltic - Hiuumaa
 34;3400;sea;1852;-1;-1;-1;-1;Europe - Baltic - Ingria-Virumaa
 1354;1432;sea;1854;-1;-1;-1;-1;Europe - Baltic - Moonsund-Pilten
-3338;369;sea;1876;-1;-1;-1;-1;Europe - Britain - Gallaibh-Orkney
+#3338;369;sea;1876;-1;-1;-1;-1;Europe - Britain - Gallaibh-Orkney
 253;1417;sea;1877;-1;-1;-1;-1;Europe - Britain - Inbhir Nis-Eilean Siar
 158;1398;sea;365;-1;-1;-1;-1;Europe - Carpathia
 158;3786;sea;365;-1;-1;-1;-1;Europe - Carpathia
@@ -171,41 +175,37 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 2843;3817;sea;1856;-1;-1;-1;-1;Europe - Germany - Stralsund-R�gen
 146;1434;sea;1913;-1;-1;-1;-1;Europe - Greece - Attica-Euboia
 146;164;sea;1912;-1;-1;-1;-1;Europe - Greece - Attica-Kyklades
-1402;5081;sea;1914;-1;-1;-1;-1;Europe - Greece - Constantinople-Uksudar
+1402;1446;sea;1914;-1;-1;-1;-1;Europe - Greece - Constantinople-Uksudar
 149;154;sea;3880;-1;-1;-1;-1;Europe - Greece - Cybistra
-2572;1439;sea;1912;-1;-1;-1;-1;Europe - Greece - Dodekanisios
-2572;320;sea;1912;-1;-1;-1;-1;Europe - Greece - Dodekanisios
-2572;1435;sea;1912;-1;-1;-1;-1;Europe - Greece - Dodekanisios
-144;142;sea;1904;-1;-1;-1;-1;Europe - Greece - Epieros-Corfu
+#2572;318;sea;1912;-1;-1;-1;-1;Europe - Greece - Dodekanisios
+#2572;3386;sea;1912;-1;-1;-1;-1;Europe - Greece - Dodekanisios
+#2572;3390;sea;1912;-1;-1;-1;-1;Europe - Greece - Dodekanisios
 1434;164;sea;1912;-1;-1;-1;-1;Europe - Greece - Euboia-Kyklades
-2238;3386;sea;1914;-1;-1;-1;-1;Europe - Greece - Gallipoli-Troy
-1436;1399;sea;1906;-1;-1;-1;-1;Europe - Greece - Inioi-Angelokastron
-3875;1435;sea;1913;-1;-1;-1;-1;Europe - Greece - Lesbos
+3877;3386;sea;1914;-1;-1;-1;-1;Europe - Greece - Gallipoli-Troy
+1435;320;sea;1913;-1;-1;-1;-1;Europe - Greece - Lesbos
 3385;1434;sea;1913;-1;-1;-1;-1;Europe - Greece - Magnesia
-223;227;sea;4128;-1;-1;-1;-1;Europe - Iberia
+#223;227;sea;4128;-1;-1;-1;-1;Europe - Iberia
 219;227;sea;5181;-1;-1;-1;-1;Europe - Iberia
-223;3357;sea;4128;-1;-1;-1;-1;Europe - Iberia
-222;3359;sea;4128;-1;-1;-1;-1;Europe - Iberia
-219;3360;sea;4128;-1;-1;-1;-1;Europe - Iberia
-217;2313;sea;4231;-1;-1;-1;-1;Europe - Iberia
-217;3864;sea;4231;-1;-1;-1;-1;Europe - Iberia
-220;1408;sea;4184;-1;-1;-1;-1;Europe - Iberia
-220;2567;sea;4184;-1;-1;-1;-1;Europe - Iberia
-1284;1408;sea;4184;-1;-1;-1;-1;Europe - Iberia
-2567;2473;sea;4184;-1;-1;-1;-1;Europe - Iberia
-2473;2566;sea;4230;-1;-1;-1;-1;Europe - Iberia
-209;2566;sea;4230;-1;-1;-1;-1;Europe - Iberia
-208;2454;sea;4189;-1;-1;-1;-1;Europe - Iberia
-208;3351;sea;4189;-1;-1;-1;-1;Europe - Iberia
-208;3352;sea;4189;-1;-1;-1;-1;Europe - Iberia
-208;1409;sea;4189;-1;-1;-1;-1;Europe - Iberia
-123;124;sea;1901;-1;-1;-1;-1;Europe - Italy - Calabria-Missina
+#223;3357;sea;4128;-1;-1;-1;-1;Europe - Iberia
+#222;3359;sea;4128;-1;-1;-1;-1;Europe - Iberia
+#219;3360;sea;4128;-1;-1;-1;-1;Europe - Iberia
+#217;2313;sea;4231;-1;-1;-1;-1;Europe - Iberia
+#217;3864;sea;4231;-1;-1;-1;-1;Europe - Iberia
+#220;1408;sea;4184;-1;-1;-1;-1;Europe - Iberia
+#220;2567;sea;4184;-1;-1;-1;-1;Europe - Iberia
+#1284;1408;sea;4184;-1;-1;-1;-1;Europe - Iberia
+#2567;2473;sea;4184;-1;-1;-1;-1;Europe - Iberia
+#2473;2566;sea;4230;-1;-1;-1;-1;Europe - Iberia
+#209;2566;sea;4230;-1;-1;-1;-1;Europe - Iberia
+#208;2454;sea;4189;-1;-1;-1;-1;Europe - Iberia
+#208;3351;sea;4189;-1;-1;-1;-1;Europe - Iberia
+#208;3352;sea;4189;-1;-1;-1;-1;Europe - Iberia
+#208;1409;sea;4189;-1;-1;-1;-1;Europe - Iberia
 111;112;sea;1902;-1;-1;-1;-1;Europe - Italy - Friuli-Venezia
-2852;2851;sea;1897;-1;-1;-1;-1;Europe - Italy - Gallura-Pumonte
 1348;112;sea;1902;-1;-1;-1;-1;Europe - Italy - Padoa-Venezia
 107;112;sea;1902;-1;-1;-1;-1;Europe - ItalyVenetto-Venezia
 96;2360;sea;1867;-1;-1;-1;-1;Europe - Low Countries - Zeeland-Antwerp
-96;95;sea;1867;-1;-1;-1;-1;Europe - Low Countries - Zeeland-Breda
+#96;95;sea;1867;-1;-1;-1;-1;Europe - Low Countries - Zeeland-Breda
 96;2363;sea;1867;-1;-1;-1;-1;Europe - Low Countries - Zeeland-Gent
 96;2370;sea;1867;-1;-1;-1;-1;Europe - Low Countries - Zeeland-South Holland
 #1420;1375;sea;2799;-1;-1;-1;-1;Europe - Pyrenees
@@ -286,7 +286,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 3191;563;sea;1937;-1;-1;-1;-1;India- Sunderbans-Nohaik
 4249;4248;sea;1152;-1;-1;-1;-1;MENA -  Great Lakes - Bemba-Tumbuka
 397;396;sea;1929;-1;-1;-1;-1;MENA - Al Hasa-Bahrein
-1435;4065;sea;1913;-1;-1;-1;-1;MENA - Anatolia - Nisia-Aydin
+1435;318;sea;1913;-1;-1;-1;-1;MENA - Anatolia - Nisia-Aydin
 3875;317;sea;1913;-1;-1;-1;-1;MENA - Anatolia - Nisia-Biga
 320;4064;sea;1912;-1;-1;-1;-1;MENA - Anatolia - Rodos-Mentese
 4058;1319;sea;1324;-1;-1;-1;-1;MENA - Arabia - ArZawr - Tadmur
@@ -335,8 +335,8 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 54;3722;sea;1866;-1;-1;-1;-1;MENA - Germany - Weser-Dithmarschen
 54;977;sea;1866;-1;-1;-1;-1;MENA - Germany - Weser-Holstein
 54;55;sea;1866;-1;-1;-1;-1;MENA - Germany - Weser-Oldenburg
-1334;875;sea;5217;-1;-1;-1;-1;MENA - Levant - Lebanon
-875;382;sea;5217;-1;-1;-1;-1;MENA - Levant - Lebanon
+#1334;875;sea;5217;-1;-1;-1;-1;MENA - Levant - Lebanon
+#875;382;sea;5217;-1;-1;-1;-1;MENA - Levant - Lebanon
 1524;2771;sea;2508;-1;-1;-1;-1;MENA - Libya - Fezzan-Kufra
 1524;2938;sea;2508;-1;-1;-1;-1;MENA - Libya - Fezzan-Sabha
 #2528;2859;sea;1899;-1;-1;-1;-1;MENA - Libya - Jarbah-Tarablus-Garb
@@ -395,7 +395,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 1455;928;sea;5366;-1;-1;-1;-1;North America - Mississippi_Crossing
 983;2182;sea;1593;-1;-1;-1;-1;North America - Nova Scotia - Epekwitk-Sigenigteoag
 991;3634;sea;1595;-1;-1;-1;-1;North America - Nunavik-Taqamkuk
-939;965;sea;5175;-1;-1;-1;-1;North America - Onondaga-Metoac
+#939;965;sea;5175;-1;-1;-1;-1;North America - Onondaga-Metoac
 1464;1465;sea;3643;-1;-1;-1;-1;North America - Oregon_Trail
 3665;4960;sea;2474;-1;-1;-1;-1;North America - Rockies
 2189;3669;sea;4963;-1;-1;-1;-1;North America - Rockies
@@ -509,7 +509,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 4204;4202;sea;5284;-1;-1;-1;-1;Crossing the Ob
 4209;1074;sea;1861;-1;-1;-1;-1;Crossing the Kara sea
 4112;281;sea;4022;-1;-1;-1;-1;Crossing the Ural
-3516;3517;sea;1472;-1;-1;-1;-1;North America - Tayasal
+#3516;3517;sea;1472;-1;-1;-1;-1;North America - Tayasal
 5023;5014;sea;5646;-1;-1;-1;-1;Baoul� Crossing
 5024;5023;sea;2901;-1;-1;-1;-1;Baoul� Crossing
 5024;2957;sea;2901;-1;-1;-1;-1;Baoul� Crossing
@@ -522,4 +522,5 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 2737;2736;sea;1942;-1;-1;-1;-1;Penang-Kedah
 2737;595;sea;1942;-1;-1;-1;-1;Penang-Perak
 2768;1120;sea;2047;-1;-1;-1;-1;Conakry-Bullom
+3696;747;sea;1540;-1;-1;-1;-1;Habana - south port
 -1;-1;-1;-1;-1;-1;-1;-1;-1

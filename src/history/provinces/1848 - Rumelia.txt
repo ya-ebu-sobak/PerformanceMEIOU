@@ -1,10 +1,10 @@
 # 1848 - Sliven
 
-owner = BUL
-controller = BUL
-add_core = BUL
+owner = BSS
+controller = BSS
+add_core = BSS
 
-capital = "Lovech"
+#capital = "Lovech"
 trade_goods = livestock
 culture = odrysian
 
@@ -26,6 +26,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -39,12 +42,13 @@ discovered_by = YUA
 	# Features
 	set_key = { lhs = TN_River value = 2 }
 	set_key = { lhs = pop_level value = 3.5 }
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1371.2.17 = {
 #	owner = TAR
 #	controller = TAR
 #	add_core = TAR
-#	remove_core = BUL
+#	remove_core = BSS
 #}
 #1375.1.1 = {
 #	owner = OTT
@@ -58,7 +62,7 @@ discovered_by = YUA
 #	remove_core = OTT
 #}
 #1393.7.17 = {
-#	add_core = BUL
+#	add_core = BSS
 #	remove_core = TAR
 #}
 ##1453.5.29 = {

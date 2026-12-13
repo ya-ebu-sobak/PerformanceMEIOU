@@ -1,17 +1,18 @@
 # 325 - Attaleia / Antalia
 
-owner = SRN
-controller = SRN
-add_core = SRN
+owner = TMS
+controller = TMS
+add_core = TMS
 #add_permanent_claim = BYZ
 
-capital = "Antalia"
+#capital = "Antalia"
 trade_goods = cotton
 culture = pisidian
 
-religion = zoroastrian
+religion = lollard
 
 hre = no
+fort_15th = yes
 
 base_tax = 6
 base_production = 1
@@ -21,11 +22,13 @@ is_city = yes
 set_key = { lhs = Infra_Amenities value = 1 }
 #marketplace = yes
 set_key = { lhs = Infra_Harbourage value = 2 }
-set_key = { lhs = Infra_Garrison value = 1 }
-set_key = { lhs = Infra_Pathing value = 2 }
-set_key = { lhs = Infra_Irrigation value = 1 }
+set_key = { lhs = Infra_Garrison value = 4 }
+set_key = { lhs = Infra_Pathing value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -47,34 +50,34 @@ discovered_by = ottoman
 	#add_claim = HMD
 }
 #1361.1.1 = {
-#	owner = SRN
-#	controller = SRN
-#	add_core = SRN
+#	owner = TMS
+#	controller = TMS
+#	add_core = TMS
 #}
 #1373.1.1 = {
-#	owner = SRN
-#	controller = SRN
-#	add_core = SRN
+#	owner = TMS
+#	controller = TMS
+#	add_core = TMS
 #}
 #1426.1.1 = {
-#	owner = SRN
-#	controller = SRN
-#	add_core = SRN
+#	owner = TMS
+#	controller = TMS
+#	add_core = TMS
 #}
 #1481.6.1 = {
-#	controller = SRN
+#	controller = TMS
 #} # Civil war, Bayezid & Jem
 #1482.7.26 = {
-#	controller = SRN
+#	controller = TMS
 #} # Jem escapes to Rhodes
 #1492.1.1 = {
 #	remove_core = HMD
 #} ###
 #1509.1.1 = {
-#	controller = SRN
+#	controller = TMS
 #} # Civil war
 #1513.1.1 = {
-#	controller = SRN
+#	controller = TMS
 #}
 #1522.3.20 = {
 #	#naval_arsenal = yes
@@ -84,10 +87,10 @@ discovered_by = ottoman
 #	set_key = { lhs = Infra_Pathing value = 3 }
 #}
 #1623.1.1 = {
-#	controller = SRN
+#	controller = TMS
 #} # The empire fell into anarchy, Janissaries stormed the palace
 #1625.1.1 = {
-#	controller = SRN
+#	controller = TMS
 #} # Murad tries to quell the corruption
 #1690.1.1 = {
 #	base_tax = 2

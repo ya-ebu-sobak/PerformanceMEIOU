@@ -4,7 +4,7 @@ owner = LEO #Juan II of Castille
 controller = LEO
 add_core = LEO
 
-capital = "Palencia"
+#capital = "Palencia"
 trade_goods = wheat
 culture = asturi
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 #set_province_flag = small_university # transfered to Valladolid in 1264
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

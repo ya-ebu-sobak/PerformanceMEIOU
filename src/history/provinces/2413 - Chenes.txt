@@ -4,7 +4,7 @@ owner = CKP
 controller = CKP
 add_core = CKP
 
-capital = "Ox Te' Tuun"
+#capital = "Ox Te' Tuun"
 trade_goods = maize
 culture = yucatecan
 religion = mayan
@@ -23,7 +23,7 @@ discovered_by = mesoamerican
     add_province_triggered_modifier = land2x
 	#set_province_flag = tribals_control_province
 	set_key = { lhs = Infra_Pathing value = 2 }
-	set_key = { lhs = starting_rural_pop_1350 value = 15.000 }
+	set_key = { lhs = starting_rural_pop_1350 value = 75.000 }
 	set_province_flag = cacao
 }
 #1517.1.1 = {
@@ -38,7 +38,7 @@ discovered_by = mesoamerican
 #}
 #1596.1.1 = {
 #	religion = catholic
-#	capital = "Calakmul"
+#	#capital = "Calakmul"
 #}
 #1750.1.1 = {
 #	add_core = MEX

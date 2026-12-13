@@ -1,11 +1,11 @@
 # 285 - Crimea
 # MEIOU-GG - Turko-Mongol mod
 
-owner = THD
-controller = THD
-add_core = THD
+owner = BSP
+controller = BSP
+add_core = BSP
 
-capital = "Salaciq"
+#capital = "Salaciq"
 trade_goods = wheat
 culture = scythian
 
@@ -19,10 +19,12 @@ base_manpower = 0
 
 is_city = yes
 #workshop = yes
-fort_14th = yes # Perekop fortress
-set_key = { lhs = Infra_Garrison value = 3 }
+#fort_14th = yes # Perekop fortress
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -45,23 +47,23 @@ discovered_by = ottoman
 #	set_key = { lhs = ptm_duchy_type value = 2 }
 }
 1356.1.1 = {
-	add_core = THD
+	add_core = BSP
 }
 #1382.1.1 = {
-#	owner = THD
-#	controller = THD
-#	add_core = THD
+#	owner = BSP
+#	controller = BSP
+#	add_core = BSP
 #	remove_core = WHI
 #}
 #1441.1.1 = {
-#	owner = THD
-#	controller = THD
+#	owner = BSP
+#	controller = BSP
 #}
 #1444.1.1 = {
 #	remove_core = GOL
 #}
 ##1475.1.1 = {
-##	add_core = THD
+##	add_core = BSP
 ##}
 #1501.1.1 = {
 #	base_tax = 4
@@ -71,13 +73,13 @@ discovered_by = ottoman
 #	remove_core = GOL
 #} # Final destruction of the Golden Horde
 #1532.1.1 = {
-#	capital = "Bakhchisaray"
+#	#capital = "Bakhchisaray"
 #}
 #1774.7.21 = {
-#	add_core = THD
+#	add_core = BSP
 #	remove_core = CRI
 #} # Treaty of Kuchuk-Kainarji
 #1783.1.1 = {
-#	owner = THD
-#	controller = THD
+#	owner = BSP
+#	controller = BSP
 #} # Annexed by Catherine II

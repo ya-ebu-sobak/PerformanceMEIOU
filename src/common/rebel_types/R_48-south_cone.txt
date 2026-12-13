@@ -36,22 +36,6 @@ south_cone_rebels = {
 			factor = 0
 		}
 		modifier = {
-			factor = 2
-			owner = {
-				NOT = {
-					south_cone = -2
-				}
-			}
-		}
-		modifier = {
-			factor = 2
-			owner = {
-				NOT = {
-					south_cone = 0
-				}
-			}
-		}
-		modifier = {
 			factor = 0.5
 			owner = {
 				south_cone = 1
@@ -80,6 +64,43 @@ south_cone_rebels = {
 			has_province_modifier = religious_autonomy
 		}
 		modifier = {
+			factor = 0.5
+			is_overseas = yes
+		}
+		modifier = {
+			owner = {
+				has_country_flag = useful_south_cone
+			}
+			factor = 0.5
+		}
+		modifier = {
+			has_province_modifier = religious_uprising_cooldown
+			factor = 0.1
+		}
+		modifier = {
+			factor = 2
+			owner = {
+				NOT = {
+					south_cone = -2
+				}
+			}
+		}
+		# modifier = {
+		# 	owner = {
+		# 		has_country_flag = religious_turmoil_south_cone
+		# 	}
+		# 	has_province_modifier = heretic_bastion
+		# 	factor = 10
+		# }
+		modifier = {
+			factor = 2
+			owner = {
+				NOT = {
+					south_cone = 0
+				}
+			}
+		}
+		modifier = {
 			factor = 50
 			has_missionary = yes
 			religion = south_cone
@@ -91,13 +112,6 @@ south_cone_rebels = {
 				religion = south_cone
 			}
 		}
-		# modifier = {
-		# 	owner = {
-		# 		has_country_flag = religious_turmoil_south_cone
-		# 	}
-		# 	has_province_modifier = heretic_bastion
-		# 	factor = 10
-		# }
 		modifier = {
 			factor = 25
 			owner = {
@@ -140,20 +154,10 @@ south_cone_rebels = {
 			}
 		}
 		modifier = {
-			factor = 0.5
-			is_overseas = yes
-		}
-		modifier = {
 			factor = 1.4
 			owner = {
 				advisor = inquisitor_CL
 			}
-		}
-		modifier = {
-			owner = {
-				has_country_flag = useful_south_cone
-			}
-			factor = 0.5
 		}
 		modifier = {
 			owner = {
@@ -186,10 +190,6 @@ south_cone_rebels = {
 		modifier = {
 			has_province_modifier = fanatics_organizing
 			factor = 1.4
-		}
-		modifier = {
-			has_province_modifier = religious_uprising_cooldown
-			factor = 0.1
 		}
 	}
 	movement_evaluation = {

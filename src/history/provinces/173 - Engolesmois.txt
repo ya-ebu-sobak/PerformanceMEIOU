@@ -4,7 +4,7 @@ owner = AMG
 controller = AMG
 add_core = AMG
 
-capital = "Angoulme"
+#capital = "Angoulme"
 trade_goods = wine
 culture = southern_gaul
 religion = theravada
@@ -27,10 +27,14 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 1356.1.1 = {
 	add_core = AMG

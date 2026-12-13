@@ -4,7 +4,7 @@ owner = CHC
 controller = CHC
 add_core = CHC
 
-capital = "Pachacamac"
+#capital = "Pachacamac"
 trade_goods = fish
 culture = ichma
 religion = inti
@@ -80,7 +80,7 @@ discovered_by = south_american
 #	owner = SPA
 #	controller = SPA
 #	religion = catholic
-#	capital = "Lima"
+#	#capital = "Lima"
 #	culture = castillian
 #	unrest = 8
 #	remove_province_modifier = inti_pachamac_oracle

@@ -4,7 +4,7 @@ owner = CAS #Juan II of Castille
 controller = CAS
 add_core = CAS
 
-capital = "Cceres"
+#capital = "Cceres"
 trade_goods = wool
 culture = celtiberian
 
@@ -26,6 +26,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = ottoman
 
@@ -34,9 +37,10 @@ discovered_by = ottoman
 	set_province_flag = freeholders_control_province
 	
 	set_province_flag = tin
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 1356.1.1 = {
-	add_core = ENR
+	
 	add_permanent_province_modifier = {
 		name = "kingdom_of_leon"
 		duration = -1

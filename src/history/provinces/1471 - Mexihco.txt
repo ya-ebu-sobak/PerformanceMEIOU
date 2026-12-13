@@ -6,7 +6,7 @@ owner = TEN
 controller = TEN
 add_core = TEN
 
-capital = "Mexihco"
+#capital = "Mexihco"
 trade_goods = maize
 culture = mexica
 religion = nahuatl
@@ -96,7 +96,7 @@ discovered_by = mesoamerican
 #	#courthouse = yes
 #} #Fall of Tenochtitlan
 #1524.8.1 = {
-#	capital = "Mexico"
+#	#capital = "Mexico"
 #}
 #1546.1.1 = {
 #	add_core = SPA

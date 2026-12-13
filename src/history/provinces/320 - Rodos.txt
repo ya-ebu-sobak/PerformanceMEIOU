@@ -1,14 +1,14 @@
 # 320 - Rodos
 
-owner = SRN # Knights of St. John Hospitaler of Jerusalem
-controller = SRN
-add_core = SRN
+owner = RHO # Knights of St. John Hospitaler of Jerusalem
+controller = RHO
+add_core = RHO
 
-capital = "Rdos"
+#capital = "Rdos"
 trade_goods = sugar
-culture = ionic
+culture = rhodian
 
-religion = zoroastrian
+religion = lollard
 
 hre = no
 
@@ -23,9 +23,12 @@ set_key = { lhs = Infra_Harbourage value = 2 }
 fort_14th = yes
 set_key = { lhs = Infra_Pathing value = 1 }
 set_key = { lhs = Infra_Garrison value = 2 }
-set_key = { lhs = Infra_Amenities value = 1 }
+set_key = { lhs = Infra_Amenities value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -47,14 +50,14 @@ discovered_by = ottoman
 	}
 }
 1356.1.1 = {
-	add_core = SRN
+	add_core = RHO
 }
 #1400.1.1 = {
 #	remove_core = BYZ
 #	#add_permanent_claim = BYZ
 #}
 #1444.1.1 = {
-#	add_core = SRN
+#	add_core = RHO
 #	remove_claim = BYZ
 #	fort_14th = yes
 #}
@@ -67,9 +70,9 @@ discovered_by = ottoman
 #	#naval_arsenal = yes
 #}
 #1522.12.21 = {
-#	owner = SRN
-#	controller = SRN
-#	add_core = SRN
+#	owner = RHO
+#	controller = RHO
+#	add_core = RHO
 #	remove_core = KNI
 #} # Part of the Ottoman Empire
 #1580.1.1 = {
@@ -79,8 +82,8 @@ discovered_by = ottoman
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 19.056 }
 	set_key = { lhs = starting_urban_pop_1300 value = 4.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 25.056 }
-	set_key = { lhs = starting_urban_pop_1350 value = 7.962 }
+	set_key = { lhs = starting_rural_pop_1350 value = 46.056 }
+	set_key = { lhs = starting_urban_pop_1350 value = 34.962 }
 	set_key = { lhs = starting_rural_pop_1400 value = 13.720 }
 	set_key = { lhs = starting_urban_pop_1400 value = 4.000 }
 	set_key = { lhs = starting_rural_pop_1450 value = 14.483 }

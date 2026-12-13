@@ -4,7 +4,7 @@ owner = CNP
 controller = CNP
 add_core = CNP
 
-capital = "Kaan Pech"
+#capital = "Kaan Pech"
 trade_goods = cotton
 culture = yucatecan
 religion = mayan
@@ -47,7 +47,7 @@ discovered_by = mesoamerican
 #1546.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "San Francisco de Campèche"
+#	#capital = "San Francisco de Campèche"
 #} # Pedro de Alvanado
 #1571.1.1 = {
 #	add_core = SPA

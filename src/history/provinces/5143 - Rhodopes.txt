@@ -1,10 +1,10 @@
 # 5143 - Rhodopes
 
-owner = BUL
-controller = BUL
-add_core = BUL
+owner = BSS
+controller = BSS
+add_core = BSS
 
-capital = "Dospat"
+#capital = "Dospat"
 trade_goods = lumber
 culture = odrysian
 
@@ -17,8 +17,12 @@ base_production = 0
 base_manpower = 0
 
 is_city = yes
+forth_15th = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -31,6 +35,8 @@ discovered_by = YUA
 	set_key = { lhs = pop_level value = 4 }
 	# Commercial
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
+    set_key = { lhs = NM_Ratio value = 40.000 }
+	set_key = { lhs = Infra_Garrison value = 3 }
 }
 1356.1.1 = {
 	#add_permanent_claim = BYZ
@@ -39,13 +45,13 @@ discovered_by = YUA
 #	owner = TAR
 #	controller = TAR
 #	add_core = TAR
-#	remove_core = BUL
+#	remove_core = BSS
 #}
 #1372.1.1 = {
 #	owner = OTT
 #	controller = OTT
 #	add_core = OTT
-#	capital = "Filibe"
+#	#capital = "Filibe"
 #	change_province_name = "Filibe"
 #}
 #1390.1.1 = {
@@ -55,7 +61,7 @@ discovered_by = YUA
 #	remove_core = OTT
 #}
 #1393.7.17 = {
-#	add_core = BUL
+#	add_core = BSS
 #	remove_core = TAR
 #}
 #1400.1.1 = {

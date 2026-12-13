@@ -4,7 +4,7 @@ owner = SND
 controller = SND
 add_core = SND
 
-capital = "Umerkot"
+#capital = "Umerkot"
 trade_goods = rice
 culture = sindhi
 religion = hinduism
@@ -43,8 +43,8 @@ discovered_by = YUA
 	set_province_flag = coal
 }
 #1362.1.1 = {
-#	owner = DLH
-#	controller = DLH
+#	owner = MUL
+#	controller = MUL
 #}
 #1388.1.1 = {
 #	owner = SND

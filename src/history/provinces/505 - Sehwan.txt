@@ -4,7 +4,7 @@ owner = SND
 controller = SND
 add_core = SND
 
-capital = "Sehwan"
+#capital = "Sehwan"
 trade_goods = cotton
 culture = sindhi
 religion = hinduism
@@ -44,8 +44,8 @@ discovered_by = ottoman
 	set_province_flag = salt
 }
 #1362.1.1 = {
-#	owner = DLH
-#	controller = DLH
+#	owner = MUL
+#	controller = MUL
 #}
 #1388.1.1 = {
 #	owner = SND
@@ -90,7 +90,7 @@ discovered_by = ottoman
 #	remove_core = MUG
 #}
 #1768.1.1 = {
-#	capital = "Hyderabad"
+#	#capital = "Hyderabad"
 #}
 #1839.1.1 = {
 #	owner = GBR

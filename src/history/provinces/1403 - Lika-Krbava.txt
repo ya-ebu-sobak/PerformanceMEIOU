@@ -4,7 +4,7 @@ owner = GOR
 controller = GOR
 add_core = GOR
 
-capital = "Senj"
+#capital = "Senj"
 trade_goods = lumber
 culture = iapyges
 
@@ -20,6 +20,9 @@ is_city = yes
 set_key = { lhs = Infra_Pathing value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -38,6 +41,7 @@ discovered_by = ottoman
 		duration = -1
 	}
 	set_province_flag = game
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 #	owner = GOR

@@ -4,7 +4,7 @@ owner = PAM
 controller = PAM
 add_core = PAM
 
-capital = "Xallpan"
+#capital = "Xallpan"
 trade_goods = unknown
 culture = chichimecha
 religion = cocijo
@@ -37,7 +37,7 @@ discovered_by = mesoamerican
 #1521.8.13 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Jalpan de Serra"
+#	#capital = "Jalpan de Serra"
 #} #Fall of Tenochtitlan
 #1546.1.1 = {
 #	add_core = SPA

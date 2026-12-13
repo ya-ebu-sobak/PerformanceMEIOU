@@ -1,6 +1,6 @@
 # 794 - Omaguaca
 
-capital = "Omaguaca"
+#capital = "Omaguaca"
 trade_goods = unknown
 culture = diaguita
 religion = inti
@@ -39,7 +39,7 @@ discovered_by = south_american
 #	culture = castillian
 #	citysize = 500
 #	change_province_name = "Santiago del Estero"
-#	rename_capital = "Santiago del Estero"
+#	rename_#capital = "Santiago del Estero"
 #	trade_goods = livestock
 #	set_province_flag = trade_good_set
 #}

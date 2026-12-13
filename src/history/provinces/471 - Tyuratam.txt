@@ -4,7 +4,7 @@ owner = BLU
 controller = BLU
 add_core = BLU
 
-capital = "Tyuratam"
+#capital = "Tyuratam"
 trade_goods = livestock
 culture = east_scythian
 religion = tengri_pagan

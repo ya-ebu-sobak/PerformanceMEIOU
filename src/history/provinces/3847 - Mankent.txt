@@ -5,7 +5,7 @@ controller = BLU
 add_core = BLU
 add_core = BLU
 
-capital = "Mankent"
+#capital = "Mankent"
 trade_goods = wool
 culture = east_scythian
 religion = tengri_pagan
@@ -18,7 +18,7 @@ is_city = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Amenities value = 1 }
 
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian

@@ -1,7 +1,7 @@
 # 864 - Náayarite
 # GG - 22/07/2008
 
-capital = "Tzenticpac"
+#capital = "Tzenticpac"
 trade_goods = unknown
 culture = tarachatitian
 religion = cocijo
@@ -30,7 +30,7 @@ discovered_by = mesoamerican
 #	discovered_by = SPA
 #	owner = SPA
 #	controller = SPA
-#	capital = "San Miguel de Culiacán"
+#	#capital = "San Miguel de Culiacán"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic

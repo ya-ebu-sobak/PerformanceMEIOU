@@ -12,30 +12,15 @@ primary_culture = cantabri
 
 #add_accepted_culture = normand
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 210 # Iru�a
 
 1000.1.1 = {
 	add_country_modifier = { name = title_5 duration = -1 }
 	set_country_flag = title_5
-	set_country_flag = k_of_nav
 	#set_key = { lhs = centralization_decentralization value = -4 }
 	add_absolutism = -100
 	add_absolutism = 20
-}
-
-1349.1.1 = {
-	add_ruler_personality = deceitful_personality
-	add_ruler_personality = selfish_personality
-	queen = {
-		name = "Joan"
-		dynasty = "de Valois"
-		birth_date = 1343.5.24
-		country_of_origin = FRA
-		ADM = 2
-		DIP = 0
-		MIL = 1
-	}
 }
 
 #1361.1.1 = {

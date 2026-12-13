@@ -4,7 +4,7 @@ owner = GEN
 controller = GEN
 add_core = GEN
 
-capital = "Zena"
+#capital = "Zena"
 trade_goods = olive #naval_supplies
 culture = ligures
 
@@ -30,6 +30,9 @@ fort_14th = yes
 extra_cost = 20
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

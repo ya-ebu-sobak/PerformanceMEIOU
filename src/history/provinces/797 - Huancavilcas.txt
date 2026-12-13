@@ -4,7 +4,7 @@ owner = MTN
 controller = MTN
 add_core = MTN
 
-capital = "Huancavilcas"
+#capital = "Huancavilcas"
 trade_goods = fish
 culture = manteno
 religion = inti

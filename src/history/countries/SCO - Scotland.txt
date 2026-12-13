@@ -11,7 +11,7 @@ mercantilism = 10
 primary_culture = caledonian
 #add_accepted_culture = highland_scottish
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 248	# Edinburgh
 
 1000.1.1 = {

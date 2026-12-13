@@ -4,7 +4,7 @@ owner = TOC
 controller = TOC
 add_core = TOC
 
-capital = "Tlacotlalpan"
+#capital = "Tlacotlalpan"
 trade_goods = cacao
 culture = nawa
 religion = nahuatl
@@ -51,7 +51,7 @@ discovered_by = mesoamerican
 #1583.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	# capital = "Veracruz"
+#	# #capital = "Veracruz"
 #	citysize = 200
 #	religion = catholic
 #	base_tax = 2

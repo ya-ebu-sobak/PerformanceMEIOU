@@ -4,7 +4,7 @@ owner = PIP
 controller = PIP
 add_core = PIP
 
-capital = "Ixalco"
+#capital = "Ixalco"
 trade_goods = pepper #pepper
 culture = pipil
 religion = nahuatl

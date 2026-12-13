@@ -4,7 +4,7 @@ owner = ACO
 controller = ACO
 add_core = ACO
 
-capital = "Texcohco"
+#capital = "Texcohco"
 trade_goods = maize #maize
 culture = acolhua
 religion = nahuatl

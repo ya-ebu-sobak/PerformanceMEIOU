@@ -4,7 +4,7 @@
 culture = oirats
 religion = tengri_pagan
 
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian

@@ -1,12 +1,12 @@
 # 300 - Zaporizhzhia Sich
 
-owner = WHI
-controller = WHI
-add_core = WHI
+owner = ROX
+controller = ROX
+add_core = ROX
 
-capital = "Zaporozhia"
+#capital = "Zaporozhia"
 trade_goods = wheat
-culture = scythian
+culture = sarmatian
 religion = tengri_pagan
 
 hre = no
@@ -18,6 +18,9 @@ base_manpower = 0
 is_city = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -45,12 +48,12 @@ discovered_by = ottoman
 #	add_core = GOL
 #	owner = GOL
 #	controller = GOL
-#	remove_core = WHI
+#	remove_core = ROX
 #}
 #1427.1.1 = {
 #	owner = CRI
 #	controller = CRI
-#	add_core = CRI
+#	#add_core = CRI
 #	culture = crimean
 #}
 #1444.1.1 = {
@@ -95,7 +98,7 @@ discovered_by = ottoman
 #	unrest = 0
 #} # Suppressed by Polish and Russian troops
 #1770.1.1 = {
-#	capital = "Aleksandrovsk"
+#	#capital = "Aleksandrovsk"
 #} # Alexandrovskaya fortress, a central stronghold
 #1773.1.1 = {
 #	unrest = 5

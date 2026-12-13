@@ -3,7 +3,7 @@
 owner = NAV #Juan II de Castilla
 controller = NAV
 
-capital = "Bilbao"
+#capital = "Bilbao"
 trade_goods = lumber
 culture = cantabri
 
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
@@ -32,6 +35,7 @@ discovered_by = muslim
 	# Features
 	set_province_flag = TN_Harbour_Important
 	set_province_flag = TN_Natural_Important
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 1250.1.1 = {
 	set_province_flag = mined_goods

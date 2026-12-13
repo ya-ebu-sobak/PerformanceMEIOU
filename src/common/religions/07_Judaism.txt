@@ -41,9 +41,9 @@ jewish_group = {
 		heretic = { Fundamentalist Sectarian Populist Reactionary Millenarian Apocalyptic Ultraorthodox Humanistic Syncretic Messianic }
 	}
 
-	samaritan = {
+	samaritan = { # works
 		color = { 152 55 112 } #Violet
-		icon = 26
+		icon = 23
 		province = {
 		}
 		country = {

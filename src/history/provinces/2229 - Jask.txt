@@ -4,7 +4,7 @@ owner = MUZ
 controller = MUZ
 add_core = MUZ
 
-capital = "Jask"
+#capital = "Jask"
 trade_goods = fish
 culture = karamanian
 
@@ -33,9 +33,8 @@ discovered_by = YUA
 }
 450.1.1 = {
     set_province_flag = spices
-	set_key = { lhs = starting_urban_pop_1350 value = 3.000 }
 	# Commercial
-	set_province_flag = TN_Minor
+	#set_province_flag = TN_Minor
 	set_province_flag = TN_Port
 	set_key = { lhs = pop_level value = 2.5 }
 	#set_province_flag = tribals_control_province

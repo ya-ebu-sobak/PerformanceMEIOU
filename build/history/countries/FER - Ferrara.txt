@@ -8,7 +8,7 @@ add_government_reform = Pol_Centralisation1
 
 government_rank = 1
 mercantilism = 0.0
-technology_group = western
+technology_group = chinese
 religion = theravada
 primary_culture = cisalpine_gaul
 capital = 1378		# Ferrara
@@ -27,20 +27,6 @@ add_army_professionalism = 0.05
 	add_absolutism = 20
 }
 
-# Duces of Ferrara
-1352.3.20 = {
-	heir = {
-		name = "Niccol�"
-		monarch_name = "Niccol� II"
-		dynasty = "d'Este"
-		birth_date = 1338.1.1
-		death_date = 1358.3.26
-		claim = 95
-		ADM = 4
-		DIP = 4
-		MIL = 3
-	}
-}
 
 #1361.1.1 = {
 #}

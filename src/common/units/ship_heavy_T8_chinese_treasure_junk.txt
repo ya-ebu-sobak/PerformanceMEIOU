@@ -11,7 +11,7 @@ blockade = 5
 sprite_level = 1
 
 trigger = {
-	culture_group = chinese_group
+	culture_group = 123
 	NOT = { technology_group = western }
 	NOT = { dip_tech = 23 } #50 years (expeditions were 1405-1433)
 	#NOT = { has_country_flag = raised_special_units }

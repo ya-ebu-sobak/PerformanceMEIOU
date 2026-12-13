@@ -6,7 +6,7 @@ owner = TLP
 controller = TLP
 add_core = TLP
 
-capital = "Chilipantzinco"
+#capital = "Chilipantzinco"
 trade_goods = cotton
 culture = tlapanec
 religion = nahuatl
@@ -44,7 +44,7 @@ discovered_by = mesoamerican
 #	owner = SPA
 #	controller = SPA
 #	add_core = SPA
-#	capital = "Acapulco de Juárez"
+#	#capital = "Acapulco de Juárez"
 #	set_key = { lhs = Infra_Harbourage value = 1 }
 #	set_key = { lhs = Infra_Pathing value = 2 }
 #	#naval_arsenal = yes

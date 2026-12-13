@@ -4,7 +4,7 @@ owner = MUZ
 controller = MUZ
 add_core = MUZ
 
-capital = "Yasuj"
+#capital = "Yasuj"
 trade_goods = wool #cloth
 culture = persian
 religion = zoroastrian

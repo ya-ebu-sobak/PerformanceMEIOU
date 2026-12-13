@@ -1,6 +1,6 @@
 # 3510 - Tazumal
 
-capital = "Tazumal"
+#capital = "Tazumal"
 trade_goods = maize
 culture = xinca
 religion = mayan
@@ -29,7 +29,7 @@ discovered_by = mesoamerican
 #1525.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	# capital = "San Salvador"
+#	# #capital = "San Salvador"
 #	#citysize = 200
 #	culture = castillian
 #	religion = catholic

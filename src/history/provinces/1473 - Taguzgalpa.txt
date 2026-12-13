@@ -1,7 +1,7 @@
 # 1473 - Taguzgalpa
 # GG - 22/07/2008
 
-capital = "Pech"
+#capital = "Pech"
 trade_goods = unknown
 culture = pech
 religion = mayan
@@ -29,7 +29,7 @@ discovered_by = mesoamerican
 #1524.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Trujillo"
+#	#capital = "Trujillo"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic
@@ -46,7 +46,7 @@ discovered_by = mesoamerican
 #	is_city = yes
 #}
 #1622.1.1 = {
-#	capital = "Xaruá"
+#	#capital = "Xaruá"
 #}
 #1750.1.1 = {
 #	add_core = MEX

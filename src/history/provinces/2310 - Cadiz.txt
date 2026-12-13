@@ -4,7 +4,7 @@ owner = GRA # Mustapha Sa'd King of Granada
 controller = GRA
 add_core = GRA
 
-capital = "Cadz"
+#capital = "Cadz"
 trade_goods = wine
 culture = turdetani
 
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Harbourage value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -37,6 +40,7 @@ discovered_by = ottoman
 	# Features
 	set_province_flag = TN_Harbour_Major
 	set_province_flag = TN_Natural_Minor
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 500.1.1 = {
 	set_province_flag = mined_goods
@@ -49,7 +53,7 @@ discovered_by = ottoman
 	set_province_flag = spanish_name
 } # Conquest of Gibraltar by King Enrique of Castilla
 1356.1.1 = {
-	add_core = ENR
+	
 	add_permanent_province_modifier = {
 		name = "lordship_of_sevilla"
 		duration = -1

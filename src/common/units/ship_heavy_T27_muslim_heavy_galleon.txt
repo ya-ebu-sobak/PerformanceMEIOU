@@ -12,10 +12,10 @@ sprite_level = 3
 trigger = {
 	OR = {
 		technology_group = muslim # DLC use separate muslim unit
-		technology_group = ottoman # DLC use separate muslim unit
+		#technology_group = ottoman # DLC use separate muslim unit
 		technology_group = nomad_group # DLC use separate muslim unit
 		technology_group = steppestech # DLC use separate muslim unit
-		technology_group = soudantech # DLC use separate muslim unit
+		#technology_group = soudantech # DLC use separate muslim unit
 		technology_group = sub_saharan # DLC use separate muslim unit
 	}
 	AND = {

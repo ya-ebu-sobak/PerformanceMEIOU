@@ -1,0 +1,3253 @@
+namespace = fepho
+
+country_event = {
+	id = fepho.1 # what remains of Phoenicia
+    title = fepho.1.t
+    desc = fepho.1.d
+    is_triggered_only = yes
+    picture = BAD_WITH_MONARCH_eventPicture
+
+    trigger = {
+        OR = {
+            tag = ARS
+            tag = TRS
+        }
+        NOT = {
+            is_year = 1358
+        }
+    }
+
+    option = {
+        name = fepho.1.a
+        add_liberty_desire = 60
+        add_prestige = -25
+        add_republican_tradition = -30
+        hidden_effect = {
+            SYR = {
+                country_event = {
+                    id = fepho.2
+                    days = 10
+                }
+            }
+        }
+        custom_tooltip = phoenicia_tt
+    }
+}
+
+country_event = {
+	id = fepho.2 # unruly phoenicians
+    title = fepho.2.t
+    desc = fepho.2.d
+    is_triggered_only = yes
+    picture = ANGRY_MOB_eventPicture
+    fire_only_once = yes
+
+    option = { # we will integrate them properly
+        name = fepho.2.a
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    culture = phoenician
+                }
+                add_nationalism = 15
+            }
+        }
+        custom_tooltip = phoenicians_may_rebel
+    }
+}
+
+country_event = {
+	id = fepho.3 # seleukids enforce hellenisation
+    title = fepho.3.t
+    desc = fepho.3.d
+    is_triggered_only = yes
+    picture = ANGRY_MOB_eventPicture
+
+    trigger = {
+        primary_culture = phoenician
+        is_subject = yes
+    }
+
+    option = { # how dare they?!
+        name = fepho.3.a
+        add_liberty_desire = 25
+        reverse_add_opinion = {
+            who = SYR
+            modifier = irritated
+            years = 30
+        }
+        every_province = {
+            limit = {
+                owner = { tag = SYR }
+                culture = phoenician
+            }
+            add_nationalism = 10
+        }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+
+    option = { # we have no choice but to accept
+        name = fepho.3.b
+        change_religion = lollard
+        add_republican_tradition = -30
+        add_stability = -1
+        reverse_add_opinion = {
+            who = SYR
+            modifier = grateful
+            years = 30
+        }
+        every_province = {
+            limit = {
+                owner = { tag = SYR }
+                culture = phoenician
+            }
+            add_nationalism = -10
+        }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+	id = fepho.4 # phoenicians resist hellenisation
+    title = fepho.4.t
+    desc = fepho.4.d
+    is_triggered_only = yes
+    picture = ANGRY_MOB_eventPicture
+
+    trigger = {
+        tag = SYR
+        has_country_modifier = hellenisation
+        OR = {
+            any_province = {
+                culture = phoenician
+                owned_by = ROOT
+            }
+            any_country = {
+                primary_culture = phoenician
+                is_subject_of = ROOT
+            }
+        }
+    }
+
+    option = { # we will make them!
+        name = fepho.4.a
+        every_owned_province = {
+            limit = {
+                culture = phoenician
+            }
+            add_devastation = 30
+        }
+        every_country = {
+            limit = {
+                is_subject_of = ROOT
+                primary_culture = phoenician
+            }
+            country_event = {
+                id = fepho.5
+                days = 5
+            }
+        }
+    }
+
+    option = { # we will deal with them later
+        name = fepho.4.b
+        add_legitimacy = -5
+        add_prestige = -10
+    }
+}
+
+country_event = {
+	id = fepho.5 # seleukids kill our brethren!
+    title = fepho.5.t
+    desc = fepho.5.d
+    is_triggered_only = yes
+    picture = all_massacre
+
+    option = { # we must support them!
+        name = fepho.5.a
+        every_province = {
+            limit = {
+                owner = { tag = SYR }
+                culture = phoenician
+            }
+            add_nationalism = 5
+        }
+        hidden_effect = {
+            random_province = {
+                limit = {
+                    culture = phoenician
+                    owner = { tag = SYR }
+                    check_key = { lhs = RE_Total value = 10 }
+                }
+                subtract_key = { lhs = SF_Total value = 10 }
+                subtract_key = { lhs = RE_Total value = 5 }
+                subtract_key = { lhs = Class_Total value = 25 }
+            }
+            random_owned_province = {
+                change_key = { lhs = RE_Total value = 5 }
+                change_key = { lhs = SF_Total value = 10 }
+                change_key = { lhs = Class_Total value = 25 }
+            }
+        }
+        custom_tooltip = refugees
+        every_province = {
+            limit = {
+                owner = { tag = SYR }
+                culture = phoenician
+            }
+            add_nationalism = 5
+        }
+        add_liberty_desire = 15
+        add_dip_power = -50
+        add_mil_power = -50
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+
+    option = { # there's nothing we can do
+        name = fepho.5.b
+        add_republican_tradition = -10
+        add_prestige = -15
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = fepho.6 # seleukid nobility demand taxes
+    title = fepho.6.t
+    desc = fepho.6.d
+    picture = NOBLE_ESTATE_DEMANDS_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        primary_culture = phoenician
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = BAB
+            is_subject_of = HBA
+        }
+    }
+
+    option = { # pay up
+        name = fepho.6.a
+        add_prestige = -10
+        add_republican_tradition = -10
+        add_treasury = -100
+        reverse_add_opinion = {
+            who = overlord
+            modifier = grateful
+            years = 15
+        }
+        overlord = {
+            capital_scope = {
+                Public_ChangeClassWealthVal = { class=NO type=value inp=100 }
+            }
+        }
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # refuse!
+        name = fepho.6.b
+        add_liberty_desire = 5
+        reverse_add_opinion = {
+            who = overlord
+            modifier = irritated
+            years = 15
+        }
+        every_province = {
+            limit = { culture = phoenician }
+            add_nationalism = 3
+        }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.7 # hellenic ships enter our ports, but refuse to pay tariffs
+    title = fepho.7.t
+    desc = fepho.7.d
+    picture = HARBOUR_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        primary_culture = phoenician
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = BAB
+            is_subject_of = HBA
+        }
+    }
+
+    option = { # confiscate their property
+        name = fepho.7.a
+        add_liberty_desire = 10
+        add_treasury = 30
+        add_prestige = 5
+        add_republican_tradition = 2
+        reverse_add_opinion = {
+            who = overlord
+            modifier = irritated
+            years = 15
+        }
+        overlord = {
+            random_owned_province = {
+                limit = {
+                    check_key = { lhs = BG_Wealth value = 30 }
+                }
+                Public_ChangeClassWealthVal = { class=BG type=value inp=-30 }
+            }
+        }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+
+    option = { # it's fine
+        name = fepho.7.b
+        add_prestige = -10
+        add_republican_tradition = -3
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = fepho.8 # hellenic nobility tax phoenician trade
+    title = fepho.8.t
+    desc = fepho.8.d
+    picture = MERCHANTS_TALKING_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        primary_culture = phoenician
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = BAB
+            is_subject_of = HBA
+        }
+    }
+
+    option = { # accept the toll
+        name = fepho.8.a
+        add_prestige = -5
+        add_republican_tradition = -10
+        reverse_add_opinion = {
+            who = overlord
+            modifier = grateful
+            years = 15
+        }
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class=BG type=value inp=-125 }
+        }
+        overlord = {
+            capital_scope = {
+                Public_ChangeClassWealthVal = { class=NO type=value inp=125 }
+            }
+        }
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # refuse it!
+        name = fepho.8.b
+        add_prestige = 10
+        add_republican_tradition = 3
+        add_liberty_desire = 10
+        reverse_add_opinion = {
+            who = overlord
+            modifier = irritated
+            years = 15
+        }
+        add_dip_power = -50
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.9 # seleukid ambassador incident
+    title = fepho.9.t
+    desc = fepho.9.d
+    picture = DIPLOMACY_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        primary_culture = phoenician
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = BAB
+            is_subject_of = HBA
+        }
+    }
+
+    option = { # officially apologise
+        name = fepho.9.a
+        add_liberty_desire = -10
+        add_prestige = -10
+        add_republican_tradition = -3
+        reverse_add_opinion = {
+            who = overlord
+            modifier = grateful
+            years = 20
+        }
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # its their fault
+        name = fepho.9.b
+        add_liberty_desire = 5
+        add_republican_tradition = 3
+        add_dip_power = -25
+        reverse_add_opinion = {
+            who = overlord
+            modifier = irritated
+            years = 10
+        }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.10 # phoenician marriage proposal
+    title = fepho.10.t
+    desc = fepho.10.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        OR = {
+            AND = {
+                tag = ARS
+                TRS = { exists = yes }
+            }
+            AND = {
+                tag = TRS
+                ARS = { exists = yes }
+            }
+        }
+    }
+
+    option = { # send the proposal
+        name = fepho.10.a
+        add_dip_power = -30
+        if = {
+            limit = { tag = ARS }
+            TRS = { country_event = { id = fepho.11 days = 5 } }
+        }
+        if = {
+            limit = { tag = TRS }
+            ARS = { country_event = { id = fepho.11 days = 5 } }
+        }
+    }
+
+    option = { # do not send it
+        name = fepho.10.b
+        add_prestige = -2
+    }
+}
+
+country_event = {
+    id = fepho.11 # marriage proposal arrives
+    title = fepho.11.t
+    desc = fepho.11.d
+    picture = DIPLOMACY_eventPicture
+    is_triggered_only = yes
+
+    option = { # accept
+        name = fepho.11.a
+        add_prestige = 5
+        add_dip_power = -30
+        add_opinion = { who = FROM modifier = phoenician_marriage years = 30 }
+        reverse_add_opinion = { who = FROM modifier = phoenician_marriage years = 30 }
+        FROM = { country_event = { id = fepho.12 days = 5 } }
+    }
+
+    option = { # reject
+        name = fepho.11.b
+        add_republican_tradition = 3
+        add_opinion = { who = FROM modifier = insulted years = 20 }
+        reverse_add_opinion = { who = FROM modifier = insulted years = 20 }
+        FROM = { country_event = { id = fepho.13 days = 5 } }
+    }
+}
+
+country_event = {
+    id = fepho.12 # marriage accepted
+    title = fepho.12.t
+    desc = fepho.12.d
+    picture = FEAST_eventPicture
+    is_triggered_only = yes
+
+    option = { # celebrate the union
+        name = fepho.12.a
+        add_prestige = 10
+        add_republican_tradition = 5
+    }
+}
+
+country_event = {
+    id = fepho.13 # marriage rejected
+    title = fepho.13.t
+    desc = fepho.13.d
+    picture = BAD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+
+    option = { # this is an insult!
+        name = fepho.13.a
+        add_prestige = -10
+    }
+}
+
+country_event = {
+    id = fepho.14 # phoenician trade agreement proposal
+    title = fepho.14.t
+    desc = fepho.14.d
+    picture = MERCHANTS_TALKING_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        OR = {
+            AND = {
+                tag = ARS
+                TRS = { exists = yes }
+            }
+            AND = {
+                tag = TRS
+                ARS = { exists = yes }
+            }
+        }
+        NOT = {
+            TRS = {
+                has_opinion_modifier = {
+                    who = ARS
+                    modifier = trade_agreements
+                }
+            }
+        }
+    }
+
+    option = { # send the offer
+        name = fepho.14.a
+        add_dip_power = -25
+        if = {
+            limit = { tag = ARS }
+            TRS = { country_event = { id = fepho.15 days = 5 } }
+        }
+        if = {
+            limit = { tag = TRS }
+            ARS = { country_event = { id = fepho.15 days = 5 } }
+        }
+    }
+
+    option = { # do not send it
+        name = fepho.14.b
+        add_prestige = -2
+    }
+}
+
+country_event = {
+    id = fepho.15 # trade agreement arrives
+    title = fepho.15.t
+    desc = fepho.15.d
+    picture = MERCHANTS_TALKING_eventPicture
+    is_triggered_only = yes
+
+    option = { # accept
+        name = fepho.15.a
+        add_opinion = { who = FROM modifier = trade_agreements years = 20 }
+        FROM = { country_event = { id = fepho.16 days = 5 } }
+    }
+
+    option = { # reject
+        name = fepho.15.b
+        add_prestige = -2
+        add_opinion = { who = FROM modifier = irritated years = 15 }
+        reverse_add_opinion = { who = FROM modifier = insulted years = 15 }
+        FROM = { country_event = { id = fepho.17 days = 5 } }
+    }
+}
+
+country_event = {
+    id = fepho.16 # trade agreement accepted
+    title = fepho.16.t
+    desc = fepho.16.d
+    picture = DIPLOMACY_SIGNING_eventPicture
+    is_triggered_only = yes
+
+    option = { # ratify the agreement
+        name = fepho.16.a
+        add_opinion = { who = FROM modifier = trade_agreements years = 20 }
+        add_prestige = 5
+    }
+}
+
+country_event = {
+    id = fepho.17 # trade agreement rejected
+    title = fepho.17.t
+    desc = fepho.17.d
+    picture = BAD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+
+    option = { # disappointing
+        name = fepho.17.a
+        add_prestige = -5
+    }
+}
+
+country_event = {
+    id = fepho.18 # phoenician merchant debts
+    title = fepho.18.t
+    desc = fepho.18.d
+    picture = ECONOMY_eventPicture
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        OR = {
+            AND = {
+                tag = ARS
+                TRS = { exists = yes }
+            }
+            AND = {
+                tag = TRS
+                ARS = { exists = yes }
+            }
+        }
+    }
+
+    option = { # demand payment
+        name = fepho.18.a
+        if = {
+            limit = { tag = ARS }
+            add_opinion = { who = TRS modifier = irritated years = 20 }
+            reverse_add_opinion = { who = TRS modifier = irritated years = 20 }
+            TRS = {
+                random_owned_province = {
+                    Public_ChangeClassWealthVal = { class=BG type=value inp=-50 }
+                }
+            }
+            capital_scope = {
+                Public_ChangeClassWealthVal = { class=BG type=value inp=50 }
+            }
+        }
+        if = {
+            limit = { tag = TRS }
+            add_opinion = { who = ARS modifier = irritated years = 20 }
+            reverse_add_opinion = { who = ARS modifier = irritated years = 20 }
+            ARS = {
+                random_owned_province = {
+                    Public_ChangeClassWealthVal = { class=BG type=value inp=-50 }
+                }
+            }
+            capital_scope = {
+                Public_ChangeClassWealthVal = { class=BG type=value inp=50 }
+            }
+        }
+    }
+
+    option = { # we can pay it
+        name = fepho.18.b
+        add_prestige = 15
+        add_treasury = -50
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class=BG type=value inp=50 }
+        }
+        if = {
+            limit = { tag = ARS }
+            add_opinion = { who = TRS modifier = grateful years = 20 }
+            reverse_add_opinion = { who = TRS modifier = grateful years = 20 }
+        }
+        if = {
+            limit = { tag = TRS }
+            add_opinion = { who = ARS modifier = grateful years = 20 }
+            reverse_add_opinion = { who = ARS modifier = grateful years = 20 }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.19 # invitation to a phoenician festival
+    title = fepho.19.t
+    desc = fepho.19.d
+    picture = FEAST_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        OR = {
+            AND = {
+                tag = ARS
+                TRS = { exists = yes }
+            }
+            AND = {
+                tag = TRS
+                ARS = { exists = yes }
+            }
+        }
+    }
+
+    option = { # invite them
+        name = fepho.19.a
+        add_dip_power = -30
+        if = {
+            limit = { tag = ARS }
+            TRS = { country_event = { id = fepho.20 days = 5 } }
+        }
+        if = {
+            limit = { tag = TRS }
+            ARS = { country_event = { id = fepho.20 days = 5 } }
+        }
+    }
+
+    option = { # celebrate alone
+        name = fepho.19.b
+        add_republican_tradition = 2
+    }
+}
+
+country_event = {
+    id = fepho.20 # festival invitation arrives
+    title = fepho.20.t
+    desc = fepho.20.d
+    picture = FEAST_eventPicture
+    is_triggered_only = yes
+
+    option = { # attend
+        name = fepho.20.a
+        add_prestige = 15
+        add_opinion = { who = FROM modifier = shared_festival years = 20 }
+        reverse_add_opinion = { who = FROM modifier = shared_festival years = 20 }
+        FROM = { country_event = { id = fepho.21 days = 5 } }
+    }
+
+    option = { # decline
+        name = fepho.20.b
+        add_republican_tradition = 3
+        add_opinion = { who = FROM modifier = irritated years = 15 }
+        reverse_add_opinion = { who = FROM modifier = irritated years = 15 }
+        FROM = { country_event = { id = fepho.22 days = 5 } }
+    }
+}
+
+country_event = {
+    id = fepho.21 # festival invitation accepted
+    title = fepho.21.t
+    desc = fepho.21.d
+    picture = FEAST_eventPicture
+    is_triggered_only = yes
+
+    option = { # celebrate together
+        name = fepho.21.a
+        add_prestige = 10
+        add_republican_tradition = 3
+    }
+}
+
+country_event = {
+    id = fepho.22 # festival invitation declined
+    title = fepho.22.t
+    desc = fepho.22.d
+    picture = BAD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+
+    option = { # dissappointing
+        name = fepho.22.a
+        add_prestige = -5
+    }
+}
+
+country_event = {
+    id = fepho.23 # seleukid demand for war support
+    title = fepho.23.t
+    desc = fepho.23.d
+    picture = MILITARY_CAMP_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        OR = {
+            tag = SYR
+            tag = BAB
+            tag = HBA
+        }
+        any_subject_country = {
+            OR = {
+                tag = ARS
+                tag = TRS
+            }
+        }
+        is_at_war = yes
+    }
+
+    option = { # demand their support
+        name = fepho.23.a
+        every_subject_country = {
+            limit = {
+                OR = {
+                    tag = ARS
+                    tag = TRS
+                }
+            }
+            country_event = { id = fepho.24 days = 5 }
+        }
+    }
+
+    option = { # we will manage alone
+        name = fepho.23.b
+        ai_chance = {
+            factor = 0
+        }
+    }
+}
+
+country_event = {
+    id = fepho.24 # overlord demands war support
+    title = fepho.24.t
+    desc = fepho.24.d
+    picture = MILITARY_CAMP_eventPicture
+    is_triggered_only = yes
+
+    option = { # send our support
+        name = fepho.24.a
+        add_country_modifier = {
+            name = supporting_overlords_war
+            duration = 3650
+        }
+        reverse_add_opinion = { who = FROM modifier = grateful years = 20 }
+        FROM = { country_event = { id = fepho.25 days = 5 } }
+        add_mil_power = -50
+        add_prestige = -5
+        add_republican_tradition = -2
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # refuse
+        name = fepho.24.b
+        add_liberty_desire = 10
+        add_prestige = 5
+        add_republican_tradition = 5
+        reverse_add_opinion = { who = FROM modifier = irritated years = 20 }
+        FROM = { country_event = { id = fepho.26 days = 5 } }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.25 # phoenician war support arrives
+    title = fepho.25.t
+    desc = fepho.25.d
+    picture = MILITARY_CAMP_eventPicture
+    is_triggered_only = yes
+
+    option = { # put them to use
+        name = fepho.25.a
+        if = {
+            limit = {
+                FROM = { tag = ARS }
+            }
+            add_country_modifier = {
+                name = arados_war_support
+                duration = 3650
+            }
+        }
+        if = {
+            limit = {
+                FROM = { tag = TRS }
+            }
+            add_country_modifier = {
+                name = tyre_war_support
+                duration = 3650
+            }
+        }
+        add_mil_power = 50
+    }
+}
+
+country_event = {
+    id = fepho.26 # phoenician war support refused
+    title = fepho.26.t
+    desc = fepho.26.d
+    picture = BAD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+
+    option = { # traitors!
+        name = fepho.26.a
+        add_prestige = -5
+        reverse_add_opinion = { who = FROM modifier = irritated years = 20 }
+    }
+}
+
+country_event = {
+    id = fepho.27 # satrap insults the temple
+    title = fepho.27.t
+    desc = fepho.27.d
+    picture = RELIGIOUS_TURMOIL_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        primary_culture = phoenician
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = BAB
+            is_subject_of = HBA
+        }
+    }
+
+    option = { # look away
+        name = fepho.27.a
+        add_liberty_desire = 5
+        add_prestige = -5
+        add_republican_tradition = -3
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # blasphemy!
+        name = fepho.27.c
+        add_liberty_desire = 15
+        add_republican_tradition = 10
+        every_province = {
+            limit = { 
+                culture = phoenician 
+                owned_by = overlord
+            }
+            add_unrest = 2.5
+            add_nationalism = 5
+        }
+        reverse_add_opinion = { who = overlord modifier = irritated years = 20 }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.28 # greek colonists settle in phoenician lands
+    title = fepho.28.t
+    desc = fepho.28.d
+    picture = ANGRY_MOB_eventPicture
+    is_triggered_only = yes
+    
+    trigger = {
+        primary_culture = phoenician
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = BAB
+            is_subject_of = HBA
+        }
+    }
+
+    option = { # let them settle
+        name = fepho.28.a
+        add_republican_tradition = -3
+        add_prestige = -5
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # we should resist!
+        name = fepho.28.b
+        add_liberty_desire = 15
+        add_republican_tradition = 5
+        overlord = {
+            every_owned_province = {
+                limit = { culture = phoenician }
+                add_unrest = 2.5
+                add_nationalism = 5
+            }
+        }
+        reverse_add_opinion = { who = overlord modifier = irritated }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.29 # royal court rules against our merchant
+    title = fepho.29.t
+    desc = fepho.29.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        primary_culture = phoenician
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = BAB
+            is_subject_of = HBA
+        }
+    }
+
+    option = { # he broke the law...
+        name = fepho.29.a
+        add_prestige = -5
+        add_republican_tradition = -3
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # this is a prejudice!
+        name = fepho.29.b
+        add_liberty_desire = 10
+        add_prestige = 5
+        add_republican_tradition = 3
+        reverse_add_opinion = { who = overlord modifier = irritated }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.30 # new tax on phoenician ports
+    title = fepho.30.t
+    desc = fepho.30.d
+    picture = ECONOMY_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        primary_culture = phoenician
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = BAB
+            is_subject_of = HBA
+        }
+    }
+
+    option = { # pay quietly
+        name = fepho.30.a
+        add_treasury = -50
+        add_prestige = -10
+        add_republican_tradition = -3
+        overlord = {
+            random_owned_province = {
+                limit = {
+                    NOT = { culture = phoenician }
+                }
+                Public_ChangeClassWealthVal = { class=NO type=value inp=50 }
+            }
+        }
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # refuse!
+        name = fepho.30.b
+        add_liberty_desire = 10
+        reverse_add_opinion = { who = overlord modifier = irritated years = 20 }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.31 # seleukid demand for fleet maintenance
+    title = fepho.31.t
+    desc = fepho.31.d
+    picture = NAVAL_MILITARY_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        OR = {
+            tag = SYR
+            tag = HBA
+            tag = BAB
+        }
+        any_subject_country = {
+            primary_culture = phoenician
+            is_subject_of_type = nominal_subject
+        }
+        NOT = {
+            has_country_modifier = seleucid_fleet_hosted
+        }
+    }
+
+    option = { # demand their ports
+        name = fepho.31.a
+        add_dip_power = -50
+        random_subject_country = {
+            limit = {
+                OR = {
+                    tag = ARS
+                    tag = TRS
+                }
+            }
+            country_event = { id = fepho.32 days = 5 }
+        }
+    }
+
+    option = { # leave them alone
+        name = fepho.31.b
+        every_subject_country = {
+            limit = {
+                OR = {
+                    tag = ARS
+                    tag = TRS
+                }
+            }
+            add_liberty_desire = -10
+        }
+    }
+}
+
+country_event = {
+    id = fepho.32 # overlord demands fleet maintenance
+    title = fepho.32.t
+    desc = fepho.32.d
+    picture = NAVAL_MILITARY_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        primary_culture = phoenician
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = BAB
+            is_subject_of = HBA
+        }
+    }
+
+    option = { # open our ports
+        name = fepho.32.a
+        add_country_modifier = {
+            name = maintaining_seleucid_fleet
+            duration = 3650
+        }
+        reverse_add_opinion = { who = FROM modifier = grateful years = 20 }
+        FROM = { country_event = { id = fepho.33 days = 5 } }
+        add_dip_power = -25
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=-15 }
+        add_prestige = -10
+        add_republican_tradition = -3
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # refuse
+        name = fepho.32.b
+        add_liberty_desire = 10
+        add_republican_tradition = 3
+        reverse_add_opinion = { who = FROM modifier = furious years = 20 }
+        FROM = { country_event = { id = fepho.34 days = 5 } }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.33 # phoenician ports open to our fleet
+    title = fepho.33.t
+    desc = fepho.33.d
+    picture = HARBOUR_eventPicture
+    is_triggered_only = yes
+
+    option = { # station the fleet
+        name = fepho.33.a
+        add_country_modifier = {
+            name = seleucid_fleet_hosted
+            duration = 3650
+        }
+        add_opinion = { who = FROM modifier = grateful years = 20 }
+    }
+}
+
+country_event = {
+    id = fepho.34 # phoenicians refused fleet maintenance
+    title = fepho.34.t
+    desc = fepho.34.d
+    picture = BAD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+
+    option = { # traitors!
+        name = fepho.34.a
+        add_prestige = -5
+        add_legitimacy = -3
+        add_opinion = { who = FROM modifier = irritated years = 20 }
+    }
+}
+
+country_event = {
+    id = fepho.35 # satrap insulted a phoenician temple
+    title = fepho.35.t
+    desc = fepho.35.d
+    picture = RELIGIOUS_TURMOIL_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        OR = {
+            tag = SYR
+            tag = BAB
+            tag = HBA
+        }
+        any_subject_country = {
+            OR = {
+                tag = ARS
+                tag = TRS
+            }
+        }
+    }
+
+    option = { # punish the satrap
+        name = fepho.35.a
+        add_legitimacy = -5
+        every_subject_country = {
+            limit = {
+                OR = {
+                    tag = ARS
+                    tag = TRS
+                }
+            }
+            add_liberty_desire = -10
+            add_opinion = { who = ROOT modifier = grateful years = 20 }
+            Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=-5 }
+        }
+    }
+
+    option = { # protect him
+        name = fepho.35.b
+        add_prestige = 5
+        every_subject_country = {
+            limit = {
+                OR = {
+                    tag = ARS
+                    tag = TRS
+                }
+            }
+            add_liberty_desire = 10
+            every_owned_province = {
+                limit = { culture = phoenician }
+                add_unrest = 2
+                add_nationalism = 5
+            }
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=5 }
+    }
+}
+
+country_event = {
+    id = fepho.36 # royal monopoly on trade
+    title = fepho.36.t
+    desc = fepho.36.d
+    picture = TRADEGOODS_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        OR = {
+            tag = SYR
+            tag = BAB
+            tag = HBA
+        }
+        any_subject_country = {
+            OR = {
+                tag = ARS
+                tag = TRS
+            }
+        }
+    }
+
+    option = { # seize the monopoly
+        name = fepho.36.a
+        every_subject_country = {
+            limit = {
+                OR = {
+                    tag = ARS
+                    tag = TRS
+                }
+            }
+            add_liberty_desire = 10
+            add_country_modifier = {
+                name = trade_monopoly_seized
+                duration = 3650
+            }
+            country_event = {
+                id = fepho.37
+                days = 3
+            }
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=15 }
+        add_country_modifier = {
+            name = trade_monopoly_gained
+            duration = 3650
+        }
+    }
+
+    option = { # leave the trade to them
+        name = fepho.36.b
+        every_subject_country = {
+            limit = {
+                OR = {
+                    tag = ARS
+                    tag = TRS
+                }
+            }
+            add_liberty_desire = -5
+        }
+    }
+}
+
+country_event = {
+    id = fepho.37 # royal monopoly on trade enforced
+    title = fepho.37.t
+    desc = fepho.37.d
+    picture = TRADEGOODS_eventPicture
+    is_triggered_only = yes
+
+    option = { # there is nothing we can do
+        name = fepho.37.a
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=-15 }
+        add_prestige = -10
+        add_republican_tradition = -3
+        add_country_modifier = {
+            name = trade_monopoly_seized
+            duration = 3650
+        }
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # how dare they?
+        name = fepho.37.b
+        add_liberty_desire = 10
+        add_country_modifier = {
+            name = trade_monopoly_seized
+            duration = 3650
+        }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = { factor = 1.2 overlord = { war_exhaustion = 3 } }
+            modifier = { factor = 1.4 overlord = { war_exhaustion = 6 } }
+            modifier = { factor = 1.2 overlord = { NOT = { stability = 0 } } }
+            modifier = { factor = 1.4 overlord = { NOT = { stability = -1 } } }
+            modifier = { factor = 1.2 overlord = { is_at_war = yes NOT = { war_score = 0 } } }
+            modifier = { factor = 1.4 overlord = { is_at_war = yes NOT = { war_score = -25 } } }
+            modifier = { factor = 5 overlord = { num_of_rebel_armies = 1 } }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.38 # envoys from phoenicia arrive
+    title = fepho.38.t
+    desc = fepho.38.d
+    picture = DIPLOMACY_eventPicture
+    is_triggered_only = yes
+
+    option = { # promise support
+        name = fepho.38.a
+        custom_tooltip = phoenician_support
+        set_country_flag = promised_support_to_phoenicia
+        add_dip_power = -50
+        add_adm_power = -50
+        add_mil_power = -50
+        add_prestige = 15
+        add_republican_tradition = 10
+        ARS = {
+            country_event = {
+                id = fepho.39
+                days = 25
+            }
+        }
+        TRS = {
+            country_event = {
+                id = fepho.39
+                days = 25
+            }
+        }
+        add_treasury = 75
+        ai_chance = {
+            factor = 67
+        }
+    }
+
+    option = { # we are not interested
+        name = fepho.38.b
+        add_prestige = -10
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=NO Amount=-5 }
+        ARS = {
+            country_event = {
+                id = fepho.40
+                days = 25
+            }
+        }
+        TRS = {
+            country_event = {
+                id = fepho.40
+                days = 25
+            }
+        }
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class=BG type=value inp=25 }
+        }
+        FROM = {
+            add_treasury = 50
+        }
+        ai_chance = {
+            factor = 33
+        }
+    }
+}
+
+country_event = {
+    id = fepho.39 # carthage promised support
+    title = fepho.39.t
+    desc = fepho.39.d
+    picture = DIPLOMACY_eventPicture
+    is_triggered_only = yes
+
+    option = { # great!
+        name = fepho.39.a 
+        add_opinion = {
+            who = FROM
+            modifier = grateful
+        }
+        add_liberty_desire = 10
+        add_prestige = 5
+        add_republican_tradition = 5
+    }
+}
+
+country_event = {
+    id = fepho.40 # carthage refused support
+    title = fepho.40.t
+    desc = fepho.40.d
+    picture = BAD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+
+    option = { # disappointing
+        name = fepho.40.a 
+        add_prestige = -5
+        add_opinion = {
+            who = FROM
+            modifier = irritated
+        }
+    }
+}
+
+country_event = {
+    id = fepho.41 # rebellion
+    title = fepho.41.t
+    desc = fepho.41.d
+    picture = turmoil_holy_war
+    is_triggered_only = yes
+    major = yes
+
+    option = { # the time has come!
+        name = fepho.41.a
+        overlord = {
+            every_owned_province = {
+                limit = {
+                    culture = phoenician
+                }
+                add_core = ROOT
+                cede_province = ROOT
+                add_local_autonomy = -50
+            }
+            country_event = {
+                id = fepho.43
+                days = 15
+            }
+        }
+        every_country = {
+            limit = {
+                NOT = {
+                    tag = ROOT
+                }
+                primary_culture = phoenician
+            }
+            country_event = {
+                id = fepho.42
+            }
+            set_country_flag = phoenicia_rebelled
+        }
+        if = { limit = { HAF = { has_country_flag = promised_support_to_phoenicia } } HAF = { country_event = { id = fepho.44 } } }
+        if = { limit = { has_country_modifier = supporting_overlords_war } remove_country_modifier = supporting_overlords_war }
+        if = { limit = { has_country_modifier = maintaining_seleucid_fleet } remove_country_modifier = maintaining_seleucid_fleet }
+        if = { limit = { has_country_modifier = trade_monopoly_seized } remove_country_modifier = trade_monopoly_seized }
+    }
+}
+
+country_event = {
+    id = fepho.42 # our brethren rebel
+    title = fepho.42.t
+    desc = fepho.42.d
+    picture = turmoil_holy_war
+    is_triggered_only = yes
+
+    option = { # join them!
+        name = fepho.42.a
+        if = {
+            limit = {
+                ai = yes
+            }
+            FROM = {
+                inherit = ROOT
+            }
+            disband_all_regiments = yes
+        }
+        if = {
+            limit = {
+                ai = no
+            }
+            inherit = FROM
+        }
+        ai_chance = {
+			factor = 1
+        }
+    }
+
+    option = { # bad idea
+        name = fepho.42.b
+        add_prestige = -50
+        add_republican_tradition = -50
+        add_stability = -1
+        reverse_add_opinion = {
+            who = overlord
+            modifier = grateful
+        }
+        ai_chance = {
+			factor = 1
+            modifier = { factor = 0.1 NOT = {has_opinion = { who = FROM value = 50 } } }
+            modifier = { factor = 0 NOT = {has_opinion = { who = overlord value = 50 } } }
+            modifier = { factor = 0 liberty_desire = 50 }
+		}
+        if = {
+            limit = {
+                ai = yes
+            }
+            overlord = {
+                inherit = ROOT
+            }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.43 # phoenicia rebels!
+    title = fepho.43.t
+    desc = fepho.43.d
+    picture = CIVIL_WAR_eventPicture
+    is_triggered_only = yes
+
+    option = { # this is a disaster!
+        name = fepho.43.a
+        add_stability = -1
+        add_war_exhaustion = 2
+        add_prestige = -15
+        add_legitimacy = -5
+        set_country_flag = phoenicia_rebelled
+        declare_war_with_cb = {
+            who = FROM
+            casus_belli = cb_annex
+        }
+        if = { limit = { has_country_modifier = arados_war_support } remove_country_modifier = arados_war_support }
+        if = { limit = { has_country_modifier = tyre_war_support } remove_country_modifier = tyre_war_support }
+        if = { limit = { has_country_modifier = seleucid_fleet_hosted } remove_country_modifier = seleucid_fleet_hosted }
+        if = { limit = { has_country_modifier = trade_monopoly_gained } remove_country_modifier = trade_monopoly_gained }
+    }
+}
+
+country_event = {
+    id = fepho.44 # carthage's promise
+    title = fepho.44.t
+    desc = fepho.44.d
+    picture = DIPLOMACY_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        tag = HAF
+        has_country_flag = promised_support_to_phoenicia
+    }
+
+    option = { # wish them luck!
+        name = fepho.44.a
+        every_country = {
+            limit = {
+                primary_culture = phoenician
+                is_in_war = {
+                    casus_belli = cb_annex
+                }
+            }
+            country_event = {
+                id = fepho.45
+                days = 20
+            }
+        }
+        clr_country_flag = promised_support_to_phoenicia
+    }
+}
+
+country_event = {
+    id = fepho.45 # carthage's help arrives
+    title = fepho.45.t
+    desc = fepho.45.d
+    picture = MILITARY_CAMP_eventPicture
+    is_triggered_only = yes
+
+    option = { # finally!
+        name = fepho.45.a
+        add_army_tradition = 20
+        add_country_modifier = {
+            name = carthage_supported_phoenicia
+            duration = 3650
+        }
+    }
+}
+
+country_event = {
+    id = fepho.46 # victory!
+    title = fepho.46.t
+    desc = fepho.46.d
+    picture = catholic_crusade_successful
+    is_triggered_only = yes
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        primary_culture = phoenician
+        any_country = {
+            has_country_flag = phoenicia_rebelled
+        }
+        all_owned_province = {
+            controlled_by = ROOT
+            NOT = {
+                has_siege = yes
+            }
+        }
+        OR = {
+            war_score = 60
+            has_won_war_against = {
+                who = SYR
+                max_years_since = 1
+            }
+            has_won_war_against = {
+                who = HBA
+                max_years_since = 1
+            }
+            has_won_war_against = {
+                who = BAB
+                max_years_since = 1
+            }
+        }
+    }
+
+    option = { # victory!
+        name = fepho.46.a
+        add_prestige = 25
+        add_army_tradition = 25
+        every_country = {
+            limit = {
+                has_country_flag = phoenicia_rebelled
+            }
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        culture = phoenician
+                        province_id = 875
+                        province_id = 1328
+                        province_id = 1327
+                        province_id = 332
+                        AND = {
+                            OR = {
+                                province_id = 377
+                                province_id = 4618
+                                province_id = 382
+                                province_id = 4057
+                                province_id = 1332
+                                province_id = 364
+
+                            }
+                            OR = {
+                                controlled_by = ROOT
+                                sieged_by = ROOT
+                            }
+                        }
+                    }
+                }
+                cede_province = ROOT
+            }
+            white_peace = ROOT
+            free_vassal = ROOT
+            country_event = {
+                id = fepho.47
+            }
+            clr_country_flag = phoenicia_rebelled
+        }
+        country_event = {
+            id = fepho.63
+            days = 30
+        }
+    }
+}
+
+country_event = {
+    id = fepho.47 # phoenicia defeats us
+    title = fepho.47.t
+    desc = fepho.47.d
+    picture = COUNTRY_COLLAPSE_eventPicture
+    is_triggered_only = yes
+
+    option = { # how that could've happened?!
+        name = fepho.47.a
+        add_legitimacy = -10
+        add_prestige = -25
+        add_stability = -1
+        add_historical_rival = FROM
+        FROM = {
+            add_historical_rival = ROOT
+        }
+        clr_country_flag = phoenicia_rebelled
+    }
+}
+
+country_event = {
+    id = fepho.48 # a failure of phoenician rebellion
+    title = fepho.48.t
+    desc = fepho.48.d
+    picture = all_rebels_crushed
+    is_triggered_only = yes
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        has_country_flag = phoenicia_rebelled
+        OR = {
+            AND = {
+                is_in_war = {
+                    casus_belli = cb_annex
+                }
+                any_country = {
+                    war_with = ROOT
+                    has_country_flag = phoenicia_rebelled
+                    primary_culture = phoenician
+                }
+                war_score = 60
+            }
+            AND = {
+                OR = {
+                    has_won_war_against = {
+                        who = ARS
+                        max_years_since = 1
+                    }
+                }
+                OR = {
+                    has_won_war_against = {
+                        who = TRS
+                        max_years_since = 1
+                    }
+                }
+            }
+        }
+    }
+
+    option = { # death to traitors!
+        name = fepho.48.a
+        every_country = {
+            limit = {
+                war_with = ROOT
+                primary_culture = phoenician
+            }
+            every_owned_province = {
+                cede_province = ROOT
+            }
+        }
+        add_prestige = 25
+        add_legitimacy_or_mil_power = {
+            amount = 10
+        }
+        add_mil_power = 100
+        add_army_tradition = 25
+        clr_country_flag = phoenicia_rebelled
+    }
+}
+
+country_event = {
+    id = fepho.49 # overlord revokes the autonomy of phoenicians
+    title = fepho.49.t
+    desc = fepho.49.d
+    picture = ANGRY_MOB_eventPicture
+    is_triggered_only = yes
+    major = yes
+
+    trigger = {
+        OR = {
+            tag = SYR
+            tag = BAB
+            tag = HBA
+        }
+        OR = {
+            any_subject_country = {
+                tag = ARS
+                is_subject_of_type = nominal_subject
+                NOT = {
+                    reverse_has_opinion = {
+                        who = ROOT
+                        value = -150
+                    }
+                }
+            }
+            any_subject_country = {
+                tag = TRS
+                is_subject_of_type = nominal_subject
+                NOT = {
+                    reverse_has_opinion = {
+                        who = ROOT
+                        value = -150
+                    }
+                }
+            }
+        }
+        ai = yes
+    }
+
+    option = { # we had enough!
+        name = fepho.49.a
+        if = {
+            limit = {
+                NOT = {
+                    has_opinion = {
+                        who = TRS
+                        value = -150
+                    }
+                }
+            }
+            free_vassal = TRS
+            declare_war_with_cb = {
+                who = TRS
+                casus_belli = cb_annex
+            }
+        }
+        if = {
+            limit = {
+                NOT = {
+                    has_opinion = {
+                        who = ARS
+                        value = -150
+                    }
+                }
+            }
+            free_vassal = ARS
+            declare_war_with_cb = {
+                who = ARS
+                casus_belli = cb_annex
+            }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.50 # phoenicians pacified
+    title = fepho.50.t
+    desc = fepho.50.d
+    picture = GOOD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+    major = yes
+
+    trigger = {
+        OR = {
+            tag = SYR
+            tag = BAB
+            tag = HBA
+        }
+        is_at_war = no
+        OR = {
+            AND = {
+                any_subject_country = {
+                    tag = ARS
+                    NOT = {
+                        liberty_desire = 15
+                    }
+                }
+                any_subject_country = {
+                    tag = TRS
+                    NOT = {
+                        liberty_desire = 15
+                    }
+                }
+            }
+            AND = {
+                any_subject_country = {
+                    tag = ARS
+                    NOT = {
+                        liberty_desire = 15
+                    }
+                }
+                TRS = {
+                    exists = no
+                }
+            }
+            AND = {
+                any_subject_country = {
+                    tag = TRS
+                    NOT = {
+                        liberty_desire = 15
+                    }
+                }
+                ARS = {
+                    exists = no
+                }
+            }
+        }
+        NOT = {
+            any_owned_province = {
+                culture = phoenician
+                unrest = 2
+            }
+        }
+    }
+
+    option = { # perfect
+        name = fepho.50.a
+        if = {
+            limit = {
+                ARS = {
+                    is_subject_of = ROOT
+                }
+            }
+            inherit = ARS
+        }
+        if = {
+            limit = {
+                TRS = {
+                    is_subject_of = ROOT
+                }
+            }
+            inherit = TRS
+        }
+        add_stability = 1
+        add_legitimacy_or_mil_power = {
+            amount = 10
+        }
+        every_owned_province = {
+            limit = {
+                culture = phoenician
+            }
+            add_local_autonomy = -25
+            add_unrest = -5
+            add_nationalism = -10
+        }
+    }
+}
+# ai shit
+country_event = {
+    id = fepho.51 # send envoys to carthage
+    title = fepho.51.t
+    desc = fepho.51.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = { tag = ARS tag = TRS }
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = HBA
+            is_subject_of = BAB
+        }
+        treasury = 75
+        liberty_desire = 60
+        prestige = 15
+        republican_tradition = 90
+        NOT = {
+            has_global_flag = envoys_to_carthage_sent
+        }
+    }
+
+    option = { # send the envoys
+        name = fepho.51.a
+        add_treasury = -75
+        HAF = {
+            country_event = {
+                id = fepho.38
+                days = 25
+            }
+        }
+        set_global_flag = envoys_to_carthage_sent
+    }
+}
+
+country_event = {
+    id = fepho.52 # publically recognize overlord
+    title = fepho.52.t
+    desc = fepho.52.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = { tag = ARS tag = TRS }
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = HBA
+            is_subject_of = BAB
+        }
+        republican_tradition = 80
+        prestige = 15
+        NOT = { has_country_modifier = cd_publically_recognize_overlord }
+    }
+
+    option = { # recognize him publically
+        name = fepho.52.a
+        add_republican_tradition = -5
+        add_prestige = -10
+        overlord = {
+            add_opinion = {
+                who = ROOT
+                modifier = grateful
+            }
+        }
+        add_liberty_desire = -5
+        add_country_modifier = {
+            name = cd_publically_recognize_overlord
+            duration = 3650
+        }
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # refuse
+        name = fepho.52.b
+        ai_chance = {
+            factor = 0.5
+            modifier = {
+                factor = 1.2
+                overlord = { war_exhaustion = 3 }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { war_exhaustion = 6 }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = { NOT = { stability = 0 } }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { NOT = { stability = -1 } }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = 0 }
+                }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = -25 }
+                }
+            }
+            modifier = {
+                factor = 5
+                overlord = {
+                    num_of_rebel_armies = 1
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.53 # organise traditional festivities
+    title = fepho.53.t
+    desc = fepho.53.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = { tag = ARS tag = TRS }
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = HBA
+            is_subject_of = BAB
+        }
+        treasury = 30
+        NOT = { has_country_modifier = cd_organise_traditional_festivities }
+    }
+
+    option = { # organise them
+        name = fepho.53.a
+        add_dip_power = -50
+        add_treasury = -30
+        add_prestige = 15
+        add_republican_tradition = 10
+        add_liberty_desire = 10
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class=CL type=value inp=10 }
+            Public_ChangeClassWealthVal = { class=RE type=value inp=10 }
+            Public_ChangeClassWealthVal = { class=SF type=value inp=10 }
+        }
+        overlord = {
+            every_owned_province = {
+                limit = { culture = phoenician }
+                add_nationalism = 5
+                add_unrest = 5
+            }
+            add_opinion = {
+                who = ROOT
+                modifier = irritated
+            }
+        }
+        add_country_modifier = {
+            name = cd_organise_traditional_festivities
+            duration = 3650
+        }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = {
+                factor = 1.2
+                overlord = { war_exhaustion = 3 }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { war_exhaustion = 6 }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = { NOT = { stability = 0 } }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { NOT = { stability = -1 } }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = 0 }
+                }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = -25 }
+                }
+            }
+            modifier = {
+                factor = 5
+                overlord = {
+                    num_of_rebel_armies = 1
+                }
+            }
+        }
+    }
+
+    option = { # cancel
+        name = fepho.53.b
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = fepho.54 # send gift to overlord
+    title = fepho.54.t
+    desc = fepho.54.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = { tag = ARS tag = TRS }
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = HBA
+            is_subject_of = BAB
+        }
+        treasury = 50
+        NOT = { has_country_modifier = cd_send_gift_to_overlord }
+    }
+
+    option = { # send the gift
+        name = fepho.54.a
+        add_treasury = -50
+        add_prestige = 15
+        add_republican_tradition = -5
+        overlord = {
+            add_treasury = 50
+            add_opinion = {
+                who = ROOT
+                modifier = grateful
+            }
+        }
+        add_country_modifier = {
+            name = cd_send_gift_to_overlord
+            duration = 3650
+        }
+        ai_chance = { factor = 1 }
+    }
+
+    option = { # keep the money
+        name = fepho.54.b
+        ai_chance = {
+            factor = 0.5
+            modifier = {
+                factor = 1.2
+                overlord = { war_exhaustion = 3 }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { war_exhaustion = 6 }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = { NOT = { stability = 0 } }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { NOT = { stability = -1 } }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = 0 }
+                }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = -25 }
+                }
+            }
+            modifier = {
+                factor = 5
+                overlord = {
+                    num_of_rebel_armies = 1
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = fepho.55 # shelter dissidents
+    title = fepho.55.t
+    desc = fepho.55.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = { tag = ARS tag = TRS }
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = HBA
+            is_subject_of = BAB
+        }
+        NOT = { has_country_modifier = cd_shelter_dissidents }
+    }
+
+    option = { # shelter them
+        name = fepho.55.a
+        add_prestige = 15
+        add_liberty_desire = 10
+        add_republican_tradition = 10
+        overlord = {
+            every_owned_province = {
+                limit = { culture = phoenician }
+                add_nationalism = 5
+                add_unrest = 5
+            }
+            add_opinion = {
+                who = ROOT
+                modifier = irritated
+            }
+        }
+        add_country_modifier = {
+            name = cd_shelter_dissidents
+            duration = 3650
+        }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = {
+                factor = 1.2
+                overlord = { war_exhaustion = 3 }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { war_exhaustion = 6 }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = { NOT = { stability = 0 } }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { NOT = { stability = -1 } }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = 0 }
+                }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = -25 }
+                }
+            }
+            modifier = {
+                factor = 5
+                overlord = {
+                    num_of_rebel_armies = 1
+                }
+            }
+        }
+    }
+
+    option = { # turn them away
+        name = fepho.55.b
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = fepho.56 # harass overlords merchants
+    title = fepho.56.t
+    desc = fepho.56.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = { tag = ARS tag = TRS }
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = HBA
+            is_subject_of = BAB
+        }
+        NOT = { has_country_modifier = cd_harass_overlords_merchants }
+        overlord = {
+            any_owned_province = {
+                OR = {
+                    has_province_modifier = TN_Minor
+                    has_province_modifier = TN_Important
+                    has_province_modifier = TN_Major
+                }
+                NOT = { culture = phoenician }
+                check_key = { lhs = BG_Wealth value = 125 }
+            }
+        }
+    }
+
+    option = { # harass them
+        name = fepho.56.a
+        overlord = {
+            random_owned_province = {
+                limit = {
+                    NOT = { culture = phoenician }
+                    check_key = { lhs = BG_Wealth value = 125 }
+                    OR = {
+                        has_province_modifier = TN_Minor
+                        has_province_modifier = TN_Important
+                        has_province_modifier = TN_Major
+                    }
+                }
+                Public_ChangeClassWealthVal = { class=BG type=value inp=-50 }
+            }
+            add_opinion = {
+                who = ROOT
+                modifier = furious
+            }
+        }
+        add_treasury = 50
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=15 }
+        add_liberty_desire = 10
+        add_prestige = 15
+        add_republican_tradition = 3
+        add_country_modifier = {
+            name = cd_harass_overlords_merchants
+            duration = 3650
+        }
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = {
+                factor = 1.2
+                overlord = { war_exhaustion = 3 }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { war_exhaustion = 6 }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = { NOT = { stability = 0 } }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { NOT = { stability = -1 } }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = 0 }
+                }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = -25 }
+                }
+            }
+            modifier = {
+                factor = 5
+                overlord = {
+                    num_of_rebel_armies = 1
+                }
+            }
+        }
+    }
+
+    option = { # leave them be
+        name = fepho.56.b
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = fepho.57 # proclaim heirs to phoenicia
+    title = fepho.57.t
+    desc = fepho.57.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = { tag = ARS tag = TRS }
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = HBA
+            is_subject_of = BAB
+        }
+        republican_tradition = 85
+        OR = {
+            prestige = 25
+            overlord = {
+                NOT = {
+                    prestige = -25
+                }
+                any_owned_province = {
+                    culture = phoenician
+                    unrest = 5
+                }
+            }
+        }
+    }
+
+    option = { # proclaim
+        name = fepho.57.a
+        add_country_modifier = {
+            name = heirs_to_phoenicia
+            duration = 18250
+        }
+        add_country_modifier = {
+            name = NO_EnforceLevee_L
+            duration = 3650
+        }
+        add_country_modifier = {
+            name = BG_ExtraLevee_L
+            duration = 3650
+        }
+        reverse_add_opinion = {
+            who = overlord
+            modifier = furious
+        }
+        overlord = {
+            every_owned_province = {
+                limit = { culture = phoenician }
+                add_nationalism = 20
+                add_unrest = 5
+            }
+            add_prestige = -10
+        }
+        set_global_flag = proclaimed_heirs_to_phoenicia
+        ai_chance = {
+            factor = 0.5
+            modifier = { factor = 0.75 is_year = 1370 NOT = { is_year = 1380 } }
+            modifier = { factor = 0.5 is_year = 1380 NOT = { is_year = 1390 } }
+            modifier = { factor = 0.25 is_year = 1390 NOT = { is_year = 1400 } }
+            modifier = { factor = 0.1 is_year = 1400 }
+            modifier = {
+                factor = 1.2
+                overlord = { war_exhaustion = 3 }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { war_exhaustion = 6 }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = { NOT = { stability = 0 } }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = { NOT = { stability = -1 } }
+            }
+            modifier = {
+                factor = 1.2
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = 0 }
+                }
+            }
+            modifier = {
+                factor = 1.4
+                overlord = {
+                    is_at_war = yes
+                    NOT = { war_score = -25 }
+                }
+            }
+        }
+    }
+
+    option = { # remain silent
+        name = fepho.57.b
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = fepho.58 # start phoenician rebellion
+    title = fepho.58.t
+    desc = fepho.58.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = { tag = ARS tag = TRS }
+        OR = {
+            is_subject_of = SYR
+            is_subject_of = HBA
+            is_subject_of = BAB
+        }
+        NOT = { has_global_flag = phoenicia_rebellion_happened }
+        OR = {
+            AND = {
+                prestige = 30
+                republican_tradition = 95
+            }
+            AND = {
+                prestige = 50
+                republican_tradition = 90
+            }
+            AND = {
+                prestige = 70
+                republican_tradition = 80
+            }
+            overlord = {
+                NOT = {
+                    army_size = 10
+                }
+            }
+            overlord = {
+                num_of_rebel_armies = 1
+            }
+            overlord = {
+                NOT = {
+                    owns = 410
+                }
+            }
+        }
+        OR = {
+            liberty_desire = 90
+            overlord = {
+                is_at_war = yes
+                war_exhaustion = 4
+            }
+            overlord = {
+                any_owned_province = {
+                    culture = phoenician
+                    has_rebel_faction = nationalist_rebels
+                }
+            }
+        }
+        OR = {
+            NOT = { has_global_flag = proclaimed_heirs_to_phoenicia }
+            had_global_flag = {
+                flag = proclaimed_heirs_to_phoenicia
+                days = 365
+            }
+        }
+    }
+
+    option = { # raise the banner
+        name = fepho.58.a
+        country_event = { id = fepho.41 }
+        set_global_flag = phoenicia_rebellion_happened
+    }
+}
+
+country_event = {
+    id = fepho.59 # placate phoenicians
+    title = fepho.59.t
+    desc = fepho.59.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = {
+            tag = SYR
+            tag = HBA
+            tag = BAB
+        }
+        OR = {
+            any_country = {
+                is_subject_of = ROOT
+                tag = ARS
+            }
+            any_country = {
+                is_subject_of = ROOT
+                tag = TRS
+            }
+        }
+        NOT = { has_global_flag = phoenicia_rebellion_happened }
+        prestige = 15
+        NOT = { has_country_modifier = cd_placate_phoenicians }
+    }
+
+    option = { # placate them
+        name = fepho.59.a
+        add_prestige = -15
+        add_legitimacy = -3
+        every_country = {
+            limit = {
+                is_subject_of = ROOT
+                OR = {
+                    tag = ARS
+                    tag = TRS
+                }
+            }
+            add_liberty_desire = -10
+        }
+        every_owned_province = {
+            limit = {
+                culture = phoenician
+            }
+            add_nationalism = -5
+            add_unrest = -2.5
+        }
+        add_country_modifier = {
+            name = cd_placate_phoenicians
+            duration = 3650
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 0
+                NOT = {
+                    any_country = {
+                        culture = phoenician
+                        is_subject_of = ROOT
+                        liberty_desire = 15
+                    }
+                }
+            }
+            modifier = {
+                factor = 2
+                any_country = {
+                    primary_culture = phoenician
+                    is_subject_of = ROOT
+                    liberty_desire = 50
+                }
+            }
+            modifier = {
+                factor = 3
+                any_country = {
+                    primary_culture = phoenician
+                    is_subject_of = ROOT
+                    liberty_desire = 75
+                }
+            }
+            modifier = {
+                factor = 0.5
+                NOT = { prestige = 30 }
+            }
+            modifier = {
+                factor = 0.5
+                NOT = { legitimacy = 90 }
+            }
+            modifier = {
+                factor = 1.5
+                prestige = 50
+            }
+        }
+    }
+
+    option = { # ignore them
+        name = fepho.59.b
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = fepho.60 # donate to phoenicians
+    title = fepho.60.t
+    desc = fepho.60.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = {
+            tag = SYR
+            tag = HBA
+            tag = BAB
+        }
+        OR = {
+            any_country = {
+                is_subject_of = ROOT
+                tag = ARS
+            }
+            any_country = {
+                is_subject_of = ROOT
+                tag = TRS
+            }
+        }
+        NOT = { has_global_flag = phoenicia_rebellion_happened }
+        treasury = 60
+        prestige = 5
+        NOT = { has_country_modifier = cd_donate_to_phoenicians }
+    }
+
+    option = { # donate
+        name = fepho.60.a
+        add_treasury = -50
+        add_prestige = -5
+        if = {
+            limit = {
+                AND = {
+                    any_country = {
+                        is_subject_of = ROOT
+                        tag = TRS
+                    }
+                    any_country = {
+                        is_subject_of = ROOT
+                        tag = ARS
+                    }
+                }
+            }
+            ARS = {
+                add_treasury = 25
+                add_liberty_desire = -10
+            }
+            TRS = {
+                add_treasury = 25
+                add_liberty_desire = -10
+            }
+        }
+        else_if = {
+            limit = {
+                any_country = {
+                    is_subject_of = ROOT
+                    tag = TRS
+                }
+                NOT = {
+                    any_country = {
+                        is_subject_of = ROOT
+                        tag = ARS
+                    }
+                }
+            }
+            TRS = {
+                add_treasury = 50
+                add_liberty_desire = -20
+            }
+        }
+        else_if = {
+            limit = {
+                any_country = {
+                    is_subject_of = ROOT
+                    tag = ARS
+                }
+                NOT = {
+                    any_country = {
+                        is_subject_of = ROOT
+                        tag = TRS
+                    }
+                }
+            }
+            ARS = {
+                add_treasury = 50
+                add_liberty_desire = -20
+            }
+        }
+        every_owned_province = {
+            limit = {
+                culture = phoenician
+            }
+            add_nationalism = -5
+            add_unrest = -2.5
+        }
+        add_country_modifier = {
+            name = cd_donate_to_phoenicians
+            duration = 3650
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 0
+                NOT = {
+                    any_country = {
+                        primary_culture = phoenician
+                        is_subject_of = ROOT
+                        liberty_desire = 20
+                    }
+                }
+            }
+            modifier = {
+                factor = 2
+                any_country = {
+                    primary_culture = phoenician
+                    is_subject_of = ROOT
+                    liberty_desire = 50
+                }
+            }
+            modifier = {
+                factor = 3
+                any_country = {
+                    primary_culture = phoenician
+                    is_subject_of = ROOT
+                    liberty_desire = 75
+                }
+            }
+            modifier = {
+                factor = 0.5
+                NOT = { treasury = 150 }
+            }
+            modifier = {
+                factor = 2
+                treasury = 500
+            }
+            modifier = {
+                factor = 1.5
+                NOT = { prestige = 30 }
+            }
+            modifier = {
+                factor = 0
+                any_country = {
+                    has_country_modifier = heirs_to_phoenicia
+                }
+            }
+        }
+    }
+
+    option = { # keep the treasury
+        name = fepho.60.b
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = fepho.61 # sponsor phoenician art
+    title = fepho.61.t
+    desc = fepho.61.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = {
+            tag = SYR
+            tag = HBA
+            tag = BAB
+        }
+        OR = {
+            any_country = {
+                is_subject_of = ROOT
+                tag = ARS
+            }
+            any_country = {
+                is_subject_of = ROOT
+                tag = TRS
+            }
+        }
+        NOT = { has_global_flag = phoenicia_rebellion_happened }
+        treasury = 60
+        NOT = { has_country_modifier = cd_sponsor_phoenician_art }
+    }
+
+    option = { # sponsor the arts
+        name = fepho.61.a
+        add_treasury = -50
+        add_prestige = 10
+        add_legitimacy = 3
+        random_owned_province = {
+            limit = {
+                culture = phoenician
+                check_key = { lhs = RE_Total value = 0.001}
+            }
+            Public_ChangeClassWealthVal = { class=RE type=value inp=30 }
+            Public_ChangeClassWealthVal = { class=BG type=value inp=20 }
+        }
+        every_owned_province = {
+            limit = {
+                culture = phoenician
+            }
+            add_nationalism = -5
+            add_unrest = -2.5
+        }
+        add_country_modifier = {
+            name = cd_sponsor_phoenician_art
+            duration = 3650
+        }
+        every_subject_country = {
+            limit = {
+                OR = {
+                    tag = ARS
+                    tag = TRS
+                }
+            }
+            add_liberty_desire = -10
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 0
+                NOT = {
+                    any_country = {
+                        primary_culture = phoenician
+                        is_subject_of = ROOT
+                        liberty_desire = 30
+                    }
+                }
+            }
+            modifier = {
+                factor = 2
+                any_country = {
+                    primary_culture = phoenician
+                    is_subject_of = ROOT
+                    liberty_desire = 50
+                }
+            }
+            modifier = {
+                factor = 3
+                any_country = {
+                    primary_culture = phoenician
+                    is_subject_of = ROOT
+                    liberty_desire = 75
+                }
+            }
+            modifier = {
+                factor = 0.5
+                NOT = { treasury = 150 }
+            }
+            modifier = {
+                factor = 2
+                treasury = 300
+            }
+            modifier = {
+                factor = 1.5
+                NOT = { prestige = 30 }
+            }
+            modifier = {
+                factor = 1.5
+                NOT = { legitimacy = 90 }
+            }
+        }
+    }
+
+    option = { # leave them be
+        name = fepho.61.b
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = fepho.62 # sponsor phoenician temples
+    title = fepho.62.t
+    desc = fepho.62.d
+    is_triggered_only = yes
+
+    trigger = {
+        ai = yes
+        OR = {
+            tag = SYR
+            tag = HBA
+            tag = BAB
+        }
+        OR = {
+            any_country = {
+                is_subject_of = ROOT
+                tag = ARS
+            }
+            any_country = {
+                is_subject_of = ROOT
+                tag = TRS
+            }
+        }
+        NOT = { has_global_flag = phoenicia_rebellion_happened }
+        treasury = 100
+        NOT = { has_country_modifier = cd_sponsor_phoenician_temples }
+    }
+
+    option = { # sponsor the temples
+        name = fepho.62.a
+        add_treasury = -100
+        add_legitimacy = -10
+        random_owned_province = {
+            limit = {
+                culture = phoenician
+            }
+            Public_ChangeClassWealthVal = { class=CL type=value inp=100 }
+        }
+        every_owned_province = {
+            limit = {
+                culture = phoenician
+            }
+            add_nationalism = -5
+            add_unrest = -2.5
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=CL Amount=-10 }
+        add_country_modifier = {
+            name = cd_sponsor_phoenician_temples
+            duration = 3650
+        }
+        every_subject_country = {
+            limit = {
+                OR = {
+                    tag = ARS
+                    tag = TRS
+                }
+            }
+            add_liberty_desire = -10
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 0
+                NOT = {
+                    any_country = {
+                        primary_culture = phoenician
+                        is_subject_of = ROOT
+                        liberty_desire = 20
+                    }
+                }
+            }
+            modifier = {
+                factor = 2
+                any_country = {
+                    primary_culture = phoenician
+                    is_subject_of = ROOT
+                    liberty_desire = 50
+                }
+            }
+            modifier = {
+                factor = 3
+                any_country = {
+                    primary_culture = phoenician
+                    is_subject_of = ROOT
+                    liberty_desire = 75
+                }
+            }
+            modifier = {
+                factor = 0
+                NOT = { treasury = 150 }
+            }
+            modifier = {
+                factor = 2
+                treasury = 500
+            }
+            modifier = {
+                factor = 0.25
+                NOT = { legitimacy = 90 }
+            }
+        }
+    }
+
+    option = { # decline
+        name = fepho.62.b
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = fepho.63 # phoenicia reborn
+    title = fepho.63.t
+    desc = fepho.63.d
+    is_triggered_only = yes
+    major = yes
+    fire_only_once = yes
+    picture = pagan_herocult
+
+    trigger = {
+        OR = {
+            tag = ARS
+            tag = TRS
+        }
+        is_subject = no
+        all_province = {
+            OR = {
+                NOT = { culture = phoenician }
+                owned_by = ROOT
+                owner = {
+                    overlord_of = ROOT
+                }
+            }
+        }
+    }
+
+    option = {
+        name = fepho.63.a
+        change_tag = PHO
+        add_prestige_or_monarch_power = {
+            amount = 25
+        }
+        add_legitimacy_or_mil_power = {
+            amount = 10
+        }
+        add_stability = 1
+        swap_free_idea_group = yes
+    }
+}
+
+# treacherous jews

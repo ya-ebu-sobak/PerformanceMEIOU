@@ -4,7 +4,7 @@ owner = FIR
 controller = FIR
 add_core = FIR
 
-capital = "Grosseto"
+#capital = "Grosseto"
 trade_goods = livestock
 culture = etruscan
 religion = bogomilist
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Harbourage value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -29,6 +32,8 @@ discovered_by = ottoman
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
+	set_province_flag = TN_Natural_Minor
+	set_province_flag = TN_Harbour_Minor
 }
 #1399.1.1 = {
 #	owner = MLO
@@ -95,7 +100,7 @@ discovered_by = ottoman
 #	owner = FRA
 #	controller = FRA
 #	add_core = FRA
-#} # The Treaty of Lunéville
+#} # The Treaty of Lunï¿½ville
 #1801.3.21 = {
 #	owner = ETR
 #	controller = ETR
@@ -126,8 +131,8 @@ discovered_by = ottoman
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 24.800 }
 	set_key = { lhs = starting_urban_pop_1300 value = 14.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 31.268 }
-	set_key = { lhs = starting_urban_pop_1350 value = 7.500 }
+	set_key = { lhs = starting_rural_pop_1350 value = 104.268 }
+	set_key = { lhs = starting_urban_pop_1350 value = 15.500 }
 	set_key = { lhs = starting_rural_pop_1400 value = 19.351 }
 	set_key = { lhs = starting_urban_pop_1400 value = 7.750 }
 	set_key = { lhs = starting_rural_pop_1450 value = 24.892 }

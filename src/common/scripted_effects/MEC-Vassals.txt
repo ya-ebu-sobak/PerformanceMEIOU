@@ -565,6 +565,12 @@ subject_transition_effect = { #TODO: check FROM in section sending notification 
 						}
 						prestige = 25
 						is_nomad = no
+						#NOT = { religion_group = buddhism } #Changed to DG 'Eastern' equivalent
+						NOT = {
+							any_subject_country = {
+								liberty_desire = 30
+							}
+						}
 					}			
 				}
 				if = {

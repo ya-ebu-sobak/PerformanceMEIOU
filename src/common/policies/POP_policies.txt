@@ -131,7 +131,7 @@ enforce_religious_law = {
 	global_missionary_strength = 0.025
 	tolerance_heretic = -2
 	tolerance_heathen = -2
-	#global_unrest = 1.5
+	stability_cost_modifier = 0.1
 	
 	ai_will_do = {
 		factor = 1
@@ -142,15 +142,14 @@ enforce_religious_law = {
 		modifier = {
 			factor = 200
 			OR = {
-				tag = SYR
-				tag = KAR
 				tag = KTD
-				tag = THD
+				tag = BSP
 				tag = SRN
 				tag = SER
 				tag = LUX
 				tag = ROM
 				tag = PRO
+				has_country_modifier = hellenisation
 			}
 		}
 		modifier = {
@@ -158,7 +157,7 @@ enforce_religious_law = {
 			religious_unity = 1
 		}
 		modifier = {
-			factor = 0
+			factor = 0.1
 			tag = MAM
 		}
 		modifier = {
@@ -243,15 +242,18 @@ enforce_religious_law = {
 the_tolerance_act = {
 	monarch_power = ADM
 	potential = {
-		NOT = { has_active_policy = enforce_religious_law }
+		OR = {
+			NOT = { has_active_policy = enforce_religious_law }
+			has_country_modifier = invasion
+		}
 	}
 	
 	allow = {
 		policy_trigger = yes
 	}
 
-	tolerance_heretic = 1
-	tolerance_heathen = 1
+	tolerance_heretic = 3
+	tolerance_heathen = 3
 	global_missionary_strength = -0.02
 	religious_unity = 0.25
 	
@@ -267,7 +269,7 @@ the_tolerance_act = {
 				tag = SYR
 				tag = KAR
 				tag = KTD
-				tag = THD
+				tag = BSP
 			}
 		}
 		modifier = {
@@ -313,6 +315,10 @@ the_tolerance_act = {
 		modifier = {
 			factor = 0
 			is_colonial_nation = yes
+		}
+		modifier = {
+			factor = 0
+			tag = ROM
 		}
 		#modifier = {
 		#	factor = 0.2

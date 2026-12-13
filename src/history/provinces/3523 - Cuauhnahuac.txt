@@ -4,7 +4,7 @@ owner = TLC
 controller = TLC
 add_core = TLC
 
-capital = "Cuauhnahuac"
+#capital = "Cuauhnahuac"
 trade_goods = maize #maize
 culture = tlahuica
 religion = nahuatl

@@ -27,7 +27,9 @@ muslim = { #Greens
 			global_missionary_strength = 0.01 #Believers pay a tithe to support missionaries
 			#BONUSES
 			tolerance_own = 1 #FULL - Rebalanced
-			tolerance_heretic = 0.5 #HALF - Relatively tolerant of dissent as long as it remained muslim and accepted state authority
+			tolerance_heretic = 1 #HALF - Relatively tolerant of dissent as long as it remained muslim and accepted state authority
+			tolerance_of_heathens_capacity = 2
+			tolerance_of_heretics_capacity = 2
 			global_foreign_trade_power = 0.10 #HALF
 			#PENALTIES
 			legitimacy = -0.15 #FULL - Decadent rulers faced religious uprisings to supplant them
@@ -183,7 +185,8 @@ muslim = { #Greens
 		}
 		country = {
 #			global_missionary_strength = 0.00
-			global_heretic_missionary_strength = 0.01
+			#global_heretic_missionary_strength = 0.01
+			local_missionary_strength = 0.01
 			#BONUSES
 			heir_chance = 1.0 #Polygamy meant an endless supply of potential heirs, but also succession crises
 			land_morale = 0.10 #Jihad is enshrined as the sixth pillar of Islam

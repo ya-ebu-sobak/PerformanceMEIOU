@@ -7,7 +7,7 @@ owner = KSH
 controller = KSH
 add_core = KSH
 
-capital = "Srinagar"
+#capital = "Srinagar"
 trade_goods = wheat
 culture = magadhi
 religion = hinduism

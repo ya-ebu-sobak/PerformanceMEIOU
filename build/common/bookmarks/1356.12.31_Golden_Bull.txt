@@ -12,7 +12,7 @@ bookmark = {
 	country = SIC
 	country = EPI
 	country = NOR
-	country = THD
+	country = BSP
 	country = SDB
 	country = WAL
 

@@ -11,27 +11,7 @@
 # - For HRE members, promotion requires the authorization of the Emperor
 # - For non HRE catholic nations, the authorization of the Pope
 # - For vassals, the authorization of the overlord
-
-#country_decisions:
-# up_to_margraviate_hre
-# up_to_dukedom_hre
-# up_to_princedom_hre
-# up_to_kingship_hre
-# up_to_margraviate_vassal
-# up_to_dukedom_vassal
-# up_to_princedom_vassal
-# up_to_kingship_vassal
-# up_to_margraviate_catholic
-# up_to_dukedom_catholic
-# up_to_princedom_catholic
-# up_to_kingship_catholic
-# up_to_emperor_catholic
-# up_to_margraviate_orthodox - TO DO
-# up_to_dukedom_orthodox - TO DO
-# up_to_princedom_orthodox - TO DO
-# up_to_kingship_orthodox - TO DO
-# up_to_emperor_orthodox - TO DO
-#
+# - Colonial nations promote themselves without overlord approval
 
 country_decisions = {
 	
@@ -56,6 +36,7 @@ country_decisions = {
 				government = monarchy
 				government = tribal
 				colonial_gov_trigger = yes
+				government = republic
 			}
 			NOT = {	has_country_flag = civil_war_rebel_tag }
 		}
@@ -118,6 +99,7 @@ country_decisions = {
 				government = monarchy
 				government = tribal
 				colonial_gov_trigger = yes
+				government = republic
 			}
 		}
 		allow = {
@@ -178,6 +160,7 @@ country_decisions = {
 				government = monarchy
 				government = tribal
 				colonial_gov_trigger = yes
+				government = republic
 			}
 			NOT = {	has_country_flag = civil_war_rebel_tag }
 		}
@@ -239,6 +222,7 @@ country_decisions = {
 				government = monarchy
 				government = tribal
 				colonial_gov_trigger = yes
+				government = republic
 			}
 			NOT = {	has_country_flag = civil_war_rebel_tag }
 		}
@@ -325,10 +309,18 @@ country_decisions = {
 			NOT = { has_country_modifier = title_change_blocked }			
 		}
 		effect = {
-			set_country_flag = promotion_requested
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for margraviateship as a vassal:[This.GovernmentName]"		
-			overlord = {
-				country_event = { id = title_change.11 days = 5 }				#Towards margraviateship as vassal
+			if = {
+				limit = { is_colonial_nation = yes }
+				log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed margraviateship as colonial nation:[This.GovernmentName]"
+				add_country_modifier = { name = "newly_promoted" duration = 3000 }
+				change_title_2 = yes
+			}
+			else = {
+				set_country_flag = promotion_requested
+				log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for margraviateship as a vassal:[This.GovernmentName]"		
+				overlord = {
+					country_event = { id = title_change.11 days = 5 }				#Towards margraviateship as vassal
+				}
 			}
 		}
 		ai_will_do = {
@@ -336,9 +328,11 @@ country_decisions = {
 			modifier = {
 				factor = 0
 				is_at_war = yes
+				NOT = { is_colonial_nation = yes }
 			}
 			modifier = { # do not try this decision if it has >50% chance of failing
 				factor = 0
+				NOT = { is_colonial_nation = yes }
 				NOT = { overlord = { has_opinion = { who = PREV value = 100 } } }
 			}
 		}
@@ -388,10 +382,18 @@ country_decisions = {
 			NOT = { has_country_modifier = title_change_blocked }
 		}
 		effect = {
-			set_country_flag = promotion_requested
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for dukeship as a vassal:[This.GovernmentName]"					
-			overlord = {
-				country_event = { id = title_change.12 days = 5 }				#Towards dukeship as vassal
+			if = {
+				limit = { is_colonial_nation = yes }
+				log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed dukeship as colonial nation:[This.GovernmentName]"
+				add_country_modifier = { name = "newly_promoted" duration = 3000 }
+				change_title_3 = yes
+			}
+			else = {
+				set_country_flag = promotion_requested
+				log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for dukeship as a vassal:[This.GovernmentName]"					
+				overlord = {
+					country_event = { id = title_change.12 days = 5 }				#Towards dukeship as vassal
+				}
 			}
 		}
 		ai_will_do = {
@@ -399,9 +401,11 @@ country_decisions = {
 			modifier = {
 				factor = 0
 				is_at_war = yes
+				NOT = { is_colonial_nation = yes }
 			}
 			modifier = { # do not try this decision if it has >50% chance of failing
 				factor = 0
+				NOT = { is_colonial_nation = yes }
 				NOT = { overlord = { has_opinion = { who = PREV value = 100 } } }
 			}
 		}
@@ -451,10 +455,18 @@ country_decisions = {
 			NOT = { has_country_modifier = title_change_blocked }
 		}
 		effect = {
-			set_country_flag = promotion_requested
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for princedom as a vassal:[This.GovernmentName]"					
-			overlord = {
-				country_event = { id = title_change.13 days = 5 }				#Towards princedom as vassal
+			if = {
+				limit = { is_colonial_nation = yes }
+				log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed princedom as colonial nation:[This.GovernmentName]"
+				add_country_modifier = { name = "newly_promoted" duration = 3000 }
+				change_title_4 = yes
+			}
+			else = {
+				set_country_flag = promotion_requested
+				log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for princedom as a vassal:[This.GovernmentName]"					
+				overlord = {
+					country_event = { id = title_change.13 days = 5 }				#Towards princedom as vassal
+				}
 			}
 		}
 		ai_will_do = {
@@ -462,9 +474,11 @@ country_decisions = {
 			modifier = {
 				factor = 0
 				is_at_war = yes
+				NOT = { is_colonial_nation = yes }
 			}
 			modifier = { # do not try this decision if it has >50% chance of failing
 				factor = 0
+				NOT = { is_colonial_nation = yes }
 				NOT = { overlord = { has_opinion = { who = PREV value = 100 } } }
 			}
 		}
@@ -517,10 +531,18 @@ country_decisions = {
 			NOT = { has_country_modifier = title_change_blocked }
 		}
 		effect = {
-			set_country_flag = promotion_requested
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for kingship as a vassal:[This.GovernmentName]"					
-			overlord = {
-				country_event = { id = title_change.14 days = 5 }				#Towards kingship as vassal
+			if = {
+				limit = { is_colonial_nation = yes }
+				log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed kingship as colonial nation:[This.GovernmentName]"
+				add_country_modifier = { name = "newly_promoted" duration = 3000 }
+				change_title_5 = yes
+			}
+			else = {
+				set_country_flag = promotion_requested
+				log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for kingship as a vassal:[This.GovernmentName]"					
+				overlord = {
+					country_event = { id = title_change.14 days = 5 }				#Towards kingship as vassal
+				}
 			}
 		}
 		ai_will_do = {
@@ -528,9 +550,11 @@ country_decisions = {
 			modifier = {
 				factor = 0
 				is_at_war = yes
+				NOT = { is_colonial_nation = yes }
 			}
 			modifier = { # do not try this decision if it has >50% chance of failing
 				factor = 0
+				NOT = { is_colonial_nation = yes }
 				NOT = { overlord = { has_opinion = { who = PREV value = 100 } } }
 			}
 		}
@@ -558,6 +582,7 @@ country_decisions = {
 				government = monarchy
 				government = tribal
 				colonial_gov_trigger = yes
+				government = republic
 			}
 			NOT = {	has_country_flag = civil_war_rebel_tag }
 		}
@@ -620,6 +645,7 @@ country_decisions = {
 				government = monarchy
 				government = tribal
 				colonial_gov_trigger = yes
+				government = republic
 			}
 			NOT = {	has_country_flag = civil_war_rebel_tag }
 		}
@@ -682,6 +708,7 @@ country_decisions = {
 				government = monarchy
 				government = tribal
 				colonial_gov_trigger = yes
+				government = republic
 			}
 			NOT = {	has_country_flag = civil_war_rebel_tag }
 		}
@@ -744,6 +771,7 @@ country_decisions = {
 				government = monarchy
 				government = tribal
 				colonial_gov_trigger = yes
+				government = republic
 			}
 			NOT = {	has_country_flag = civil_war_rebel_tag }
 		}
@@ -806,6 +834,7 @@ country_decisions = {
 				government = monarchy
 				government = tribal
 				colonial_gov_trigger = yes
+				government = republic
 			}
 			NOT = {	has_country_flag = civil_war_rebel_tag }
 		}
@@ -859,6 +888,7 @@ country_decisions = {
 				government = monarchy
 				government = tribal
 				colonial_gov_trigger = yes
+				government = republic
 			}
 			NOT = {	has_country_flag = civil_war_rebel_tag }
 		}
@@ -921,6 +951,7 @@ country_decisions = {
 				government = monarchy
 				government = tribal
 				colonial_gov_trigger = yes
+				government = republic
 			}
 			NOT = {	has_country_flag = civil_war_rebel_tag }
 		}
@@ -945,7 +976,7 @@ country_decisions = {
 			NOT = { has_country_modifier = title_change_blocked }
 		}
 		effect = {
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:forced empire crown by occupying Papal capital:[This.GovernmentName]"																					
+			log = "MEC-Title_Change:[GetYear]:[This.GetName]:forced empire crown by occupying Papal capital:[This.GovernmentName]"																				
 			add_country_modifier = { name = "newly_promoted" duration = 3000 }
 			change_title_6 = yes
 			add_legitimacy = 10
@@ -1062,7 +1093,7 @@ country_decisions = {
 			is_at_war = no
 		}
 		effect = {
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed dukeship as independent:[This.GovernmentName]"																					
+			log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed dukeship as independent:[This.GovernmentName]"																				
 			add_country_modifier = { name = "newly_promoted" duration = 3000 }
 			change_title_3 = yes
 		}
@@ -1120,7 +1151,7 @@ country_decisions = {
 			is_at_war = no
 		}
 		effect = {
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed princedom as independent:[This.GovernmentName]"																					
+			log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed princedom as independent:[This.GovernmentName]"																				
 			add_country_modifier = { name = "newly_promoted" duration = 3000 }
 			change_title_4 = yes
 		}
@@ -1181,7 +1212,7 @@ country_decisions = {
 			is_at_war = no
 		}
 		effect = {
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed kingship as independent:[This.GovernmentName]"																					
+			log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed kingship as independent:[This.GovernmentName]"																				
 			add_country_modifier = { name = "newly_promoted" duration = 3000 }
 			change_title_5 = yes
 		}
@@ -1234,7 +1265,7 @@ country_decisions = {
 			is_at_war = no
 		}
 		effect = {
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed empire crown as independent:[This.GovernmentName]"																				
+			log = "MEC-Title_Change:[GetYear]:[This.GetName]:claimed empire crown as independent:[This.GovernmentName]"																			
 			hidden_effect = {
 				if = {
 					limit = {
@@ -1277,7 +1308,7 @@ country_decisions = {
 			}
 		}
 		effect = {
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for margraviateship in China:[This.GovernmentName]"																					
+			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for margraviateship in China:[This.GovernmentName]"																				
 			set_country_flag = promotion_requested
 			overlord = {
 				country_event = { id = title_change.1 days = 5 }				#Towards margraviateship in China
@@ -1323,7 +1354,7 @@ country_decisions = {
 			}
 		}
 		effect = {
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for dukeship in China:[This.GovernmentName]"																							
+			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for dukeship in China:[This.GovernmentName]"																					
 			set_country_flag = promotion_requested
 			overlord = {
 				country_event = { id = title_change.2 days = 5 }				#Towards dukeship in China
@@ -1369,7 +1400,7 @@ country_decisions = {
 			}
 		}
 		effect = {
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for princedom in China:[This.GovernmentName]"												
+			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for princedom in China:[This.GovernmentName]"											
 			set_country_flag = promotion_requested
 			overlord = {
 				country_event = { id = title_change.3 days = 5 }				#Towards princedom in China
@@ -1418,7 +1449,7 @@ country_decisions = {
 			}
 		}
 		effect = {
-			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for kingship in China:[This.GovernmentName]"												
+			log = "MEC-Title_Change:[GetYear]:[This.GetName]:asked for kingship in China:[This.GovernmentName]"											
 			set_country_flag = promotion_requested
 			overlord = {
 				country_event = { id = title_change.4 days = 5 }				#Towards kingship in China

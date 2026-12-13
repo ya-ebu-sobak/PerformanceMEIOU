@@ -4,7 +4,7 @@ owner = MIH
 controller = MIH
 add_core = MIH
 
-capital = "Esfezar"
+#capital = "Esfezar"
 trade_goods = wheat
 culture = drangian
 religion = zoroastrian

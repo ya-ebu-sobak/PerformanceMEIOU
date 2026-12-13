@@ -2,7 +2,7 @@ owner = EPI
 controller = EPI
 add_core = EPI
 
-capital = "Cephalonia"
+#capital = "Cephalonia"
 trade_goods = olive
 culture = epirot
 
@@ -24,6 +24,9 @@ discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = ottoman
 
 450.1.1 = {
@@ -56,7 +59,7 @@ discovered_by = ottoman
 #	add_core = TSL
 #}
 #1757.1.1 = {
-#	capital = "Argostoli"
+#	#capital = "Argostoli"
 #}
 #1797.1.1 = {
 #	owner = TSL

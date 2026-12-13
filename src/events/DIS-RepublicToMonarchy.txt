@@ -18,24 +18,24 @@ country_event = {
 			factor = 50
 		}
 		Stab_Subtract2 = yes
-		every_known_country = {
-			limit = {
-				OR = {
-					is_rival = ROOT
-					is_enemy = ROOT
-					truce_with = ROOT
-					overlord_of = ROOT
-					AND = {
-						is_neighbor_of = ROOT
-						government = republic
-					}
-				}
-			}
-			country_event = {
-				id = republic_to_monarchy.12
-				days = 30
-			}
-		}
+		# every_known_country = {
+		# 	limit = {
+		# 		OR = {
+		# 			is_rival = ROOT
+		# 			is_enemy = ROOT
+		# 			truce_with = ROOT
+		# 			overlord_of = ROOT
+		# 			AND = {
+		# 				is_neighbor_of = ROOT
+		# 				government = republic
+		# 			}
+		# 		}
+		# 	}
+		# 	country_event = {
+		# 		id = republic_to_monarchy.12
+		# 		days = 30
+		# 	}
+		# }
 	}
 	option = {
 		name = republic_to_monarchy.1.b

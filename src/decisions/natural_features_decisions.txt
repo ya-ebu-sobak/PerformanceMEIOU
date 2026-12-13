@@ -1,0 +1,31 @@
+country_decisions = {
+	improve_pergamon_harbour = {
+		major = yes
+		potential = {
+			owns = 317
+			317 = {
+				NOT = {
+					has_province_flag = has_improved_harbour
+				}
+			}
+		}
+
+		allow = {
+			treasury = 300
+			is_at_war = no
+		}
+
+		effect = {
+			317 = {
+				hidden_effect = {
+					set_province_flag = has_improved_harbour
+					set_province_flag = TN_Harbour_Major
+					set_province_flag = TN_Natural_Minor
+				}
+				NaturalFeaturesHelper = yes
+				custom_tooltip = gain_natural_features_minor_tt
+				custom_tooltip = gain_natural_harbour_major_tt
+			}
+		}
+	}
+}

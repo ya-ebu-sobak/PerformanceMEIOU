@@ -13,31 +13,34 @@ Pol_Identity1 = {			#Sedentary; The people of the tribe live a sedentary lifesty
 		always = yes
 	}
 	trigger = {
-		custom_trigger_tooltip = {
-			tooltip = Pol_CapitalSedentary
-			OR = {
-				has_reform = Pol_Identity1
-				#is_key_equal = { lhs = Pol_Identity value = 0 }
-				AND = {
-					capital_scope = {
-						NOT = { province_group = steppes_group }
-						NOT = { province_group = arabian_steppes_group }
-						NOT = { province_group = saharan_steppes_group }
+		OR = {
+			custom_trigger_tooltip = {
+				tooltip = Pol_CapitalSedentary
+				OR = {
+					has_reform = Pol_Identity1
+					#is_key_equal = { lhs = Pol_Identity value = 0 }
+					AND = {
+						capital_scope = {
+							NOT = { province_group = steppes_group }
+							NOT = { province_group = arabian_steppes_group }
+							NOT = { province_group = saharan_steppes_group }
+						}
+						NOT = { check_key = { lhs = Prov_TRPow value = 65 } }
 					}
-					NOT = { check_key = { lhs = Prov_TRPow value = 65 } }
+					NOT = { check_key = { lhs = Prov_TRPow value = 50 } }
 				}
-				NOT = { check_key = { lhs = Prov_TRPow value = 50 } }
+				capital_scope = { NOT = { check_key = { lhs = NM_Ratio value = 20 } } }
 			}
-			capital_scope = { NOT = { check_key = { lhs = NM_Ratio value = 20 } } }
+			culture_group = germanic_group
+			culture_group = balto_slavic_group
+			religion = theravada
+			religion = confucianism
 		}
 	}
 	valid_for_nation_designer = yes
 	nation_designer_cost = 0
 	modifiers = {
 		manpower_recovery_speed = 0.15
-		global_autonomy = 0.05
-		technology_cost = 0.25
-		idea_cost = 0.25
 	}
 
 	effect = {
@@ -72,9 +75,6 @@ Pol_Identity2 = {				#Migratory; Though not nomadic, the people of the tribe are
 	modifiers = {
 		cav_to_inf_ratio = 0.25
 		manpower_recovery_speed = 0.30
-		global_autonomy = 0.05
-		technology_cost = 0.25
-		idea_cost = 0.25
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Identity value = 1 } }
@@ -99,10 +99,6 @@ Pol_Identity3 = {				#Nomadic; Travelling generally with pack or mount animals, 
 	modifiers = {
 		cav_to_inf_ratio = 0.60
 		manpower_recovery_speed = 0.50
-		##global_manpower_modifier = -0.33 #to allow for tribal unity manpower buff
-		global_autonomy = 0.05
-		technology_cost = 0.25
-		idea_cost = 0.25
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Identity value = 2 } }

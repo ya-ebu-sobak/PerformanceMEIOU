@@ -5,7 +5,7 @@ owner = QAR
 controller = QAR
 add_core = QAR
 
-capital = "Sarab"
+#capital = "Sarab"
 trade_goods = wool
 culture = medians
 religion = zoroastrian
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Amenities value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -37,7 +40,6 @@ discovered_by = ottoman
 	# Features
 	set_province_flag = TN_Silk
 	set_province_flag = coal
-	set_key = { lhs = starting_urban_pop_1350 value = 6.500 }
 	# Commercial
 	set_province_flag = TN_Minor
 	set_province_flag = lead

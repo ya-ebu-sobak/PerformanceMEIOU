@@ -11,12 +11,11 @@ add_government_reform = Pol_Nobility2
 add_government_reform = Pol_Centralisation2
 government_rank = 1
 mercantilism = 0.0
-technology_group = western
+technology_group = eastern
 religion = lollard
 primary_culture = italiote
-capital = 125
+capital = 1413
 
-historical_rival = ROM
 historical_rival = HAF
 historical_friend = CEP
 historical_neutral = EPI
@@ -24,7 +23,6 @@ historical_neutral = EPI
 1000.1.1 = {
 	add_country_modifier = { name = title_5 duration = -1 }
 	set_country_flag = title_5
-	set_country_flag = ifrikiya_ambitions
 	#set_key = { lhs = centralization_decentralization value = 4 }
 	add_absolutism = -100
 	add_absolutism = 20

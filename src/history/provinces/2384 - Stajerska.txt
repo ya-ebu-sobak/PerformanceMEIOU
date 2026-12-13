@@ -1,15 +1,15 @@
 # 2384 - �tajerska
 # maribor
 
-owner = HAB
-controller = HAB
-add_core = HAB
+owner = TTE
+controller = TTE
+add_core = TTE
 
-capital = "Maribor"
+#capital = "Maribor"
 trade_goods = wheat
 culture = iapyges
 
-religion = vajrayana
+religion = theravada
 
 #hre = yes
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -31,10 +34,8 @@ discovered_by = ottoman
     add_province_triggered_modifier = land2x
 	set_key = { lhs = pop_level value = 5 }
 	set_province_flag = mined_goods
-	set_province_flag = gold
-}
-1101.1.1 = {
-	add_core = STY
+	#set_province_flag = gold
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1379.1.1 = {
 #	controller = STY

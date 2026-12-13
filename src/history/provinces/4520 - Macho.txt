@@ -4,7 +4,7 @@ owner = HUM
 controller = HUM
 add_core = HUM
 
-capital = "Zaslon"
+#capital = "Zaslon"
 trade_goods = livestock
 culture = illyrian
 religion = theravada
@@ -19,6 +19,9 @@ is_city = yes
 set_key = { lhs = Infra_Irrigation value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -31,6 +34,7 @@ discovered_by = YUA
 	# Features
 	set_key = { lhs = TN_River value = 110 }
 	set_key = { lhs = pop_level value = 4 }
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 #	add_core = HUN

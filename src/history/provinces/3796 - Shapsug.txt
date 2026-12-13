@@ -1,10 +1,10 @@
 # No previous file for Shapsug
 
-owner = THD
-controller = THD
-add_core = THD
+owner = BSP
+controller = BSP
+add_core = BSP
 
-capital = "Dzhubga"
+#capital = "Dzhubga"
 trade_goods = lumber
 culture = cimmerian_greek
 religion = lollard
@@ -21,6 +21,9 @@ discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = steppestech
 discovered_by = YUA
 discovered_by = ottoman
@@ -37,19 +40,19 @@ discovered_by = ottoman
 #	remove_core = GEO
 #}
 #1505.1.1 = {
-#	#add_core = THD
+#	#add_core = BSP
 #}
 #1520.1.1 = {
-##	owner = THD
-##	controller = THD
-##	add_core = THD
+##	owner = BSP
+##	controller = BSP
+##	add_core = BSP
 #	remove_core = IME
 #}
 #1570.1.1 = {
 #	religion = sunni
 #}
 #1829.7.21 = {
-#	owner = THD
-#	controller = THD
-#	add_core = THD
+#	owner = BSP
+#	controller = BSP
+#	add_core = BSP
 #} # Treaty of Adrianople

@@ -1,10 +1,10 @@
 # No previous file for Zhob
 
-owner = DLH
-controller = DLH
-add_core = DLH
+owner = MUL
+controller = MUL
+add_core = MUL
 
-capital = "Zhob"
+#capital = "Zhob"
 trade_goods = wool #cloth
 culture = multani
 religion = hinduism
@@ -38,16 +38,16 @@ discovered_by = ottoman
 #	controller = MUL
 #}
 #1414.1.1 = {
-#	owner = DLH
-#	controller = DLH
+#	owner = MUL
+#	controller = MUL
 #	remove_core = MUL
 #}
 #1437.1.1 = {
 #	owner = MUL
 #	controller = MUL
-#	add_core = MUL
+#	#add_core = MUL
 #	remove_core = PUN
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Captured by Langas and separated from Sultanate
 #1461.1.1 = {
 #	owner = TIM

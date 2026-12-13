@@ -1,0 +1,1007 @@
+custom_button = {
+    name = open_edicts
+    potential = {
+        owner = {
+            NOT = {
+                has_country_flag = opened_edicts
+            }
+            tag = FROM
+        }
+    }
+    effect = {
+        owner = {
+            set_country_flag = opened_edicts
+        }
+    }
+    tooltip = open_edicts_tt
+}
+
+custom_button = {
+    name = close_edicts
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    effect = {
+        owner = {
+            clr_country_flag = opened_edicts
+        }
+    }
+    tooltip = close_edicts_tt
+}
+
+custom_button = {
+    name = agri_edict
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = Building_Agriculture value = 100 }
+                    tooltip = agri_edict_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = agricultural_edict
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = agricultural_edict
+            }
+            remove_province_modifier = agricultural_edict
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = mining_edict
+                    }
+                    remove_province_modifier = mining_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = fishing_edict
+                    }
+                    remove_province_modifier = fishing_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = forestry_edict
+                    }
+                    remove_province_modifier = forestry_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = rural_infra_corvee_edict
+                    }
+                    remove_province_modifier = rural_infra_corvee_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = land_reclamation
+                    }
+                    remove_province_modifier = land_reclamation
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = agricultural_edict
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = agri_edict_tt
+}
+
+custom_button = {
+    name = mining_edict
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = Building_Extraction value = 30 }
+                    tooltip = mining_edict_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = mining_edict
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = mining_edict
+            }
+            remove_province_modifier = mining_edict
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = agricultural_edict
+                    }
+                    remove_province_modifier = agricultural_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = fishing_edict
+                    }
+                    remove_province_modifier = fishing_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = forestry_edict
+                    }
+                    remove_province_modifier = forestry_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = rural_infra_corvee_edict
+                    }
+                    remove_province_modifier = rural_infra_corvee_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = land_reclamation
+                    }
+                    remove_province_modifier = land_reclamation
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = mining_edict
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = mining_edict_tt
+}
+
+custom_button = {
+    name = fishing_edict
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = Building_Fishery value = 50 }
+                    tooltip = fishing_edict_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = fishing_edict
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = fishing_edict
+            }
+            remove_province_modifier = fishing_edict
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = agricultural_edict
+                    }
+                    remove_province_modifier = agricultural_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = mining_edict
+                    }
+                    remove_province_modifier = mining_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = forestry_edict
+                    }
+                    remove_province_modifier = forestry_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = rural_infra_corvee_edict
+                    }
+                    remove_province_modifier = rural_infra_corvee_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = land_reclamation
+                    }
+                    remove_province_modifier = land_reclamation
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = fishing_edict
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = fishing_edict_tt
+}
+
+custom_button = {
+    name = forestry_edict
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = Building_Forestry value = 100 }
+                    tooltip = forestry_edict_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = forestry_edict
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = forestry_edict
+            }
+            remove_province_modifier = forestry_edict
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = agricultural_edict
+                    }
+                    remove_province_modifier = agricultural_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = mining_edict
+                    }
+                    remove_province_modifier = mining_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = fishing_edict
+                    }
+                    remove_province_modifier = fishing_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = rural_infra_corvee_edict
+                    }
+                    remove_province_modifier = rural_infra_corvee_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = land_reclamation
+                    }
+                    remove_province_modifier = land_reclamation
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = forestry_edict
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = forestry_edict_tt
+}
+
+custom_button = {
+    name = rural_infra_corvee_edict
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = SF_Total value = 100 }
+                    tooltip = rural_infra_corvee_edict_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = rural_infra_corvee_edict
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = rural_infra_corvee_edict
+            }
+            remove_province_modifier = rural_infra_corvee_edict
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = agricultural_edict
+                    }
+                    remove_province_modifier = agricultural_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = mining_edict
+                    }
+                    remove_province_modifier = mining_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = fishing_edict
+                    }
+                    remove_province_modifier = fishing_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = forestry_edict
+                    }
+                    remove_province_modifier = forestry_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = land_reclamation
+                    }
+                    remove_province_modifier = land_reclamation
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = rural_infra_corvee_edict
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = rural_infra_corvee_edict_tt
+}
+
+custom_button = {
+    name = land_reclamation
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = Building_Agriculture value = 100 }
+                    tooltip = land_reclamation_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = land_reclamation
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = land_reclamation
+            }
+            remove_province_modifier = land_reclamation
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = agricultural_edict
+                    }
+                    remove_province_modifier = agricultural_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = mining_edict
+                    }
+                    remove_province_modifier = mining_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = fishing_edict
+                    }
+                    remove_province_modifier = fishing_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = forestry_edict
+                    }
+                    remove_province_modifier = forestry_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = rural_infra_corvee_edict
+                    }
+                    remove_province_modifier = rural_infra_corvee_edict
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = land_reclamation
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = land_reclamation_tt
+}
+
+# ===== ГОРОДСКИЕ ЭДИКТЫ =====
+
+custom_button = {
+    name = metalworking_edict
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = Building_Industrial value = 50 }
+                    tooltip = metalworking_edict_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = metalworking_edict
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = metalworking_edict
+            }
+            remove_province_modifier = metalworking_edict
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = textile_edict
+                    }
+                    remove_province_modifier = textile_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = luxury_edict
+                    }
+                    remove_province_modifier = luxury_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = shipbuilding_edict
+                    }
+                    remove_province_modifier = shipbuilding_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = urban_infra_corvee_edict
+                    }
+                    remove_province_modifier = urban_infra_corvee_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = trade_privileges_edict
+                    }
+                    remove_province_modifier = trade_privileges_edict
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = metalworking_edict
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = metalworking_edict_tt
+}
+
+custom_button = {
+    name = textile_edict
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = Building_Industrial value = 50 }
+                    tooltip = textile_edict_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = textile_edict
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = textile_edict
+            }
+            remove_province_modifier = textile_edict
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = metalworking_edict
+                    }
+                    remove_province_modifier = metalworking_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = luxury_edict
+                    }
+                    remove_province_modifier = luxury_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = shipbuilding_edict
+                    }
+                    remove_province_modifier = shipbuilding_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = urban_infra_corvee_edict
+                    }
+                    remove_province_modifier = urban_infra_corvee_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = trade_privileges_edict
+                    }
+                    remove_province_modifier = trade_privileges_edict
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = textile_edict
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = textile_edict_tt
+}
+
+custom_button = {
+    name = luxury_edict
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = Building_Industrial value = 50 }
+                    tooltip = luxury_edict_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = luxury_edict
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = luxury_edict
+            }
+            remove_province_modifier = luxury_edict
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = metalworking_edict
+                    }
+                    remove_province_modifier = metalworking_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = textile_edict
+                    }
+                    remove_province_modifier = textile_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = shipbuilding_edict
+                    }
+                    remove_province_modifier = shipbuilding_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = urban_infra_corvee_edict
+                    }
+                    remove_province_modifier = urban_infra_corvee_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = trade_privileges_edict
+                    }
+                    remove_province_modifier = trade_privileges_edict
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = luxury_edict
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = luxury_edict_tt
+}
+
+custom_button = {
+    name = shipbuilding_edict
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = Building_Industrial value = 50 }
+                    tooltip = shipbuilding_edict_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = shipbuilding_edict
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = shipbuilding_edict
+            }
+            remove_province_modifier = shipbuilding_edict
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = metalworking_edict
+                    }
+                    remove_province_modifier = metalworking_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = textile_edict
+                    }
+                    remove_province_modifier = textile_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = luxury_edict
+                    }
+                    remove_province_modifier = luxury_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = urban_infra_corvee_edict
+                    }
+                    remove_province_modifier = urban_infra_corvee_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = trade_privileges_edict
+                    }
+                    remove_province_modifier = trade_privileges_edict
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = shipbuilding_edict
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = shipbuilding_edict_tt
+}
+
+custom_button = {
+    name = urban_infra_corvee_edict
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = Building_Industrial value = 0.001 }
+                    tooltip = urban_infra_corvee_edict_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = urban_infra_corvee_edict
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = urban_infra_corvee_edict
+            }
+            remove_province_modifier = urban_infra_corvee_edict
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = metalworking_edict
+                    }
+                    remove_province_modifier = metalworking_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = textile_edict
+                    }
+                    remove_province_modifier = textile_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = luxury_edict
+                    }
+                    remove_province_modifier = luxury_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = shipbuilding_edict
+                    }
+                    remove_province_modifier = shipbuilding_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = trade_privileges_edict
+                    }
+                    remove_province_modifier = trade_privileges_edict
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = urban_infra_corvee_edict
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = urban_infra_corvee_edict_tt
+}
+
+custom_button = {
+    name = trade_privileges_edict
+    potential = {
+        owner = {
+            has_country_flag = opened_edicts
+            tag = FROM
+        }
+    }
+    trigger = {
+        OR = {
+            AND = {
+                custom_trigger_tooltip = {
+                    check_key = { lhs = Building_Commercial value = 50 }
+                    tooltip = trade_privileges_edict_reqs_tt
+                }
+                owner = { adm_power = 50 }
+                hidden_trigger = {check_key = { lhs = Prov_BUPow value = 30 }}
+                NOT = { local_autonomy = 50 }
+            }
+            has_province_modifier = trade_privileges_edict
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                has_province_modifier = trade_privileges_edict
+            }
+            remove_province_modifier = trade_privileges_edict
+        }
+        else = {
+            if = {
+                limit = {
+                    owner = {
+                        adm_power = 50
+                    }
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = metalworking_edict
+                    }
+                    remove_province_modifier = metalworking_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = textile_edict
+                    }
+                    remove_province_modifier = textile_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = luxury_edict
+                    }
+                    remove_province_modifier = luxury_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = shipbuilding_edict
+                    }
+                    remove_province_modifier = shipbuilding_edict
+                }
+                if = {
+                    limit = {
+                        has_province_modifier = urban_infra_corvee_edict
+                    }
+                    remove_province_modifier = urban_infra_corvee_edict
+                }
+                owner = {
+                    add_adm_power = -50
+                }
+                hidden_effect = {
+                    add_province_modifier = {
+                        name = trade_privileges_edict
+                        duration = -1
+                    }
+                }
+            }
+        }
+    }
+    tooltip = trade_privileges_edict_tt
+}

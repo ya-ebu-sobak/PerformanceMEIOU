@@ -4,7 +4,7 @@ owner = HAF # Mustapha Sa'd King of Granada
 controller = HAF
 add_core = HAF
 
-capital = "Malaga"
+#capital = "Malaga"
 trade_goods = sugar
 culture = tartessian
 
@@ -12,19 +12,22 @@ religion = sunni
 
 hre = no
 
-base_tax = 0
+base_tax = 3
 base_production = 0
 base_manpower = 1
 
 is_city = yes
-set_key = { lhs = Infra_Amenities value = 3 }
+#set_key = { lhs = Infra_Amenities value = 3 }
 #marketplace = yes
 #workshop = yes
 set_key = { lhs = Infra_Pathing value = 2 }
-set_key = { lhs = Infra_Harbourage value = 2 }
+#set_key = { lhs = Infra_Harbourage value = 2 }
 set_key = { lhs = Infra_Garrison value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -37,15 +40,11 @@ discovered_by = ottoman
 	set_province_flag = mined_goods
 	set_province_flag = iron
 }
-1356.1.1 = {
-	set_province_flag = granada_emirate
-	set_province_flag = arabic_name
-}
 #1462.1.1 = {
 #	owner = HAF
 #	controller = HAF
 #	add_core = HAF
-#	rename_capital = "Mlaga"
+#	rename_#capital = "Mlaga"
 #	change_province_name = "Mlaga"
 #	trade_goods = wine
 #	remove_core = GRA
@@ -73,9 +72,9 @@ discovered_by = ottoman
 #1610.1.12 = { } # Decree for the expulsion of the morisques in Andaluca, which is speedily and uneventfully performed
 
 100.1.1 = {
-	set_key = { lhs = starting_rural_pop_1300 value = 11.658 }
+	set_key = { lhs = starting_rural_pop_1300 value = 56.658 }
 	set_key = { lhs = starting_urban_pop_1300 value = 40.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 8.303 }
+	set_key = { lhs = starting_rural_pop_1350 value = 96.303 }
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
 	set_key = { lhs = starting_rural_pop_1400 value = 3.240 }
 	set_key = { lhs = starting_urban_pop_1400 value = 35.000 }

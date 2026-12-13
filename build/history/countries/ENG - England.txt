@@ -8,7 +8,7 @@ add_government_reform = Pol_Centralisation1
 
 government_rank = 1
 mercantilism = 20
-technology_group = western
+technology_group = chinese
 primary_culture = saxonic
 religion = vajrayana
 capital = 243
@@ -20,6 +20,32 @@ capital = 243
 	#set_key = { lhs = centralization_decentralization value = -1 }
 	add_absolutism = -100
 	add_absolutism = 0
+	add_mil_tech = 2
+	add_army_tradition = 100
+	set_country_flag = invader
+	add_country_modifier = {
+		name = invasion
+		duration = 10950
+	}
+}
+
+1356.1.1 = {
+	monarch = {
+		name = "Wulfric"
+		dynasty = Sigewulfingas
+		culture = saxonic
+		birth_date = 1326.7.2
+		ADM = 3
+		DIP = 3
+		MIL = 5
+	}
+	add_ruler_personality = conqueror_personality
+	define_ruler_to_general = {
+		fire = 5
+		shock = 4
+		manuever = 3
+		siege = 2
+	}
 }
 
 #1365.1.1 = { #Edward abrogates the Golden Bull with the Papal States

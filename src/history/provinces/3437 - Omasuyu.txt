@@ -4,7 +4,7 @@ owner = AYM
 controller = AYM
 add_core = AYM
 
-capital = "Omasuyu"
+#capital = "Omasuyu"
 trade_goods = wool
 culture = colla
 religion = inti

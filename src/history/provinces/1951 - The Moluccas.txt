@@ -1,7 +1,7 @@
 #Province: The Moluccas
 #file name: 1951 - The Moluccas
 # MEIOU-FB Indonesia mod
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian

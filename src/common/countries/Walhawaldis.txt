@@ -1,0 +1,102 @@
+#Country Name: Please see filename.
+
+graphical_culture = westerngfx
+
+color = { 25 70 120 }
+
+revolutionary_colors = { 63  19  27 }
+
+historical_score = 7500
+
+#preferred_religion = catholic #Removed
+
+historical_idea_groups = {
+	quantity_ideas
+	leadership_ideas
+	#fortification_ideas
+}
+
+historical_units = { #South German group
+	western_halberd_infantry
+	western_knight_cavalry
+	western_manatarms_infantry
+	western_freecompany_infantry
+	western_runner_cavalry
+	western_pike_infantry
+	western_gendarme_cavalry
+	western_wheellock_infantry
+	unique_GER_landsknecht_infantry
+	western_earlytercio_infantry
+	western_cuirassier_cavalry
+	western_tercio_infantry
+	western_musketeersquare_infantry
+	western_dragoon_cavalry
+	western_countermarch_infantry
+	western_volley_infantry
+	western_regular_infantry
+	western_skirmisher_infantry
+	unique_AUS_grenzer_infantry
+	western_mediumhussar_cavalry
+	western_mass_infantry
+	western_uhlan_cavalry
+	western_columnar_infantry
+	western_lancer_cavalry
+	western_jominian_infantry
+}
+
+
+monarch_names = {
+	"Hermeric" = 20
+	"Rechila" = 20
+	"Rechiar" = 20
+	"Ariovistus" = 20
+	"Aioulf" = 20
+	"Audeca" = 20
+	"Eboric" = 20
+	"Chararic" = 20
+	"Framta" = 20
+	"Frumar" = 20
+	"Malaric" = 20
+	"Maldras" = 20
+	"Miro" = 20
+	"Remismund" = 20
+	"Richimund" = 20
+	"Theodemund" = 20
+	"Veremund" = 20
+	"Baderic" = 20
+	"Bertachar" = 20
+	"Hermanafrid" = 20
+	"Aart" = 1
+	"Abbe" = 1
+	"Ade" = 1
+	"Adelmar" = 1
+	"Baldrick" = 1
+
+	"Adel" = -1
+	"Alida" = -1
+	"Sigfreda" = -1
+	"Walkiria" = -1
+	"Rella" = -1
+	"Gundula" = -1
+	"Hilda" = -1
+	"Jutte" = -1
+	"Odilla" = -1
+}
+
+leader_names = {
+	"the Langobard" "the Suebi" "" "" "" "" "" "" "" "" "" "" "the Wise" "the Ferocious" "the Strong" "the Wolf" "the Older" "the Younger" "the Good"
+}
+
+ship_names = {
+	Odin Freya Tyr Loki	Thor Heimdahl Beowulf Balder Gungir Slaipnyr Midgard Asgard Frigg Urd Balderus Bous Frigga Fro Gevarus Hotherus Horvendillus Mimingus
+	Satyrus Mithothyn Nanna Ollerus Othinus Rinda Thoro
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}
+

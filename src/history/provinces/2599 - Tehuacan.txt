@@ -4,7 +4,7 @@ owner = TOC
 controller = TOC
 add_core = TOC
 
-capital = "Tochtepec"
+#capital = "Tochtepec"
 trade_goods = maize
 culture = mixe
 religion = cocijo
@@ -41,7 +41,7 @@ discovered_by = mesoamerican
 #1521.8.13 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Puebla"
+#	#capital = "Puebla"
 #	add_core = SPA
 #	#marketplace = yes
 #	#courthouse = yes

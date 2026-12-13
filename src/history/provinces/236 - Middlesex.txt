@@ -4,7 +4,7 @@ owner = HOL
 controller = HOL
 add_core = HOL
 
-capital = "London"
+#capital = "London"
 trade_goods = wheat # services
 culture = britannic
 religion = theravada
@@ -32,12 +32,15 @@ extra_cost = 25
 AddCardinal = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
 
 450.1.1 = {
-    add_province_triggered_modifier = land3x
+    add_province_triggered_modifier = land2x
     set_province_flag = TN_Minor
 	# Commercial
 	set_province_flag = TN_Port
@@ -50,6 +53,7 @@ discovered_by = byzantine
 		name = Knights_Commandery_Low
 		duration = -1
 	}
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 500.1.1 = {
 }
@@ -123,7 +127,7 @@ discovered_by = byzantine
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 47.460 }
 	set_key = { lhs = starting_urban_pop_1300 value = 35.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 42.229 }
+	set_key = { lhs = starting_rural_pop_1350 value = 112.229 }
 	set_key = { lhs = starting_urban_pop_1350 value = 10.217 }
 	set_key = { lhs = starting_rural_pop_1400 value = 13.735 }
 	set_key = { lhs = starting_urban_pop_1400 value = 45.000 }

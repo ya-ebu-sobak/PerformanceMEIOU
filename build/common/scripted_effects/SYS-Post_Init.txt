@@ -131,7 +131,7 @@ Post_Init = {
 		}
 	}
 	2381 = {
-		THD = {
+		BSP = {
 			set_key = { lhs = Tmp_5 which = ID_Tag }
 			PREV = {
 				set_key = { lhs = Tmp_5 which = PREV }
@@ -141,7 +141,7 @@ Post_Init = {
 		}
 	}
 	2380 = {
-		THD = {
+		BSP = {
 			set_key = { lhs = Tmp_5 which = ID_Tag }
 			PREV = {
 				set_key = { lhs = Tmp_5 which = PREV }
@@ -151,7 +151,7 @@ Post_Init = {
 		}
 	}
 	5081 = {
-		THD = {
+		BSP = {
 			set_key = { lhs = Tmp_5 which = ID_Tag }
 			PREV = {
 				set_key = { lhs = Tmp_5 which = PREV }
@@ -161,7 +161,7 @@ Post_Init = {
 		}
 	}
 	1402 = {
-		THD = {
+		BSP = {
 			set_key = { lhs = Tmp_5 which = ID_Tag }
 			PREV = {
 				set_key = { lhs = Tmp_5 which = PREV }
@@ -171,7 +171,7 @@ Post_Init = {
 		}
 	}
 	1437 = {
-		THD = {
+		BSP = {
 			set_key = { lhs = Tmp_5 which = ID_Tag }
 			PREV = {
 				set_key = { lhs = Tmp_5 which = PREV }
@@ -181,7 +181,7 @@ Post_Init = {
 		}
 	}
 	328 = {
-		THD = {
+		BSP = {
 			set_key = { lhs = Tmp_5 which = ID_Tag }
 			PREV = {
 				set_key = { lhs = Tmp_5 which = PREV }
@@ -191,7 +191,7 @@ Post_Init = {
 		}
 	}
 	330 = {
-		THD = {
+		BSP = {
 			set_key = { lhs = Tmp_5 which = ID_Tag }
 			PREV = {
 				set_key = { lhs = Tmp_5 which = PREV }
@@ -200,26 +200,26 @@ Post_Init = {
 			}
 		}
 	}
-	2578 = {
-		THD = {
-			set_key = { lhs = Tmp_5 which = ID_Tag }
-			PREV = {
-				set_key = { lhs = Tmp_5 which = PREV }
-				set_key = { lhs = Tmp_6 value = 50 }
-				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
-			}
-		}
-	}
-	1302 = {
-		THD = {
-			set_key = { lhs = Tmp_5 which = ID_Tag }
-			PREV = {
-				set_key = { lhs = Tmp_5 which = PREV }
-				set_key = { lhs = Tmp_6 value = 50 }
-				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
-			}
-		}
-	}
+	# 2578 = {
+	# 	BSP = {
+	# 		set_key = { lhs = Tmp_5 which = ID_Tag }
+	# 		PREV = {
+	# 			set_key = { lhs = Tmp_5 which = PREV }
+	# 			set_key = { lhs = Tmp_6 value = 50 }
+	# 			Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+	# 		}
+	# 	}
+	# }
+	# 1302 = {
+	# 	BSP = {
+	# 		set_key = { lhs = Tmp_5 which = ID_Tag }
+	# 		PREV = {
+	# 			set_key = { lhs = Tmp_5 which = PREV }
+	# 			set_key = { lhs = Tmp_6 value = 50 }
+	# 			Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+	# 		}
+	# 	}
+	# }
 	976 = {
 		PRO = {
 			set_key = { lhs = Tmp_5 which = ID_Tag }
@@ -326,6 +326,26 @@ Post_Init = {
 			PREV = {
 				set_key = { lhs = Tmp_5 which = PREV }
 				set_key = { lhs = Tmp_6 value = 50 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	1313 = {
+		SYR = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 25 }
+				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
+			}
+		}
+	}
+	5075 = {
+		ABK = {
+			set_key = { lhs = Tmp_5 which = ID_Tag }
+			PREV = {
+				set_key = { lhs = Tmp_5 which = PREV }
+				set_key = { lhs = Tmp_6 value = 25 }
 				Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 }
 			}
 		}

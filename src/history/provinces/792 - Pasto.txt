@@ -1,6 +1,6 @@
 # 792 - Pampayán
 
-capital = "Pampayán"
+#capital = "Pampayán"
 trade_goods = unknown
 culture = muisca
 religion = chiminigagua
@@ -40,7 +40,7 @@ discovered_by = south_american
 #	is_city = yes
 #	trade_goods = cacao
 #	change_province_name = "Popayán"
-#	rename_capital = "Popayán"
+#	rename_#capital = "Popayán"
 #	set_key = { lhs = Infra_Pathing value = 2 }
 #	#courthouse = yes
 #}

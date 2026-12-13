@@ -4,7 +4,7 @@ owner = ACO
 controller = ACO
 add_core = ACO
 
-capital = "Atotonilco"
+#capital = "Atotonilco"
 trade_goods = cotton #cotton
 culture = otomi
 religion = cocijo

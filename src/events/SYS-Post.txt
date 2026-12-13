@@ -109,7 +109,7 @@ country_event = { # Recently conquered Posts
 		ai_chance = {
 			factor = 15
 			modifier = {
-				factor = 0
+				factor = 0.1
 				NOT = { prestige = 0 }
 			}
 			modifier = {
@@ -125,15 +125,12 @@ country_event = { # Recently conquered Posts
 				culture_group = oghuz
 			}
 			modifier = {
-				factor = 10
-				OR = {
-					tag = OTT
-					tag = TUR
-				}
+				factor = 100
+				tag = SDB
 			}
 			modifier = {
 				factor = 0.5
-				NOT = { Rights_BGCom5HasGreater = yes }
+				Rights_NotHasGreater = { Right=BGCom Lvl=5 }
 			}
 
 			modifier = {

@@ -10,7 +10,7 @@ blockade = 5
 sprite_level = 3
 
 trigger = {
-	tag = SPA
+	tag = AAA
 	#NOT = { has_country_flag = raised_special_units }
 }
 

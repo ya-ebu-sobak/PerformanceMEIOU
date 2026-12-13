@@ -1,1 +1,1 @@
-capital="Bàak'" trade_goods=maize culture=yokotan religion=mayan hre=no base_tax=6 base_production=0 base_manpower=0 discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=baf value=45 }set_province_flag=cacao set_variable={which=amh value=30.000 }}
+trade_goods=maize culture=yokotan religion=mayan hre=no base_tax=6 base_production=0 base_manpower=0 discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=bag value=45 }set_province_flag=cacao set_variable={which=ami value=30.000 }}

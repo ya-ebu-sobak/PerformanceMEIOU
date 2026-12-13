@@ -4,7 +4,7 @@ owner = HYL
 controller = HYL
 add_core = HYL
 
-capital = "Cajatampo"
+#capital = "Cajatampo"
 trade_goods = wool
 culture = huaylas
 religion = inti

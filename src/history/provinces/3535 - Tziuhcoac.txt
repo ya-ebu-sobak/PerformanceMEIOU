@@ -4,7 +4,7 @@ owner = TEE
 controller = TEE
 add_core = TEE
 
-capital = "Tziuhcoac"
+#capital = "Tziuhcoac"
 trade_goods = maize
 culture = huastec
 religion = cocijo
@@ -41,7 +41,7 @@ discovered_by = mesoamerican
 #1521.8.13 = {
 #	owner = SPA
 #	controller = SPA
-#	# capital = "El Tajín"
+#	# #capital = "El Tajín"
 #	#marketplace = yes
 #	#courthouse = yes
 #} #Fall of Tenochtitlan

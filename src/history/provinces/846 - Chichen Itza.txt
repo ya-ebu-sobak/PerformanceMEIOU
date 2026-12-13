@@ -4,7 +4,7 @@ owner = CPL
 controller = CPL
 add_core = CPL
 
-capital = "Cupul"
+#capital = "Cupul"
 trade_goods = cacao
 culture = yucatecan
 religion = mayan
@@ -43,7 +43,7 @@ discovered_by = mesoamerican
 #1546.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Ciudad Real"
+#	#capital = "Ciudad Real"
 #} #Pedro de Alvanado
 #1571.1.1 = {
 #	add_core = SPA

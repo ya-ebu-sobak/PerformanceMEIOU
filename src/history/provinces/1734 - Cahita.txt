@@ -1,7 +1,7 @@
 # 1734 - Cahita
 # GG - 22/07/2008
 
-capital = "Cahita"
+#capital = "Cahita"
 trade_goods = unknown
 culture = mayo
 religion = kachina
@@ -29,7 +29,7 @@ discovered_by = mesoamerican
 #1641.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "El presidio de Pitic"
+#	#capital = "El presidio de Pitic"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic

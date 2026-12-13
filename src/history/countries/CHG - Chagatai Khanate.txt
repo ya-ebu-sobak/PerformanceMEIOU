@@ -12,8 +12,6 @@ primary_culture = bactrian
 religion = zoroastrian
 technology_group = steppestech
 capital = 436	# Qarshi
-historical_rival = MGH
-override_country_name = CHAGATAI_NAME
 
 1000.1.1 = {
 	add_country_modifier = { name = title_4 duration = -1 }

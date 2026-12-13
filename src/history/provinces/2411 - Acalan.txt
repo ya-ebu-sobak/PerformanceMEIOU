@@ -4,7 +4,7 @@
 # controller = MAY
 # add_core = MAY
 
-capital = "Itzamkanac" # nahuatl name for the region : Acallan
+#capital = "Itzamkanac" # nahuatl name for the region : Acallan
 trade_goods = maize
 culture = cholan
 religion = mayan

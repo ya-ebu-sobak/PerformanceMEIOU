@@ -4,7 +4,7 @@ owner = AUV
 controller = AUV
 add_core = AUV
 
-capital = "Moulins"
+#capital = "Moulins"
 trade_goods = wheat #iron
 culture = southern_gaul
 religion = theravada
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Garrison value = 2 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 1356.1.1 = {

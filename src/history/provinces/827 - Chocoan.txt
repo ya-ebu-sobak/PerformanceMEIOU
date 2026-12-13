@@ -1,6 +1,6 @@
 # 827 - Chocoan
 
-capital = "Chocoan"
+#capital = "Chocoan"
 trade_goods = unknown
 culture = cariban
 religion = chiminigagua
@@ -36,7 +36,7 @@ discovered_by = south_american
 #	owner = CAS
 #	controller = CAS
 #	change_province_name = "Dariena"
-#	rename_capital = "Santa María la Antigua del Darién"
+#	rename_#capital = "Santa María la Antigua del Darién"
 #	culture = castillian
 #	religion = catholic
 #	citysize = 250
@@ -56,7 +56,7 @@ discovered_by = south_american
 #}
 #1533.9.1 = {
 #	change_province_name = "Cartagena"
-#	rename_capital = "Cartagena"
+#	rename_#capital = "Cartagena"
 #	add_core = SPA
 #	citysize = 1750
 #}

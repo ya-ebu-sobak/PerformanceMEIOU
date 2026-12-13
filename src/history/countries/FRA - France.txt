@@ -10,7 +10,7 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = gaul
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 183
 #fixed_capital = 183 # Paris
 

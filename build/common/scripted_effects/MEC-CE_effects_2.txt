@@ -1,148 +1,58 @@
 # Author: Phlopsi
+# Modified by Corlis
 
 ce_get_cost_land = {
 	#Base travel time
-	set_key = { lhs = $return$ value = 4 }
+	set_key = { lhs = $return$ value = 12.0 }
     multiply_key = { lhs = $return$ which = Modi_CE }
 
-	if = {
+	if = { # Nomads have bonus CE reduction on certain terrains, this scales down with higher infrastructure
 		limit = {
 			has_province_flag = Modi_NomadCE
 		}
 		set_key = { lhs = CE_Tmp2 value = 0.5 }
-		if = {
-			limit = {
-				check_key = { lhs = Infra_Pathing value = 2 }
-			}
-			divide_key = { lhs = CE_Tmp2 which = Infra_Pathing }
-		}
-		set_key = { lhs = CE_Tmp1 value = 1 }
-		subtract_key = { lhs = CE_Tmp1 which = CE_Tmp2 }
-		multiply_key = { lhs = $return$ which = CE_Tmp1 }
+		if      = { limit = { is_key_equal = { lhs = Infra_Pathing value = 7 } } set_key = { lhs = CE_Tmp2 value = 0.95 } }
+		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 6 } } set_key = { lhs = CE_Tmp2 value = 0.90 } }
+		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 5 } } set_key = { lhs = CE_Tmp2 value = 0.85 } }
+		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 4 } } set_key = { lhs = CE_Tmp2 value = 0.80 } }
+		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 3 } } set_key = { lhs = CE_Tmp2 value = 0.75 } }
+		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 2 } } set_key = { lhs = CE_Tmp2 value = 0.60 } }
+
+		# Apply pathing "nerf" effect
+		multiply_key = { lhs = $return$ which = CE_Tmp2 }
+		set_key = { lhs = CE_Tmp2 value = 0 }
 	}
 
-	# Pathing effect on base travel time (1 - 0.1 * Rank)
+	# Impact of Pathing in CE
 	if = {
 		limit = {
 			check_key = { lhs = Infra_Pathing value = 1 }
 		}
-		set_key = { lhs = CE_Tmp2 value = 0.1 }
-		multiply_key = { lhs = CE_Tmp2 which = Infra_Pathing }
-		set_key = { lhs = CE_Tmp1 value = 1 }
-		subtract_key = { lhs = CE_Tmp1 which = CE_Tmp2 }
+		### Pathing impact on different CE modifiers
+		if      = { limit = { is_key_equal = { lhs = Infra_Pathing value = 7 } } set_key = { lhs = CE_RoadImpact value = 0.125 } set_key = { lhs = CE_RoadImpactForestation value = 0.2 } set_key = { lhs = CE_Tmp1 value = 0.3 } }
+		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 6 } } set_key = { lhs = CE_RoadImpact value = 0.25 }  set_key = { lhs = CE_RoadImpactForestation value = 0.25 } set_key = { lhs = CE_Tmp1 value = 0.4 } }
+		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 5 } } set_key = { lhs = CE_RoadImpact value = 0.375 } set_key = { lhs = CE_RoadImpactForestation value = 0.3 } set_key = { lhs = CE_Tmp1 value = 0.5 } }
+		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 4 } } set_key = { lhs = CE_RoadImpact value = 0.5 }   set_key = { lhs = CE_RoadImpactForestation value = 0.35 } set_key = { lhs = CE_Tmp1 value = 0.6 } }
+		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 3 } } set_key = { lhs = CE_RoadImpact value = 0.625 } set_key = { lhs = CE_RoadImpactForestation value = 0.4 } set_key = { lhs = CE_Tmp1 value = 0.7 } }
+		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 2 } } set_key = { lhs = CE_RoadImpact value = 0.75 }  set_key = { lhs = CE_RoadImpactForestation value = 0.45 } set_key = { lhs = CE_Tmp1 value = 0.8 } }
+		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 1 } } set_key = { lhs = CE_RoadImpact value = 0.875 } set_key = { lhs = CE_RoadImpactForestation value = 0.5 } set_key = { lhs = CE_Tmp1 value = 0.9 } }
 
-		# Apply pathing effect
+		# Apply pathing effect 
 		multiply_key = { lhs = $return$ which = CE_Tmp1 }
-	
-		### Terrain impact on CE
-		# First, pathing multiplier (1- Rank/8 )
-		set_key = { lhs = CE_Tmp2 which = Infra_Pathing }
-		multiply_key = { lhs = CE_Tmp2 value = 0.125 }
-		set_key = { lhs = CE_RoadImpact value = 1 }
-		subtract_key = { lhs = CE_RoadImpact which = CE_Tmp2 }
+		set_key = { lhs = CE_Tmp1 value = 0 }
 	}
 	else = {
 		set_key = { lhs = CE_RoadImpact value = 1 }
+		set_key = { lhs = CE_RoadImpactForestation value = 1 }
 	}
 
 	# Then apply that multiplier onto the Land Travel impact
 	POP_GetLandTime = yes
-	
 	# Apply terrain penalty
 	multiply_key = { lhs = $return$ which = Land_Travel }
 
-	# Base 0.2 anyway
-	set_key = { lhs = CE_Tmp1 value = 0 }
-	set_key = { lhs = CE_Tmp2 value = 0 }
 	set_key = { lhs = CE_RoadImpact value = 0 }
-}
-
-ce_get_cost_pass = {
-	#Base travel time
-	set_key = { lhs = $return$ value = 4.0 }
-    multiply_key = { lhs = $return$ which = Modi_CE }
-
-	if = {
-		limit = {
-			check_key = { lhs = Infra_Pathing value = 1 }
-		}
-		# Pathing effect on base travel time (1 - 0.1 * Rank)
-		set_key = { lhs = CE_Tmp2 value = 0.1 }
-		multiply_key = { lhs = CE_Tmp2 which = Infra_Pathing }
-		set_key = { lhs = CE_Tmp1 value = 1 }
-		subtract_key = { lhs = CE_Tmp1 which = CE_Tmp2 }
-
-		# Apply pathing effect
-		multiply_key = { lhs = $return$ which = CE_Tmp1 }
-	
-		### Terrain impact on CE
-		# First, pathing multiplier (1- Rank/8 )
-		if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 7 } } set_key = { lhs = CE_Tmp2 value = 0.875 } }
-		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 6 } } set_key = { lhs = CE_Tmp2 value = 0.75 } }
-		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 5 } } set_key = { lhs = CE_Tmp2 value = 0.65 } }
-		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 4 } } set_key = { lhs = CE_Tmp2 value = 0.55 } }
-		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 3 } } set_key = { lhs = CE_Tmp2 value = 0.45 } }
-		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 2 } } set_key = { lhs = CE_Tmp2 value = 0.325 } }
-		else_if = { limit = { is_key_equal = { lhs = Infra_Pathing value = 1 } } set_key = { lhs = CE_Tmp2 value = 0.2 } }
-
-		set_key = { lhs = CE_RoadImpact value = 1 }
-		subtract_key = { lhs = CE_RoadImpact which = CE_Tmp2 }
-	}
-	else = {
-		set_key = { lhs = CE_RoadImpact value = 1 }
-	}
-
-	# Then apply that multiplier onto the Land Travel impact
-	POP_GetLandTimePath = yes
-	
-	# Apply terrain penalty
-	multiply_key = { lhs = $return$ which = Land_Travel }
-
-	# Base 0.2 anyway
-	set_key = { lhs = CE_Tmp1 value = 0 }
-	set_key = { lhs = CE_Tmp2 value = 0 }
-	set_key = { lhs = CE_RoadImpact value = 0 }
-}
-
-ce_get_cost_land_best = {
-	#Base travel time
-	set_key = { lhs = $return$ value = 2 }	## Half the base time for balance
-    multiply_key = { lhs = $return$ which = Modi_CE }
-
-	if = {
-		limit = {
-			check_key = { lhs = Infra_Pathing value = 1 }
-		}
-		# Pathing effect on base travel time (1 - 0.1 * Rank)
-		set_key = { lhs = CE_Tmp2 value = 0.1 }
-		multiply_key = { lhs = CE_Tmp2 which = Infra_Pathing }
-		set_key = { lhs = CE_Tmp1 value = 1 }
-		subtract_key = { lhs = CE_Tmp1 which = CE_Tmp2 }
-
-		# Apply pathing effect
-		multiply_key = { lhs = $return$ which = CE_Tmp1 }
-	
-		### Terrain impact on CE
-		# First, pathing multiplier (1- Rank/8 )
-		set_key = { lhs = CE_Tmp2 which = Infra_Pathing }
-		multiply_key = { lhs = CE_Tmp2 value = 0.125 }
-		set_key = { lhs = CE_RoadImpact value = 1 }
-		subtract_key = { lhs = CE_RoadImpact which = CE_Tmp2 }
-	}
-	else = {
-		set_key = { lhs = CE_RoadImpact value = 1 }
-	}
-	
-	# Then apply that multiplier onto the Land Travel impact
-	POP_GetLandTime = yes
-	
-	# Apply terrain penalty
-	multiply_key = { lhs = $return$ which = Land_Travel }
-
-	# Base 0.2 anyway
-	set_key = { lhs = CE_Tmp1 value = 0 }
-	set_key = { lhs = CE_Tmp2 value = 0 }
-	set_key = { lhs = CE_RoadImpact value = 0 }
+	set_key = { lhs = CE_RoadImpactForestation value = 0 }
 }
 
 ce_get_cost_port_embark = {
@@ -151,20 +61,9 @@ ce_get_cost_port_embark = {
 	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 5 } } set_key = { lhs = $return$ value = 40 } }
 	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 4 } } set_key = { lhs = $return$ value = 60 } }
 	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 3 } } set_key = { lhs = $return$ value = 80 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 2 } } set_key = { lhs = $return$ value = 100 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 1 } } set_key = { lhs = $return$ value = 120 } }
-	else = { set_key = { lhs = $return$ value = 240 } }
-}
-
-ce_get_cost_port_embark_best = {
-	if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 7 } } set_key = { lhs = $return$ value = 5 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 6 } } set_key = { lhs = $return$ value = 10 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 5 } } set_key = { lhs = $return$ value = 20 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 4 } } set_key = { lhs = $return$ value = 30 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 3 } } set_key = { lhs = $return$ value = 40 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 2 } } set_key = { lhs = $return$ value = 60 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 1 } } set_key = { lhs = $return$ value = 80 } }
-	else = { set_key = { lhs = $return$ value = 100 } }
+	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 2 } } set_key = { lhs = $return$ value = 120 } }
+	else_if = { limit = { is_key_equal = { lhs = Infra_Harbourage value = 1 } } set_key = { lhs = $return$ value = 160 } }
+	else = { set_key = { lhs = $return$ value = 200 } }
 }
 
 ce_get_cost_port_to = {
@@ -174,24 +73,6 @@ ce_get_cost_port_to = {
 	multiply_key = { lhs = $return$ which = Modi_CEEmbark }
 }
 
-ce_get_cost_port_to_best = {
-	ce_get_cost_land_best = { return = $return$ }
-
-	multiply_key = { lhs = $return$ which = Land_PPort }
-	multiply_key = { lhs = $return$ which = Modi_CEEmbark }
-}
-
-#export_province_radius_effect = {
-#	export_to_variable = {
-#		which = $which$
-#		value = trigger_value:province_size
-#		who = $who$
-#	}
-#
-#	change_key = { lhs = $which$ value = 1 }
-#	divide_key = { lhs = $which$ value = 3.142 }
-#	sqrt_effect = { which = $which$ }
-#}
 
 export_province_distance_sea_zone_effect = {
 	if = {
@@ -216,15 +97,28 @@ export_province_distance_sea_zone_effect = {
 
 		if = {
 			limit = {
-				check_key = { lhs = tv_ship value = 1 }
+				check_key = { lhs = tv_ship value = 0.01 }
 			}
-			divide_key = { lhs = $which$ which = tv_ship }
+			multiply_key = { lhs = $which$ which = tv_ship }
 		}
 		if = {
 			limit = {
-				region = mediterranean_region
+				OR = {
+					region = mediterranean_region
+					region = baltic_sea_region
+				}
 			}
 			multiply_key = { lhs = $which$ value = 0.6 }
+		}
+		if = {
+			limit = {
+				OR = {
+					area = red_sea_area
+					area = persian_gulf_area
+					area = yellow_sea_area
+				}
+			}
+			multiply_key = { lhs = $which$ value = 0.8 }
 		}
 	}
 	else_if = {
@@ -250,17 +144,39 @@ export_province_distance_sea_zone_effect = {
 
 		if = {
 			limit = {
-				check_key = { lhs = tv_ship value = 1 }
+				check_key = { lhs = tv_ship value = 0.01 }
 			}
-			divide_key = { lhs = $which$ which = tv_ship }
+			multiply_key = { lhs = $which$ which = tv_ship }
 		}
 		if = {
 			limit = {
-				region = mediterranean_region
+				OR = {
+					region = mediterranean_region
+					region = baltic_sea_region
+				}
 			}
-			multiply_key = { lhs = $which$ value = 0.6 }
+			multiply_key = { lhs = $which$ value = 1 }
 		}
+		if = {
+			limit = {
+				OR = {
+					area = red_sea_area
+					area = persian_gulf_area
+					area = yellow_sea_area
+				}
+			}
+			multiply_key = { lhs = $which$ value = 0.8 }
+		}
+		
+		
 		set_key = { lhs = tv_cost_port_to which = $who$ }
+		if = { # River mouth ports (TN_RiverSea) only pay half the port-to cost when departing
+			limit = {
+				$who$ = { has_province_flag = TN_RiverSea }
+			}
+			# we dont need tmp key here because we look from seazone into province and borrow keys
+			multiply_key = { lhs = tv_cost_port_to value = 0.5 }
+		}
 		change_key = { lhs = $which$ which = tv_cost_port_to }
 		if = {
 			limit = {
@@ -271,7 +187,7 @@ export_province_distance_sea_zone_effect = {
 		}
 	}
 	else = {
-		#log = "<ERROR><export_province_distance_sea_zone_effect> [This.GetName] and [$who$.GetName] are not connected."
+		log = "<ERROR><export_province_distance_sea_zone_effect> [This.GetName] and [$who$.GetName] are not connected."
 		set_key = { lhs = $which$ value = 2147483 } # max value
 	}
 }
@@ -304,20 +220,26 @@ export_province_distance_land_province_effect = {
 
 			if = {
 				limit = {
-					check_key = { lhs = tv_ship value = 1 }
+					check_key = { lhs = tv_ship value = 0.01 }
 				}
-				divide_key = { lhs = $which$ which = tv_ship }
+				multiply_key = { lhs = $which$ which = tv_ship }
 			}
 			change_key = { lhs = $which$ which = tv_cost_port_embark }
-			if = {
+			if = { # River mouth ports (TN_RiverSea) only pay half the port-to cost when landing
 				limit = {
-					NOT = { has_province_flag = TN_RiverSea }
-				}
+					has_province_flag = TN_RiverSea
+				} # needs to use tmp key, as we else modify persisted value
+				set_key = { lhs = Tmp_8 which = tv_cost_port_to }
+				multiply_key = { lhs = Tmp_8 value = 0.5 }
+				change_key = { lhs = $which$ which = Tmp_8 }
+				set_key = { lhs = Tmp_8 value = 0 }
+			}
+			else = {
 				change_key = { lhs = $which$ which = tv_cost_port_to }
 			}
 		}
 		else = {
-			#log = "<ERROR><export_province_distance_land_province_effect> [This.GetName] and [$who$.GetName] are not connected."
+			log = "<ERROR><export_province_distance_land_province_effect> [This.GetName] and [$who$.GetName] are not connected."
 			set_key = { lhs = $which$ value = 2147483 } # max value
 		}
 	}
@@ -367,96 +289,72 @@ export_province_distance_river_province_effect = {
 		which_y2 = Coord_Y
 	}
 	
-	set_key = { lhs = Tmp_8 value = 4 }
-	change_key = { lhs = Tmp_8 which = tv_ship }
-	multiply_key = { lhs = Tmp_8 value = 0.5 }
-	divide_key = { lhs = $which$ which = Tmp_8 }
-	multiply_key = { lhs = $which$ value = 1.2 } # Balancing
-	
-	set_key = { lhs = Tmp_8 value = 0 }
-}
-
-export_province_distance_pass_province_effect = {
-	$who$ = {
-		set_key = { lhs = tv_city_x_other which = Coord_X }
-		set_key = { lhs = tv_city_z_other which = Coord_Y }
-	}
-
-	set_key = { lhs = tv_city_x_other which = $who$ }
-	set_key = { lhs = tv_city_z_other which = $who$ }
-
-	distance_2d_effect = {
-		which = $which$
-		which_x1 = tv_city_x_other
-		which_y1 = tv_city_z_other
-		which_x2 = Coord_X
-		which_y2 = Coord_Y
-	}
-	
-	set_key = { lhs = Tmp_8 which = tv_cost_pass }
-
-	change_key = { lhs = tv_cost_pass which = $who$ }
-	multiply_key = { lhs = tv_cost_pass value = 0.5 }
-	multiply_key = { lhs = $which$ which = tv_cost_pass }
-
-	set_key = { lhs = tv_cost_pass which = Tmp_8 }
+	set_key = { lhs = Tmp_8 which = tv_ship }
+	multiply_key = { lhs = Tmp_8 value = 0.75 }
+	multiply_key = { lhs = $which$ which = Tmp_8 }
 	
 	set_key = { lhs = Tmp_8 value = 0 }
 }
 
 # Author: Phlopsi
-# Balancing: Malorn
+# Balancing: Corlis
 export_ship_speed_multiplier_effect = {
 	if = {
 		limit = {
 			dip_tech = 63
 		}
-		set_key = { lhs = $which$ value = 4 } # + 1
+		set_key = { lhs = $which$ value = 0.25 } # prev 4
 	}
 	else_if = {
 		limit = {
 			dip_tech = 56
 		}
-		set_key = { lhs = $which$ value = 3 } # + 0.5
+		set_key = { lhs = $which$ value = 0.333 } # prev 3
 	}
 	else_if = {
 		limit = {
 			dip_tech = 51
 		}
-		set_key = { lhs = $which$ value = 2.5 } # + 0.25
+		set_key = { lhs = $which$ value = 0.366 } # prev 2.75
 	}
 	else_if = {
 		limit = {
 			dip_tech = 41
 		}
-		set_key = { lhs = $which$ value = 2.25 } # + 0.25
+		set_key = { lhs = $which$ value = 0.38 } # prev 2.6
 	}
 	else_if = {
 		limit = {
 			dip_tech = 36
 		}
-		set_key = { lhs = $which$ value = 2 } # + 0.25
+		set_key = { lhs = $which$ value = 0.41 } # prev 2.45
 	}
 	else_if = {
 		limit = {
 			dip_tech = 31
 		}
-		set_key = { lhs = $which$ value = 1.75 } # + 0.25
+		set_key = { lhs = $which$ value = 0.43 } # prev 2.3
 	}
 	else_if = {
 		limit = {
 			dip_tech = 25
 		}
-		set_key = { lhs = $which$ value = 1.5 } # + 0.3
+		set_key = { lhs = $which$ value = 0.47 } # prev 2.15
 	}
 	else_if = {
 		limit = {
 			dip_tech = 19
 		}
-		set_key = { lhs = $which$ value = 1.2 } # + 0.2
+		set_key = { lhs = $which$ value = 0.5 } # prev 2
+	}
+	else_if = {
+		limit = {
+			dip_tech = 11
+		}
+		set_key = { lhs = $which$ value = 0.6 } # prev 1.75
 	}
 	else = {
-		set_key = { lhs = $which$ value = 1 }
+		set_key = { lhs = $which$ value = 0.66 } # prev 1.5
 	}
 }
 remove_CE = {

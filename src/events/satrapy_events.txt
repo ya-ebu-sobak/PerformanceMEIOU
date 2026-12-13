@@ -1,0 +1,681 @@
+namespace = satrapy
+
+country_event = { # apply provincial modifier
+	id = satrapy.1
+	title = satrapy.1.t
+	desc = satrapy.1.d
+	picture = 123
+
+	is_triggered_only = yes
+	hidden = yes
+	trigger = {
+		OR = {
+			has_country_modifier = satrapy_network
+			has_country_modifier = reformed_satrapies
+			any_owned_province = {
+				OR = {
+					has_province_modifier = satraps_in_power
+					has_province_modifier = reformed_satraps_in_power
+				}
+			}
+		}
+	}
+	option = {
+		if = {
+			limit = {
+				has_country_modifier = satrapy_network
+			}
+			every_owned_province = {
+				limit = {
+					NOT = { check_key = { lhs = pv_ce value = 60 } }
+				}
+				add_province_modifier = {
+					name = satraps_in_power
+					duration = -1
+				}
+			}
+			every_owned_province = {
+				limit = { check_key = { lhs = pv_ce value = 60 } }
+				remove_province_modifier = satraps_in_power
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_modifier = satrapy_network }
+			}
+			every_owned_province = {
+				remove_province_modifier = satraps_in_power
+			}
+		}
+
+		if = {
+			limit = {
+				has_country_modifier = reformed_satrapies
+			}
+			every_owned_province = {
+				limit = {
+					NOT = { check_key = { lhs = pv_ce value = 60 } }
+				}
+				add_province_modifier = {
+					name = reformed_satraps_in_power
+					duration = -1
+				}
+			}
+			every_owned_province = {
+				limit = { check_key = { lhs = pv_ce value = 60 } }
+				remove_province_modifier = reformed_satraps_in_power
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_modifier = reformed_satrapies }
+			}
+			every_owned_province = {
+				remove_province_modifier = reformed_satraps_in_power
+			}
+		}
+	}
+}
+
+province_event = {
+	id = satrapy.2 # satraps have additional resources for allocation
+	title = satrapy.2.t
+	desc = satrapy.2.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		owner = {
+			check_key = { lhs = Prov_NOLoy value = 60 }
+			OR = {
+				has_country_modifier = satrapy_network
+				has_country_modifier = reformed_satrapies
+			}
+		}
+		OR = {
+			has_province_modifier = satraps_in_power
+			has_province_modifier = reformed_satraps_in_power
+		}
+		development = 15
+		NOT = { devastation = 20 }
+	}
+
+	immediate = {
+		owner = { set_country_flag = satrapy_event_owner }
+	}
+
+	option = {
+		name = satrapy.2.a
+		area = {
+			limit = {
+				OR = {
+					has_province_modifier = satraps_in_power
+					has_province_modifier = reformed_satraps_in_power
+				}
+				owner = { has_country_flag = satrapy_event_owner }
+			}
+			add_province_modifier = {
+				name = satraps_taxes
+				duration = 3650
+			}
+		}
+		owner = { clr_country_flag = satrapy_event_owner }
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+
+	option = { # use it for local development
+		name = satrapy.2.b
+		area = {
+			limit = {
+				OR = {
+					has_province_modifier = satraps_in_power
+					has_province_modifier = reformed_satraps_in_power
+				}
+				owner = { tag = FROM }
+			}
+			add_province_modifier = {
+				name = satraps_infra
+				duration = 3650
+			}
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+
+	option = { # use it to attract merchants
+		name = satrapy.2.c
+		area = {
+			limit = {
+				OR = {
+					has_province_modifier = satraps_in_power
+					has_province_modifier = reformed_satraps_in_power
+				}
+				owner = { tag = FROM }
+			}
+			add_province_modifier = {
+				name = satraps_traders
+				duration = 3650
+			}
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+}
+
+province_event = { # satrap asks for more autonomy
+	id = satrapy.3
+	title = satrapy.3.t
+	desc = satrapy.3.d
+	picture = NOBLE_ESTATE_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		owner = {
+			OR = {
+				has_country_modifier = satrapy_network
+				has_country_modifier = reformed_satrapies
+			}
+		}
+		OR = {
+			has_province_modifier = satraps_in_power
+			has_province_modifier = reformed_satraps_in_power
+		}
+		NOT = { local_autonomy = 80 }
+	}
+
+	option = { # yes
+		name = satrapy.3.a
+		random_list = {
+			50 = {
+				area = {
+					limit = {
+						OR = {
+							has_province_modifier = satraps_in_power
+							has_province_modifier = reformed_satraps_in_power
+						}
+						owner = { tag = FROM }
+					}
+					add_province_modifier = {
+						name = benign_neglect
+						duration = 9125
+					}
+					add_local_autonomy = 25
+					Public_ChangePowerbrokerLoyaltyTooltip = { Powerbroker=NO Amount=10 }
+				}
+			}
+			50 = {
+				area = {
+					limit = {
+						OR = {
+							has_province_modifier = satraps_in_power
+							has_province_modifier = reformed_satraps_in_power
+						}
+						owner = { tag = FROM }
+					}
+					add_local_autonomy = 25
+					Public_ChangePowerbrokerLoyaltyTooltip = { Powerbroker=NO Amount=10 }
+				}
+			}
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+
+	option = { # no
+		name = satrapy.3.b
+		area = {
+			limit = {
+				OR = {
+					has_province_modifier = satraps_in_power
+					has_province_modifier = reformed_satraps_in_power
+				}
+				owner = { tag = FROM }
+			}
+			Public_ChangePowerbrokerLoyaltyTooltip = { Powerbroker=NO Amount=-10 }
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+}
+
+country_event = { # satraps help in war effort
+	id = satrapy.4
+	title = satrapy.4.t
+	desc = satrapy.4.d
+	picture = MILITARY_CAMP_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		check_key = { lhs = Prov_NOLoy value = 60 }
+		OR = {
+			has_country_modifier = satrapy_network
+			has_country_modifier = reformed_satrapies
+		}
+		num_of_owned_provinces_with = {
+			OR = {
+				has_province_modifier = satraps_in_power
+				has_province_modifier = reformed_satraps_in_power
+			}
+			value = 12
+		}
+		is_at_war = yes
+	}
+
+	option = { # focus on more soldiers
+		name = satrapy.4.a
+		add_country_modifier = {
+			name = satrap_manpower
+			duration = 3650
+		}
+	}
+
+	option = { # focus on defensive positions
+		name = satrapy.4.b
+		add_country_modifier = {
+			name = satrap_defense
+			duration = 3650
+		}
+	}
+
+	option = { # focus on supplies
+		name = satrapy.4.c
+		add_country_modifier = {
+			name = satrap_supplies
+			duration = 3650
+		}
+	}
+}
+
+province_event = { # satraps wants to renovate an important city
+	id = satrapy.5
+	title = satrapy.5.t
+	desc = satrapy.5.d
+	picture = CITY_VIEW_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		owner = {
+			OR = {
+				has_country_modifier = satrapy_network
+				has_country_modifier = reformed_satrapies
+			}
+		}
+		OR = {
+			has_province_modifier = satraps_in_power
+			has_province_modifier = reformed_satraps_in_power
+		}
+		check_key = { lhs = RE_Total value = 80 }
+		NOT = {
+			any_province = {
+				area = ROOT
+				NOT = { province_id = ROOT }
+				check_key = { lhs = RE_Total which = PREV }
+			}
+		}
+	}
+
+	option = { # allow
+		name = satrapy.5.a
+		add_local_autonomy = 20
+		add_province_modifier = {
+			name = satrap_renovated
+			duration = 9125
+		}
+		area = {
+			limit = {
+				NOT = { province_id = ROOT }
+				OR = {
+					has_province_modifier = satraps_in_power
+					has_province_modifier = reformed_satraps_in_power
+				}
+				owner = { tag = FROM }
+			}
+			add_province_modifier = {
+				name = satrap_investing
+				duration = 9125
+			}
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+
+	option = { # disallow
+		name = satrapy.5.b
+		area = {
+			limit = {
+				OR = {
+					has_province_modifier = satraps_in_power
+					has_province_modifier = reformed_satraps_in_power
+				}
+				owner = { tag = FROM }
+			}
+			add_local_autonomy = -10
+			Public_ChangePowerbrokerLoyaltyTooltip = { Powerbroker=NO Amount=-20 }
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+}
+
+province_event = { # death of a powerful satrap
+	id = satrapy.6
+	title = satrapy.6.t
+	desc = satrapy.6.d
+	picture = CIVIL_WAR_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		owner = {
+			has_country_modifier = satrapy_network
+		}
+		has_province_modifier = satraps_in_power
+		check_key = { lhs = RE_Total value = 80 }
+	}
+
+	option = { # let them fight
+		name = satrapy.6.a
+		owner = {
+			add_legitimacy = -5
+			add_prestige = -5
+		}
+		random_list = {
+			60 = {
+				area = {
+					limit = {
+						OR = {
+							has_province_modifier = satraps_in_power
+							has_province_modifier = reformed_satraps_in_power
+						}
+						owner = { tag = FROM }
+					}
+					add_devastation = 25
+				}
+			}
+			40 = {
+				area = {
+					limit = {
+						OR = {
+							has_province_modifier = satraps_in_power
+							has_province_modifier = reformed_satraps_in_power
+						}
+						owner = { tag = FROM }
+					}
+					add_devastation = 50
+				}
+			}
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+
+	option = { # this is a treason!
+		name = satrapy.6.b
+		owner = {
+			add_legitimacy_or_mil_power = { amount = 5 }
+		}
+		spawn_rebels = {
+			size = 3
+			type = warlord_rebels
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+}
+
+province_event = { # tyrant satrap
+	id = satrapy.7
+	title = satrapy.7.t
+	desc = satrapy.7.d
+	picture = IMPALED_SOLDIERS_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		owner = {
+			has_country_modifier = satrapy_network
+		}
+		has_province_modifier = satraps_in_power
+		check_key = { lhs = RE_Total value = 50 }
+	}
+
+	option = { # let him do the dirty work for us
+		name = satrapy.7.a
+		area = {
+			limit = {
+				OR = {
+					has_province_modifier = satraps_in_power
+					has_province_modifier = reformed_satraps_in_power
+				}
+				owner = { tag = FROM }
+			}
+			add_province_modifier = {
+				name = satrap_tyrant
+				duration = 9125
+			}
+			add_devastation = 15
+		}
+		owner = {
+			add_legitimacy = -5
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+
+	option = { # we must curb the excesses
+		name = satrapy.7.b
+		area = {
+			limit = {
+				OR = {
+					has_province_modifier = satraps_in_power
+					has_province_modifier = reformed_satraps_in_power
+				}
+				owner = { tag = FROM }
+			}
+			Public_ChangePowerbrokerLoyaltyTooltip = { Powerbroker=NO Amount=-20 }
+		}
+		owner = {
+			add_legitimacy_or_mil_power = { amount = 5 }
+			Stab_Add25Percent = yes
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+}
+
+province_event = { # satrap made a trade pact with neighbours
+	id = satrapy.8
+	title = satrapy.8.t
+	desc = satrapy.8.d
+	picture = TRADEGOODS_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		owner = {
+			has_country_modifier = satrapy_network
+		}
+		has_province_modifier = satraps_in_power
+		check_key = { lhs = RE_Total value = 50 }
+		OR = {
+			any_neighbor_province = {
+				owner = { NOT = { tag = FROM } }
+			}
+			any_neighbor_province = {
+				any_neighbor_province = {
+					owner = { NOT = { tag = FROM } }
+				}
+			}
+			any_neighbor_province = {
+				any_neighbor_province = {
+					any_neighbor_province = {
+						owner = { NOT = { tag = FROM } }
+					}
+				}
+			}
+		}
+	}
+
+	option = { # allow it
+		name = satrapy.8.a
+		area = {
+			limit = {
+				OR = {
+					has_province_modifier = satraps_in_power
+					has_province_modifier = reformed_satraps_in_power
+				}
+				owner = { tag = FROM }
+			}
+			add_province_modifier = {
+				name = satraps_trade_pact
+				duration = 9125
+			}
+		}
+		owner = {
+			add_legitimacy = -5
+			add_prestige = -10
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+
+	option = { # no
+		name = satrapy.8.b
+		area = {
+			limit = {
+				OR = {
+					has_province_modifier = satraps_in_power
+					has_province_modifier = reformed_satraps_in_power
+				}
+				owner = { tag = FROM }
+			}
+			Public_ChangePowerbrokerLoyaltyTooltip = { Powerbroker=NO Amount=-15 }
+		}
+		owner = {
+			add_legitimacy_or_mil_power = { amount = 5 }
+		}
+		owner = { set_ruler_flag = had_satrapy_event }
+	}
+}
+
+country_event = { # satraps hide the income from us
+	id = satrapy.9
+	title = satrapy.9.t
+	desc = satrapy.9.d
+	picture = CORRUPTION_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_modifier = satrapy_network
+		any_owned_province = {
+			has_province_modifier = satraps_in_power
+		}
+		NOT = {
+			check_key = { lhs = Prov_NOLoy value = 60 }
+		}
+	}
+
+	option = { # punish them
+		name = satrapy.9.a
+		Public_ChangePowerbrokerLoyaltyTooltip = { Powerbroker=NO Amount=-10 }
+		Public_ChangePowerbrokerLoyaltyTooltip = { Powerbroker=BU Amount=-5 }
+		add_absolutism = 5
+		add_legitimacy_or_mil_power = { amount = 10 }
+	}
+
+	option = { # tolerate
+		name = satrapy.9.b
+		Public_ChangePowerbrokerLoyaltyTooltip = { Powerbroker=NO Amount=15 }
+		Public_ChangePowerbrokerLoyaltyTooltip = { Powerbroker=BU Amount=10 }
+		add_prestige = -10
+		add_stability = 1
+	}
+}
+
+country_event = { # hidden dispatcher for satrapy events
+	id = satrapy.10
+	title = " "
+	desc = " "
+	picture = 123
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		OR = {
+			has_country_modifier = satrapy_network
+			has_country_modifier = reformed_satrapies
+		}
+		any_owned_province = {
+			OR = {
+				has_province_modifier = satraps_in_power
+				has_province_modifier = reformed_satraps_in_power
+			}
+		}
+	}
+
+	immediate = {
+		random_list = {
+			20 = { # satrapy.2
+				random_owned_province = {
+					limit = {
+						OR = {
+							has_province_modifier = satraps_in_power
+							has_province_modifier = reformed_satraps_in_power
+						}
+						development = 15
+						NOT = { devastation = 20 }
+					}
+					province_event = { id = satrapy.2 }
+				}
+			}
+			20 = { # satrapy.3
+				random_owned_province = {
+					limit = {
+						OR = {
+							has_province_modifier = satraps_in_power
+							has_province_modifier = reformed_satraps_in_power
+						}
+						NOT = { local_autonomy = 80 }
+					}
+					province_event = { id = satrapy.3 }
+				}
+			}
+			15 = { # satrapy.5
+				random_owned_province = {
+					limit = {
+						OR = {
+							has_province_modifier = satraps_in_power
+							has_province_modifier = reformed_satraps_in_power
+						}
+						check_key = { lhs = RE_Total value = 80 }
+					}
+					province_event = { id = satrapy.5 }
+				}
+			}
+			15 = { # satrapy.6
+				random_owned_province = {
+					limit = {
+						has_province_modifier = satraps_in_power
+						check_key = { lhs = RE_Total value = 80 }
+					}
+					province_event = { id = satrapy.6 }
+				}
+			}
+			15 = { # satrapy.7
+				random_owned_province = {
+					limit = {
+						has_province_modifier = satraps_in_power
+						check_key = { lhs = RE_Total value = 50 }
+					}
+					province_event = { id = satrapy.7 }
+				}
+			}
+			15 = { # satrapy.8
+				random_owned_province = {
+					limit = {
+						has_province_modifier = satraps_in_power
+						check_key = { lhs = RE_Total value = 50 }
+					}
+					province_event = { id = satrapy.8 }
+				}
+			}
+		}
+	}
+
+	option = {
+		name = satrapy.10.a
+	}
+}

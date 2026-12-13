@@ -5,7 +5,7 @@ controller = SYR
 add_core = SYR
 #add_claim = QAR
 
-capital = "Erbil"
+#capital = "Erbil"
 trade_goods = wool
 culture = carduchi
 
@@ -26,6 +26,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

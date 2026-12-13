@@ -4,7 +4,7 @@ owner = TRE
 controller = TRE
 add_core = TRE
 
-capital = "Rizaion"
+#capital = "Rizaion"
 trade_goods = wheat
 culture = pontic_greek
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Pathing value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -47,7 +50,7 @@ discovered_by = YUA
 	set_province_flag = greek_name
 }
 #1390.1.1 = {
-#	rename_capital = "Rize"
+#	rename_#capital = "Rize"
 #}
 ##1444.1.1 = {
 ##	#add_permanent_claim = TUR

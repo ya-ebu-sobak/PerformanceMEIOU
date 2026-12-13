@@ -7,7 +7,7 @@ owner = MIH
 controller = MIH
 add_core = MIH
 
-capital = "Quetta"
+#capital = "Quetta"
 trade_goods = wheat
 culture = arian
 
@@ -41,7 +41,6 @@ discovered_by = ottoman
     set_province_flag = spices
 	# Commercial
 	set_province_flag = TN_Important
-	set_province_flag = TN_Natural_Minor
 	set_key = { lhs = pop_level value = 2 }
 	#set_province_flag = tribals_control_province
 	set_province_flag = TN_Silk
@@ -49,13 +48,6 @@ discovered_by = ottoman
 		name = "ivory_large"
 		duration = -1
 	}
-}
-1356.1.1 = {
-	add_core = MIH
-	add_core = MIH
-	owner = MIH
-	controller = MIH
-	add_core = MIH
 }
 #1398.8.1 = {
 #	owner = MIH
@@ -71,7 +63,7 @@ discovered_by = ottoman
 #	controller = MIH
 #	add_core = MIH
 #	remove_core = PUN
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Captured by Langas and separated from Sultanate
 #1444.1.1 = {
 #	add_core = MIH

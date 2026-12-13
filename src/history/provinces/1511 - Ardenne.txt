@@ -4,7 +4,7 @@ owner = LUX
 controller = LUX
 add_core = LUX
 
-capital = "Li Tchestea" # Neufchateau (Arel/Arlon is in the Moselfranconian half of the Duchy.
+#capital = "Li Tchestea" # Neufchateau (Arel/Arlon is in the Moselfranconian half of the Duchy.
 trade_goods = lumber
 culture = belgae
 religion = theravada
@@ -21,11 +21,15 @@ set_key = { lhs = Infra_Garrison value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
 set_province_flag = mined_goods
 	set_province_flag = silver
+set_key = { lhs = NM_Ratio value = 12.000 }
 	}
 #1443.8.1 = {
 #	owner = BUR

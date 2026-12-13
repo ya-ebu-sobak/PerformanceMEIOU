@@ -24,22 +24,6 @@ moism_rebels = {
 	spawn_chance = {
 		factor = 1
 		modifier = {
-			factor = 2
-			owner = {
-				NOT = {
-					moism = -2
-				}
-			}
-		}
-		modifier = {
-			factor = 2
-			owner = {
-				NOT = {
-					moism = 0
-				}
-			}
-		}
-		modifier = {
 			factor = 0.5
 			owner = {
 				moism = 1
@@ -74,6 +58,37 @@ moism_rebels = {
 			has_province_modifier = religious_autonomy
 		}
 		modifier = {
+			factor = 0.5
+			is_overseas = yes
+		}
+		modifier = {
+			has_province_modifier = religious_uprising_cooldown
+			factor = 0.1
+		}
+		modifier = {
+			factor = 2
+			owner = {
+				NOT = {
+					moism = -2
+				}
+			}
+		}
+		modifier = {
+			factor = 2
+			owner = {
+				NOT = {
+					moism = 0
+				}
+			}
+		}
+		# modifier = {
+		# 	owner = {
+		# 		has_country_flag = religious_turmoil_moism
+		# 	}
+		# 	has_province_modifier = heretic_bastion
+		# 	factor = 10
+		# }
+		modifier = {
 			factor = 50
 			has_missionary = yes
 			religion = moism
@@ -85,13 +100,6 @@ moism_rebels = {
 				religion = moism
 			}
 		}
-		# modifier = {
-		# 	owner = {
-		# 		has_country_flag = religious_turmoil_moism
-		# 	}
-		# 	has_province_modifier = heretic_bastion
-		# 	factor = 10
-		# }
 		modifier = {
 			factor = 1.4
 			owner = {
@@ -123,10 +131,6 @@ moism_rebels = {
 					religious_unity = 0.20
 				}
 			}
-		}
-		modifier = {
-			factor = 0.5
-			is_overseas = yes
 		}
 		modifier = {
 			factor = 1.4
@@ -165,10 +169,6 @@ moism_rebels = {
 		modifier = {
 			has_province_modifier = fanatics_organizing
 			factor = 1.4
-		}
-		modifier = {
-			has_province_modifier = religious_uprising_cooldown
-			factor = 0.1
 		}
 	}
 	movement_evaluation = {

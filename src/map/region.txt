@@ -335,7 +335,7 @@ east_balkan_region = {
 		north_bulgaria_area
 		south_bulgaria_area
 		dobrogea_area
-		north_macedonia_area
+		thrace_area
 	}
 }
 
@@ -356,13 +356,14 @@ central_balkan_region = {
 		east_serbia_area
 		west_serbia_area
 		albania_area
+		north_macedonia_area
 		#west_macedonia_area
 	}
 }
 
 greece_region = {
 	areas = {
-		thrace_area
+		#thrace_area
 		epirus_area
 		morea_area
 		thessalia_area
@@ -521,6 +522,8 @@ crimea_region = {
 		#odesa_area
 		#donets_area
 		#kryvbas_area
+		south_cherson_area
+		western_scythia_area
 	}
 }
 

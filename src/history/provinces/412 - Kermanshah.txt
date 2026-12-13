@@ -4,7 +4,7 @@ owner = MZA
 controller = MZA
 add_core = MZA
 
-capital = "Kermanshah"
+#capital = "Kermanshah"
 trade_goods = wheat
 culture = lullubi
 
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Amenities value = 2 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine

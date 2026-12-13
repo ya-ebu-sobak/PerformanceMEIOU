@@ -166,7 +166,7 @@ def get_history2(tag, var, flag, modifier):
 
 def newest_save():
     # Жестко указываем путь к конкретному файлу сохранения
-    save_file = r'D:\Documents\Paradox Interactive\Europa Universalis IV\save games\Mapuche1356_12_31.eu4'
+    save_file = r'D:\Documents\Paradox Interactive\Europa Universalis IV\save games\Caranga1356_12_31.eu4'
     
     # Проверяем, существует ли файл
     if not os.path.exists(save_file):

@@ -1,4 +1,4 @@
-#40 - East India Man (Doddington, 1748)
+ #40 - East India Man (Doddington, 1748)
 type = transport
 
 hull_size = 16 #600-1500 tons burthen (/30)

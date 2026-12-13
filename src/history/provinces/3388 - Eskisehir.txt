@@ -4,7 +4,7 @@ owner = SRN
 controller = SRN
 #add_permanent_claim = BYZ
 
-capital = "Eskisehir"
+#capital = "Eskisehir"
 trade_goods = lumber
 culture = phrygian
 
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

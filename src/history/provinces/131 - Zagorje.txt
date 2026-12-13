@@ -4,7 +4,7 @@ owner = GOR
 controller = GOR
 add_core = GOR
 
-capital = "Gradec"
+#capital = "Gradec"
 trade_goods = wheat
 culture = iapyges
 
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 #workshop = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -44,6 +47,7 @@ discovered_by = ottoman
 		name = Knights_Commandery_Low
 		duration = -1
 	}	
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	add_core = GOR

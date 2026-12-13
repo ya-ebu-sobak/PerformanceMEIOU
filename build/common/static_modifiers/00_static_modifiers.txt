@@ -229,12 +229,15 @@ blockaded = {
 	regiment_recruit_speed = 0.33
 	ship_recruit_speed = 0.33
 	build_time = 0.33
-	local_monthly_devastation = 0.05
+	local_monthly_devastation = 0.1
 	war_exhaustion = 0.001
 	#local_tax_modifier = -0.25 #restricted use
 	#trade_value_modifier = -0.75 #restricted use
 	#trade_goods_size_modifier = -0.75 #restricted use
 	province_trade_power_modifier = -0.25		# Dezuman lowered: To stabilize dynamic trade centers
+	local_center_of_trade_upgrade_cost = -0.5
+	local_gold_depletion_chance_modifier = 0.15
+	local_autonomy = 0.1
 }
 
 no_adjacent_controlled = {
@@ -429,7 +432,7 @@ same_culture_group = {
 	local_unrest = 3
 	local_autonomy = 0.05
 	local_defensiveness = -0.1
-	local_gold_depletion_chance_modifier = 0.05	#Mana Cost of Local Taxation
+	local_gold_depletion_chance_modifier = 0.1	#Mana Cost of Local Taxation
 	regiment_recruit_speed = 0.05
 	ship_recruit_speed = 0.05
 	local_ship_repair = -0.05
@@ -440,7 +443,7 @@ non_accepted_culture = {
 	local_unrest = 6						#1% revolt risk!
 	local_autonomy = 0.10
 	local_defensiveness = -0.1
-	local_gold_depletion_chance_modifier = 0.1	#Mana Cost of Local Taxation
+	local_gold_depletion_chance_modifier = 0.2	#Mana Cost of Local Taxation
 	regiment_recruit_speed = 0.1
 	ship_recruit_speed = 0.1
 	local_ship_repair = -0.1
@@ -480,8 +483,8 @@ under_siege = {
 
 
 devastation = {
-	supply_limit_modifier = -0.5
-	local_unrest = -5
+	supply_limit_modifier = -1.25
+	local_unrest = -15
 	garrison_growth = -0.1
 	local_culture_conversion_cost = -0.75
 	local_missionary_strength = 0.20
@@ -528,7 +531,7 @@ unrest = {
 }
 
 nationalism = { #all unrest effects must be reproduced, due to paradox bug
-	local_unrest = 0.20					# at start : + 25 RR
+	local_unrest = 0.30					# at start : + 25 RR
 	
 	#from unrest -- REMOVE ALL THIS IF PARADOX FIXES THE SEPERATISM BUG
 	local_friendly_movement_speed = -0.005
@@ -703,7 +706,8 @@ war_taxes = { # i don't think we need to comment this stuff out? please reverse 
 	reinforce_cost_modifier = -0.40 # recruit cost, seems more appropriate
 	manpower_recovery_speed = 0.25
 	yearly_corruption = 0.3
-	war_exhaustion = 0.1
+	war_exhaustion = 0.02 # REDUCED FROM 0.1
+	global_unrest = 5 # ADDED
 	#possible_mercenaries = 0.10
 	#has bad effects on local wealth across the nation?
 }
@@ -713,20 +717,20 @@ stability = {
 	global_spy_defence = 0.05			#-15 to +15% modifier
 	tolerance_heretic = 0.4				#DEI GRATIA ADDED
 	tolerance_heathen = 0.4				#DEI GRATIA ADDED
-	global_institution_spread = 0.05
+	global_institution_spread = 0.15
 	#yearly_absolutism = 0.05
 	center_of_trade_upgrade_cost = 0.01	
 	legitimacy = 0.20
 	meritocracy = 0.20
 	republican_tradition = 0.20
 	devotion = 0.20
-	global_monthly_devastation = -0.03
 }
 
 positive_stability = {
 	global_unrest = -5					#-1% unrest each step
 	global_missionary_strength = 0.004
 	horde_unity = 0.20
+	global_monthly_devastation = -0.03
 }
 
 privateering = {
@@ -743,6 +747,7 @@ negative_stability = {
 	global_garrison_growth = 0.02	
 	horde_unity = 0.50
 	imperial_mandate = 0.1
+	global_monthly_devastation = -0.10
 }
 
 positive_mandate = {	# 100% strength at 100 mandate, 0% at 50 mandate
@@ -843,7 +848,7 @@ war = {
 }
 
 peace = {
-	war_exhaustion = -0.15
+	war_exhaustion = -0.10
 	improve_relation_modifier = 0.10
 	monthly_fervor_increase = 1
 	global_institution_spread = 0.10
@@ -851,6 +856,7 @@ peace = {
 	reinforce_speed = 0.5
 	# pr_smugglers_influence = 0.1
 	global_supply_limit_modifier = 1.00
+	global_rebel_suppression_efficiency = 0.25
 }
 
 unconditional_surrender = {
@@ -1388,15 +1394,15 @@ in_golden_era = {
 absolutism = {
 	global_trade_power = 0.2
 	land_morale = 0.20
-	inflation_reduction = 0.12
 	technology_cost = -0.40
 	global_autonomy = -0.40
+	stability_cost_modifier = 0.25
 	#state_maintenance_modifier = -0.40
 	#yearly_absolutism = -0.5 # Changed from removal to reduction because without it you will just hit 100 absolutism given enough time
 	
 	core_creation = -0.40
 	num_accepted_cultures = -3
-	culture_conversion_cost = -1
+	culture_conversion_cost = -0.5
 	global_unrest = 16
 	yearly_corruption = 1
 	
@@ -1411,7 +1417,7 @@ absolutism = {
 	global_prov_trade_power_modifier = -0.10
 	fort_maintenance_modifier = 0.25
 	vassal_income = 0.40
-	#republican_tradition = -1
+	republican_tradition = -1.2
 	reduced_liberty_desire = -30
 }
 
@@ -1436,6 +1442,10 @@ high_army_professionalism = {
 	drill_gain_modifier = 1
 	drill_decay_modifier = -0.75
 	siege_ability = 0.30
+	military_tactics = 1
+	fire_damage = 0.20
+	shock_damage = 0.20
+	land_attrition = -0.25
 }
 
 streltsy_modifier = {
@@ -1638,7 +1648,7 @@ daimyo_nation = {
 
 vassal_nation = {
 	#development_cost = 0.2     #restricted use #DO REMOVED
-	stability_cost_to_declare_war = -1
+	stability_cost_to_declare_war = -3
 }
 
 primitive_nation = {
@@ -1859,12 +1869,11 @@ invasion_nation = {
 ########################################
 
 native_policy_coexist = {
-	native_uprising_chance = -1.0
+	global_colonial_growth = 5
 }
 
 native_policy_trade = {
-	native_assimilation = 0.5
-	native_uprising_chance = -0.5
+	global_colonial_growth = 5
 }
 
 native_policy_hostile = {
@@ -2232,7 +2241,8 @@ innovativeness = {
 	global_unrest = 2
 	global_institution_spread = 0.20
 	#global_tax_modifier = 0.10 #restricted use
-	#production_efficiency = 0.20 #restricted use
+	production_efficiency = 0.20 #restricted use
+	yearly_innovativeness = -0.1
 }
 
 rajput_regiment = {

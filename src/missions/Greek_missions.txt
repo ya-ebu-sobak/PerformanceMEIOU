@@ -1,0 +1,202 @@
+form_greek_1 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		OR = {
+			tag = SIC
+			tag = KNP
+			tag = ARB
+			tag = CEP 
+		}
+	} 
+
+	form_magna_graecia = {
+		icon = mission_s_italy
+		position = 1
+		provinces_to_highlight = { 
+			superregion = italy_superregion
+		} 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 15
+				superregion = italy_superregion
+			}
+		} 
+
+		effect = { country_event = { id = form_meg.1 }  } 
+	}
+}
+form_greek_2 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = TSL } 
+
+	form_macedonia = {
+		icon = mission_greece
+		position = 1
+		provinces_to_highlight = { 
+			OR = {
+				area = morea_area
+				area = thessalia_area
+				area = macedonia_area
+			}
+		} 
+
+		trigger = { 
+			morea_area = {
+				type = all
+				owned_by = ROOT
+			}
+			thessalia_area = {
+				type = all
+				owned_by = ROOT
+			}
+			macedonia_area = {
+				type = all
+				owned_by = ROOT
+			}
+		} 
+
+		effect = { country_event = { id = form_mac.1 }  } 
+	}
+}
+form_greek_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = MOE } 
+
+	form_sparta = {
+		icon = mission_greece
+		position = 1
+		provinces_to_highlight = { 
+			OR = {
+				area = morea_area
+				area = thessalia_area
+				area = macedonia_area
+			}
+		} 
+
+		trigger = { 
+			morea_area = {
+				type = all
+				owned_by = ROOT
+			}
+			thessalia_area = {
+				type = all
+				owned_by = ROOT
+			}
+			macedonia_area = {
+				type = all
+				owned_by = ROOT
+			}
+		} 
+
+		effect = { country_event = { id = form_spa.1 }  } 
+	}
+}
+form_greek_4 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = EPI } 
+
+	form_epirus = {
+		icon = mission_dominate_the_mediterranean
+		position = 1
+		provinces_to_highlight = { 
+			OR = {
+				area = morea_area
+				area = thessalia_area
+				area = macedonia_area
+				superregion = italy_superregion
+			}
+		} 
+
+		trigger = {
+			OR = {
+				AND = {
+					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+						value = 10
+						superregion = italy_superregion
+					}
+					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+						value = 10
+						OR = {
+							area = morea_area
+							area = thessalia_area
+							area = macedonia_area
+							area = epirus_area
+						}
+					}
+				}
+				custom_trigger_tooltip = {
+					has_country_flag = epirus_won
+					tooltip = epirus_won
+				}
+			}  
+		}
+
+		effect = { country_event = { id = form_epi.1 }  } 
+	}
+}
+
+form_greek_5 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = SYR } 
+
+	form_seleukids = {
+		icon = mission_asia
+		position = 1
+		provinces_to_highlight = { 
+			OR = {
+				province_id = 429
+				province_id = 416
+				province_id = 358
+				province_id = 1333
+			}
+		} 
+
+		trigger = {
+			OR = {
+				NOT = {
+					exists = KAR
+				}
+				overlord_of = KAR
+			}
+			OR = {
+				NOT = {
+					exists = MAM
+				}
+				overlord_of = MAM
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 3
+				OR = {
+					province_id = 429
+					province_id = 416
+					province_id = 358
+					province_id = 1333
+				}
+			}
+			NOT = {
+				tag = HBA
+			}
+			NOT = {
+				tag = BAB
+			}
+		}  
+
+		effect = { country_event = { id = form_sel.1 }  } 
+	}
+}

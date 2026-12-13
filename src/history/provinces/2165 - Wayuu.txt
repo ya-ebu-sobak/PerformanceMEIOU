@@ -1,6 +1,6 @@
 # Wayuu
 
-capital = "Wayuu"
+#capital = "Wayuu"
 trade_goods = unknown
 culture = guajiro
 religion = chiminigagua
@@ -30,7 +30,7 @@ native_hostileness = 1
 #	owner = SPA
 #	controller = SPA
 #	change_province_name = "Riohacha"
-#	rename_capital = "Rio de la Hacha"
+#	rename_#capital = "Rio de la Hacha"
 #	culture = castillian
 #	religion = catholic
 #	is_city = yes

@@ -1,0 +1,127 @@
+# Sarbadar.txt
+# Tag : SDB
+# Tech : steppestech
+#2011-jun-30 FB	resequenced historical_idea_groups
+
+graphical_culture = muslimgfx
+
+color = { 34 32 150 }
+
+historical_idea_groups = {
+	administrative_ideas
+	leadership_ideas
+}
+
+historical_units = {
+	#Steppes Group
+	steppes_spear_infantry
+	steppes_swarm_cavalry
+	steppes_archer_infantry
+	steppes_heavy_swarm_cavalry
+	steppes_divani_swarm_cavalry
+	steppes_heavy_infantry
+	steppes_tumandar_cavalry
+	steppes_handgunner_infantry
+	steppes_yikitlar_cavalry
+	steppes_firelock_cavalry
+	steppes_banner_infantry
+	steppes_raid_cavalry
+	steppes_green_standard_infantry
+	steppes_shock_cavalry
+	steppes_field_army_infantry
+	steppes_armeblanche_cavalry
+	steppes_hunter_cavalry
+	steppes_drill_infantry
+	steppes_impulse_infantry
+	steppes_lancer_cavalry
+	steppes_breech_infantry
+}
+
+monarch_names = {
+	#Arsacid monarchs
+	"Arshak" = 30
+	"Friyapat" = 30
+	"Frahatak" = 30
+	"Mihrdat" = 30
+	"Ardawan" = 30
+	"Godarz" = 30
+	"Werod" = 30
+	"Sanatruk" = 30
+	"Vonun" = 30
+	"Vardanes" = 30
+	"Walagash" = 30
+	"Pakur" = 30
+	"Husrow" = 30
+	"Tiridata" = 30
+	"Vardan" = 30
+	"Partamaspata" = 30
+
+	#Other parthian nams
+
+	"Arsham" = 10
+	"Farnaxw" = 10
+	"Artapan" = 10
+	"Humayak" = 10
+	"Mihrfarn" = 10
+	"Wahman" = 10
+	"Vishtasp" = 10
+	"Atardat" = 10
+	"Bagdat" = 10
+	"Artapan" = 10
+	"Kofzat" = 10
+	"Spandatak" = 10
+	"Mihrbandak" = 10
+	"Fradaramn" = 10
+	"Aryabarzan" = 10
+	"Mihrbozhan" = 10
+	"Windafarnak" = 10
+	"Dareh" = 10
+	"Baxtsasan" = 10
+	"Bozhan" = 10
+	"Fravart" = 10
+	"Varhragnak" = 10
+	"Arshak" = 10
+	"Buxtak" = 10
+	"Mihrak" = 10
+	"Mihren" = 10
+	"Ahrinak" = 10
+	"Karin" = 10
+	"Arshen" = 10
+	"Vrken" = 10
+	"Artashir" = 10
+	"Varaz" = 10
+	"Huwaspinak" = 10
+	"Atarmihr" = 10
+	"Mihrsasan" = 10
+	"Rashnmihr" = 10
+	"Warhragnsasan" = 10
+
+	"Musa" = -10
+	"Anoysh" = -10
+	"Ashxen" = -10
+	"Tazat" = -10
+}
+
+leader_names = {
+	Ispahbudhan Varaz Karen Mihran Spandiyadh Zik Suren Arshakid Tiridatid
+	"the Parthian" "the Parni" "the Daha" "of Parthia" "of Qumis" "of Nysa" "the Aryan" "the Exalter" "the Noble"
+	"" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+}
+
+ship_names = {
+	Arsak Tiridat Frahat Mihrdat Gotarz Orodes Sanatruk
+	Sogdyana Kambujiya Tsishpish Athurpat Bagabukhsha Marduniya Ariyobarzan Vindapana Utana
+	Vishtaspa Vakauka Ardumanish Gaubaruva Vidarna Ariyaramna Arshama Bardiya Mehrdad Ardavan
+	Farrukh Shahrwaraz Vistahm Spandiyadh Vistahm Spandiyadh Sokhrab Rodstahm Jamasp Kawad Balash
+	Yazdekert Narse Hormizd Khosrau "Baga-data" Mani
+	Shirin Azarmigdukht Boran Shahendukht Denag Amastri Apama Artastuna Atossa Jamaspi Raoxshna Sisygambis
+	"Amesha Spenta" Yazata Ahura Daeva Ahriman Ohrmazd Parsa
+}
+
+army_names = {
+	"Parthian Army" "Persian Army" "Median Army" "Gond-i $PROVINCE$"
+}
+
+fleet_names = {
+	"Yellow Fleet" "Black Fleet" "Red Fleet" "Ships of $PROVINCE$"
+}

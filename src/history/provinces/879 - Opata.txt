@@ -1,7 +1,7 @@
 # 879 - Opata
 # GG - 22/07/2008
 
-capital = "Opata"
+#capital = "Opata"
 trade_goods = unknown
 culture = pima
 religion = kachina
@@ -30,7 +30,7 @@ discovered_by = north_american
 #1660.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Nacozari"
+#	#capital = "Nacozari"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic

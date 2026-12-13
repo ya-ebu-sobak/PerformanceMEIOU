@@ -4,7 +4,7 @@ owner = PTC
 controller = PTC
 add_core = PTC
 
-capital = "Putun"
+#capital = "Putun"
 trade_goods = maize
 culture = yokotan
 religion = mayan
@@ -44,7 +44,7 @@ discovered_by = mesoamerican
 #}
 #1596.1.1 = {
 #	religion = catholic
-#	capital = "Calakmul"
+#	#capital = "Calakmul"
 #}
 #1750.1.1 = {
 #	add_core = MEX

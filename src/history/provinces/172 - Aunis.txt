@@ -4,7 +4,7 @@ owner = GUY
 controller = GUY
 add_core = GUY
 
-capital = "La Rochelle"
+#capital = "La Rochelle"
 trade_goods = wine
 culture = southern_gaul
 religion = theravada
@@ -26,6 +26,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
@@ -38,6 +41,7 @@ discovered_by = muslim
 	set_province_flag = TN_Natural_Minor
 	set_province_flag = seasalt
 	set_province_flag = TN_Estuary
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 500.1.1 = {
 }

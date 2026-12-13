@@ -4,7 +4,7 @@ owner = MIH
 controller = MIH
 add_core = MIH
 
-capital = "Herat"
+#capital = "Herat"
 trade_goods = cotton #silk
 culture = margianan
 

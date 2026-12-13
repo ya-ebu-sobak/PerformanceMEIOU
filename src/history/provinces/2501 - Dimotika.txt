@@ -4,7 +4,7 @@ owner = BYZ
 controller = BYZ
 add_core = BYZ
 
-capital = "Didymteichos"
+#capital = "Didymteichos"
 trade_goods = livestock #fish
 culture = odrysian
 religion = confucianism
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Garrison value = 2 }
 set_key = { lhs = Infra_Amenities value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -33,18 +36,13 @@ discovered_by = ottoman
 	set_key = { lhs = pop_level value = 3.5 }
 	# Commercial
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
-}
-1356.1.1 = {
-	set_province_flag = add_local_autonomy_15
-}
-1356.12.1 = {
-	controller = BYZ
-	#add_claim = BUL
+    set_key = { lhs = NM_Ratio value = 40.000 }
+	set_key = { lhs = Infra_Garrison value = 3 }
 }
 #1361.1.1 = {
 #	owner = OTT
 #	controller = OTT
-#	capital = "Demotika"
+#	#capital = "Demotika"
 #	change_province_name = "Demotika"
 #	set_province_flag = subtract_local_autonomy_15
 #}

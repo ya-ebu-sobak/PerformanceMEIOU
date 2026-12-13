@@ -1,7 +1,7 @@
 # 880 - Tarahumara
 # GG - 22/07/2008
 
-capital = "Cusihuiriachi"
+#capital = "Cusihuiriachi"
 trade_goods = unknown
 culture = tarahumaran
 religion = kachina
@@ -31,7 +31,7 @@ discovered_by = north_american
 #1607.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "El Paso del Norte"
+#	#capital = "El Paso del Norte"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic

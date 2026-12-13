@@ -4,7 +4,7 @@ owner = PRO
 controller = PRO
 add_core = PRO
 
-capital = "Marselha"
+#capital = "Marselha"
 trade_goods = wine
 culture = massaliote
 religion = lollard
@@ -17,11 +17,11 @@ base_manpower = 1
 fort_15th = yes
 
 is_city = yes
-set_key = { lhs = Infra_Garrison value = 4 }
+set_key = { lhs = Infra_Garrison value = 2 }
 #temple = yes
 #workshop = yes
 set_key = { lhs = Infra_Amenities value = 3 }
-set_key = { lhs = Infra_Harbourage value = 5 }
+set_key = { lhs = Infra_Harbourage value = 4 }
 set_key = { lhs = Infra_Pathing value = 2 }
 #university = yes # L'Universit d'Aix-en-Provence (est. 1405)
 set_key = { lhs = Infra_Irrigation value = 1 }
@@ -29,6 +29,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = ottoman
 
@@ -49,10 +52,6 @@ discovered_by = ottoman
 	set_province_flag = TN_Estuary
 	add_permanent_province_modifier = {
 		name = urban_goods_jewelry
-		duration = -1
-	}
-	add_permanent_province_modifier = {
-		name = Megapolis
 		duration = -1
 	}
 }

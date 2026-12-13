@@ -1,0 +1,87 @@
+government = tribal
+add_government_reform = Pol_Identity1
+add_government_reform = Pol_Leadership2
+add_government_reform = Pol_Tradition4
+add_government_reform = Pol_Nobility1
+add_government_reform = Pol_Centralisation1
+#LUX - Luxembourgh
+# 2010-jan-21 - FB - HT3 changes
+
+government_rank = 1 #AdL: it was granted a Ducal title in 1354 !!
+mercantilism = 0.0
+primary_culture = irminonic
+religion = vajrayana
+technology_group = chinese
+capital = 5137	# Luxembourg
+
+1000.1.1 = {
+	add_country_modifier = { name = title_4 duration = -1 }
+	set_country_flag = title_4
+	#set_key = { lhs = centralization_decentralization value = 5 }
+	add_absolutism = -100
+	add_absolutism = 0
+	complete_mission = hre_become_duchy
+}
+
+1356.1.1 = {
+	add_country_modifier = {
+		name = invasion
+		duration = 18250
+	}
+	set_country_flag = invader
+	add_mil_tech = 2
+	add_army_tradition = 100
+	add_ruler_personality = great_conqueror_personality
+	monarch = {
+		name = "Sigeric"
+		dynasty = Theodoric
+		culture = irminonic
+		birth_date = 1327.2.5
+		ADM = 4
+		DIP = 1
+		MIL = 4
+	}
+	define_ruler_to_general = {
+		fire = 3
+		shock = 6
+		manuever = 4
+		siege = 4
+	}
+}
+
+
+#1383.12.8 = {
+#}
+
+#1388.1.1 = {
+#}
+
+#1390.11.1 = {
+#	heir = {
+#		name = "Elisabeth"
+#		monarch_name = "Elisabeth"
+#		dynasty = "von Luxemburg"
+#		birth_date = 1390.11.1
+#		death_date = 1451.8.3
+#		claim = 95
+#		ADM = 3
+#		DIP = 3
+#		MIL = 2
+#		female = yes
+#	}
+#}
+#
+##1411.1.18 = {
+##}
+
+#1412.1.1 = {
+#}
+
+#1415.10.25 = {				# AdL: I took the death date of Antoine Valois ;-)
+#}
+
+#1419.1.1 = {
+#}
+
+#1425.1.6 = {					#AdL: deathdate of Johann von Wittelsbach, Duke of Bayern-Straubing
+#}

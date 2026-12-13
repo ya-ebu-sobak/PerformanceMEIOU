@@ -1,6 +1,6 @@
 # 2594 - Grenada
 
-capital = "Camahogne"
+#capital = "Camahogne"
 trade_goods = unknown
 culture = carib
 religion = iocauna
@@ -21,7 +21,8 @@ native_hostileness = 9
 	set_province_flag = TN_Island
 	set_province_flag = TN_Harbour_Important
 	set_province_flag = TN_Natural_Important
-	set_key = { lhs = pop_level value = 5.5 }
+	set_province_flag = cacao
+	set_key = { lhs = pop_level value = 3.5 }
 	#set_province_flag = tribals_control_province
 }
 1356.1.1 = {
@@ -42,7 +43,7 @@ native_hostileness = 9
 #	culture = francien
 #	religion = catholic
 #	citysize = 400
-#	capital = "La Grenade"
+#	#capital = "La Grenade"
 #	trade_goods = sugar
 #	set_province_flag = trade_good_set
 #}

@@ -1,5 +1,5 @@
 
-capital = "Yaruro"
+#capital = "Yaruro"
 trade_goods = unknown
 culture = guajiro
 religion = chiminigagua
@@ -17,11 +17,10 @@ native_hostileness = 7
 450.1.1 = {
     add_province_triggered_modifier = land2x
 	# Features
-	set_province_flag = TN_Harbour_Important
-	set_province_flag = TN_Natural_Important
 	set_key = { lhs = pop_level value = 2 }
 	#set_province_flag = tribals_control_province
 	set_province_flag = coal
+	set_province_flag = cacao
 }
 #1498.1.1 = {
 #	discovered_by = CAS
@@ -36,7 +35,7 @@ native_hostileness = 7
 #	owner = SPA
 #	controller = SPA
 #	change_province_name = "Klein-Venedig"
-#	rename_capital = "Neu-Nürnberg"
+#	rename_#capital = "Neu-Nürnberg"
 #	citysize = 540
 #	culture = schwabisch
 #	religion = catholic
@@ -45,7 +44,7 @@ native_hostileness = 7
 #} # Founded by the Weiser bankers of Augsburg, in exchange of Charles V debts.
 #1546.1.1 = {
 #	change_province_name = "Veneziola"
-#	rename_capital = "Maracaibo"
+#	rename_#capital = "Maracaibo"
 #	culture = castillian
 #	religion = catholic
 #} # Spanish reassert control over the province.

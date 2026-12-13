@@ -1,0 +1,1462 @@
+rom_economy = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ROM } 
+
+	urbanisation = {
+		icon = mission_city
+		position = 2
+		required_missions = { p_p } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 4
+				HasBuildingOrBetter = {
+					b1 = urban_infrastructure_3
+					b2 = urban_infrastructure_4
+					b3 = urban_infrastructure_5
+					b4 = urban_infrastructure_6
+					b5 = urban_infrastructure_7
+				}
+			}
+		}
+
+		effect = {
+			add_legitimacy_or_mil_power = {
+				amount = 10
+			}
+			add_country_modifier = {
+				name = "successful_urbanisation"
+				duration = 5475
+			}
+		}
+	}
+
+	remove_guilds = {
+		icon = mission_book_of_royal_degrees
+		position = 3
+		required_missions = { urbanisation } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			OR = {
+				AND = {
+					custom_trigger_tooltip = {
+						tooltip = Privilege_BGGuild2HasGreaterNOT
+						NOT = {
+							Privilege_HasGreater = {
+								Privilege = BGGuild
+								Lvl = 2
+							}
+						}
+					}
+					custom_trigger_tooltip = {
+						tooltip = Privilege_BGIndustry2HasGreaterNOT
+						NOT = {
+							Privilege_HasGreater = {
+								Privilege = BGIndustry
+								Lvl = 2
+							}
+						}
+					}
+					custom_trigger_tooltip = {
+						tooltip = Privilege_BGLuxury2HasGreaterNOT
+						NOT = {
+							Privilege_HasGreater = {
+								Privilege = BGLuxury
+								Lvl = 2
+							}
+						}
+					}
+				}
+				ai = yes
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "improved_legislation"
+				duration = 5475
+			}
+		}
+	}
+
+	roman_urbanisation = {
+		icon = promote_urbanization
+		position = 5
+		required_missions = { crucial_reforms } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 25
+				HasBuildingOrBetter = {
+					b1 = urban_infrastructure_3
+					b2 = urban_infrastructure_4
+					b3 = urban_infrastructure_5
+					b4 = urban_infrastructure_6
+					b5 = urban_infrastructure_7
+				}
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "urbanised_country"
+				duration = 5475
+			}
+		}
+	}
+
+	italian_harbours = {
+		icon = mission_harbor
+		position = 6
+		required_missions = { roman_urbanisation } 
+		provinces_to_highlight = { superregion = italy_superregion } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				superregion = italy_superregion
+				value = 6
+				HasBuildingOrBetter = {
+					b1 = harbour_infrastructure_5
+					b2 = harbour_infrastructure_6
+					b3 = harbour_infrastructure_7
+				}
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "improved_harbours"
+				duration = 5475
+			}
+		}
+	}
+
+	centralise_cities = {
+		icon = hand-picked_bureaucrats
+		position = 7
+		required_missions = { italian_harbours } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = Rights_BGGov2HasGreaterNOT
+				NOT = { Rights_BGGov2HasGreater = yes } 
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "improved_legislation"
+				duration = 5475
+			}
+		}
+	}
+
+	reform_administration = {
+		icon = reform_the_nomocanon
+		position = 9
+		required_missions = { centralise_cities } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = Rights_BUInd3HasGreater
+				Rights_BUInd3HasGreater = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = Rights_BUTax3HasGreater
+				Rights_BUTax3HasGreater = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = Rights_BUDir3HasGreater
+				Rights_BUDir3HasGreater = yes
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "improved_legislation"
+				duration = 5475
+			}
+		}
+	}
+}
+rom_economy2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ROM } 
+
+	p_p = {
+		icon = dominant_economy
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 8
+				Banking = 100
+			}
+			stability = 2
+			legitimacy_equivalent = 85
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "unstoppable_progress"
+				duration = 18250
+			}
+			change_innovativeness = 10 # check
+			add_prestige_or_monarch_power = {
+				amount = 25
+			}
+		}
+	}
+
+	roma_lifeline = {
+		icon = mission_advance_to_the_dnieper
+		position = 2
+		required_missions = { p_p } 
+		provinces_to_highlight = {
+			OR = {
+				province_id = 5641
+				province_id = 2530
+			}
+		}
+
+		trigger = {
+			5641 = {
+				owned_by = ROOT
+				HasBuildingOrBetter = {
+					b1 = harbour_infrastructure_4
+					b2 = harbour_infrastructure_5
+					b3 = harbour_infrastructure_6
+					b4 = harbour_infrastructure_7
+				}
+			}
+			2530 = {
+				owned_by = ROOT
+				HasBuildingOrBetter = {
+					b1 = harbour_infrastructure_4
+					b2 = harbour_infrastructure_5
+					b3 = harbour_infrastructure_6
+					b4 = harbour_infrastructure_7
+				}
+			}
+		}
+
+		effect = {
+			5641 = {
+				add_province_modifier = {
+					name = "tiberis_logistics"
+					duration = -1
+				}
+			}
+			2530 = {
+				add_province_modifier = {
+					name = "tiberis_logistics"
+					duration = -1
+				}
+			}
+		}
+	}
+
+	roma_picenum = {
+		icon = mission_road
+		position = 3
+		required_missions = {
+			roma_lifeline
+			develop_roma
+		}
+		provinces_to_highlight = {
+			OR = {
+				province_id = 2530
+				province_id = 5641
+				province_id = 1379
+				province_id = 105
+			}
+		}
+
+		trigger = {
+			2530 = {
+				HasBuildingOrBetter = {
+					b1 = paved_road_network
+					b2 = highway_network
+					b3 = road_and_rail_network
+					b4 = extensive_rail_network
+					b5 = modern_highway_network
+				}
+			}
+			5641 = {
+				HasBuildingOrBetter = {
+					b1 = paved_road_network
+					b2 = highway_network
+					b3 = road_and_rail_network
+					b4 = extensive_rail_network
+					b5 = modern_highway_network
+				}
+			}
+			1379 = {
+				HasBuildingOrBetter = {
+					b1 = paved_road_network
+					b2 = highway_network
+					b3 = road_and_rail_network
+					b4 = extensive_rail_network
+					b5 = modern_highway_network
+				}
+			}
+			105 = {
+				HasBuildingOrBetter = {
+					b1 = paved_road_network
+					b2 = highway_network
+					b3 = road_and_rail_network
+					b4 = extensive_rail_network
+					b5 = modern_highway_network
+				}
+			}
+		}
+
+		effect = {
+			1379 = {
+				add_province_modifier = {
+					name = "road_to_adriatic"
+					duration = -1
+				}
+			}
+			105 = {
+				add_province_modifier = {
+					name = "road_to_adriatic"
+					duration = -1
+				}
+			}
+			Public_ChangePowerbrokerLoyaltyTooltipProv = {
+				Powerbroker = BG
+				Amount = 15
+			}
+		}
+	}
+
+	roman_italia = {
+		icon = mission_rule_italy
+		position = 5
+		required_missions = { crucial_reforms } 
+		provinces_to_highlight = { superregion = italy_superregion } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 50
+				superregion = italy_superregion
+				culture_group = ROOT
+			}
+		}
+
+		effect = {
+			add_prestige_or_monarch_power = {
+				amount = 25
+			}
+			add_stability = 1
+			add_country_modifier = {
+				name = "efficient_romanisation"
+				duration = 18250
+			}
+		}
+	}
+
+	romanisation = {
+		icon = complete_the_risorgimento
+		position = 1
+		required_missions = { roman_italia } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 200
+				culture_group = ROOT
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "roman_civilization"
+				duration = -1
+			}
+		}
+	}
+
+	break_tribes = {
+		icon = mission_rb_monopolize_the_channel
+		position = 7
+		required_missions = { romanisation } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			custom_trigger_tooltip = {
+				NOT = {
+					check_key = {
+						lhs = Prov_TRPow
+						value = 10
+					}
+				}
+				tooltip = less_than_10_trpow
+			}
+		}
+
+		effect = {
+			add_stability = 1
+			add_country_modifier = {
+				name = "broken_tribes"
+				duration = 18250
+			}
+		}
+	}
+
+	roman_law = {
+		icon = balance_the_estates
+		position = 10
+		required_missions = {
+			reform_administration
+			break_tribes
+			roads_network
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			check_key = {
+				lhs = Prov_BUPow
+				value = 70
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 200
+				NOT = {
+					local_autonomy = 30
+				}
+			}
+		}
+
+		effect = {
+			add_stability = 1
+			add_country_modifier = {
+				name = "roman_law_modifier"
+				duration = -1
+			}
+		}
+	}
+}
+rom_economy3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ROM } 
+
+	develop_roma = {
+		icon = mission_temple
+		position = 2
+		required_missions = { p_p } 
+		provinces_to_highlight = { province_id = 2530 } 
+
+		trigger = {
+			2530 = {
+				owned_by = ROOT
+				HasBuildingOrBetter = {
+					b1 = urban_infrastructure_4
+					b2 = urban_infrastructure_5
+					b3 = urban_infrastructure_6
+					b4 = urban_infrastructure_7
+				}
+			}
+		}
+
+		effect = {
+			add_adm_power = 100
+			add_legitimacy_or_mil_power = {
+				amount = 10
+			}
+			add_stability = 1
+		}
+	}
+
+	crucial_reforms = {
+		icon = mission_spqr
+		position = 4
+		required_missions = {
+			cisalpine_border
+			roma_picenum
+			remove_guilds
+			sicily_mission
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			OR = {
+				custom_trigger_tooltip = {
+					tooltip = Rights_BGCom9HasGreater
+					Rights_BGCom9HasGreater = yes
+				}
+				custom_trigger_tooltip = {
+					tooltip = Rights_BUSer3HasGreater
+					Rights_BUSer3HasGreater = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = Rights_NOTen4HasGreater
+				Rights_NOTen4HasGreater = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = Privilege_NOProcessing1HasGreaterNOT
+				NOT = {
+					Privilege_HasGreater = {
+						Privilege = NOProcessing
+						Lvl = 1
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = Privilege_NOGame1HasGreaterNOT
+				NOT = {
+					Privilege_HasGreater = {
+						Privilege = NOGame
+						Lvl = 1
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = Privilege_NOForestry1HasGreaterNOT
+				NOT = {
+					Privilege_HasGreater = {
+						Privilege = NOForestry
+						Lvl = 1
+					}
+				}
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "onwards_to_greatness"
+				duration = 18250
+			}
+		}
+	}
+
+	roman_capitol = {
+		icon = spa_dominate_sevilla
+		position = 5
+		required_missions = { crucial_reforms } 
+		provinces_to_highlight = { province_id = 2530 } 
+
+		trigger = {
+			2530 = {
+				HasBuildingOrBetter = {
+					b1 = bureaucracy_2
+					b2 = bureaucracy_3
+					b3 = bureaucracy_4
+					b4 = bureaucracy_5
+					b5 = bureaucracy_6
+					b6 = bureaucracy_7
+				}
+			}
+		}
+
+		effect = {
+			add_stability = 1
+			add_country_modifier = {
+				name = "roman_capitol_modifier"
+				duration = 18250
+			}
+		}
+	}
+
+	roman_megapolis = {
+		icon = mission_divert_trade_from_bengal
+		position = 6
+		required_missions = { roman_capitol } 
+		provinces_to_highlight = { province_id = 2530 } 
+
+		trigger = {
+			2530 = {
+				owned_by = ROOT
+				HasBuildingOrBetter = {
+					b1 = urban_infrastructure_5
+					b2 = urban_infrastructure_6
+					b3 = urban_infrastructure_7
+				}
+				HasBuildingOrBetter = {
+					b1 = harbour_infrastructure_5
+					b2 = harbour_infrastructure_6
+					b3 = harbour_infrastructure_7
+					b4 = harbour_infrastructure_8
+				}
+				HasBuildingOrBetter = {
+					b1 = local_fortification_4
+					b2 = local_fortification_5
+					b3 = local_fortification_6
+					b4 = local_fortification_7
+				}
+				NOT = {
+					devastation = 1
+					local_autonomy = 10
+				}
+			}
+		}
+
+		effect = {
+			add_stability = 1
+			add_adm_power = 150
+			2530 = {
+				add_province_modifier = {
+					name = "roman_megapolis_modifier"
+					duration = -1
+				}
+			}
+		}
+	}
+
+	develop_sicily = {
+		icon = farmland
+		position = 5
+		required_missions = { roman_megapolis } 
+		provinces_to_highlight = { region = sicily_region } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = sicily_region
+				value = 5
+				HasBuildingOrBetter = {
+					b1 = rural_infrastructure_4
+					b2 = rural_infrastructure_5
+					b3 = rural_infrastructure_6
+					b4 = rural_infrastructure_7
+				}
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = sicily_region
+				value = 2
+				HasBuildingOrBetter = {
+					b1 = harbour_infrastructure_4
+					b2 = harbour_infrastructure_5
+					b3 = harbour_infrastructure_6
+					b4 = harbour_infrastructure_7
+				}
+			}
+		}
+
+		effect = {
+			sicily_region = {
+				limit = { 
+					OR = {
+						owned_by = ROOT
+						owner = {
+							is_subject_of = ROOT
+						}
+					}
+				} 
+				add_province_modifier = {
+					name = "developed_sicily"
+					duration = -1
+				}
+			}
+		}
+	}
+
+	naval_logistics = {
+		icon = mission_tradeport
+		position = 1
+		required_missions = { develop_sicily } 
+		provinces_to_highlight = { superregion = italy_superregion } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				NOT = { superregion = italy_superregion } 
+				value = 6
+				HasBuildingOrBetter = {
+					b1 = harbour_infrastructure_5
+					b2 = harbour_infrastructure_6
+					b3 = harbour_infrastructure_7
+				}
+			}
+			naval_forcelimit = 150
+			navy_size = 100
+		}
+
+		effect = {
+			add_navy_tradition = 25
+			add_country_modifier = {
+				name = "naval_logistics_modifier"
+				duration = -1
+			}
+		}
+	}
+
+	roads_network = {
+		icon = mission_royal_roads
+		position = 8
+		required_missions = { naval_logistics } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 20
+				HasBuildingOrBetter = {
+					b1 = highway_network
+					b2 = road_and_rail_network
+					b3 = extensive_rail_network
+					b4 = modern_highway_network
+				}
+			}
+		}
+
+		effect = {
+			add_stability = 1
+			add_country_modifier = {
+				name = "roads_network_modifier"
+				duration = -1
+			}
+		}
+	}
+
+	pax_romana = {
+		icon = a_roman_empire
+		position = 11
+		required_missions = {
+			mare_nostrum
+			roman_law
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			all_country = {
+					NOT = {
+						army_size = ROM
+					}
+				}  
+			NOT = { num_of_rebel_armies = 1 } 
+			all_owned_province = {
+				NOT = {
+					unrest = 2
+					devastation = 10
+				}
+			}
+			stability = 2
+			legitimacy_equivalent = 90
+			NOT = { corruption = 20 } 
+			NOT = {
+				any_subject_country = { 
+					liberty_desire = 40 
+				}  
+			} 
+			NOT = { num_of_loans = 1 } 
+			is_at_war = no
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "pax_romana_modifier"
+				duration = -1
+			}
+		}
+	}
+}
+rom_expansion = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ROM } 
+
+	etrurian_threat = {
+		icon = mission_etruscans
+		position = 2
+		required_missions = { prepare_military } 
+		provinces_to_highlight = {
+			OR = {
+				area = siena_area
+				province_id = 116
+			}
+		}
+
+		trigger = {
+			siena_area = {
+				type = all
+				owned_by = ROOT
+			}
+			OR = {
+				NOT = { exists = FIR } 
+				116 = { owned_by = ROOT } 
+			}
+		}
+
+		effect = {
+			add_army_tradition_or_mil_power = { amount = 20 }
+			add_country_modifier = {
+				name = "victory_over_etruria"
+				duration = 7300
+			}
+			1414 = { add_permanent_claim = ROOT }
+			2453 = { add_permanent_claim = ROOT }
+			3867 = { add_permanent_claim = ROOT }
+		}
+	}
+
+	cisalpine_border = {
+		icon = italy_map
+		position = 3
+		required_missions = { etrurian_threat } 
+		provinces_to_highlight = {
+			OR = {
+				area = tuscany_area
+				area = marche_area
+				province_id = 2453
+			}
+		}
+
+		trigger = {
+			tuscany_area = {
+				type = all
+				owned_by = ROOT
+			}
+			marche_area = {
+				type = all
+				owned_by = ROOT
+			}
+		}
+
+		effect = {
+			west_italy_region = { add_permanent_claim = ROOT } 
+			east_italy_region = { add_permanent_claim = ROOT } 
+			2453 = {
+				add_province_modifier = {
+					name = "cisalpine_border_modifier"
+					duration = 18250
+				}
+			}
+			115 = {
+				add_province_modifier = {
+					name = "cisalpine_border_modifier"
+					duration = 18250
+				}
+			}
+			116 = {
+				add_province_modifier = {
+					name = "cisalpine_border_modifier"
+					duration = 18250
+				}
+			}
+		}
+	}
+
+	alpine_bastion = {
+		icon = snow_mountain
+		position = 5
+		required_missions = { crucial_reforms } 
+		provinces_to_highlight = {
+			OR = {
+				region = west_italy_region
+				area = venetia_area
+				province_id = 68
+				province_id = 103
+				province_id = 102
+			}
+		}
+
+		trigger = {
+			west_italy_region = {
+				type = all
+				owned_by = ROOT
+			}
+			venetia_area = {
+				type = all
+				owned_by = ROOT
+			}
+			68 = {
+				HasBuildingOrBetter = {
+					b1 = local_fortification_1
+					b2 = local_fortification_2
+					b3 = local_fortification_3
+					b4 = local_fortification_4
+					b5 = local_fortification_5
+					b6 = local_fortification_6
+					b7 = local_fortification_7
+				}
+			}
+			103 = {
+				HasBuildingOrBetter = {
+					b1 = local_fortification_1
+					b2 = local_fortification_2
+					b3 = local_fortification_3
+					b4 = local_fortification_4
+					b5 = local_fortification_5
+					b6 = local_fortification_6
+					b7 = local_fortification_7
+				}
+			}
+			102 = {
+				HasBuildingOrBetter = {
+					b1 = local_fortification_1
+					b2 = local_fortification_2
+					b3 = local_fortification_3
+					b4 = local_fortification_4
+					b5 = local_fortification_5
+					b6 = local_fortification_6
+					b7 = local_fortification_7
+				}
+			}
+			1376 = {
+				HasBuildingOrBetter = {
+					b1 = local_fortification_1
+					b2 = local_fortification_2
+					b3 = local_fortification_3
+					b4 = local_fortification_4
+					b5 = local_fortification_5
+					b6 = local_fortification_6
+					b7 = local_fortification_7
+				}
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "safe_border"
+				duration = 18250
+			}
+			3377 = { add_permanent_claim = ROOT } 
+			200 = { add_permanent_claim = ROOT } 
+			2361 = { add_permanent_claim = ROOT } 
+			3861 = { add_permanent_claim = ROOT } 
+			aragon_region = { add_permanent_claim = ROOT } 
+		}
+	}
+
+	iberian_foothold = {
+		icon = mission_spain
+		position = 6
+		required_missions = { alpine_bastion } 
+		provinces_to_highlight = { superregion = iberia_superregion } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 10
+				superregion = iberia_superregion
+			}
+		}
+
+		effect = {
+			iberia_superregion = { add_permanent_claim = ROOT } 
+			1533 = { add_permanent_claim = ROOT } 
+			1534 = { add_permanent_claim = ROOT } 
+			2865 = { add_permanent_claim = ROOT } 
+			337 = { add_permanent_claim = ROOT } 
+			350 = { add_permanent_claim = ROOT } 
+			2863 = { add_permanent_claim = ROOT } 
+			340 = { add_permanent_claim = ROOT } 
+		}
+	}
+
+	lybian_coast = {
+		icon = mission_moroccan_ports
+		position = 7
+		required_missions = { iberian_foothold } 
+		provinces_to_highlight = { superregion = north_africa_superregion } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				superregion = north_africa_superregion
+				has_port = yes
+				HasBuildingOrBetter = {
+					b1 = harbour_infrastructure_1
+					b2 = harbour_infrastructure_2
+					b3 = harbour_infrastructure_3
+					b4 = harbour_infrastructure_4
+					b5 = harbour_infrastructure_5
+					b5 = harbour_infrastructure_5
+					b6 = harbour_infrastructure_6
+					b7 = harbour_infrastructure_7
+				}
+			}
+		}
+
+		effect = {
+			add_navy_tradition = 20
+			add_army_tradition_or_mil_power = { amount = 15 }
+			north_africa_superregion = { add_permanent_claim = ROOT } 
+			# every_owned_province = {
+			# 	limit = {
+			# 		superregion = north_africa_superregion
+			# 		has_port = yes
+			# 		HasBuildingOrBetter = {
+			# 			b1 = harbour_infrastructure_1
+			# 			b2 = harbour_infrastructure_2
+			# 			b3 = harbour_infrastructure_3
+			# 			b4 = harbour_infrastructure_4
+			# 			b5 = harbour_infrastructure_5
+			# 			b5 = harbour_infrastructure_5
+			# 			b6 = harbour_infrastructure_6
+			# 			b7 = harbour_infrastructure_7
+			# 		}
+			# 	}
+			# 	add_province_modifier = {
+			# 		name = "lybian_port"
+			# 		duration = 18250
+			# 	}
+			# }
+			random_owned_province = {
+				limit = {
+					superregion = north_africa_superregion
+				}
+				add_province_modifier = {
+					name = "lybian_port"
+					duration = 18250
+				}
+			}
+			random_owned_province = {
+				limit = {
+					superregion = north_africa_superregion
+				}
+				add_province_modifier = {
+					name = "lybian_port"
+					duration = 18250
+				}
+			}
+			random_owned_province = {
+				limit = {
+					superregion = north_africa_superregion
+				}
+				add_province_modifier = {
+					name = "lybian_port"
+					duration = 18250
+				}
+			}
+			random_owned_province = {
+				limit = {
+					superregion = north_africa_superregion
+				}
+				add_province_modifier = {
+					name = "lybian_port"
+					duration = 18250
+				}
+			}
+			random_owned_province = {
+				limit = {
+					superregion = north_africa_superregion
+				}
+				add_province_modifier = {
+					name = "lybian_port"
+					duration = 18250
+				}
+			}
+		}
+	}
+
+	destroy_carthage = {
+		icon = mission_rb_mediterranean_authority
+		position = 1
+		required_missions = { lybian_coast } 
+		provinces_to_highlight = { superregion = north_africa_superregion } 
+
+		trigger = {
+			NOT = { exists = HAF } 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 25
+				superregion = north_africa_superregion
+			}
+		}
+
+		effect = {
+			add_stability = 2
+			add_legitimacy_or_mil_power = {
+				amount = 25
+			}
+			add_war_exhaustion = -5
+			add_army_tradition = 25
+			add_country_modifier = {
+				name = "defeated_carthage"
+				duration = -1
+			}
+			egypt_region = { add_permanent_claim = ROOT } 
+		}
+	}
+
+	conquer_egypt = {
+		icon = mission_egypt_2
+		position = 1
+		required_missions = { destroy_carthage } 
+		provinces_to_highlight = { region = egypt_region } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 18
+				region = egypt_region
+			}
+		}
+
+		effect = {
+			add_army_tradition = 25
+			add_prestige_or_monarch_power = {
+				amount = 50
+			}
+			add_country_modifier = {
+				name = "egypt_secured"
+				duration = -1
+			}
+		}
+	}
+
+	mare_nostrum = {
+		icon = mission_mare_nostrum
+		position = 10
+		required_missions = {
+			conquer_egypt
+			babylonian_push
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = { 
+			all_country = { 
+				NOT = { 
+					navy_size = ROM } 
+				}  
+			} 
+
+		effect = {
+			add_country_modifier = {
+				name = "mare_nostrum_modifier"
+				duration = -1
+			}
+		}
+	}
+}
+rom_expansion2 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ROM } 
+
+	prepare_military = {
+		icon = mission_italy
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			has_leaders = {
+				value = 1
+				type = general
+				include_monarch = no
+				include_heir = no
+			}
+			army_professionalism = 0.15
+			has_reform = Pol_Military2
+			OR = {
+				max_manpower = 25
+				num_of_regiments_at_full_drill = 10
+				ai = yes
+			}
+			mil = 3
+			employed_advisor = {
+				category = MIL
+				skill = 1
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "prepared_military"
+				duration = 7300
+			}
+			central_italy_region = { add_permanent_claim = ROOT } 
+			naples_region = { add_permanent_claim = ROOT } 
+		}
+	}
+
+	hellenic_colonies = {
+		icon = mission_s_italy
+		position = 2
+		required_missions = { prepare_military } 
+		provinces_to_highlight = { region = naples_region } 
+
+		trigger = {
+			naples_region = {
+				type = all
+				owned_by = ROOT
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "defeated_hellenes"
+				duration = 7300
+			}
+			sicily_region = { add_permanent_claim = ROOT } 
+		}
+	}
+
+	sicily_mission = {
+		icon = arb_sicily
+		position = 3
+		required_missions = { hellenic_colonies } 
+		provinces_to_highlight = { region = sicily_region } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 6
+				region = sicily_region
+			}
+		}
+
+		effect = {
+			add_power_projection = {
+				type = mission_rewards_power_projection
+				amount = 30
+			}
+			add_army_tradition_or_mil_power = { amount = 20 }
+			add_historical_rival = HAF
+			hidden_effect = { HAF = { add_historical_rival = ROM }  } 
+		}
+	}
+
+	gaul_ports = {
+		icon = mission_gaul
+		position = 6
+		required_missions = { alpine_bastion } 
+		provinces_to_highlight = {
+			OR = {
+				province_id = 201
+				province_id = 3377
+				province_id = 200
+				province_id = 2361
+				province_id = 3861
+			}
+		}
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 2
+				OR = {
+					province_id = 201
+					province_id = 3377
+					province_id = 200
+					province_id = 2361
+					province_id = 3861
+				}
+			}
+		}
+
+		effect = {
+			add_army_tradition = 10
+			languedoc_region = { add_permanent_claim = ROOT } 
+			provence_region = { add_permanent_claim = ROOT } 
+			add_country_modifier = {
+				name = "control_gaul_trade"
+				duration = 18250
+			}
+		}
+	}
+
+	push_gauls = {
+		icon = mission_gaulish_army
+		position = 7
+		required_missions = { gaul_ports } 
+		provinces_to_highlight = { superregion = france_superregion } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 25
+				superregion = france_superregion
+			}
+		}
+
+		effect = {
+			france_superregion = { add_permanent_claim = ROOT } 
+			add_army_tradition = 25
+		}
+	}
+
+	roman_gaul = {
+		icon = centralize_france
+		position = 1
+		required_missions = { push_gauls } 
+		provinces_to_highlight = { superregion = france_superregion } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 60
+				superregion = france_superregion
+			}
+		}
+
+		effect = {
+			south_england_region = { add_permanent_claim = ROOT } 
+			north_england_region = { add_permanent_claim = ROOT } 
+			country_event = { id = roman_mission.1 } 
+		}
+	}
+
+	roman_britain = {
+		icon = mission_britannia
+		position = 1
+		required_missions = { roman_gaul } 
+		provinces_to_highlight = { superregion = british_isles_superregion } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 20
+				superregion = british_isles_superregion
+			}
+		}
+
+		effect = {
+			add_prestige_or_monarch_power = {
+				amount = 25
+			}
+			add_army_tradition = 25
+			british_isles_superregion = {
+				limit = {
+					owned_by = ROOT
+					base_production = 1
+				}
+				add_province_modifier = {
+					name = "developing_britain"
+					duration = 18250
+				}
+			}
+		}
+	}
+}
+rom_expansion3 = {
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ROM } 
+
+	navy_for_greece = {
+		icon = mission_ship
+		position = 5
+		required_missions = { crucial_reforms } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			has_num_flagships = 1
+			navy_size = 60
+		}
+
+		effect = {
+			greece_region = { add_permanent_claim = ROOT } 
+			add_navy_tradition = 20
+			add_country_modifier = {
+				name = "prepared_navy"
+				duration = 7300
+			}
+		}
+	}
+
+	roman_greece = {
+		icon = mission_greece
+		position = 6
+		required_missions = { navy_for_greece } 
+		provinces_to_highlight = { region = greece_region } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 15
+				region = greece_region
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "roman_greece_modifier"
+				duration = -1
+			}
+			balkan_superregion = { add_permanent_claim = ROOT } 
+		}
+	}
+
+	protect_greece = {
+		icon = mission_balkan_conquest
+		position = 7
+		required_missions = { roman_greece } 
+		provinces_to_highlight = { superregion = balkan_superregion } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 50
+				superregion = balkan_superregion
+			}
+		}
+
+		effect = {
+			add_army_tradition_or_mil_power = { amount = 20 }
+			add_stability = 1
+			add_prestige_or_monarch_power = {
+				amount = 25
+			}
+			anatolia_superregion = { add_permanent_claim = ROOT } 
+		}
+	}
+
+	anatolian_push = {
+		icon = mission_asia
+		position = 1
+		required_missions = { protect_greece } 
+		provinces_to_highlight = { superregion = anatolia_superregion } 
+
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 35
+				superregion = anatolia_superregion
+			}
+		}
+
+		effect = {
+			add_army_tradition_or_mil_power = { amount = 20 }
+			syria_region = { add_permanent_claim = ROOT } 
+			lower_mesopotamia_region = { add_permanent_claim = ROOT } 
+			upper_mesopotamia_region = { add_permanent_claim = ROOT } 
+		}
+	}
+
+	babylonian_push = {
+		icon = river_farm
+		position = 1
+		required_missions = { anatolian_push } 
+		provinces_to_highlight = { 
+			OR = {
+					region = syria_region
+					region = lower_mesopotamia_region
+					region = upper_mesopotamia_region
+				} 
+			}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 30
+				OR = {
+					region = syria_region
+					region = lower_mesopotamia_region
+					region = upper_mesopotamia_region
+				}
+			}
+		}
+
+		effect = {
+			add_prestige_or_monarch_power = {
+				amount = 50
+			}
+			add_legitimacy_or_mil_power = {
+				amount = 25
+			}
+			add_power_projection = {
+				type = mission_rewards_power_projection
+				amount = 25
+			}
+		}
+	}
+}

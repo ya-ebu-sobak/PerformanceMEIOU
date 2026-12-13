@@ -4,7 +4,7 @@ owner = GEO
 controller = GEO
 add_core = GEO
 
-capital = "Artaani"
+#capital = "Artaani"
 trade_goods = wool
 culture = kartvelian
 religion = khabzeism
@@ -20,6 +20,9 @@ set_key = { lhs = Infra_Pathing value = 1 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -31,6 +34,7 @@ discovered_by = ottoman
     add_province_triggered_modifier = land2x
 	set_key = { lhs = starting_urban_pop_1350 value = 2.500 }
 	set_key = { lhs = pop_level value = 3 }
+	set_key = { lhs = NM_Ratio value = 60.000 }
 }
 #1444.1.1 = {
 #	add_core = SMT

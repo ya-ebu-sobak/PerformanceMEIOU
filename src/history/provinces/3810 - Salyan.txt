@@ -4,7 +4,7 @@ owner = SHI
 controller = SHI
 add_core = SHI
 
-capital = "Salyan"
+#capital = "Salyan"
 trade_goods = wool
 culture = albanian
 religion = khabzeism
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 set_key = { lhs = Infra_Pathing value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -31,16 +34,15 @@ discovered_by = ottoman
 
 200.1.1 = {
     add_province_triggered_modifier = land2x
-	set_key = { lhs = NM_Ratio value = 5.000 }
 	set_key = { lhs = Prov_TRPow value = 15.000 }
 }
 450.1.1 = {
-	set_key = { lhs = starting_urban_pop_1350 value = 2.500 }
 	# Features
 	set_key = { lhs = TN_River value = 109 }
 	set_province_flag = TN_RiverJoint
 	set_key = { lhs = pop_level value = 3.5 }
 	set_province_flag = TN_NorthernSilk
+	set_key = { lhs = NM_Ratio value = 60.000 }
 }
 #1444.1.1 = {
 #	remove_core = JAI

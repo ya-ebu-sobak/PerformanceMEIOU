@@ -5,7 +5,7 @@ controller = KAR
 add_core = KAR
 add_core = KAR
 
-capital = "Aksaray"
+#capital = "Aksaray"
 trade_goods = wheat
 culture = kappadokian
 religion = zoroastrian
@@ -21,6 +21,9 @@ is_city = yes
 set_key = { lhs = Infra_Pathing value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

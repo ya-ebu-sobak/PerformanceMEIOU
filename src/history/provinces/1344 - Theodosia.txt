@@ -1,10 +1,10 @@
 # 1344 - Theodosia
 
-owner = THD
-controller = THD
-add_core = THD
+owner = BSP
+controller = BSP
+add_core = BSP
 
-capital = "Caffa"
+#capital = "Caffa"
 trade_goods = fish # silk
 culture = cimmerian_greek
 religion = lollard
@@ -12,7 +12,7 @@ religion = lollard
 hre = no
 
 base_tax = 3
-base_production = 0
+base_production = 1
 base_manpower = 1
 
 is_city = yes
@@ -27,6 +27,9 @@ fort_14th = yes
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -42,36 +45,31 @@ discovered_by = ottoman
 	# Features
 	set_province_flag = TN_Harbour_Minor
 	set_province_flag = TN_Natural_Minor
-	set_key = { lhs = pop_level value = 6 }
-	set_key = { lhs = starting_urban_pop_1350 value = 8.732 }
-	set_province_flag = ITA_trading_post
+	set_key = { lhs = pop_level value = 4 }
+	set_key = { lhs = starting_urban_pop_1350 value = 34.732 }
 	set_province_flag = TN_RiverJump
 }
 500.1.1 = {
-	add_permanent_province_modifier = {
-		name = urban_goods_silk
-		duration = -1
-	}
 	add_permanent_province_modifier = {
 		name = urban_goods_steel
 		duration = -1
 	}
 }
 1356.1.1 = {
-	add_core = THD
+	add_core = BSP
 }
 #1444.1.1 = {
 #	#add_claim = TUR
 #	remove_core = BYZ
 #}
 #1475.1.1 = {
-#	owner = THD
-#	controller = THD
-#	add_core = THD
+#	owner = BSP
+#	controller = BSP
+#	add_core = BSP
 #	remove_core = GEN
 #	culture = turkish
 #	religion = sunni
-#	rename_capital = "Keffe"
+#	rename_#capital = "Keffe"
 #	change_province_name = "Keffe"
 #} # Seized by Gedik Ahmet Pasha
 #1501.1.1 = {
@@ -79,12 +77,12 @@ discovered_by = ottoman
 #	base_production = 0
 #}
 #1774.7.21 = {
-#	owner = THD
-#	controller = THD
-#	add_core = THD
+#	owner = BSP
+#	controller = BSP
+#	add_core = BSP
 #	remove_core = CRI
 #} # Treaty of Kuchuk-Kainarji
 #1783.1.1 = {
-#	owner = THD
-#	controller = THD
+#	owner = BSP
+#	controller = BSP
 #} # Annexed by Catherine II

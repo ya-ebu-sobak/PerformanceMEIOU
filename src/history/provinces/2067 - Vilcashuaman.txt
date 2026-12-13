@@ -4,7 +4,7 @@ owner = AYA
 controller = AYA
 add_core = AYA
 
-capital = "Vilcashuaman"
+#capital = "Vilcashuaman"
 trade_goods = maize
 culture = chanka
 religion = inti

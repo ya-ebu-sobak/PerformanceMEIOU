@@ -1,0 +1,512 @@
+namespace = femas
+
+country_event = {
+	id = femas.1 # acquiring new trade posts after conquering 202
+	title = femas.1.t
+	desc = femas.1.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = massalia
+		owns = 202
+	}
+
+	option = {
+		236 = { # London
+			ROOT = {
+				set_key = { lhs = Tmp_5 which = ID_Tag }
+				PREV = {
+					set_key = { lhs = Tmp_5 which = PREV }
+					set_key = { lhs = Tmp_6 value = 15 }
+					Post_CreateSlim = { IDVar=Tmp_5 InfluenceVar=Tmp_6 } 
+					Post_CreateAfter = yes 
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = femas.2 # unification of the node, monopolisation
+	title = femas.2.t
+	desc = femas.2.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = massalia
+		owns = 197
+		owns = 201
+		owns = 3861
+		owns = 2361
+		owns = 200
+		owns = 3377
+	}
+
+	option = { # develop massalia at their expense
+		201 = {
+			add_province_modifier = {
+				name = developing_massalia
+				duration = -1
+			}
+		}
+		every_owned_province = {
+			limit = {
+				OR = {
+					province_id = 197
+					province_id = 3861
+					province_id = 2361
+					province_id = 200
+					province_id = 3377
+				}
+			}
+			add_province_modifier = {
+				name = exploited_by_massalia
+				duration = -1
+			}
+		}
+		add_adm_power = -100
+	}
+
+	option = { # develop all cities
+		every_owned_province = {
+			limit = {
+				OR = {
+					province_id = 197
+					province_id = 3861
+					province_id = 2361
+					province_id = 200
+					province_id = 3377
+				}
+				check_key = { lhs = RE_Total value = 0.001 }
+			}
+			add_province_modifier = {
+				name = massalian_cities
+				duration = -1
+			}
+		}
+		add_adm_power = -250
+	}
+
+	option = { # make them our rural base
+		every_owned_province = {
+			limit = {
+				OR = {
+					province_id = 197
+					province_id = 3861
+					province_id = 2361
+					province_id = 200
+					province_id = 3377
+				}
+			}
+			add_province_modifier = {
+				name = rural_base
+				duration = -1
+			}
+		}
+		add_adm_power = -50
+	}
+
+	option = { # we should manage it carefully
+		add_country_modifier = {
+			name = monopolised_gaul_trade
+			duration = -1
+		}
+		add_adm_power = 25
+		add_dip_power = 25
+		Stab_Add50Percent = yes
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=20 }
+	}
+}
+
+country_event = {
+	id = femas.3 # recognize the sphere of influence of carthage
+	title = femas.2.t
+	desc = femas.2.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = massalia
+		owns = 201
+		any_country = {
+			has_country_flag = carthage
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 20
+				superregion = iberia_superregion
+			}
+			owns = 341
+			NOT = {
+				war_with = ROOT
+			}
+		}
+	}
+
+	immediate = {
+		every_country = {
+			limit = {
+				has_country_flag = carthage
+			}
+			save_event_target_as = carthage_target
+		}
+	}
+
+	option = { # recognize their dominion over iberia and mediterranean islands
+		every_province = {
+			limit = {
+				OR = {
+					superregion = iberia_superregion
+					area = corsica_sardinia_area
+					owner = { has_country_flag = carthage }
+					owner = { overlord = { has_country_flag = carthage } }
+				}
+			}
+			remove_claim = ROOT
+		}
+		every_province = {
+			limit = {
+				owned_by = ROOT
+				OR = {
+					superregion = iberia_superregion
+					area = corsica_sardinia_area
+				}
+			}
+			add_core = event_target:carthage_target
+			remove_core = ROOT
+			cede_province = event_target:carthage_target
+		}
+		add_dip_power = 150
+		add_prestige = -20
+		add_opinion = {
+			who = event_target:carthage_target
+			modifier = recognized_dominion
+		}
+		reverse_add_opinion = {
+			who = event_target:carthage_target
+			modifier = recognized_dominion
+		}
+		event_target:carthage_target = {
+			country_event = {
+				id = fehaf.4
+				days = 10
+			}
+		}
+	}
+
+	option = { # make formal promises, but be vague. just so it doesnt hurt trade
+		add_dip_power = 25
+		add_prestige = 5
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=10 }
+	}
+
+	option = { # publicly denounce their claims over western mediterranean
+		add_mil_power = 50
+		add_prestige = 25
+		event_target:carthage_target = {
+			add_opinion = {
+				who = ROOT
+				modifier = insulted
+			}
+		}
+		every_country = {
+			limit = {
+				is_enemy = event_target:carthage_target
+			}
+			add_opinion = {
+				who = ROOT
+				modifier = approves
+			}
+		}
+		event_target:carthage_target = {
+			country_event = {
+				id = fehaf.5
+				days = 10
+			}
+		}
+	}
+}
+
+country_event = {
+	id = femas.4 # recognize the sphere of influence of rome
+	title = femas.2.t
+	desc = femas.2.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		every_country = {
+			limit = {
+				has_country_flag = rome
+			}
+			save_event_target_as = rome_target
+		}
+	}
+
+	option = { # recognize their dominion over italia
+		every_province = {
+			limit = {
+				OR = {
+					superregion = italy_superregion
+					owner = { has_country_flag = rome }
+					owner = { overlord = { has_country_flag = rome } }
+				}
+			}
+			remove_claim = ROOT
+		}
+		every_province = {
+			limit = {
+				owned_by = ROOT
+				superregion = italy_superregion
+			}
+			add_core = event_target:rome_target
+			remove_core = ROOT
+			cede_province = event_target:rome_target
+		}
+		add_dip_power = 150
+		add_prestige = -20
+		add_opinion = {
+			who = event_target:rome_target
+			modifier = recognized_dominion
+		}
+		reverse_add_opinion = {
+			who = event_target:rome_target
+			modifier = recognized_dominion
+		}
+		event_target:rome_target = {
+			country_event = {
+				id = fe_rom.12
+				days = 10
+			}
+		}
+	}
+
+	option = { # make formal promises, but be vague. just so it doesnt hurt trade
+		add_dip_power = 25
+		add_prestige = 5
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=10 }
+	}
+
+	option = { # publicly denounce their claims over western mediterranean
+		add_mil_power = 50
+		add_prestige = 25
+		event_target:rome_target = {
+			add_opinion = {
+				who = ROOT
+				modifier = insulted
+			}
+		}
+		every_country = {
+			limit = {
+				is_enemy = event_target:rome_target
+			}
+			add_opinion = {
+				who = ROOT
+				modifier = approves
+			}
+		}
+		event_target:rome_target = {
+			country_event = {
+				id = fe_rom.13
+				days = 10
+			}
+		}
+	}
+}
+
+country_event = {
+	id = femas.5 # lost the monopoly of the gaul trade
+	title = femas.2.t
+	desc = femas.2.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_modifier = monopolised_gaul_trade
+		NOT = {
+			OR = {
+				owns = 3861
+				owns = 3377
+			}
+		}
+	}
+
+	option = {
+		remove_country_modifier = monopolised_gaul_trade
+		add_prestige = -15
+		add_republican_tradition = -10
+		add_legitimacy = -10
+		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=BG Amount=-20 }
+	}
+}
+
+country_event = {
+	id = femas.6 # river communication - 201, 976, 192
+	title = femas.6.t
+	desc = femas.6.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = massalia
+		owns = 201
+		owns = 976
+		owns = 192
+	}
+
+	option = { # invest into harbours
+		add_adm_power = -100
+		976 = {
+			add_province_modifier = {
+				name = river_communications
+				duration = 18250
+			}
+		}
+		192 = {
+			add_province_modifier = {
+				name = river_communications
+				duration = 18250
+			}
+		}
+	}
+
+	option = { # we need to improve our communications everywhere
+		add_adm_power = -250
+		add_country_modifier = {
+			name = infrastructure_projects
+			duration = 18250
+		}
+	}
+}
+
+country_event = {
+	id = femas.7 # reaching Fretum Gallicum - owns either 4008, 168, 167 or 63
+	title = femas.7.t
+	desc = femas.7.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+	major = yes
+
+	trigger = {
+		has_country_flag = massalia
+		OR = {
+			owns = 4008
+			owns = 168
+			owns = 167
+			owns = 63
+		}
+	}
+
+	option = {
+		name = femas.7.a # from meditterannean(needs greek name in loc) to fretum gallicum(also greek name), savages bow to us
+		add_stability = 1
+		add_republican_tradition = 15
+		add_legitimacy = 15
+	}
+}
+
+country_event = {
+	id = femas.8 # rome and carthage are rivals, who should we support
+	title = femas.8.t
+	desc = femas.8.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+
+}
+
+country_event = {
+	id = femas.9 # tribes are unhappy about our expansion
+	title = femas.9.t
+	desc = femas.9.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+}
+
+country_event = {
+	id = femas.10 # dealing with conquered tribes
+	title = femas.10.t
+	desc = femas.10.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		num_of_owned_provinces_with = {
+			value = 10
+			OR = {
+				superregion = france_superregion
+				superregion = iberia_superregion
+			}
+		}
+		has_country_flag = massalia
+	}
+
+	
+	option = {# focus on removing tribal power
+		every_owned_province = {
+			limit = {
+				NOT = {
+					province_id = 201
+				}
+				OR = {
+					superregion = france_superregion
+					superregion = iberia_superregion
+				}
+			}
+			add_province_modifier = {
+				name = remove_tribes
+				duration = 36500
+			}
+		}
+	}
+	option = {# focus on hellenising them
+		every_owned_province = {
+			limit = {
+				NOT = {
+					province_id = 201
+				}
+				OR = {
+					superregion = france_superregion
+					superregion = iberia_superregion
+				}
+			}
+			add_province_modifier = {
+				name = hellenising_efforts
+				duration = 36500
+			}
+		}
+	}
+	option = {# exploit local resources
+		every_owned_province = {
+			limit = {
+				NOT = {
+					province_id = 201
+				}
+				OR = {
+					superregion = france_superregion
+					superregion = iberia_superregion
+				}
+			}
+			add_province_modifier = {
+				name = resource_development
+				duration = 36500
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = femas.11 # build up 196 or 3373 to reach Mare Cantabricum
+	title = femas.11.t
+	desc = femas.11.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+}
+
+country_event = {
+	id = femas.11 # after 196 and 3373 are ready, develop 176 as the main port of mare cantabricum
+	title = femas.11.t
+	desc = femas.11.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+}

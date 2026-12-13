@@ -4,7 +4,7 @@ owner = BLU
 controller = BLU
 add_core = BLU
 
-capital = "Otyrar"
+#capital = "Otyrar"
 trade_goods = wool
 culture = east_scythian
 religion = tengri_pagan
@@ -51,7 +51,7 @@ discovered_by = ottoman
 #	culture = uzbehk
 #	add_core = SHY
 #	remove_core = TIM
-#	capital = "Shavgar"
+#	#capital = "Shavgar"
 #}
 ##1465.1.1 = {
 ##	owner = KZH

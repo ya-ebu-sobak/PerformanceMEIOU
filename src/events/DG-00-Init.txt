@@ -27,22 +27,81 @@ country_event = {
 				trigger_switch = {
 					on_trigger = religion_group
 					muslim = {
-						MN_StartUpProv = {
-											rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
+						if = {
+							limit = {
+								culture = phoenician
+								owner = {
+									religion = lollard
+								}
+							}
+							MN_StartUpProv = {
+										rural0 = 0.90 urban0 = 0.50 notables0 = 0.20
+								religion1 = 06  rural1 = 0.10 urban1 = 0.10 notables1 = 0.80
+							}
+						}
+						else_if = {
+							limit = {
+								religion = shiite
+								owner = {
+									religion = sunni
+								}
+							}
+							MN_StartUpProv = {
+										rural0 = 0.90 urban0 = 0.50 notables0 = 0.20
+								religion1 = 15  rural1 = 0.10 urban1 = 0.50 notables1 = 0.80
+							}
+						}
+						else = {
+							MN_StartUpProv = {
+								rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
+							}
 						}
 					}
-					celtic = {
+					christian = {
+						if = {
+							limit = {
+								NOT = {
+									religion = lollard
+								}
+								owner = {
+									religion = lollard
+								}
+							}
+							MN_StartUpProv = {
+												rural0 = 0.90 urban0 = 0.50 notables0 = 0.20
+								religion1 = 06  rural1 = 0.10 urban1 = 0.50 notables1 = 0.80
+							}
+						}
+						else_if = {
+							limit = {
+								culture = phoenician
+								owner = {
+									religion = lollard
+								}
+							}
+							MN_StartUpProv = {
+												rural0 = 0.90 urban0 = 0.50 notables0 = 0.20
+								religion1 = 06  rural1 = 0.10 urban1 = 0.50 notables1 = 0.80
+							}
+						}
+						else = {
+							MN_StartUpProv = {
+								rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
+							}
+						}
+					}
+					buddhism = {
 						if = {
 							limit = {
 								owner = { 
 									religion = vajrayana
-									}
-								}
-								MN_StartUpProv = {
-													rural0 = 0.90 urban0 = 0.90 notables0 = 0.20
-									religion1 = 22  rural1 = 0.10 urban1 = 0.10 notables1 = 0.80
 								}
 							}
+							MN_StartUpProv = {
+												rural0 = 0.90 urban0 = 0.90 notables0 = 0.20
+								religion1 = 22  rural1 = 0.10 urban1 = 0.10 notables1 = 0.80
+							}
+						}
 						else_if = {
 							limit = {
 								owner = { 
@@ -50,39 +109,95 @@ country_event = {
 									}
 								}
 								MN_StartUpProv = {
-													rural0 = 0.90 urban0 = 0.90 notables0 = 0.20
-									religion1 = 23  rural1 = 0.10 urban1 = 0.10 notables1 = 0.80
+												rural0 = 0.90 urban0 = 0.90 notables0 = 0.20
+								religion1 = 23  rural1 = 0.10 urban1 = 0.10 notables1 = 0.80
+							}
+						}
+						else_if = {
+							limit = {
+								religion = theravada
+								owner = {
+									religion = sunni
 								}
 							}
+							MN_StartUpProv = {
+										rural0 = 0.90 urban0 = 0.50 notables0 = 0.20
+								religion1 = 15  rural1 = 0.10 urban1 = 0.75 notables1 = 0.80
+							}
+						}
 						else = {
 							MN_StartUpProv = {
-												rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
+									rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
 							}
 						}
 					}
 					zro_group = {
 						if = {
 							limit = {
+								NOT = {
+									religion = lollard
+								}
 								owner = { 
 									religion = lollard
-									}
-								}
-								MN_StartUpProv = {
-													rural0 = 0.90 urban0 = 0.90 notables0 = 0.20
-									religion1 = 06  rural1 = 0.10 urban1 = 0.10 notables1 = 0.80
 								}
 							}
+							MN_StartUpProv = {
+												rural0 = 0.90 urban0 = 0.90 notables0 = 0.20
+								religion1 = 06  rural1 = 0.10 urban1 = 0.10 notables1 = 0.80
+							}
+						}
 						else_if = {
 							limit = {
+								NOT = {
+									religion = theravada
+								}
 								owner = { 
 									religion = theravada
-									}
-								}
-								MN_StartUpProv = {
-													rural0 = 0.90 urban0 = 0.90 notables0 = 0.20
-									religion1 = 21  rural1 = 0.10 urban1 = 0.10 notables1 = 0.80
 								}
 							}
+							MN_StartUpProv = {
+												rural0 = 0.90 urban0 = 0.90 notables0 = 0.20
+								religion1 = 21  rural1 = 0.10 urban1 = 0.10 notables1 = 0.80
+							}
+						}
+						else = {
+							MN_StartUpProv = {
+								rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
+							}
+						}
+					}
+					jewish_group = {
+						if = {
+							limit = {
+								owner = {
+									NOT = {
+										religion = jewish
+									}
+								}
+								NOT = {
+									region = syria_region
+								}
+							}
+							MN_StartUpProv = {
+												rural0 = 0.60 urban0 = 0.60 notables0 = 0.10
+								religion1 = 06  rural1 = 0.10 urban1 = 0.10 notables1 = 0.80
+								religion2 = 30  rural2 = 0.30 urban2 = 0.20 notables2 = 0.10
+							}
+						}
+						if = {
+							limit = {
+								owner = {
+									NOT = {
+										religion = jewish
+									}
+								}
+								region = syria_region
+							}
+							MN_StartUpProv = {
+												rural0 = 0.90 urban0 = 0.90 notables0 = 0.10
+								religion1 = 06  rural1 = 0.10 urban1 = 0.10 notables1 = 0.90
+							}
+						}
 						else = {
 							MN_StartUpProv = {
 											rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
@@ -105,8 +220,50 @@ country_event = {
 						}
 					}
 					mesoamerican_pagan = {
-						MN_StartUpProv = {
-											rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
+						if = {
+							limit = { OR = { area = tabasco_area area = chiapas_area } }
+							if = {
+								limit = { religion = nahuatl }
+								MN_StartUpProv = {
+													rural0 = 0.70 urban0 = 0.85 notables0 = 0.95
+									religion1 = 36  rural1 = 0.30 urban1 = 0.15 notables1 = 0.05
+								}
+							}
+							else_if = {
+								limit = { religion = mayan }
+								MN_StartUpProv = {
+													rural0 = 0.70 urban0 = 0.85 notables0 = 0.95
+									religion1 = 34  rural1 = 0.30 urban1 = 0.15 notables1 = 0.05
+								}
+							}
+							else = {
+								MN_StartUpProv = {
+													rural0 = 0.70 urban0 = 0.80 notables0 = 0.90
+									religion1 = 34  rural1 = 0.15 urban1 = 0.10 notables1 = 0.05
+									religion2 = 36  rural2 = 0.15 urban2 = 0.10 notables2 = 0.05
+								}
+							}
+						}
+						else = {
+							if = {
+								limit = { religion = nahuatl }
+								MN_StartUpProv = {
+													rural0 = 0.85 urban0 = 0.90 notables0 = 0.95
+									religion1 = 35  rural1 = 0.15 urban1 = 0.10 notables1 = 0.05
+								}
+							}
+							else_if = {
+								limit = { religion = mayan }
+								MN_StartUpProv = {
+													rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
+								}
+							}
+							else = {
+								MN_StartUpProv = {
+													rural0 = 0.85 urban0 = 0.90 notables0 = 0.95
+									religion1 = 34  rural1 = 0.15 urban1 = 0.10 notables1 = 0.05
+								}
+							}
 						}
 					}
 					andean_pagan = {
@@ -119,7 +276,17 @@ country_event = {
 											rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
 						}
 					}
-					pantheism = {
+					european_pagan = {
+						MN_StartUpProv = {
+											rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
+						}
+					}
+					new_world_pagan = {
+						MN_StartUpProv = {
+											rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
+						}
+					}
+					east_asia_pagan = {
 						MN_StartUpProv = {
 											rural0 = 1.00 urban0 = 1.00 notables0 = 1.00
 						}
@@ -209,7 +376,7 @@ country_event = {
 				set_key = { lhs = aspect_25 value = 4 }
 			}
 			else = {
-				set_key = { lhs = aspect_25 value = 5 }
+				set_key = { lhs = aspect_25 value = 6 }
 			}
 		}
 		#The Legendary Great Fires of Zoroastrianism
@@ -508,7 +675,7 @@ country_event = {
 					#Zoroastrian = {}			# 30
 					#Yazidi = {}				# 31
 					#Jewish = {}				# 32
-					#Samaritan = {}				# 33
+					#Samaritan = {}				# 33 # babylonian
 					#Nahuatl = {}				# 34
 					#Cocijo = {}				# 35
 					#Mayan = {}					# 36
@@ -592,20 +759,7 @@ country_event = {
 		name = "no_localisation"
 		trigger_switch = {
 			on_trigger = religion
-			catholic = {				# 01
-				every_owned_province = {
-					trigger_switch = {
-						on_trigger = has_province_flag
-						catholic_archbishopric = {
-							if = {
-								limit = {
-									NOT = { has_province_modifier = catholic_archbishopric }
-								}
-								add_province_modifier = { name = catholic_archbishopric duration = -1 hidden = yes }
-							}
-						}
-					}
-				}
+			catholic = {			
 			}
 			protestant = {				# 02
 			}
@@ -802,116 +956,116 @@ country_event = {
 }
 
 #Printing Press Spawns 
-province_event = {
-	id = POP_DG.101
-	title = "AI_Event"
-	desc = "AI_Event"
-	picture = INVENTION_eventPicture
+# province_event = {
+# 	id = POP_DG.101
+# 	title = "AI_Event"
+# 	desc = "AI_Event"
+# 	picture = INVENTION_eventPicture
 	
-	hidden = yes
-	fire_only_once = yes
+# 	hidden = yes
+# 	fire_only_once = yes
 	
-	trigger = {
-		religion_group = christian
-		owner = { adm_tech = 25 religion_group = christian }
-		Banking = 100 
-		NOT = { has_global_flag = printing_press_g }
-		check_key = { lhs = Infra_Amenities value =  2}
-		is_capital = yes
-	}
+# 	trigger = {
+# 		religion_group = christian
+# 		owner = { adm_tech = 25 religion_group = christian }
+# 		Banking = 100 
+# 		NOT = { has_global_flag = printing_press_g }
+# 		check_key = { lhs = Infra_Amenities value =  2}
+# 		is_capital = yes
+# 	}
 	
-	mean_time_to_happen = {
-		years = 1
-	}
+# 	mean_time_to_happen = {
+# 		years = 1
+# 	}
 	
-	immediate = {
-		owner = {
-			set_global_flag = printing_press_g
-			set_country_flag = printing_press_c
-			add_reform_desire = 0.0005
-		}
-		set_province_flag = printing_press_p
-		if = {
-			limit = { OR = { superregion = germany_superregion superregion = scandinavian_superregion } }
-			save_global_event_target_as = ger_printing_press
-			set_global_flag = DG_German_Printing_Press
-		}
-		else_if = {
-			limit = { superregion = france_superregion }
-			save_global_event_target_as = fra_printing_press
-			set_global_flag = DG_French_Printing_Press
-		}
-		else_if = {
-			limit = { superregion = iberia_superregion }
-			save_global_event_target_as = ibe_printing_press
-			set_global_flag = DG_Iberian_Printing_Press
-		}
-		else_if = {
-			limit = { superregion = italy_superregion }
-			save_global_event_target_as = ita_printing_press
-			set_global_flag = DG_Italian_Printing_Press
-		}
-		else_if = {
-			limit = { superregion = british_isles_superregion }
-			save_global_event_target_as = eng_printing_press
-			set_global_flag = DG_English_Printing_Press
-		}
-		PAP = {
-			export_to_variable = { which = printing_press_year value = trigger_value:is_year }
-		}
-		#log = "Spreading of Printing Press Initiated in [GetYear]"
-	}
+# 	immediate = {
+# 		owner = {
+# 			set_global_flag = printing_press_g
+# 			set_country_flag = printing_press_c
+# 			add_reform_desire = 0.0005
+# 		}
+# 		set_province_flag = printing_press_p
+# 		if = {
+# 			limit = { OR = { superregion = germany_superregion superregion = scandinavian_superregion } }
+# 			save_global_event_target_as = ger_printing_press
+# 			set_global_flag = DG_German_Printing_Press
+# 		}
+# 		else_if = {
+# 			limit = { superregion = france_superregion }
+# 			save_global_event_target_as = fra_printing_press
+# 			set_global_flag = DG_French_Printing_Press
+# 		}
+# 		else_if = {
+# 			limit = { superregion = iberia_superregion }
+# 			save_global_event_target_as = ibe_printing_press
+# 			set_global_flag = DG_Iberian_Printing_Press
+# 		}
+# 		else_if = {
+# 			limit = { superregion = italy_superregion }
+# 			save_global_event_target_as = ita_printing_press
+# 			set_global_flag = DG_Italian_Printing_Press
+# 		}
+# 		else_if = {
+# 			limit = { superregion = british_isles_superregion }
+# 			save_global_event_target_as = eng_printing_press
+# 			set_global_flag = DG_English_Printing_Press
+# 		}
+# 		PAP = {
+# 			export_to_variable = { which = printing_press_year value = trigger_value:is_year }
+# 		}
+# 		#log = "Spreading of Printing Press Initiated in [GetYear]"
+# 	}
 	
-	option = {
-		province_event = { id = POP_DG.102 days =  1}
-	}
-}
+# 	option = {
+# 		province_event = { id = POP_DG.102 days =  1}
+# 	}
+# }
 
-province_event = {
-	id = POP_DG.102
-	title = "POP_DG.101.title"
-	desc = {
-		trigger = { has_global_flag = DG_German_Printing_Press }
-		desc = "POP_DG.101.dger"
-	}
-	desc = {
-		trigger = { has_global_flag = DG_French_Printing_Press }
-		desc = "POP_DG.101.dfra"
-	}
-	desc = {
-		trigger = { has_global_flag = DG_Iberian_Printing_Press }
-		desc = "POP_DG.101.dibe"
-	}
-	desc = {
-		trigger = { has_global_flag = DG_Italian_Printing_Press }
-		desc = "POP_DG.101.dita"
-	}
-	desc = {
-		trigger = { has_global_flag = DG_English_Printing_Press }
-		desc = "POP_DG.101.deng"
-	}
-	picture = INVENTION_eventPicture
+# province_event = {
+# 	id = POP_DG.102
+# 	title = "POP_DG.101.title"
+# 	desc = {
+# 		trigger = { has_global_flag = DG_German_Printing_Press }
+# 		desc = "POP_DG.101.dger"
+# 	}
+# 	desc = {
+# 		trigger = { has_global_flag = DG_French_Printing_Press }
+# 		desc = "POP_DG.101.dfra"
+# 	}
+# 	desc = {
+# 		trigger = { has_global_flag = DG_Iberian_Printing_Press }
+# 		desc = "POP_DG.101.dibe"
+# 	}
+# 	desc = {
+# 		trigger = { has_global_flag = DG_Italian_Printing_Press }
+# 		desc = "POP_DG.101.dita"
+# 	}
+# 	desc = {
+# 		trigger = { has_global_flag = DG_English_Printing_Press }
+# 		desc = "POP_DG.101.deng"
+# 	}
+# 	picture = INVENTION_eventPicture
 	
-	fire_only_once = yes
-	is_triggered_only = yes
+# 	fire_only_once = yes
+# 	is_triggered_only = yes
 	
-	option = {
-		name = "POP_DG.101.opta"
-		#add_years_of_income = -0.1
-		owner = { add_adm_power = 50 }
-		owner = { add_dip_power = 50 }
-		owner = { add_mil_power = 50 }
-	}
+# 	option = {
+# 		name = "POP_DG.101.opta"
+# 		#add_years_of_income = -0.1
+# 		owner = { add_adm_power = 50 }
+# 		owner = { add_dip_power = 50 }
+# 		owner = { add_mil_power = 50 }
+# 	}
 	
-	option = {
-		name = "POP_DG.101.optb"
-		owner = { Stab_Add50Percent = yes }
-	}
+# 	option = {
+# 		name = "POP_DG.101.optb"
+# 		owner = { Stab_Add50Percent = yes }
+# 	}
 	
-	after = {
-		province_event = { id = POP_DG.103 days = 27 random = 10 }
-	}
-}
+# 	after = {
+# 		province_event = { id = POP_DG.103 days = 27 random = 10 }
+# 	}
+# }
 
 province_event = {
 	id = POP_DG.103
@@ -1030,230 +1184,230 @@ province_event = {
 	}
 }
 	
-country_event = {
-	id = POP_DG.104
-	title = "POP_DG.103.title"
-	desc = {
-		trigger = { has_global_flag = DG_German_Printing_Press }
-		desc = "POP_DG.103.dger"
-	}
-	desc = {
-		trigger = { has_global_flag = DG_French_Printing_Press }
-		desc = "POP_DG.103.dfra"
-	}
-	desc = {
-		trigger = { has_global_flag = DG_Iberian_Printing_Press }
-		desc = "POP_DG.103.dibe"
-	}
-	desc = {
-		trigger = { has_global_flag = DG_Italian_Printing_Press }
-		desc = "POP_DG.103.dita"
-	}
-	desc = {
-		trigger = { has_global_flag = DG_English_Printing_Press }
-		desc = "POP_DG.103.deng"
-	}
-	picture = INVENTION_eventPicture
+# country_event = {
+# 	id = POP_DG.104
+# 	title = "POP_DG.103.title"
+# 	desc = {
+# 		trigger = { has_global_flag = DG_German_Printing_Press }
+# 		desc = "POP_DG.103.dger"
+# 	}
+# 	desc = {
+# 		trigger = { has_global_flag = DG_French_Printing_Press }
+# 		desc = "POP_DG.103.dfra"
+# 	}
+# 	desc = {
+# 		trigger = { has_global_flag = DG_Iberian_Printing_Press }
+# 		desc = "POP_DG.103.dibe"
+# 	}
+# 	desc = {
+# 		trigger = { has_global_flag = DG_Italian_Printing_Press }
+# 		desc = "POP_DG.103.dita"
+# 	}
+# 	desc = {
+# 		trigger = { has_global_flag = DG_English_Printing_Press }
+# 		desc = "POP_DG.103.deng"
+# 	}
+# 	picture = INVENTION_eventPicture
 	
-	is_triggered_only = yes
+# 	is_triggered_only = yes
 	
-	option = {
-		name = "POP_DG.103.opta"
-		ai_chance = {
-			factor = 30
-			modifier = {
-				capital_distance = { who = PAP distance = 260 }
-				factor = 2
-			}
-			modifier = {
-				capital_distance = { who = PAP distance = 390 }
-				factor = 2
-			}
-			modifier = {
-				NOT = { capital_distance = { who = PAP distance = 130 } }
-				factor = 0.5
-			}
-			modifier = {
-				OR = {
-					is_emperor = yes
-					any_known_country = { is_elector = yes preferred_emperor = ROOT }
-				}
-				NOT = { any_known_country = { is_elector = yes religion = protestant } }
-				factor = 0.2
-			}
-			modifier = {
-				is_papal_controller = yes
-				factor = 0.5
-			}
-			modifier = {
-				num_of_loans =  1
-				factor = 1.4
-			}
-			modifier = {
-				num_of_loans =  2
-				factor = 1.4
-			}
-			modifier = {
-				any_neighbor_country = { NOT = { religion_group = christian } }
-				factor = 0.5
-			}
-			modifier = {
-				any_neighbor_country = { NOT = { religion = catholic } NOT = { religion = protestant } NOT = { religion = reformed } }
-				factor = 0.5
-			}
-			modifier = {
-				any_known_country = { OR = { religion = hussite religion = gnostic religion = protestant religion = reformed } }
-				factor = 1.4
-			}
-			modifier = {
-				dominant_religion = protestant
-				factor = 2
-			}
-			modifier = {
-				government = republic
-				factor = 0.5
-			}
-			modifier = {
-				capital_scope = { superregion = france_superregion }
-				factor = 0.1
-			}
-			modifier = {
-				capital_scope = { superregion = italy_superregion }
-				factor = 0
-			}
-			modifier = {
-				capital_scope = { superregion = iberia_superregion }
-				factor = 0
-			}
-			modifier = {
-				capital_scope = { superregion = germany_superregion }
-				factor = 2.75
-			}
-			modifier = {
-				capital_scope = { superregion = greater_austrian_circle_superregion }
-				factor = 0
-			}
-			modifier = {
-				capital_scope = { superregion = balkan_superregion }
-				factor = 1.1
-			}
-			modifier = {
-				government = theocracy
-				capital_scope = { superregion = commonwealth_superregion }
-				factor = 3.00
-			}
-			modifier = {
-				NOT = { government = theocracy  }
-				capital_scope = { superregion = commonwealth_superregion }
-				factor = 0.5
-			}
-			modifier = {
-				factor = 2.75
-				capital_scope = { superregion = scandinavian_superregion }
-			}
-		}
-		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -10 }
-		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = BG Amount = 10 }
-		add_reform_desire = 0.00001
-	}
+# 	option = {
+# 		name = "POP_DG.103.opta"
+# 		ai_chance = {
+# 			factor = 30
+# 			modifier = {
+# 				capital_distance = { who = PAP distance = 260 }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				capital_distance = { who = PAP distance = 390 }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { capital_distance = { who = PAP distance = 130 } }
+# 				factor = 0.5
+# 			}
+# 			modifier = {
+# 				OR = {
+# 					is_emperor = yes
+# 					any_known_country = { is_elector = yes preferred_emperor = ROOT }
+# 				}
+# 				NOT = { any_known_country = { is_elector = yes religion = protestant } }
+# 				factor = 0.2
+# 			}
+# 			modifier = {
+# 				is_papal_controller = yes
+# 				factor = 0.5
+# 			}
+# 			modifier = {
+# 				num_of_loans =  1
+# 				factor = 1.4
+# 			}
+# 			modifier = {
+# 				num_of_loans =  2
+# 				factor = 1.4
+# 			}
+# 			modifier = {
+# 				any_neighbor_country = { NOT = { religion_group = christian } }
+# 				factor = 0.5
+# 			}
+# 			modifier = {
+# 				any_neighbor_country = { NOT = { religion = catholic } NOT = { religion = protestant } NOT = { religion = reformed } }
+# 				factor = 0.5
+# 			}
+# 			modifier = {
+# 				any_known_country = { OR = { religion = hussite religion = gnostic religion = protestant religion = reformed } }
+# 				factor = 1.4
+# 			}
+# 			modifier = {
+# 				dominant_religion = protestant
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				government = republic
+# 				factor = 0.5
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = france_superregion }
+# 				factor = 0.1
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = italy_superregion }
+# 				factor = 0
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = iberia_superregion }
+# 				factor = 0
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = germany_superregion }
+# 				factor = 2.75
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = greater_austrian_circle_superregion }
+# 				factor = 0
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = balkan_superregion }
+# 				factor = 1.1
+# 			}
+# 			modifier = {
+# 				government = theocracy
+# 				capital_scope = { superregion = commonwealth_superregion }
+# 				factor = 3.00
+# 			}
+# 			modifier = {
+# 				NOT = { government = theocracy  }
+# 				capital_scope = { superregion = commonwealth_superregion }
+# 				factor = 0.5
+# 			}
+# 			modifier = {
+# 				factor = 2.75
+# 				capital_scope = { superregion = scandinavian_superregion }
+# 			}
+# 		}
+# 		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -10 }
+# 		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = BG Amount = 10 }
+# 		add_reform_desire = 0.00001
+# 	}
 	
-	option = {
-		name = "POP_DG.103.optb"
-		ai_chance = {
-			factor = 30
-			modifier = {
-				has_global_flag = reformation_luther_martyred
-				factor = 1.4
-			}
-			modifier = {
-				government = republic
-				factor = 2
-			}
-			modifier = {
-				capital_distance = { who = PAP distance = 260 }
-				factor = 0.7
-			}
-			modifier = {
-				capital_distance = { who = PAP distance = 390 }
-				factor = 0.7
-			}
-			modifier = {
-				NOT = { capital_distance = { who = PAP distance = 130 } }
-				factor = 1.4
-			}
-			modifier = {
-			exists = AVI
-				AVI = { papal_trigger = yes }
-				factor = 0.5
-			}
-			modifier = {
-				is_papal_controller = yes
-				factor = 2
-			}
-			modifier = {
-				any_neighbor_country = { NOT = { religion_group = christian } }
-				factor = 2
-			}
-			modifier = {
-				any_neighbor_country = {
-					NOT = {
-						OR = {
-							religion = catholic
-							religion = reformed
-							religion = protestant
-						}
-					}
-				}
-				factor = 2
-			}
-			modifier = {
-				OR = {
-					is_elector = yes
-					is_emperor = yes
-				}
-				factor = 2
-			}
-			modifier = {
-				capital_scope = { superregion = france_superregion }
-				factor = 2.00
-			}
-			modifier = {
-				capital_scope = { superregion = italy_superregion }
-				factor = 5.00
-			}
-			modifier = {
-				capital_scope = { superregion = iberia_superregion }
-				factor = 4.00
-			}
-			modifier = {
-				capital_scope = { superregion = germany_superregion }
-				factor = 0.75
-			}
-			modifier = {
-				capital_scope = { superregion = greater_austrian_circle_superregion }
-				factor = 2.00
-			}
-			modifier = {
-				capital_scope = { superregion = balkan_superregion }
-				factor = 2.00
-			}
-			modifier = {
-				government = theocracy
-				capital_scope = { superregion = commonwealth_superregion }
-				factor = 0.50
-			}
-			modifier = {
-				NOT = { government = theocracy }
-				capital_scope = { superregion = commonwealth_superregion }
-				factor = 3.00
-			}
-			modifier = {
-				capital_scope = { superregion = scandinavian_superregion }
-				factor = 0.75
-			}
-		}
-		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 10 }
-		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = BG Amount = -10 }
-		add_reform_desire = -0.00001
-	}
-}
+# 	option = {
+# 		name = "POP_DG.103.optb"
+# 		ai_chance = {
+# 			factor = 30
+# 			modifier = {
+# 				has_global_flag = reformation_luther_martyred
+# 				factor = 1.4
+# 			}
+# 			modifier = {
+# 				government = republic
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				capital_distance = { who = PAP distance = 260 }
+# 				factor = 0.7
+# 			}
+# 			modifier = {
+# 				capital_distance = { who = PAP distance = 390 }
+# 				factor = 0.7
+# 			}
+# 			modifier = {
+# 				NOT = { capital_distance = { who = PAP distance = 130 } }
+# 				factor = 1.4
+# 			}
+# 			modifier = {
+# 			exists = AVI
+# 				AVI = { papal_trigger = yes }
+# 				factor = 0.5
+# 			}
+# 			modifier = {
+# 				is_papal_controller = yes
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				any_neighbor_country = { NOT = { religion_group = christian } }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				any_neighbor_country = {
+# 					NOT = {
+# 						OR = {
+# 							religion = catholic
+# 							religion = reformed
+# 							religion = protestant
+# 						}
+# 					}
+# 				}
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				OR = {
+# 					is_elector = yes
+# 					is_emperor = yes
+# 				}
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = france_superregion }
+# 				factor = 2.00
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = italy_superregion }
+# 				factor = 5.00
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = iberia_superregion }
+# 				factor = 4.00
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = germany_superregion }
+# 				factor = 0.75
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = greater_austrian_circle_superregion }
+# 				factor = 2.00
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = balkan_superregion }
+# 				factor = 2.00
+# 			}
+# 			modifier = {
+# 				government = theocracy
+# 				capital_scope = { superregion = commonwealth_superregion }
+# 				factor = 0.50
+# 			}
+# 			modifier = {
+# 				NOT = { government = theocracy }
+# 				capital_scope = { superregion = commonwealth_superregion }
+# 				factor = 3.00
+# 			}
+# 			modifier = {
+# 				capital_scope = { superregion = scandinavian_superregion }
+# 				factor = 0.75
+# 			}
+# 		}
+# 		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 10 }
+# 		Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = BG Amount = -10 }
+# 		add_reform_desire = -0.00001
+# 	}
+# }

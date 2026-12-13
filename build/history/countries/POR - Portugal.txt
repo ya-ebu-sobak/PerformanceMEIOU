@@ -11,7 +11,7 @@ mercantilism = 0.10
 
 primary_culture = lusitani
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 230	# Lisboa
 
 1000.1.1 = {

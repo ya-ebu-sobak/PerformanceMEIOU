@@ -173,6 +173,20 @@ calc_culture_conversion_progress = {
 		}
 		set_key = { lhs = Tmp_7 value = 0.05 }
 	}
+
+	# american_future: autonomy does not affect culture conversion
+	if = {
+		limit = {
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+			owner = {
+				has_country_modifier = american_future
+			}
+		}
+		set_key = { lhs = Tmp_7 value = 1 }
+	}
 	
 	### Tolerance to province religion
 	export_to_key = {
@@ -199,7 +213,7 @@ calc_culture_conversion_progress = {
 		}
 		else = { # if above cutoff do calc
 		
-			divide_key = { lhs = Tmp_0 value = 3 } # calculate modi
+			multiply_key = { lhs = Tmp_0 value = 0.334 } # calculate modi
 		
 			if = { # no positive influence
 				limit = { check_key = { lhs = Tmp_0 value = 1.001 } }
@@ -243,6 +257,25 @@ calc_culture_conversion_progress = {
 		multiply_key = {
 			lhs = Tmp_8
 			value = 2
+		}
+	}
+
+	else_if = {
+		limit = {
+			owner = {
+				has_country_modifier = american_future
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+			NOT = {
+				culture_group = owner
+			}
+		}
+		multiply_key = {
+			lhs = Tmp_8
+			value = 3
 		}
 	}
 	
@@ -302,16 +335,31 @@ calc_culture_conversion_progress = {
 }
 
 apply_regional_conversion_cases = {
-	else_if = { #Formerly a hard block to not convert accepted culture, was changed to penalty due to being ahistorical
+	if = { #Formerly a hard block to not convert accepted culture, was changed to penalty due to being ahistorical
 		limit = {
 			OR = {
 				has_owner_accepted_culture = yes
 				culture_group = owner
-				}
 			}
+			NOT = {
+				has_province_modifier = ibero_punism
+			}
+		}
 		multiply_key = {
 			lhs = Tmp_8
-			value = 0.1
+			value = 0.25
+		}
+	}
+	else_if = {
+		limit = {
+			AND = {
+				has_owner_accepted_culture = yes
+				culture_group = owner
+			}
+		}
+		multiply_key = {
+			lhs = Tmp_8
+			value = 0.01
 		}
 	}
 }
@@ -359,7 +407,1194 @@ cv_change_culture = {
 			limit = {
 				has_province_modifier = colonia_trigmod
 			}
-			change_culture = owner
+			
+			if = {
+				limit = {
+					owner = { culture_group = italic_group }
+				}
+				if = {
+					limit = {
+						OR = {
+							culture = noric
+						}
+					}
+					change_culture = romano_noric
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture = pannonian
+							culture = boiian
+						}
+					}
+					change_culture = romano_pannonian
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture = dacian
+							culture = getean
+							culture = getodacian
+							culture = carpian
+						}
+					}
+					change_culture = daco_roman
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture = odrysian
+							culture = dacian
+							culture = getean
+							culture = carpian
+							culture = getodacian
+							culture = paeonian
+							culture = ardiaei
+						}
+					}
+					change_culture = thraco_roman
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture = iapyges
+							culture = illyrian
+							culture = dardani
+							culture = pannonian
+							culture = ardiaei
+						}
+					}
+					change_culture = illyro_roman
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture = britannic
+							culture = caledonian
+							culture = hibernian
+						}
+					}
+					change_culture = romano_british
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture = preceltic_gaul
+							culture = gaul
+							culture = southern_gaul
+							culture = belgae
+							culture = armorican
+							culture = western_hallstat
+							culture = vindelici
+							culture = noric
+							culture = boiian
+							culture = volci
+							culture = helvetii
+							culture = eastern_hallstat
+							culture = lepontic
+							culture = la_tene_celtic
+						}
+					}
+					change_culture = gallo_roman
+				}
+				# Integration of American cultures (requires flag integrating_americans)
+				else_if = {
+					limit = {
+						owner = { has_country_flag = integrating_americans }
+						culture_group = maya
+					}
+					change_culture = jormungandian
+				}
+				else_if = {
+					limit = {
+						owner = { has_country_flag = integrating_americans }
+						OR = {
+							region = mexico_region
+							region = zapotec_region
+							region = zacatecas_region
+						}
+					}
+					change_culture = tenochlandic
+				}
+				else_if = {
+					limit = {
+						owner = { has_country_flag = integrating_americans }
+						OR = {
+							region = central_america_region
+							region = colombia_region
+						}
+						NOT = { culture_group = maya }
+					}
+					change_culture = stromlandic
+				}
+				else_if = {
+					limit = {
+						owner = { has_country_flag = integrating_americans }
+						superregion = western_south_america_superregion
+					}
+					change_culture = sunnlandish
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture = ilercavonian
+							culture = bastetanian
+							culture = oretanian
+							culture = edetanian
+							culture = north_iberian
+							culture = east_iberian
+							culture = cantabri
+							culture = cessetani
+							culture = lusitani
+							culture = vettones
+							culture = celtiberian
+							culture = asturi
+							culture = celtici
+							culture = callaeci
+							culture = carpetani
+							culture = turdetani
+							culture = tartessian
+						}
+					}
+					change_culture = hispano_roman
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture = numidian
+							culture = gaetuli
+							culture = lybian
+							culture = mauretanian
+							culture = salathian
+							culture = garamantes
+							culture = nasamones
+							culture = phoenician
+							culture = punic
+							culture = lybo_punic
+						}
+						continent = mena
+					}
+					change_culture = afro_roman
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture = attic
+							culture = doric
+							culture = achaean
+							culture = aeolic
+							culture = arcadian
+							culture = ionic
+							culture = thessalian
+							culture = cypriot
+							culture = rhodian
+							culture = chalcidian
+							culture = boeotian
+							culture = elean
+							culture = euboeo_cycladic
+							culture = kerkyran
+							culture = pamphylian
+							culture = lyttian
+							culture = knossian_culture
+							culture = cretan
+							culture = greek
+							culture = cimmerian_greek
+							culture = greco_bactrian
+							culture = greco_indian
+							culture = macedon
+							culture = seleucid
+							culture = ptolemaic
+							culture = epirot
+							culture = massaliote
+							culture = pontic_greek
+							culture = greco_semitic
+							culture = greco_persian
+							culture = greco_illyrian
+							culture = greco_thracian
+							culture = northwest_doric
+						}
+					}
+					change_culture = rhomaioi
+				}
+				else = {
+					change_culture = owner
+				}
+			}
+			else_if = {
+				limit = { owner = { culture_group = germanic_group } }
+				if = {
+					limit = { culture_group = gaulish_group }
+					change_culture = germano_gaul
+				}
+				else_if = {
+					limit = { culture_group = italic_group }
+					change_culture = germano_italic
+				}
+				else_if = {
+					limit = { culture_group = etruscan_culture_group }
+					change_culture = germano_etruscan
+				}
+				else_if = {
+					limit = { culture_group = britannic_group }
+					change_culture = britto_germanic
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture_group = iberian_group
+							culture_group = turdetani_group
+							culture_group = lusitanian_group
+							culture_group = ibero_celtic_group
+						}
+					}
+					change_culture = germano_iberic
+				}
+				else_if = {
+					limit = { culture_group = illyrian_group }
+					change_culture = germano_illyrian
+				}
+				else = {
+					change_culture = owner
+				}
+			}
+			else_if = {
+				limit = {
+					owner = { culture_group = hellenic_group }
+				}
+				if = {
+					limit = {
+						culture_group = italic_group
+					}
+					change_culture = italiote
+				}
+				else_if = {
+					limit = {
+						culture_group = egyptian_group
+					}
+					change_culture = ptolemaic
+				}
+				else_if = {
+					limit = {
+						owner = { NOT = { has_country_modifier = hellenisation } }
+						OR = {
+							culture = iapyges
+							culture = illyrian
+							culture = dardani
+							culture = pannonian
+						}
+					}
+					change_culture = greco_illyrian
+				}
+				else_if = {
+					limit = {
+						owner = { NOT = { has_country_modifier = hellenisation } }
+						OR = {
+							culture = odrysian
+							culture = dacian
+							culture = getean
+							culture = carpian
+							culture = getodacian
+							culture = paeonian
+							culture = ardiaei
+						}
+					}
+					change_culture = greco_thracian
+				}
+				else_if = {
+					limit = {
+						owner = { NOT = { has_country_modifier = hellenisation } }
+						OR = {
+							culture = persian
+							culture = parthian
+							culture = medians
+							culture = cadusian
+							culture = elymaite
+							culture = baloch
+							culture = karamanian
+							culture = hyrcanian
+							culture = tapurian
+							culture = cyrtian
+							culture = carduchi
+						}
+					}
+					change_culture = greco_persian
+				}
+				else_if = {
+					limit = {
+						owner = { NOT = { has_country_modifier = hellenisation } }
+						OR = {
+							culture = phoenician
+							culture = punic
+							culture = sardo_phoenician
+							culture = ibero_phoenician
+							culture = sicelian_punic
+							culture = lybo_punic
+							culture = syriac
+							culture = syro_hittite
+							culture = chaldean
+							culture = hebrew
+							culture = samaritan
+							culture = moabite
+							culture = ammonite
+							culture = idumean
+							culture = philistia
+						}
+					}
+					change_culture = greco_semitic
+				}
+				else_if = {
+					limit = {
+						owner = { NOT = { has_country_modifier = hellenisation } }
+						OR = {
+							culture = bactrian
+							culture = sogdian
+							culture = pashtuns
+							culture = drangian
+							culture = arian
+							culture = margianan
+							culture = paropamisadae
+						}
+					}
+					change_culture = greco_bactrian
+				}
+				else_if = {
+					limit = {
+						owner = { NOT = { has_country_modifier = hellenisation } }
+						OR = {
+							culture = gandharan
+							culture = avantis
+							culture = trigartas
+							culture = kurunite
+							culture = matsyanite
+							culture = saurashtranite
+							culture = sindhi
+							culture = ashmakan
+							culture = magadhi
+							culture = kosalanite
+							culture = sinhala
+							culture = vatsanite
+							culture = vanganite
+							culture = odranite
+							culture = mithilas
+							culture = konkani
+							culture = assamese
+						}
+					}
+					change_culture = greco_indian
+				}
+				else = {
+					change_culture = owner
+				}
+			}
+			else_if = {
+				limit = {
+					owner = { culture_group = semitic }
+				}
+				if = {
+					limit = {
+						culture_group = nuragic_group
+					}
+					change_culture = sardo_phoenician
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture_group = iberian_group
+							culture_group = turdetani_group
+							culture_group = lusitanian_group
+							culture_group = ibero_celtic_group
+						}
+					}
+					change_culture = ibero_phoenician
+				}
+				else_if = {
+					limit = {
+						OR = {
+							culture = sicels
+							culture = elymi
+							culture = sicani
+						}
+					}
+					change_culture = sicelian_punic
+				}
+				else_if = {
+					limit = {
+						culture_group = north_african_group
+					}
+					change_culture = lybo_punic
+				}
+				else = {
+					change_culture = owner
+				}
+			}
+		else_if = {
+			limit = {
+				owner = { culture_group = semitic }
+			}
+			if = {
+				limit = {
+					culture_group = nuragic_group
+				}
+				change_culture = sardo_phoenician
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture_group = iberian_group
+						culture_group = turdetani_group
+						culture_group = lusitanian_group
+						culture_group = ibero_celtic_group
+					}
+				}
+				change_culture = ibero_phoenician
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = sicels
+						culture = elymi
+						culture = sicani
+					}
+				}
+				change_culture = sicelian_punic
+			}
+			else_if = {
+				limit = {
+					culture_group = north_african_group
+				}
+				change_culture = lybo_punic
+			}
+			else = {
+				change_culture = owner
+			}
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = akkadian_group }
+			}
+			if = {
+				limit = {
+					OR = {
+						culture = persian
+						culture = parthian
+						culture = cadusian
+						culture = elymaite
+						culture = baloch
+						culture = karamanian
+						culture = hyrcanian
+						culture = tapurian
+						culture = cyrtian
+						culture = carduchi
+					}
+				}
+				change_culture = babylo_persian
+			}
+			else_if = {
+				limit = {
+					culture = medians
+				}
+				change_culture = babylo_median
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = northwest_doric
+						culture = attic
+						culture = doric
+						culture = achaean
+						culture = aeolic
+						culture = arcadian
+						culture = ionic
+						culture = thessalian
+						culture = cypriot
+						culture = rhodian
+						culture = chalcidian
+						culture = boeotian
+						culture = elean
+						culture = euboeo_cycladic
+						culture = kerkyran
+						culture = pamphylian
+						culture = lyttian
+						culture = knossian_culture
+						culture = cretan
+						culture = greek
+						culture = italiote
+						culture = cimmerian_greek
+						culture = greco_bactrian
+						culture = greco_indian
+						culture = macedon
+						culture = seleucid
+						culture = ptolemaic
+						culture = epirot
+						culture = massaliote
+						culture = pontic_greek
+						culture = greco_semitic
+						culture = greco_persian
+						culture = greco_illyrian
+						culture = greco_thracian
+					}
+				}
+				change_culture = babylo_greek
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = hebrew
+						culture = samaritan
+						culture = moabite
+						culture = ammonite
+						culture = idumean
+					}
+				}
+				change_culture = babylo_hebrew
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = qedarite
+						culture = nabataean
+						culture = dadanitic
+						culture = saracenean
+						culture = sabaean
+						culture = daamat
+						culture = minaean
+						culture = qatabanian
+						culture = andanite
+						culture = qahtanite
+						culture = hadramitic
+						culture = mykians
+						culture = gerrhan
+					}
+				}
+				change_culture = babylo_arabic
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = egyptian
+						culture = wasetic
+						culture = lybio_egyptian
+						culture = coptic
+					}
+				}
+				change_culture = babylo_egyptian
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = phoenician
+						culture = punic
+						culture = sardo_phoenician
+						culture = ibero_phoenician
+						culture = sicelian_punic
+						culture = lybo_punic
+						culture = philistia
+					}
+				}
+				change_culture = babylo_phoenician
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = assyrian
+						culture = syriac
+						culture = syro_hittite
+						culture = chaldean
+						culture = sutean
+					}
+				}
+				change_culture = babylo_assyrian
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = hurrian
+						culture = urartian
+						culture = mannean
+						culture = alarodan
+						culture = hurrite
+						culture = kaska
+					}
+				}
+				change_culture = babylo_hurrian
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = elamite_i
+						culture = susianian
+						culture = characene
+						culture = anshanian
+						culture = uxii
+						culture = gutian
+						culture = lullubi
+						culture = caspian
+						culture = kassite
+						culture = anariacae
+					}
+				}
+				change_culture = babylo_elamite
+			}
+			else = {
+				change_culture = owner
+			}
+		}
+
+		else = {
+				change_culture = owner
+			}
+		} 
+		# END OF COLONIA TRIGMOD
+		else_if = {
+			limit = {
+				owner = { culture_group = italic_group }
+				OR = {
+					culture = noric
+				}
+			}
+			change_culture = romano_noric
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = italic_group }
+				OR = {
+					culture = pannonian
+					culture = boiian
+				}
+			}
+			change_culture = romano_pannonian
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = italic_group }
+				OR = {
+					culture = dacian
+					culture = getean
+					culture = getodacian
+					culture = carpian
+				}
+			}
+			change_culture = daco_roman
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = italic_group }
+				OR = {
+					culture = odrysian
+					culture = dacian
+					culture = getean
+					culture = carpian
+					culture = getodacian
+					culture = paeonian
+					culture = ardiaei
+				}
+			}
+			change_culture = thraco_roman
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = italic_group }
+				OR = {
+					culture = iapyges
+					culture = illyrian
+					culture = dardani
+					culture = pannonian
+					culture = ardiaei
+				}
+			}
+			change_culture = illyro_roman
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = italic_group }
+				OR = {
+					culture = britannic
+					culture = caledonian
+					culture = hibernian
+				}
+			}
+			change_culture = romano_british
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = italic_group }
+				OR = {
+					culture = preceltic_gaul
+					culture = gaul
+					culture = southern_gaul
+					culture = belgae
+					culture = armorican
+					culture = western_hallstat
+					culture = vindelici
+					culture = noric
+					culture = boiian
+					culture = volci
+					culture = helvetii
+					culture = eastern_hallstat
+					culture = lepontic
+					culture = la_tene_celtic
+				}
+			}
+			change_culture = gallo_roman
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = italic_group }
+				OR = {
+					culture = ilercavonian
+					culture = bastetanian
+					culture = oretanian
+					culture = edetanian
+					culture = north_iberian
+					culture = east_iberian
+					culture = cantabri
+					culture = cessetani
+					culture = lusitani
+					culture = vettones
+					culture = celtiberian
+					culture = asturi
+					culture = celtici
+					culture = callaeci
+					culture = carpetani
+					culture = turdetani
+					culture = tartessian
+				}
+			}
+			change_culture = hispano_roman
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = italic_group }
+				OR = {
+					culture = numidian
+					culture = gaetuli
+					culture = lybian
+					culture = mauretanian
+					culture = salathian
+					culture = garamantes
+					culture = nasamones
+					culture = phoenician
+					culture = punic
+					culture = sardo_phoenician
+					culture = ibero_phoenician
+					culture = sicelian_punic
+					culture = lybo_punic
+				}
+			}
+			change_culture = afro_roman
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = italic_group }
+				OR = {
+					culture = attic
+					culture = doric
+					culture = achaean
+					culture = aeolic
+					culture = arcadian
+					culture = ionic
+					culture = thessalian
+					culture = cypriot
+					culture = rhodian
+					culture = chalcidian
+					culture = boeotian
+					culture = elean
+					culture = euboeo_cycladic
+					culture = kerkyran
+					culture = pamphylian
+					culture = lyttian
+					culture = knossian_culture
+					culture = cretan
+					culture = greek
+					culture = cimmerian_greek
+					culture = greco_bactrian
+					culture = greco_indian
+					culture = macedon
+					culture = seleucid
+					culture = ptolemaic
+					culture = epirot
+					culture = massaliote
+					culture = pontic_greek
+					culture = greco_semitic
+					culture = greco_persian
+					culture = greco_illyrian
+					culture = greco_thracian
+					culture = northwest_doric
+				}
+			}
+			change_culture = rhomaioi
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = hellenic_group }
+				OR = {
+					culture = iapyges
+					culture = illyrian
+					culture = dardani
+					culture = pannonian
+				}
+			}
+			change_culture = greco_illyrian
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = hellenic_group }
+				culture_group = egyptian_group
+			}
+			change_culture = ptolemaic
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = hellenic_group }
+				OR = {
+					culture = odrysian
+					culture = dacian
+					culture = getean
+					culture = carpian
+					culture = getodacian
+					culture = paeonian
+					culture = ardiaei
+				}
+			}
+			change_culture = greco_thracian
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = hellenic_group }
+				OR = {
+					culture = persian
+					culture = parthian
+					culture = medians
+					culture = cadusian
+					culture = elymaite
+					culture = baloch
+					culture = karamanian
+					culture = hyrcanian
+					culture = tapurian
+					culture = cyrtian
+					culture = carduchi
+				}
+			}
+			change_culture = greco_persian
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = hellenic_group }
+				OR = {
+					culture = phoenician
+					culture = punic
+					culture = sardo_phoenician
+					culture = ibero_phoenician
+					culture = sicelian_punic
+					culture = lybo_punic
+					culture = syriac
+					culture = syro_hittite
+					culture = chaldean
+					culture = hebrew
+					culture = samaritan
+					culture = moabite
+					culture = ammonite
+					culture = idumean
+					culture = philistia
+				}
+			}
+			change_culture = greco_semitic
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = hellenic_group }
+				OR = {
+					culture = bactrian
+					culture = sogdian
+					culture = pashtuns
+					culture = drangian
+					culture = arian
+					culture = margianan
+					culture = paropamisadae
+				}
+			}
+			change_culture = greco_bactrian
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = hellenic_group }
+				OR = {
+					culture = gandharan
+					culture = avantis
+					culture = trigartas
+					culture = kurunite
+					culture = matsyanite
+					culture = saurashtranite
+					culture = sindhi
+					culture = ashmakan
+					culture = magadhi
+					culture = kosalanite
+					culture = sinhala
+					culture = vatsanite
+					culture = vanganite
+					culture = odranite
+					culture = mithilas
+					culture = konkani
+					culture = assamese
+				}
+			}
+			change_culture = greco_indian
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = hellenic_group }
+				culture_group = italic_group
+			}
+			change_culture = italiote
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = semitic }
+			}
+			if = {
+				limit = {
+					culture_group = nuragic_group
+				}
+				change_culture = sardo_phoenician
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture_group = iberian_group
+						culture_group = turdetani_group
+						culture_group = lusitanian_group
+						culture_group = ibero_celtic_group
+					}
+				}
+				change_culture = ibero_phoenician
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = sicels
+						culture = elymi
+						culture = sicani
+					}
+				}
+				change_culture = sicelian_punic
+			}
+			else_if = {
+				limit = {
+					culture_group = north_african_group
+				}
+				change_culture = lybo_punic
+			}
+			else = {
+				change_culture = owner
+			}
+		}
+		else_if = {
+			limit = {
+				owner = { culture_group = akkadian_group }
+			}
+			if = {
+				limit = {
+					OR = {
+						culture = persian
+						culture = parthian
+						culture = cadusian
+						culture = elymaite
+						culture = baloch
+						culture = karamanian
+						culture = hyrcanian
+						culture = tapurian
+						culture = cyrtian
+						culture = carduchi
+					}
+				}
+				change_culture = babylo_persian
+			}
+			else_if = {
+				limit = {
+					culture = medians
+				}
+				change_culture = babylo_median
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = northwest_doric
+						culture = attic
+						culture = doric
+						culture = achaean
+						culture = aeolic
+						culture = arcadian
+						culture = ionic
+						culture = thessalian
+						culture = cypriot
+						culture = rhodian
+						culture = chalcidian
+						culture = boeotian
+						culture = elean
+						culture = euboeo_cycladic
+						culture = kerkyran
+						culture = pamphylian
+						culture = lyttian
+						culture = knossian_culture
+						culture = cretan
+						culture = greek
+						culture = italiote
+						culture = cimmerian_greek
+						culture = greco_bactrian
+						culture = greco_indian
+						culture = macedon
+						culture = seleucid
+						culture = ptolemaic
+						culture = epirot
+						culture = massaliote
+						culture = pontic_greek
+						culture = greco_semitic
+						culture = greco_persian
+						culture = greco_illyrian
+						culture = greco_thracian
+					}
+				}
+				change_culture = babylo_greek
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = hebrew
+						culture = samaritan
+						culture = moabite
+						culture = ammonite
+						culture = idumean
+					}
+				}
+				change_culture = babylo_hebrew
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = qedarite
+						culture = nabataean
+						culture = dadanitic
+						culture = saracenean
+						culture = sabaean
+						culture = daamat
+						culture = minaean
+						culture = qatabanian
+						culture = andanite
+						culture = qahtanite
+						culture = hadramitic
+						culture = mykians
+						culture = gerrhan
+					}
+				}
+				change_culture = babylo_arabic
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = egyptian
+						culture = wasetic
+						culture = lybio_egyptian
+						culture = coptic
+					}
+				}
+				change_culture = babylo_egyptian
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = phoenician
+						culture = punic
+						culture = sardo_phoenician
+						culture = ibero_phoenician
+						culture = sicelian_punic
+						culture = lybo_punic
+						culture = philistia
+					}
+				}
+				change_culture = babylo_phoenician
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = assyrian
+						culture = syriac
+						culture = syro_hittite
+						culture = chaldean
+						culture = sutean
+					}
+				}
+				change_culture = babylo_assyrian
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = hurrian
+						culture = urartian
+						culture = mannean
+						culture = alarodan
+						culture = hurrite
+						culture = kaska
+					}
+				}
+				change_culture = babylo_hurrian
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture = elamite_i
+						culture = susianian
+						culture = characene
+						culture = anshanian
+						culture = uxii
+						culture = gutian
+						culture = lullubi
+						culture = caspian
+						culture = kassite
+						culture = anariacae
+					}
+				}
+				change_culture = babylo_elamite
+			}
+			else = {
+				change_culture = owner
+			}
+		}
+		else_if = {
+			limit = { owner = { culture_group = germanic_group } }
+			if = {
+				limit = { culture_group = gaulish_group }
+				change_culture = germano_gaul
+			}
+			else_if = {
+				limit = { culture_group = italic_group }
+				change_culture = germano_italic
+			}
+			else_if = {
+				limit = { culture_group = etruscan_culture_group }
+				change_culture = germano_etruscan
+			}
+			else_if = {
+				limit = { culture_group = britannic_group }
+				change_culture = britto_germanic
+			}
+			else_if = {
+				limit = {
+					OR = {
+						culture_group = iberian_group
+						culture_group = turdetani_group
+						culture_group = lusitanian_group
+						culture_group = ibero_celtic_group
+					}
+				}
+				change_culture = germano_iberic
+			}
+			else_if = {
+				limit = { culture_group = illyrian_group }
+				change_culture = germano_illyrian
+			}
+			else = {
+				change_culture = owner
+			}
 		}
 		else_if = {
 			limit = {
@@ -954,15 +2189,6 @@ cv_change_culture = {
 			else_if = {
 				limit = {
 					owner = {
-						culture_group = latin
-					}
-					NOT = { culture = latin_colonial }
-				}
-				change_culture = latin_colonial
-			}
-			else_if = {
-				limit = {
-					owner = {
 						culture_group = napolitan
 					}
 				}
@@ -989,17 +2215,6 @@ cv_change_culture = {
 					}
 				}
 				change_culture = baltic_colonial
-			}
-			else_if = {
-				limit = {
-					owner = {
-						culture_group = greek_group
-					}
-					NOT = {
-						culture = greek_colonial
-					}
-				}
-				change_culture = greek_colonial
 			}
 			else_if = {
 				limit = {
@@ -1146,15 +2361,7 @@ cv_change_culture = {
 			}
 			change_culture = siqiliya
 		}
-		
-		#Latinization of Dalmatia
-		else_if = { 
-			limit = {
-				owner = { culture_group = latin }
-				area = east_adriatic_coast_area
-			}
-			change_culture = dalmatian
-		}
+	
 
 		#Iberia becoming Arabic under Muslim rule of Al-Gharb
 		else_if = {
@@ -1164,6 +2371,44 @@ cv_change_culture = {
 			}
 			change_culture = maure
 		}
+
+		# Integration of American cultures (requires flag integrating_americans)
+        else_if = {
+            limit = {
+                owner = { has_country_flag = integrating_americans }
+                culture_group = maya
+            }
+            change_culture = jormungandian
+        }
+        else_if = {
+            limit = {
+                owner = { has_country_flag = integrating_americans }
+                OR = {
+                    region = mexico_region
+                    region = zapotec_region
+                    region = zacatecas_region
+                }
+            }
+            change_culture = tenochlandic
+        }
+        else_if = {
+            limit = {
+                owner = { has_country_flag = integrating_americans }
+                OR = {
+                    region = central_america_region
+                    region = colombia_region
+                }
+                NOT = { culture_group = maya }
+            }
+            change_culture = stromlandic
+        }
+        else_if = {
+            limit = {
+                owner = { has_country_flag = integrating_americans }
+                superregion = western_south_america_superregion
+            }
+            change_culture = sunnlandish
+        }
 			
 		else_if = { # Standard conversion, owner prioritised. includes capital/union
 			limit = {
@@ -1188,35 +2433,13 @@ cv_change_culture = {
 			limit = {
 				NOT = { 
 					has_owner_accepted_culture = yes
-					AND = {
-						culture_group = owner
-						OR = {
-							owner = { total_development = 1200 }
-							# Special cases
-							culture_group = greek_group
-							culture_group = oghuz
-							culture_group = tartar_group 
-							culture_group = old_turkic 
-							culture_group = altaic
-						}
-					}
+					culture_group = owner
 				}
 				any_friendly_coast_border_province = {
 					owned_by = event_target:culture_owner
 					OR = {
 						has_owner_accepted_culture = yes
-						AND = {
-							culture_group = owner
-							OR = {
-								owner = { total_development = 1200 }
-								# Special cases
-								culture_group = greek_group
-								culture_group = oghuz
-								culture_group = tartar_group 
-								culture_group = old_turkic 
-								culture_group = altaic
-							}
-						}
+						culture_group = owner
 					}
 				}
 			}
@@ -1230,20 +2453,9 @@ cv_change_culture = {
 						}
 						OR = {
 							has_owner_accepted_culture = yes
-							AND = {
-								culture_group = owner
-								OR = {
-									owner = { total_development = 1200 }
-									# Special cases
-									culture_group = greek_group
-									culture_group = oghuz
-									culture_group = tartar_group 
-									culture_group = old_turkic 
-									culture_group = altaic
-								}
+							culture_group = owner
 							}
 						}
-					}
 					save_event_target_as = assimilator_province
 				}
 			} 

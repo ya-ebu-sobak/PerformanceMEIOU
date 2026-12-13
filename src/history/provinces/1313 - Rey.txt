@@ -4,7 +4,7 @@ owner = MZA
 controller = MZA
 add_core = MZA
 
-capital = "Tehran" # wasn't Rey anymore
+#capital = "Tehran" # wasn't Rey anymore
 trade_goods = cotton
 culture = medians
 religion = zoroastrian
@@ -23,12 +23,16 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = steppestech
 discovered_by = YUA
+fort_14th = yes
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
@@ -119,7 +123,7 @@ discovered_by = YUA
 #	set_key = { lhs = Infra_Pathing value = 3 }
 #}
 #1553.1.1 = {
-#	#capital = "Tehran"
+#	##capital = "Tehran"
 #}
 #1587.1.1 = {
 #	controller = MZA

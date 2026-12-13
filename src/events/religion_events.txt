@@ -1,0 +1,1639 @@
+namespace = ferel
+
+########################################
+# ROMAN RELIGION
+########################################
+
+# 1. Sacrifice to Jupiter
+country_event = {
+    id = ferel.1
+    title = ferel.1.t
+    desc = ferel.1.d
+    picture = asatru_royal_sacrifice
+    is_triggered_only = yes
+    trigger = { religion = orthodox }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.1.a # Fund the sacrifice
+        add_treasury = -50
+        add_adm_power = -15
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 50 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.1.a # Fund the sacrifice
+        add_treasury = -150
+        add_adm_power = -15
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 150 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.1.b # Replace the public sacrifice with an augural consultation
+        add_adm_power = 10
+        add_prestige = -1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -2.5 }
+    }
+}
+
+# 2. The augurs' warning
+country_event = {
+    id = ferel.2
+    title = ferel.2.t
+    desc = ferel.2.d
+    picture = hellenic_oracle
+    is_triggered_only = yes
+    trigger = { religion = orthodox }
+
+    option = {
+        name = ferel.2.a # Heed the omens
+        add_adm_power = -20
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+    option = {
+        name = ferel.2.b # Proceed despite the warning
+        add_adm_power = 10
+        random_list = {
+            30 = { Stab_Subtract10Percent = yes }
+            70 = { }
+        }
+    }
+}
+
+# 3. Saturnalia
+country_event = {
+    id = ferel.3
+    title = ferel.3.t
+    desc = ferel.3.d
+    picture = catholic_st_peters
+    is_triggered_only = yes
+    trigger = { religion = orthodox }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.3.a # Attend the festivities personally
+        add_treasury = -30
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 30 }
+        }
+        add_adm_power = -10
+        add_dip_power = -10
+        add_mil_power = -10
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.3.a # Attend the festivities personally
+        add_treasury = -90
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 90 }
+        }
+        add_adm_power = -10
+        add_dip_power = -10
+        add_mil_power = -10
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.3.b # Leave the celebrations to the people
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -2.5 }
+    }
+}
+
+# 4. Consecration of newly conquered land
+country_event = {
+    id = ferel.4
+    title = ferel.4.t
+    desc = ferel.4.d
+    picture = religion_temple_building
+    is_triggered_only = yes
+    trigger = { 
+        religion = orthodox
+        any_owned_province = {
+            is_city = yes
+            NOT = {
+                culture = ROOT
+            }
+        }
+    }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.4.a # Consecrate the land in Jupiter's name
+        add_treasury = -35
+        random_owned_province = {
+            limit = {
+                is_city = yes
+                NOT = { culture = ROOT }
+            }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 35 }
+            area = {
+                add_local_autonomy = -10
+            }
+        }
+        add_prestige = 2
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.4.a # Consecrate the land in Jupiter's name
+        add_treasury = -105
+        random_owned_province = {
+            limit = {
+                is_city = yes
+                NOT = { culture = ROOT }
+            }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 105 }
+            area = {
+                add_local_autonomy = -10
+            }
+        }
+        add_prestige = 2
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.4.b # Incorporate local customs into the ceremony
+        add_dip_power = 20
+        add_adm_power = -5
+        random_owned_province = {
+            limit = {
+                is_city = yes
+                NOT = { culture = ROOT }
+            }
+            area = {
+                add_nationalism = -5
+                add_unrest = -5
+            }
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -2.5 }
+    }
+}
+
+# 5. The sacred fire of the Vestals
+country_event = {
+    id = ferel.5
+    title = ferel.5.t
+    desc = ferel.5.d
+    picture = hellenic_vestals
+    is_triggered_only = yes
+    trigger = { religion = orthodox }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.5.a # Restore the sacred flame through a public rite
+        add_treasury = -30
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 30 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.5.a # Restore the sacred flame through a public rite
+        add_treasury = -90
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 90 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.5.b # Let the Vestals maintain an austere vigil
+        add_adm_power = -5
+        random_list = {
+            50 = { add_prestige = 2 }
+            30 = { add_adm_power = 10 }
+            20 = { Stab_Subtract10Percent = yes }
+        }
+    }
+}
+
+# 6. A triumph in honour of Mars
+country_event = {
+    id = ferel.6
+    title = ferel.6.t
+    desc = ferel.6.d
+    picture = hellenic_chariots
+    is_triggered_only = yes
+    trigger = {
+        religion = orthodox
+        is_at_war = no
+        NOT = {
+            any_country = {
+                has_won_war_against = {
+                    who = ROOT
+                    max_years_since = 1
+                }
+            }
+        }
+    }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.6.a # Hold the full triumph for Mars
+        add_treasury = -45
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 45 }
+        }
+        add_prestige = 3
+        add_army_tradition = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.6.a # Hold the full triumph for Mars
+        add_treasury = -135
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 135 }
+        }
+        add_prestige = 3
+        add_army_tradition = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.6.b # Honour the veterans without a grand procession
+        add_treasury = -20
+        add_mil_power = 15
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = SF type = value inp = 10 }
+            Public_ChangeClassWealthVal = { class = RE type = value inp = 10 }
+        }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.6.b # Honour the veterans without a grand procession
+        add_treasury = -60
+        add_mil_power = 15
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = SF type = value inp = 30 }
+            Public_ChangeClassWealthVal = { class = RE type = value inp = 30 }
+        }
+    }
+}
+
+########################################
+# HELLENISTIC RELIGION
+########################################
+
+# 7. An answer from the oracle
+country_event = {
+    id = ferel.7
+    title = ferel.7.t
+    desc = ferel.7.d
+    picture = hellenic_oracle
+    is_triggered_only = yes
+    trigger = { religion = lollard }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.7.a # Pay for a full consultation
+        add_treasury = -25
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 25 }
+        }
+        add_adm_power = 10
+        add_dip_power = 5
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.7.a # Pay for a full consultation
+        add_treasury = -75
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 75 }
+        }
+        add_adm_power = 10
+        add_dip_power = 5
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+    option = {
+        name = ferel.7.b # Cast lots and accept the gods' judgement
+        add_adm_power = -5
+        random_list = {
+            35 = { add_dip_power = 15 }
+            30 = { add_prestige = 2 }
+            25 = { add_adm_power = 10 }
+            10 = { add_prestige = -1 Stab_Subtract10Percent = yes }
+        }
+    }
+}
+
+# 8. Games in honour of Zeus
+country_event = {
+    id = ferel.8
+    title = ferel.8.t
+    desc = ferel.8.d
+    picture = hellenic_olympics
+    is_triggered_only = yes
+    trigger = { religion = lollard }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.8.a # Sponsor the sacred games
+        add_treasury = -40
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 40 }
+        }
+        add_prestige = 3
+        add_dip_power = 10
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.8.a # Sponsor the sacred games
+        add_treasury = -120
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 120 }
+        }
+        add_prestige = 3
+        add_dip_power = 10
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.8.b # Hold traditional races and a modest wreath ceremony
+        add_dip_power = 5
+        add_prestige = 1
+    }
+}
+
+# 9. Fertility rites
+country_event = {
+    id = ferel.9
+    title = ferel.9.t
+    desc = ferel.9.d
+    picture = pagan_grove
+    is_triggered_only = yes
+    trigger = { religion = lollard }
+
+    option = {
+        name = ferel.9.a # Celebrate the rites of fertility
+        random_list = {
+            35 = {
+                Stab_Add10Percent = yes
+                add_prestige = 1
+            }
+            30 = { add_prestige = 3 }
+            20 = { add_adm_power = 10 }
+            15 = { Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 } }
+        }
+    }
+}
+
+# 10. An offering to Athena
+country_event = {
+    id = ferel.10
+    title = ferel.10.t
+    desc = ferel.10.d
+    picture = pagan_grove
+    is_triggered_only = yes
+    trigger = { religion = lollard }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.10.a # Dedicate weapons and armour at Athena's altar
+        add_treasury = -25
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 25 }
+        }
+        add_mil_power = 10
+        add_army_tradition = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.10.a # Dedicate weapons and armour at Athena's altar
+        add_treasury = -75
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 75 }
+        }
+        add_mil_power = 10
+        add_army_tradition = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.10.b # Endow the temple's scholars
+        add_treasury = -25
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 25 }
+        }
+        add_adm_power = 15
+        change_innovativeness = 2
+        add_prestige = 1
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.10.b # Endow the temple's scholars
+        add_treasury = -75
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 75 }
+        }
+        add_adm_power = 15
+        change_innovativeness = 2
+        add_prestige = 1
+    }
+}
+
+# 11. A dispute among the priests
+country_event = {
+    id = ferel.11
+    title = ferel.11.t
+    desc = ferel.11.d
+    picture = catholic_church_council
+    is_triggered_only = yes
+    trigger = { religion = lollard }
+
+    option = {
+        name = ferel.11.a # Let the oracle settle the dispute
+        add_adm_power = -5
+        add_prestige = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.11.b # Convene a public debate on ritual precedence
+        add_adm_power = 10
+        add_dip_power = 5
+        add_prestige = -1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -2.5 }
+    }
+}
+
+# 12. Pilgrims
+country_event = {
+    id = ferel.12
+    title = ferel.12.t
+    desc = ferel.12.d
+    picture = all_pilgrims
+    is_triggered_only = yes
+    trigger = { religion = lollard }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.12.a # Welcome the pilgrims and maintain the sacred baths
+        add_treasury = -10
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 10 }
+        }
+        add_dip_power = 10
+        add_prestige = 1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.12.a # Welcome the pilgrims and maintain the sacred baths
+        add_treasury = -30
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 30 }
+        }
+        add_dip_power = 10
+        add_prestige = 1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+}
+
+########################################
+# ZOROASTRIAN RELIGION
+########################################
+
+# 13. The sacred fire must be tended
+country_event = {
+    id = ferel.13
+    title = ferel.13.t
+    desc = ferel.13.d
+    picture = zoroastrian_priests
+    is_triggered_only = yes
+    trigger = { religion = zoroastrian }
+
+    option = {
+        name = ferel.13.a # Renew the sacred fire
+        random_list = {
+            33 = { Stab_Add10Percent = yes }
+            33 = { add_prestige = 2 }
+            33 = { add_adm_power = 10 }
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+}
+
+# 14. A rite of purification
+country_event = {
+    id = ferel.14
+    title = ferel.14.t
+    desc = ferel.14.d
+    picture = zoroastrian_parsis
+    is_triggered_only = yes
+    trigger = { religion = zoroastrian }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.14.a # Conduct the formal purification rite
+        add_treasury = -20
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 20 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.14.a # Conduct the formal purification rite
+        add_treasury = -60
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 60 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.14.b # Purify through fasting and abstinence
+        add_adm_power = -5
+        random_list = {
+            40 = { add_prestige = 2 }
+            30 = { add_adm_power = 10 }
+            20 = { Stab_Add10Percent = yes }
+            10 = { add_prestige = -1 }
+        }
+    }
+}
+
+# 15. Disagreement among the mobeds
+country_event = {
+    id = ferel.15
+    title = ferel.15.t
+    desc = ferel.15.d
+    picture = zoroastrian_priests
+    is_triggered_only = yes
+    trigger = { religion = zoroastrian }
+
+    option = {
+        name = ferel.15.a # Convene a council at the fire temple
+        add_adm_power = -10
+        add_prestige = 1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.15.b # Let each temple maintain its own rites
+        add_dip_power = 25
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -2.5 }
+    }
+}
+
+# 16. The test of the sacred flame
+country_event = {
+    id = ferel.16
+    title = ferel.16.t
+    desc = ferel.16.d
+    picture = zoroastrian_religion
+    is_triggered_only = yes
+    trigger = { religion = zoroastrian }
+
+    option = {
+        name = ferel.16.a # Invite the mobeds to inspect the sacred fire
+        add_adm_power = -10
+        random_list = {
+            50 = { add_prestige = 2 }
+            30 = { Stab_Add10Percent = yes }
+            20 = { Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 } }
+        }
+    }
+    option = {
+        name = ferel.16.b # Let the local priests perform the inspection
+        add_dip_power = 15
+        random_list = {
+            70 = { }
+            30 = { add_prestige = -3 }
+        }
+    }
+}
+
+# 17. The land has been defiled
+country_event = {
+    id = ferel.17
+    title = ferel.17.t
+    desc = ferel.17.d
+    picture = all_ruined_temple
+    is_triggered_only = yes
+    trigger = { religion = zoroastrian }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.17.a # Perform a state-sponsored cleansing rite
+        add_treasury = -30
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 30 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.17.a # Perform a state-sponsored cleansing rite
+        add_treasury = -90
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 90 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.17.b # Allow village shrines to conduct local purification
+        add_adm_power = 5
+        random_list = {
+            65 = { }
+            25 = { add_prestige = -1 }
+            10 = { Stab_Subtract10Percent = yes }
+        }
+    }
+}
+
+# 18. Patronage of the fire temples
+country_event = {
+    id = ferel.18
+    title = ferel.18.t
+    desc = ferel.18.d
+    picture = religion_temple_building
+    is_triggered_only = yes
+    trigger = { religion = zoroastrian }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.18.a # Endow the temples and establish regular rites
+        add_treasury = -45
+        add_adm_power = -30
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 45 }
+        }
+        add_prestige = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.18.a # Endow the temples and establish regular rites
+        add_treasury = -135
+        add_adm_power = -30
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 135 }
+        }
+        add_prestige = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.18.b # Leave temple upkeep to local congregations
+        add_prestige = -1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -5 }
+    }
+}
+
+########################################
+# PUNIC RELIGION
+########################################
+
+# 19. An offering to Baal-Hammon
+country_event = {
+    id = ferel.19
+    title = ferel.19.t
+    desc = ferel.19.d
+    picture = pagan_herocult
+    is_triggered_only = yes
+    trigger = { religion = sunni }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.19.a # Make the offering and ask for the god's favour
+        add_treasury = -50
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 50 }
+        }
+        random_list = {
+            35 = { Stab_Add10Percent = yes }
+            30 = { add_prestige = 2 }
+            25 = { add_adm_power = 10 }
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.19.a # Make the offering and ask for the god's favour
+        add_treasury = -150
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 150 }
+        }
+        random_list = {
+            35 = { Stab_Add10Percent = yes }
+            30 = { add_prestige = 2 }
+            25 = { add_adm_power = 10 }
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.19.b # Offer a simple prayer without costly gifts
+        add_adm_power = 5
+        random_list = {
+            60 = { }
+            40 = { add_prestige = -1 }
+        }
+    }
+}
+
+# 20. Tanit, protector of the city
+country_event = {
+    id = ferel.20
+    title = ferel.20.t
+    desc = ferel.20.d
+    picture = all_procession
+    is_triggered_only = yes
+    trigger = { religion = sunni }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.20.a # Ask Tanit to protect the city walls and its people
+        add_treasury = -25
+        random_owned_province = {
+            limit = { 
+                is_city = yes
+                check_key = {
+                    lhs = RE_total
+                    value = 0.001
+                }
+            }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 25 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.20.a # Ask Tanit to protect the city walls and its people
+        add_treasury = -75
+        random_owned_province = {
+            limit = { 
+                is_city = yes
+                check_key = {
+                    lhs = RE_total
+                    value = 0.001
+                }
+            }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 75 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.20.b # Rely on the city watch instead of a public rite
+        add_mil_power = 10
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -2.5 }
+    }
+}
+
+# 21. Procession through the capital
+country_event = {
+    id = ferel.21
+    title = ferel.21.t
+    desc = ferel.21.d
+    picture = all_procession
+    is_triggered_only = yes
+    trigger = { religion = sunni }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.21.a # Organise a grand procession through the capital
+        add_treasury = -30
+        add_dip_power = -25
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 30 }
+        }
+        add_prestige = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.21.a # Organise a grand procession through the capital
+        add_treasury = -90
+        add_dip_power = -25
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 90 }
+        }
+        add_prestige = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.21.b # Let neighbourhood shrines organise their own processions
+        add_adm_power = 5
+        add_dip_power = 5
+        random_list = {
+            70 = { }
+            30 = { add_prestige = -3 }
+        }
+    }
+}
+
+# 22. An omen before the fleet sails
+country_event = {
+    id = ferel.22
+    title = ferel.22.t
+    desc = ferel.22.d
+    picture = NAVAL_MILITARY_eventPicture
+    is_triggered_only = yes
+    trigger = { 
+        religion = sunni
+        any_owned_province = {
+            OR = {
+                heavy_ships_in_province = 5
+                galleys_in_province = 5
+                light_ships_in_province = 5
+                transports_in_province = 5
+            }
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            random_owned_province = {
+                limit = {
+                    OR = {
+                        heavy_ships_in_province = 5
+                        galleys_in_province = 5
+                        light_ships_in_province = 5
+                        transports_in_province = 5
+                    }
+                }
+                save_event_target_as = naval_omen_target
+            }
+        }
+    }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.22.a # Perform a libation before departure
+        add_treasury = -30
+        event_target:naval_omen_target = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 35 }
+        }
+        add_navy_tradition = 3
+        add_dip_power = 5
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.22.a # Perform a libation before departure
+        add_treasury = -100
+        event_target:naval_omen_target = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 105 }
+        }
+        add_navy_tradition = 3
+        add_dip_power = 5
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+    option = {
+        name = ferel.22.b # Delay the fleet while the priests study the omen
+        add_dip_power = -5
+        random_list = {
+            45 = { add_navy_tradition = 3 }
+            35 = { add_dip_power = 25 }
+            20 = { add_prestige = -3 }
+        }
+    }
+}
+
+# 23. Merchants celebrate successful trade and honour gods of trade
+country_event = {
+    id = ferel.23
+    title = ferel.23.t
+    desc = ferel.23.d
+    picture = religion_bazaar
+    is_triggered_only = yes
+    trigger = {
+        religion = sunni
+        any_owned_province = { 
+            has_port = yes
+            check_key = { lhs = BG_Wealth value = 150 }
+        }
+    }
+
+    option = {
+        name = ferel.23.a # Good for them
+        random_owned_province = {
+            limit = { 
+                has_port = yes
+                is_city = yes
+                check_key = { lhs = BG_Wealth value = 150 }
+            }
+            Public_ChangeClassWealthVal = { class = BG type = value inp = -20 }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 20 }
+        }
+        add_prestige = 1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = BG Amount = 2.5 }
+    }
+}
+
+# 24. Consecrating a new harbour
+country_event = {
+    id = ferel.24
+    title = ferel.24.t
+    desc = ferel.24.d
+    picture = TRADING_PORT_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        religion = sunni
+        any_owned_province = { 
+            HasBuildingOrBetter = {
+                b1 = harbour_infrastructure_1
+                b2 = harbour_infrastructure_2
+                b3 = harbour_infrastructure_3
+                b4 = harbour_infrastructure_4
+                b5 = harbour_infrastructure_5
+                b6 = harbour_infrastructure_6
+                b7 = harbour_infrastructure_7
+            }
+        }
+    }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.24.a # Bless the harbour with a full ceremony
+        add_treasury = -40
+        random_owned_province = {
+            limit = { 
+                HasBuildingOrBetter = {
+                b1 = harbour_infrastructure_1
+                b2 = harbour_infrastructure_2
+                b3 = harbour_infrastructure_3
+                b4 = harbour_infrastructure_4
+                b5 = harbour_infrastructure_5
+                b6 = harbour_infrastructure_6
+                b7 = harbour_infrastructure_7
+                } 
+            }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 35 }
+        }
+        add_navy_tradition = 3
+        add_dip_power = 5
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.24.a # Bless the harbour with a full ceremony
+        add_treasury = -120
+        random_owned_province = {
+            limit = { 
+                HasBuildingOrBetter = {
+                b1 = harbour_infrastructure_1
+                b2 = harbour_infrastructure_2
+                b3 = harbour_infrastructure_3
+                b4 = harbour_infrastructure_4
+                b5 = harbour_infrastructure_5
+                b6 = harbour_infrastructure_6
+                b7 = harbour_infrastructure_7
+                } 
+            }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 105 }
+        }
+        add_navy_tradition = 3
+        add_dip_power = 5
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.24.b # Perform a customary salt-water libation
+        add_navy_tradition = 1
+        random_list = {
+            70 = { }
+            30 = { add_prestige = 1 }
+        }
+    }
+}
+
+########################################
+# GERMANIC RELIGION
+########################################
+
+# 25. A sacrifice to Odin
+country_event = {
+    id = ferel.25
+    title = ferel.25.t
+    desc = ferel.25.d
+    picture = asatru_blot
+    is_triggered_only = yes
+    trigger = { religion = theravada }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.25.a # Make a formal sacrifice and ask Odin for wisdom
+        add_treasury = -30
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 30 }
+        }
+        add_army_tradition = 3
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.25.a # Make a formal sacrifice and ask Odin for wisdom
+        add_treasury = -90
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 90 }
+        }
+        add_army_tradition = 3
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.25.b # Have the seer interpret the runes
+        add_adm_power = -5
+        random_list = {
+            35 = { add_army_tradition = 2 }
+            30 = { add_mil_power = 10 }
+            25 = { add_prestige = 1 }
+            10 = { Stab_Subtract10Percent = yes }
+        }
+    }
+}
+
+# 26. The Thing and the will of the gods
+country_event = {
+    id = ferel.26
+    title = ferel.26.t
+    desc = ferel.26.d
+    picture = asatru_althing
+    is_triggered_only = yes
+    trigger = { religion = theravada }
+
+    option = {
+        name = ferel.26.a # Swear a sacred oath before the Thing
+        add_adm_power = -15
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.26.b # Demand a trial by ordeal before accepting the judgement
+        add_mil_power = -5
+        add_prestige = 2
+        random_list = {
+            55 = { add_army_tradition = 2 }
+            30 = { add_dip_power = 10 }
+            15 = { Stab_Subtract10Percent = yes }
+        }
+    }
+}
+
+# 27. Harvest festival of Freyr
+country_event = {
+    id = ferel.27
+    title = ferel.27.t
+    desc = ferel.27.d
+    picture = asatru_blot
+    is_triggered_only = yes
+    trigger = { religion = theravada }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.27.a # Sponsor the communal harvest feast
+        add_treasury = -25
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 25 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.27.a # Sponsor the communal harvest feast
+        add_treasury = -75
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 75 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.27.b # Let each household offer the first sheaf
+        add_adm_power = 5
+        random_list = {
+            70 = { }
+            30 = { add_prestige = 1 }
+        }
+    }
+}
+
+# 28. The ravens' omen
+country_event = {
+    id = ferel.28
+    title = ferel.28.t
+    desc = ferel.28.d
+    picture = asatru_seer
+    is_triggered_only = yes
+    trigger = { religion = theravada }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.28.a # Leave an offering at the ravens' sacred stone
+        add_treasury = -15
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 15 }
+        }
+        add_prestige = 1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.28.a # Leave an offering at the ravens' sacred stone
+        add_treasury = -45
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 45 }
+        }
+        add_prestige = 1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+    option = {
+        name = ferel.28.b # Ask the seer to interpret the flight of the ravens
+        add_adm_power = -5
+        random_list = {
+            35 = { add_prestige = 2 }
+            30 = { add_mil_power = 10 }
+            25 = { add_army_tradition = 2 }
+            10 = { Stab_Subtract10Percent = yes }
+        }
+    }
+}
+
+# 29. The sacred grove is threatened
+country_event = {
+    id = ferel.29
+    title = ferel.29.t
+    desc = ferel.29.d
+    picture = pagan_grove
+    is_triggered_only = yes
+    trigger = { religion = theravada }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.29.a # Declare the grove inviolate and forbid its clearing
+        add_treasury = -20
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 20 }
+        }
+        add_legitimacy = 1
+        add_republican_tradition = 1
+        add_prestige = 1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = BG Amount = -5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.29.a # Declare the grove inviolate and forbid its clearing
+        add_treasury = -60
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 60 }
+        }
+        add_legitimacy = 1
+        add_republican_tradition = 1
+        add_prestige = 1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = BG Amount = -5 }
+    }
+    option = {
+        name = ferel.29.b # Allow limited logging under sacred supervision
+        add_adm_power = 15
+        add_prestige = -1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = BG Amount = 5 }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -2.5 }
+    }
+}
+
+# 30. A sacrifice to Thor
+country_event = {
+    id = ferel.30
+    title = ferel.30.t
+    desc = ferel.30.d
+    picture = all_lightning
+    is_triggered_only = yes
+    trigger = { religion = theravada }
+
+    option = {
+        name = ferel.30.a # Hold a thunder rite and invoke Thor's protection
+        add_adm_power = -10
+        add_prestige = -2
+        random_owned_province = {
+            area = {
+                add_devastation = 10
+            }
+        }
+        random_list = {
+            35 = { Stab_Add10Percent = yes }
+            30 = { add_republican_tradition = 2 add_legitimacy = 2 }
+            20 = { Stab_Subtract10Percent = yes }
+            15 = { }
+        }
+    }
+}
+
+# 31. A feast for the ancestors
+country_event = {
+    id = ferel.31
+    title = ferel.31.t
+    desc = ferel.31.d
+    picture = asatru_funeral
+    is_triggered_only = yes
+    trigger = { religion = theravada }
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.31.a # Hold the public feast for the ancestors
+        add_treasury = -20
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 20 }
+        }
+        add_prestige = 2
+        add_legitimacy = 2
+        add_republican_tradition = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+        add_dip_power = -25
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.31.a # Hold the public feast for the ancestors
+        add_treasury = -60
+        capital_scope = {
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 60 }
+        }
+        add_prestige = 2
+        add_legitimacy = 2
+        add_republican_tradition = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+        add_dip_power = -25
+    }
+    option = {
+        name = ferel.31.b # Hold a quiet ancestral vigil at the household altars
+        add_adm_power = 5
+        Stab_Add10Percent = yes
+    }
+}
+
+########################################
+# GENERAL RELIGIOUS EVENTS
+########################################
+
+# 32. The civic vow — a public rite renews shared oaths without economic effects.
+country_event = {
+    id = ferel.32
+    title = ferel.32.t
+    desc = ferel.32.d
+    picture = all_procession
+    is_triggered_only = yes
+
+    trigger = {
+        has_institution = Legalism
+    }
+
+    option = {
+        name = ferel.32.a # Renew the public oath before the gods
+        add_adm_power = -5
+        add_prestige = 1
+        random_list = {
+            35 = { Stab_Add10Percent = yes }
+            35 = { add_dip_power = 10 }
+            30 = { add_adm_power = 10 }
+        }
+    }
+    option = {
+        name = ferel.32.b # Let the magistrates administer the oath without a temple ceremony
+        add_adm_power = 15
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -2.5 }
+    }
+}
+
+# 33. A shrine's disputed privileges — settle a local ritual dispute in one owned city.
+country_event = {
+    id = ferel.33
+    title = ferel.33.t
+    desc = ferel.33.d
+    picture = catholic_church_council
+    is_triggered_only = yes
+
+    option = {
+        name = ferel.33.a # Ask the clergy to reconcile the shrine and its neighbours
+        random_owned_province = {
+            limit = { is_city = yes }
+            add_unrest = -2
+            add_local_autonomy = 5
+        }
+        add_prestige = 1
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+    option = {
+        name = ferel.33.b # Let the magistrates impose a civic compromise
+        random_owned_province = {
+            limit = { is_city = yes }
+            add_local_autonomy = -10
+        }
+        add_adm_power = 25
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -2.5 }
+    }
+}
+
+# 34. A sanctuary has been desecrated — restore it or establish a replacement altar.
+country_event = {
+    id = ferel.34
+    title = ferel.34.t
+    desc = ferel.34.d
+    picture = all_ruined_temple
+    is_triggered_only = yes
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.34.a # Restore the sanctuary with a purification rite
+        add_treasury = -25
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 25 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.34.a # Restore the sanctuary with a purification rite
+        add_treasury = -75
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 75 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.34.b # Seal the sanctuary and consecrate a replacement altar
+        add_dip_power = -10
+        add_adm_power = 30
+        add_prestige = -1
+    }
+}
+
+# 35. A sacred relic reaches the capital — choose between priestly custody and civic display.
+country_event = {
+    id = ferel.35
+    title = ferel.35.t
+    desc = ferel.35.d
+    picture = catholic_return_to_rome
+    is_triggered_only = yes
+
+    option = {
+        name = ferel.35.a # Entrust the relic to the temple custodians
+        add_adm_power = -5
+        add_republican_tradition = 2
+        add_legitimacy = 2
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.35.b # Place the relic under civic guard in the public forum
+        Stab_Add10Percent = yes
+        add_prestige = 3
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = -2.5 }
+    }
+}
+
+# 37. A provincial religious festival — choose state patronage or a modest local celebration.
+country_event = {
+    id = ferel.37
+    title = ferel.37.t
+    desc = ferel.37.d
+    picture = protestant_celebration
+    is_triggered_only = yes
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.37.a # Help fund the local festival
+        add_treasury = -30
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 30 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.37.a # Help fund the local festival
+        add_treasury = -90
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 90 }
+        }
+        Stab_Add10Percent = yes
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        name = ferel.37.b # Let local shrines hold a smaller rite
+        add_dip_power = 15
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 2.5 }
+    }
+}
+
+# 38. A troubling dream of the ruler — consult interpreters and accept an uncertain omen.
+country_event = {
+    id = ferel.38
+    title = ferel.38.t
+    desc = ferel.38.d
+    picture = hellenic_oracle
+    is_triggered_only = yes
+
+    option = {
+        trigger = { NOT = { is_year = 1500 } }
+        name = ferel.38.a # Consult the ritual interpreters
+        add_treasury = -20
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 20 }
+        }
+        random_list = {
+            35 = { Stab_Add10Percent = yes add_prestige = 1 }
+            35 = { add_adm_power = 15 }
+            30 = { add_dip_power = 10 add_prestige = -1 }
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+    option = {
+        trigger = { is_year = 1500 }
+        name = ferel.38.a # Consult the ritual interpreters
+        add_treasury = -60
+        random_owned_province = {
+            limit = { is_city = yes }
+            Public_ChangeClassWealthVal = { class = CL type = value inp = 60 }
+        }
+        random_list = {
+            35 = { Stab_Add10Percent = yes add_prestige = 1 }
+            35 = { add_adm_power = 15 }
+            30 = { add_dip_power = 10 add_prestige = -1 }
+        }
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker = CL Amount = 5 }
+    }
+}
+
+country_event = {
+    id = ferel.900 # dispatcher
+    title = ferel.900.t
+    desc = ferel.900.d
+    hidden = yes
+    is_triggered_only = yes
+
+    trigger = {
+        NOT = {
+            tag = AAA
+        }
+    }
+
+    immediate = {
+
+        # ---------- ROMAN (Orthodox) ---------- ferel.1–5
+        if = {
+            limit = { religion = orthodox }
+            random_list = {
+                50 = { country_event = { id = ferel.1 } }
+                50 = { country_event = { id = ferel.2 } }
+                50 = { country_event = { id = ferel.3 } }
+                50 = { country_event = { id = ferel.4 } }
+                50 = { country_event = { id = ferel.5 } }
+                # General
+                50 = { country_event = { id = ferel.32 } }
+                50 = { country_event = { id = ferel.33 } }
+                50 = { country_event = { id = ferel.34 } }
+                50 = { country_event = { id = ferel.35 } }
+                50 = { country_event = { id = ferel.37 } }
+                50 = { country_event = { id = ferel.38 } }
+                1000 = { }
+            }
+        }
+
+        # ---------- HELLENISTIC (Lollard) ---------- ferel.7–12
+        else_if = {
+            limit = { religion = lollard }
+            random_list = {
+                50 = { country_event = { id = ferel.7 } }
+                50 = { country_event = { id = ferel.8 } }
+                50 = { country_event = { id = ferel.9 } }
+                50 = { country_event = { id = ferel.10 } }
+                50 = { country_event = { id = ferel.11 } }
+                50 = { country_event = { id = ferel.12 } }
+                50 = { country_event = { id = ferel.32 } }
+                50 = { country_event = { id = ferel.33 } }
+                50 = { country_event = { id = ferel.34 } }
+                50 = { country_event = { id = ferel.35 } }
+                50 = { country_event = { id = ferel.37 } }
+                50 = { country_event = { id = ferel.38 } }
+                1000 = { }
+            }
+        }
+
+        # ---------- ZOROASTRIAN ---------- ferel.13–18
+        else_if = {
+            limit = { religion = zoroastrian }
+            random_list = {
+                50 = { country_event = { id = ferel.13 } }
+                50 = { country_event = { id = ferel.14 } }
+                50 = { country_event = { id = ferel.15 } }
+                50 = { country_event = { id = ferel.16 } }
+                50 = { country_event = { id = ferel.17 } }
+                50 = { country_event = { id = ferel.18 } }
+                50 = { country_event = { id = ferel.32 } }
+                50 = { country_event = { id = ferel.33 } }
+                50 = { country_event = { id = ferel.34 } }
+                50 = { country_event = { id = ferel.35 } }
+                50 = { country_event = { id = ferel.37 } }
+                50 = { country_event = { id = ferel.38 } }
+                1000 = { }
+            }
+        }
+
+        # ---------- PUNIC (Sunni) ---------- ferel.19–24
+        else_if = {
+            limit = { religion = sunni }
+            random_list = {
+                50 = { country_event = { id = ferel.19 } }
+                50 = { country_event = { id = ferel.20 } }
+                50 = { country_event = { id = ferel.21 } }
+                50 = { country_event = { id = ferel.22 } }
+                50 = { country_event = { id = ferel.23 } }
+                50 = { country_event = { id = ferel.24 } }
+                50 = { country_event = { id = ferel.32 } }
+                50 = { country_event = { id = ferel.33 } }
+                50 = { country_event = { id = ferel.34 } }
+                50 = { country_event = { id = ferel.35 } }
+                50 = { country_event = { id = ferel.37 } }
+                50 = { country_event = { id = ferel.38 } }
+                1000 = { }
+            }
+        }
+
+        # ---------- GERMANIC (Theravada) ---------- ferel.25–31
+        else_if = {
+            limit = { religion = theravada }
+            random_list = {
+                50 = { country_event = { id = ferel.25 } }
+                50 = { country_event = { id = ferel.26 } }
+                50 = { country_event = { id = ferel.27 } }
+                50 = { country_event = { id = ferel.28 } }
+                50 = { country_event = { id = ferel.29 } }
+                50 = { country_event = { id = ferel.30 } }
+                50 = { country_event = { id = ferel.31 } }
+                50 = { country_event = { id = ferel.32 } }
+                50 = { country_event = { id = ferel.33 } }
+                50 = { country_event = { id = ferel.34 } }
+                50 = { country_event = { id = ferel.35 } }
+                50 = { country_event = { id = ferel.37 } }
+                50 = { country_event = { id = ferel.38 } }
+                1000 = { }
+            }
+        }
+
+        # ---------- ALL OTHER RELIGIONS — only general events ----------
+        else = {
+            random_list = {
+                50 = { country_event = { id = ferel.32 } }
+                50 = { country_event = { id = ferel.33 } }
+                50 = { country_event = { id = ferel.34 } }
+                50 = { country_event = { id = ferel.35 } }
+                50 = { country_event = { id = ferel.37 } }
+                50 = { country_event = { id = ferel.38 } }
+                1000 = { }
+            }
+        }
+    }
+
+    # Hidden event still needs one option.
+    option = {
+        name = ferel.900.a
+    }
+}

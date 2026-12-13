@@ -5,7 +5,7 @@ owner = NAH
 controller = NAH
 add_core = NAH
 
-capital = "Xalco"
+#capital = "Xalco"
 trade_goods = pepper
 culture = colhua
 religion = nahuatl

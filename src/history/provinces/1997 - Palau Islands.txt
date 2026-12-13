@@ -1,5 +1,5 @@
 discovered_by = austranesian
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian

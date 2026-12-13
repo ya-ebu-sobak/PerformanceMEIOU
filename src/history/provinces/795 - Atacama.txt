@@ -1,6 +1,6 @@
 # 795 - Pasto
 
-capital = "Pasto"
+#capital = "Pasto"
 trade_goods = unknown
 culture = cara
 religion = inti
@@ -47,7 +47,7 @@ discovered_by = south_american
 #	is_city = yes
 #	#trade_goods = maize
 #	change_province_name = "Mocoa"
-#	rename_capital = "Mocoa"
+#	rename_#capital = "Mocoa"
 #}
 #1750.1.1 = {
 #	add_core = COL

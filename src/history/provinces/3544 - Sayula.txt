@@ -4,7 +4,7 @@ owner = XAL
 controller = XAL
 add_core = XAL
 
-capital = "Tzaulan"
+#capital = "Tzaulan"
 trade_goods = maize
 culture = tecos
 religion = nahuatl
@@ -39,7 +39,7 @@ discovered_by = mesoamerican
 #1546.9.8 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Sayula"
+#	#capital = "Sayula"
 #	culture = castillian
 #	religion = catholic
 #	base_tax = 2

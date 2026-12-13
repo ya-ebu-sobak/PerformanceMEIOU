@@ -12,6 +12,7 @@ adm_edict_centralization_effort = {
         # 3.0 API -  0.5 Yearly StateReach
         # 3.0 API - -1.0 Yearly Elite Loyalty 
         # Mana Cost: 0.01 per Month per DEV
+		local_gold_depletion_chance_modifier = 0.3
 	}
 	
 	color = { 102 104 113 }		#Grey
@@ -79,6 +80,7 @@ adm_edict_extract_taxes = {
 	
 	modifier = {
 		local_gold_depletion_chance_modifier = -0.001 # for icon purpose only
+		local_unrest = 15
         # 3.0 API -  -25% Mana Cost of Taxes
         # 3.0 API -  -0.5 Welfare
         # 3.0 API -  -0.5 Diversions
@@ -117,6 +119,7 @@ adm_edict_attract_peasantry_act = {
         # 3.0 API -  +10% Serf Migration Pressure
         # 3.0 API -  +5% Noble Migration Pressure
         # Mana Cost: 0.01 per Month per DEV
+		local_gold_depletion_chance_modifier = 0.3
 	}
 	
 	color = { 153 102 0 }

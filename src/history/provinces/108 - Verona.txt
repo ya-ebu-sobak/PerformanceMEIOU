@@ -4,7 +4,7 @@ owner = VEN
 controller = VEN
 add_core = VEN
 
-capital = "Vrona"
+#capital = "Vrona"
 trade_goods = wine
 culture = cisalpine_gaul
 religion = theravada
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Irrigation value = 2 }
 #marketplace = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

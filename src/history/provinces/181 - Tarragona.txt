@@ -4,7 +4,7 @@ owner = BLE # Alfons V of Aragon
 controller = BLE
 add_core = BLE
 
-capital = "Tarragona"
+#capital = "Tarragona"
 trade_goods = olive
 culture = cessetani
 
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Irrigation value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -47,6 +50,7 @@ discovered_by = ottoman
 		name = Knights_Commandery_Med
 		duration = -1
 	}	
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1461.9.23 = {
 #	controller = BLE

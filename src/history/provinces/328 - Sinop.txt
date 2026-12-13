@@ -4,7 +4,7 @@ owner = CND
 controller = CND
 add_core = CND
 
-capital = "Sinop"
+#capital = "Sinop"
 trade_goods = lumber
 culture = paphlagonian
 religion = zoroastrian
@@ -26,6 +26,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 fort_14th = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

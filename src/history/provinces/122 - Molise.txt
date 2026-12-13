@@ -4,7 +4,7 @@ owner = ROM
 controller = ROM
 add_core = ROM
 
-capital = "Campuasce"
+#capital = "Campuasce"
 trade_goods = olive
 culture = samnitic
 religion = orthodox
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 fort_14th = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

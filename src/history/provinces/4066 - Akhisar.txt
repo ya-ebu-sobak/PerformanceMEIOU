@@ -1,17 +1,18 @@
 # 4066 - Akhisar
 
-owner = SRN
-controller = SRN
-add_core = SRN
+owner = PER
+controller = PER
+add_core = PER
 #add_permanent_claim = BYZ
 
-capital = "Akhisar"
+#capital = "Akhisar"
 trade_goods = cotton #linen
-culture = phrygian
+culture = aeolic
 
-religion = zoroastrian
+religion = lollard
 
 hre = no
+fort_14th = yes
 
 base_tax = 6
 base_production = 0
@@ -19,9 +20,13 @@ base_manpower = 0
 
 is_city = yes
 set_key = { lhs = Infra_Pathing value = 2 }
+set_key = { lhs = Infra_Garrison value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

@@ -4,7 +4,7 @@ owner = KAR
 controller = KAR
 add_core = KAR
 
-capital = "Malatya"
+#capital = "Malatya"
 trade_goods = wax
 culture = sophene
 
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Pathing value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

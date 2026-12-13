@@ -4,7 +4,7 @@ owner = TCX
 controller = TCX
 add_core = TCX
 
-capital = "Tepatitlan"
+#capital = "Tepatitlan"
 trade_goods = unknown
 culture = chichimecha
 religion = cocijo
@@ -32,7 +32,7 @@ discovered_by = mesoamerican
 #1563.1.1 = {
 #	owner = SPA
 #	controller = SPA
-##	capital = "Durango"
+##	#capital = "Durango"
 ##	citysize = 200
 #	culture = castillian
 #	religion = catholic

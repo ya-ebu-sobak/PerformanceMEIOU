@@ -1,6 +1,6 @@
 # 836 - Huetares
 
-capital = "Pacaca"
+#capital = "Pacaca"
 trade_goods = unknown
 culture = muisca
 religion = chiminigagua
@@ -32,7 +32,7 @@ discovered_by = mesoamerican
 #	citysize = 100
 #	culture = castillian
 #	religion = catholic
-#	capital = "Colón"
+#	#capital = "Colón"
 #	#naval_arsenal = yes
 #	#marketplace = yes
 #}

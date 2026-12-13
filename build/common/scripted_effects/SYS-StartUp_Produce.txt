@@ -8,6 +8,18 @@ StartUp_InitResource = {
 			limit = {
 				isValidEmpty = yes
 			}
+			if = {
+				limit = {
+					OR = {
+						province_group = sr_4 #British Isles
+						area = subarctic_islands_area
+					}
+				}
+				add_permanent_province_modifier = {
+					name = islands_of_wool
+					duration = -1
+				}				
+			}
 			### AGAVE ADDITION
 			if = {
 				limit = {
@@ -108,6 +120,7 @@ StartUp_InitResource = {
 						has_province_flag = silver
 						has_province_flag = gold
 						has_province_flag = obsidian
+						has_province_flag = amber
 					}
 				}
 				set_province_flag = pm
@@ -129,14 +142,6 @@ StartUp_InitResource = {
 					}
 					set_province_flag = gems
 				}
-
-				# if = {
-				# 	limit = {
-				# 		has_province_flag = marble
-				# 	}
-				# 	set_province_flag = m
-				# }
-
 				if = {
 					limit = {
 						province_id = 2345 # Potosi
@@ -153,6 +158,7 @@ StartUp_InitResource = {
 					limit = {
 						OR = {
 							has_province_modifier = "kormocbanya_mines"
+							has_province_modifier = "kutna_hora"
 
 							province_id = 2909 # Bambuk
 							province_id = 1525 # Bure
@@ -164,6 +170,8 @@ StartUp_InitResource = {
 							province_id = 1983
 							province_id = 3534 # absorbs the neighbouring mine
 							province_id = 489  # Pueblo Viejo
+							province_id = 811 # Kasha Marka
+							province_id = 793 # # Quito
 						}
 					}
 					change_key = { lhs = Land_Resource value = 20 }
@@ -173,13 +181,24 @@ StartUp_InitResource = {
 						has_province_flag = obsidian
 					}
 					change_key = { lhs = Land_Resource value = 8 }
-				}
+				}				
 				else_if = {
 					limit = {
-						province_id = 3906
+						OR = {
+							has_province_modifier = "freiburg"
+
+							province_id = 3906
+							province_id = 41 # Ostpreussen
+						}
 					}
 					change_key = { lhs = Land_Resource value = 16 }
 				}
+				else_if = {
+					limit = {
+						has_province_flag = amber
+					}
+					change_key = { lhs = Land_Resource value = 5 }
+				}				
 				else_if = {
 					limit = {
 						OR = {
@@ -197,6 +216,10 @@ StartUp_InitResource = {
 							province_id = 1211
 							province_id = 584
 							region = ireland_region
+
+							province_id = 1858
+							province_id = 69
+							province_id = 3330
 						}
 					}
 					change_key = { lhs = Land_Resource value = 4 }
@@ -204,6 +227,33 @@ StartUp_InitResource = {
 				else = {
 					change_key = { lhs = Land_Resource value = 8 }
 				}
+			}
+			
+			### Cleanup of double deposits from history files
+			if = {
+				limit = {
+					has_province_flag = pm
+					OR = {
+						has_province_flag = iron
+						has_province_flag = copper
+						has_province_flag = lead
+						has_province_flag = alum
+						has_province_flag = tin
+						has_province_flag = salt
+						has_province_flag = saltmarsh
+						has_province_flag = smallsalt
+						has_province_flag = coal
+					}
+				}
+				clr_province_flag = iron
+				clr_province_flag = copper
+				clr_province_flag = lead
+				clr_province_flag = alum
+				clr_province_flag = tin
+				clr_province_flag = salt
+				clr_province_flag = saltmarsh
+				clr_province_flag = smallsalt
+				clr_province_flag = coal
 			}
 			
 			if = {
@@ -223,7 +273,7 @@ StartUp_InitResource = {
 					}
 					NOT = { has_province_flag = pm }
 				}
-				set_province_flag = m
+				set_province_flag = m				
 
 				if = {
 					limit = {
@@ -235,6 +285,7 @@ StartUp_InitResource = {
 							OR = {
 								province_id = 305 	#Kursk, West Don area
 								province_id = 3445 	#Atacama, Peru
+								has_province_modifier = "stora_kopparberget_modifier"
 							}
 						}
 						change_key = { lhs = Land_Resource value = 60 }
@@ -242,8 +293,6 @@ StartUp_InitResource = {
 					else_if = {
 						limit = {
 							OR = {
-								has_province_modifier = "stora_kopparberget_modifier"
-
 								province_id = 233 	#Kernow, England
 								province_id = 1411 	#Dewon, England
 								province_id = 2383 	#Obersteiermark, Austria
@@ -274,14 +323,8 @@ StartUp_InitResource = {
 						}
 						change_key = { lhs = Land_Resource value = 14 }
 					}
-					else_if = {
-						limit = {
-							NOT = { has_port = yes }
-						}
-						change_key = { lhs = Land_Resource value = 12 }
-					}
 					else = {
-						change_key = { lhs = Land_Resource value = 8 }
+						change_key = { lhs = Land_Resource value = 12 }
 					}
 				}
 				else = {
@@ -293,14 +336,11 @@ StartUp_InitResource = {
 				limit = {
 					OR = {
 						trade_goods = coal
-						has_province_flag = coal
 					}
 					NOT = { has_province_flag = pm }
 				}
 				set_province_flag = coal
-
-			}
-
+			}			
 			if = {
 				limit = {
 					OR = {
@@ -311,7 +351,6 @@ StartUp_InitResource = {
 				}
 				set_province_flag = supersalt
 			}
-			
 			if = {
 				limit = {
 					OR = {
@@ -336,6 +375,9 @@ StartUp_InitResource = {
 							province_id = 3104 # Khewra salt mine
 							province_id = 503 # Khewra salt mine
 							province_id = 3124 # Rann of Kutch
+							province_id = 1388 # Paei de Nauntt
+							province_id = 172 # Aunis
+							has_province_modifier = "wieliczka"
 						}
 					}
 					set_province_flag = supersalt
@@ -344,7 +386,7 @@ StartUp_InitResource = {
 				else_if = {
 					limit = {
 						OR = {
-							has_province_modifier = "wieliczka"
+							has_province_modifier = "bochnia"
 							province_id = 2068 # Cuzco
 							province_id = 2122 # Dza Yul, Kham area, Tibetan Plateu
 							province_id = 2114 # Dza Yul, Kham area, Tibetan Plateu
@@ -615,11 +657,19 @@ StartUp_InitResource = {
 				else = {
 					set_key = { lhs = Tmp_1 which = Land_Size }
 					multiply_key = { lhs = Tmp_1 value = 0.1 }
-					change_key = { lhs = Land_Resource value = Tmp_1 }
+					change_key = { lhs = Land_Resource which = Tmp_1 }
 					set_key = { lhs = Tmp_1 value = 0 }
 				}
 			}
 			
+
+			#Mulitply by 10, as has been done in "Infra_SetBuildingMax" all the time before
+			if = {
+				limit = {
+					check_key = { lhs = Land_Resource value = 1 }
+				}
+				multiply_key = { lhs = Land_Resource value = 10 }
+			}
 
 			if = {
 				limit = {
@@ -915,7 +965,8 @@ StartUp_InitResource = {
 					change_key = { lhs = Land_Fish value = 1 }
 				}
 
-				divide_key = { lhs = Land_Fish value = 1000 }
+				#Mulitply by 10, as has been done in "Infra_SetBuildingMax" all the time before
+				divide_key = { lhs = Land_Fish value = 100 } 
 				multiply_key = { lhs = Land_Fish value = 1000 }
 			}
 
@@ -1184,6 +1235,7 @@ StartUp_InitProduce = {
 						has_province_flag = silver
 						has_province_flag = gold
 						has_province_flag = obsidian
+						has_province_flag = amber
 					}
 					#Dont open these from the get go
 					NOT = {
@@ -1229,6 +1281,7 @@ StartUp_InitProduce = {
 							trade_goods = gems
 							has_province_flag = gems
 							has_province_flag = obsidian
+							has_province_flag = amber
 						}
 					}
 
@@ -1387,7 +1440,7 @@ StartUp_InitProduce = {
 						size = Tmp_9
 					}
 				}
-				#Paper is Machinery for now
+				#Paper is Tools for now
 				if = {
 					limit = {
 						NOT = { has_province_flag = Prod_StartHasUpgradedMetalwork }
@@ -1395,11 +1448,11 @@ StartUp_InitProduce = {
 							has_province_modifier = urban_goods_paper
 							
 							province_id = 2409
-							province_id = 2068
 							province_id	= 344
 							province_id	= 3921
 							province_id = 230
 							province_id = 226
+							province_id = 101
 							province_id = 1345
 							province_id = 117
 							province_id = 1379
@@ -1415,21 +1468,6 @@ StartUp_InitProduce = {
 							province_id = 698
 							province_id = 2148
 							province_id = 2607
-							province_id = 2530
-							province_id = 116
-							province_id = 146
-							province_id = 2573
-							province_id = 3870
-							province_id = 3869
-							province_id = 429
-							province_id = 332
-							province_id = 2749
-							province_id = 2376
-							province_id = 457
-							province_id = 377
-							province_id = 125
-							province_id = 2562
-							province_id = 105
 						}
 					}
 					set_province_flag = Prod_StartHasUpgradedMetalwork
@@ -1560,7 +1598,7 @@ StartUp_InitProduce = {
 							province_id = 213
 							province_id = 2361
 							province_id = 201
-							province_id = 32
+							province_id = 323
 							province_id = 2372
 							province_id = 1346
 							province_id = 1347
@@ -2304,6 +2342,8 @@ StartUp_InitProduce = {
 						superregion = east_africa_superregion
 						superregion = west_africa_superregion
 						superregion = eastern_steppe_superregion
+						region = peru_region
+						region = bolivia_region
 						continent = central_asia
 					}
 					OR = {

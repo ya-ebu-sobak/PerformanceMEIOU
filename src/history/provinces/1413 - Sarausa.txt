@@ -4,7 +4,7 @@ owner = SIC
 controller = SIC
 add_core = SIC
 
-capital = "Sarausa"
+#capital = "Sarausa"
 trade_goods = wheat #salt
 culture = italiote
 
@@ -25,6 +25,9 @@ set_key = { lhs = Infra_Harbourage value = 2 }
 set_key = { lhs = Infra_Pathing value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -50,6 +53,10 @@ discovered_by = ottoman
 	add_permanent_province_modifier = {
 		name = urban_goods_luxury_cloth
 		duration = -1
+	}
+	add_institution_embracement = {
+		which = Banking
+		value = 100
 	}
 }
 #1409.1.1 = {

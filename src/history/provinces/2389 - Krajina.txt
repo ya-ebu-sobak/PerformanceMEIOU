@@ -4,7 +4,7 @@ owner = GOR
 controller = GOR
 add_core = GOR
 
-capital = "Bihac"
+#capital = "Bihac"
 trade_goods = hemp
 culture = iapyges
 
@@ -19,6 +19,9 @@ base_manpower = 0
 is_city = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -36,6 +39,7 @@ discovered_by = ottoman
 	set_province_flag = game
 	set_province_flag = hemp
 	set_province_flag = iron
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 #	owner = GOR

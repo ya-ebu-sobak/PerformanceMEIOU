@@ -302,13 +302,22 @@ Modi_TradeCountry = {
 		mapuche_ideas_1 = {
 			change_key = { lhs = Modi_TradeScoreExternal value = 0.1 }
 		}
-		6_punic = {
+		punic_1 = {
 			change_key = { lhs = Modi_TradeScoreExternal value = 0.4 }
 		}
-		1_massalian = {
+		stable_punic_1 = {
 			change_key = { lhs = Modi_TradeScoreExternal value = 0.4 }
 		}
-		1_syrakusae = {
+		democratic_punic_1 = {
+			change_key = { lhs = Modi_TradeScoreExternal value = 0.3 }
+		}
+		autocratic_punic_1 = {
+			change_key = { lhs = Modi_TradeScoreExternal value = 0.2 }
+		}
+		massalian_1 = {
+			change_key = { lhs = Modi_TradeScoreExternal value = 0.4 }
+		}
+		syrakusae_1 = {
 			change_key = { lhs = Modi_TradeScoreExternal value = 0.25 }
 		}
 	}
@@ -412,7 +421,20 @@ Modi_MilCountry = {
 	
 	if = {
 		limit = { is_at_war = yes ai = yes }
-		change_key = { lhs = Modi_MilBUBudget value = 0.15 }
+		change_key = { lhs = Modi_MilBUBudget value = 0.25 }
+	}
+	if = {
+		limit = { 
+			ai = yes
+			is_in_war = {
+				defenders = ROOT
+			}
+		}
+		change_key = { lhs = Modi_MilNOBudget value = 0.15 }
+		change_key = { lhs = Modi_MilBGBudget value = 0.15 }
+		subtract_key = { lhs = Modi_MilTRCost value = 0.25 }
+		subtract_key = { lhs = Modi_MilNOCost	value = 0.15 }
+		change_key = { lhs = Modi_Manpower value = 0.15 }
 	}
 	if = {
 		limit = {
@@ -450,32 +472,32 @@ Modi_MilCountry = {
 	
 	if = {
 		limit = {
-			Rights_NOSer5Has = yes
+			Rights_Has = { Right=NOSer Lvl=5 }
 		}
 		multiply_key = { lhs = Modi_MilBUBuild value = 1.13 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOSer4Has = yes
+			Rights_Has = { Right=NOSer Lvl=4 }
 		}
 		multiply_key = { lhs = Modi_MilBUBuild value = 1.30 }
 	}
 	else_if = {
 		limit = {
-			NOT = { Rights_NOSer4HasGreater = yes }
+			Rights_NotHasGreater = { Right=NOSer Lvl=4 }
 		}
 		multiply_key = { lhs = Modi_MilBUBuild value = 1.45 }
 	}
 	
 	if = {
 		limit = {
-			Rights_NOSer3Has = yes
+			Rights_Has = { Right=NOSer Lvl=3 }
 		}
 		change_key = { lhs = Modi_MilNOBudget value = 0.3 }
 	}
 	else_if = {
 		limit = {
-			NOT = { Rights_NOSer3HasGreater = yes }
+			Rights_NotHasGreater = { Right=NOSer Lvl=3 }
 		}
 		change_key = { lhs = Modi_MilNOBudget value = 0.6 }
 	}
@@ -551,39 +573,39 @@ Modi_MilCountry = {
 	
 	if = {
 		limit = {
-			Rights_NOObl2Has = yes
+			Rights_Has = { Right=NOObl Lvl=2 }
 		}
 		change_key = { lhs = Modi_MilNOBudget value = 0.15 }
 	}
 
 	else_if = {
 		limit = {
-			Rights_NOObl1Has = yes
+			Rights_Has = { Right=NOObl Lvl=1 }
 		}
 		change_key = { lhs = Modi_MilNOBudget value = 0.3 }
 	}
 	if = {
 		limit = {
-			Rights_NOGov1Has = yes
+			Rights_Has = { Right=NOGov Lvl=1 }
 		}
 		change_key = { lhs = Modi_MilNOBudget value = 0.20 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov2Has = yes
+			Rights_Has = { Right=NOGov Lvl=2 }
 		}
 		change_key = { lhs = Modi_MilNOBudget value = 0.10 }
 	}
 	
 	if = {
 		limit = {
-			Rights_BGGov6HasGreater = yes
+			Rights_HasGreater = { Right=BGGov Lvl=6 }
 		}
 		change_key = { lhs = Modi_MilBGBudget value = 0.75 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov5HasGreater = yes
+			Rights_HasGreater = { Right=BGGov Lvl=5 }
 		}
 		change_key = { lhs = Modi_MilBGBudget value = 0.5 }
 	}
@@ -635,13 +657,13 @@ Modi_MilCountry = {
 		}
 		change_key = { lhs = Modi_MilBGBudget value = 0.15 }
 	}
-	else_if = {
+	if = {
 		limit = {
 			has_idea = irish_ideas_7
 		}
 		change_key = { lhs = Modi_MilTRBudget value = 0.25 }
 	}
-	else_if = {
+	if = {
 		limit = {
 			has_idea = flemish_ideas_7
 		}
@@ -727,38 +749,52 @@ Modi_MilCountry = {
 		monic_ideas_2 = {
 			subtract_key = { lhs = Modi_MilTrain value = 0.1 }
 		}
-		7_getean = {
+		getean_1 = {
 			change_key = { lhs = Modi_MilNOBudget value = 0.15 }
 			change_key = { lhs = Modi_Manpower value = 0.1 }
 		}
-		7_caucasian = {
+		armenian_1 = {
+			change_key = { lhs = Modi_MilNOBudget value = 0.20 }
+		}
+		ardiaei_1 = {
+			change_key = { lhs = Modi_MilNOBudget value = 0.15 }
+			change_key = { lhs = Modi_Manpower value = 0.1 }
+		}
+		caucasian_1 = {
 			change_key = { lhs = Modi_MilNOBudget value = 0.15 }
 		}
-		7_punic = {
-			change_key = { lhs = Modi_LevyHordeCost value = -0.5 }
-			}
-		6_illyrian = {
-			change_key = { lhs = Modi_LevyHordeCost value = -0.2 }
+		punic_1 = {
+			subtract_key = { lhs = Modi_LevyHordeCost value = 0.5 }
 		}
-		6_bosporan = {
-			change_key = { lhs = Modi_LevyHordeCost value = -0.30 }
+		illyrian_1 = {
+			subtract_key = { lhs = Modi_LevyHordeCost value = 0.5 }
 		}
-		6_illyrian = {
-			change_key = { lhs = Modi_LevyHordeCost value = -0.2 }
+		# bosporan_1 = {
+		# 	subtract_key = { lhs = Modi_LevyHordeCost value = 0.1 }
+		# }
+		epirus_1 = {
+			subtract_key = { lhs = Modi_LevyHordeCost value = 0.25 }
 		}
-		5_epirus = {
-			change_key = { lhs = Modi_LevyHordeCost value = -0.25 }
-		}
-		7_etruscan = {
+		etruscan_1 = {
 			change_key = { lhs = Modi_MilBGBudget value = 0.25 }
 		}
-		5_massalian = {
+		massalian_1 = {
 			change_key = { lhs = Modi_MilBGBudget value = 0.15 }
 			change_key = { lhs = Modi_MilNOBudget value = 0.15 }
 			change_key = { lhs = Modi_MilTRBudget value = 0.15 }
 		}
-		5_makedon = {
+		makedon_1 = {
 			change_key = { lhs = Modi_MilNOBudget value = 0.25 }
+		}
+		judean_1 = {
+			change_key = { lhs = Modi_MilNOBudget value = 0.15 }
+			change_key = { lhs = Modi_MilBGBudget value = 0.15 }
+			change_key = { lhs = Modi_MilTRBudget value = 0.15 }
+		}
+		palmyrene_1 = {
+			change_key = { lhs = Modi_MilNOBudget value = 0.15 }
+			change_key = { lhs = Modi_MilBGBudget value = 0.15 }
+			change_key = { lhs = Modi_MilTRBudget value = 0.15 }
 		}
 	}
 
@@ -785,7 +821,7 @@ Modi_MilCountry = {
 		limit = {
 			has_country_modifier = disarmament
 		}
-		subtract_key = { lhs = Modi_Manpower value = -0.25 }
+		subtract_key = { lhs = Modi_Manpower value = 0.25 }
 	}
 	trigger_switch = {
 		on_trigger = has_country_modifier
@@ -793,10 +829,26 @@ Modi_MilCountry = {
 			change_key = { lhs = Modi_Manpower value = 0.25 }
 		}
 		restrict_serfdom = {
-			subtract_key = { lhs = Modi_Manpower value = -0.25 }
+			subtract_key = { lhs = Modi_Manpower value = 0.25 }
 		}
 		french_last_stand = {
 			change_key = { lhs = Modi_Manpower value = 0.15 }
+		}
+		protect_the_republic = {
+			change_key = { lhs = Modi_MilNOBudget value = 0.25 }
+			subtract_key = { lhs = Modi_MilBUCost value = 0.1 }
+			subtract_key = { lhs = Modi_MilNOCost value = 0.1 }
+		}
+		heirs_to_phoenicia = {
+			change_key = { lhs = Modi_MilNOBudget value = 0.25 }
+			change_key = { lhs = Modi_Manpower value = 0.25 }
+			subtract_key = { lhs = Modi_MilBUCost value = 0.2 }
+			subtract_key = { lhs = Modi_MilNOCost value = 0.2 }
+			subtract_key = { lhs = Modi_MilBGCost value = 0.2 }
+		}
+		hellenisation = {
+			change_key = { lhs = Modi_MilNOBudget value = 0.25 }
+			subtract_key = { lhs = Modi_MilNOCost value = 0.3 }
 		}
 	}
 	
@@ -820,16 +872,10 @@ Modi_MilCountry = {
 				tag = HAF
 				tag = SDB
 				culture_group = dacothracian_group
-				tag = THD
+				#tag = BSP
 			}
 		}
 		multiply_key = { lhs = Modi_MilTRCost value = 0.9 }
-		set_country_flag = Modi_TribalMP
-	}
-	else_if = {
-		limit = {
-			tag = HAF
-		}
 		set_country_flag = Modi_TribalMP
 	}
 	else = {
@@ -848,6 +894,7 @@ Modi_MilCountry = {
 				has_country_modifier = Rassid_Tribesmen
 				tag = SON
 				culture_group = jurchen_group
+				tag = BSP
 			}
 		}
 		set_country_flag = Modi_NomadMP
@@ -895,6 +942,29 @@ Modi_MilProvince = {
 	set_key = { lhs = Modi_MilRecoveryBG which = owner }
 	set_key = { lhs = Modi_MilRecoveryCL which = owner }
 
+	if = {
+		limit = {
+			has_owner_accepted_culture = yes
+			owner = {
+				is_in_war = {
+					defenders = ROOT
+				}
+			}
+		}
+		change_key = { lhs = Modi_MilNOBudget value = 0.25 }
+		change_key = { lhs = Modi_MilBGBudget value = 0.25 }
+		change_key = { lhs = Modi_Manpower value = 0.15 }
+	}
+
+	if = {
+		limit = {
+			has_owner_accepted_culture = no
+		}
+		subtract_key = { lhs = Modi_MilNOBudget value = 0.25 }
+		subtract_key = { lhs = Modi_MilBGBudget value = 0.25 }
+		subtract_key = { lhs = Modi_Manpower value = 0.25 }
+	}
+
 	trigger_switch = {
 		on_trigger = culture_group
 		scandinavian = {
@@ -919,7 +989,7 @@ Modi_MilProvince = {
 			change_key = { lhs = Modi_Militarism value = 0.1 }
 		}
 		illyrian_group = {
-			change_key = { lhs = Modi_Militarism value = 0.25 }
+			change_key = { lhs = Modi_Militarism value = 0.5 }
 		}
 	}
 	trigger_switch = {
@@ -1003,16 +1073,79 @@ Modi_MilProvince = {
 	}
 	if = {
 		limit = {
-			AND = {
-				owner = {
-				tag = MOE
-				}
-				area = morea_area
+			owner = {
+				has_idea = spartan_1
 			}
+			area = morea_area
 		}
 		subtract_key = { lhs = Modi_MilRecruit value = 0.5 }
 		subtract_key = { lhs = Modi_MilTrain value = 0.5 }
 		change_key = { lhs = Modi_Militarism value = 0.25 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_province_modifier = germanic_settlement
+				has_province_modifier = slavic_settlement
+			}
+		}
+		subtract_key = { lhs = Modi_MilRecruit value = 0.15 }
+		subtract_key = { lhs = Modi_MilTrain value = 0.15 }
+		change_key = { lhs = Modi_Militarism value = 0.1 }
+	}
+	if = {
+		limit = {
+			owner = {
+				has_country_modifier = invasion
+				ai = yes
+				NOT = {
+					total_development = 100
+				}
+			}
+		}
+		subtract_key = { lhs = Modi_MilRecruit value = 0.2 }
+		subtract_key = { lhs = Modi_MilTrain value = 0.2 }
+		change_key = { lhs = Modi_Militarism value = 0.1 }
+	}
+	if = {
+		limit = {
+			owner = {
+				has_country_modifier = invasion
+				tag = NOR
+			}
+		}
+		subtract_key = { lhs = Modi_MilRecruit value = 0.25 }
+		subtract_key = { lhs = Modi_MilTrain value = 0.25 }
+		change_key = { lhs = Modi_Militarism value = 0.1 }
+	}
+	if = {
+		limit = {
+			owner = {
+				has_country_modifier = invasion
+				total_development = 100
+			}
+			NOT = {
+				culture_group = owner
+			}
+		}
+		change_key = { lhs = Modi_MilRecruit value = 0.5 }
+		change_key = { lhs = Modi_MilTrain value = 0.5 }
+		subtract_key = { lhs = Modi_Militarism value = 0.6 }
+	}
+	if = {
+		limit = {
+			OR = {
+				owner = {
+					has_country_modifier = germanic_onslaught
+				}
+				owner = {
+					has_country_modifier = slavic_onslaught
+				}
+			}
+		}
+		subtract_key = { lhs = Modi_MilRecruit value = 0.1 }
+		subtract_key = { lhs = Modi_MilTrain value = 0.1 }
+		change_key = { lhs = Modi_Militarism value = 0.1 }
 	}
 	if = {
 		limit = {
@@ -1064,7 +1197,7 @@ Modi_MilProvince = {
 	
 	if = {
 		limit = {
-			owner = { NOT = { Rights_NOSer4HasGreater = yes } }
+			owner = { Rights_NotHasGreater = { Right=NOSer Lvl=4 } }
 			is_capital = yes
 		}
 		multiply_key = { lhs = Modi_MilBUCost value = 0.75 }
@@ -1104,26 +1237,14 @@ Modi_MilProvince = {
 		limit = {
 			owner = { has_country_modifier = Ottoman_Janissaries }
 		}
-		MN_GetReligion = { typeReligion = value religion = 15 return = Modi_Tmp0 } #Sunni=15
-		if = {
-			limit = {
-				check_key = { lhs = Modi_Tmp0 value = 0.001 }
-				NOT = { check_key = { lhs = Modi_Tmp0 which = Class_Total } }
-			}
-			set_key = { lhs = Modi_Tmp2 which = Class_Total }
-			subtract_key = { lhs = Modi_Tmp2 which = Modi_Tmp0 }
-			divide_key = { lhs = Modi_Tmp2 which = Class_Total }
-			set_key = { lhs = Modi_Tmp0 which = Modi_Tmp2 }
-			
-			set_key = { lhs = Modi_Tmp2 value = 1 }
-			subtract_key = { lhs = Modi_Tmp2 which = Modi_Tmp0 }
-			
-			change_key = { lhs = Modi_Tmp0 which = Modi_Tmp2 }
-			multiply_key = { lhs = Modi_Tmp0 value = 0.9 }
-			subtract_key = { lhs = Modi_MilBUBuild which = Modi_Tmp0 }
-			multiply_key = { lhs = Modi_Tmp0 value = 0.5 }
-			subtract_key = { lhs = Modi_MilBUMaint which = Modi_Tmp0 }
-		}
+		# Janissaries are recruited from the non-Sunni population: the discount grows with its share
+		MN_GetProportionReligion = { typeReligion = value religion = 15 return = Modi_Tmp2 } #Sunni=15
+		set_key = { lhs = Modi_Tmp0 value = 1 }
+		subtract_key = { lhs = Modi_Tmp0 which = Modi_Tmp2 }
+		multiply_key = { lhs = Modi_Tmp0 value = 0.9 }
+		subtract_key = { lhs = Modi_MilBUBuild which = Modi_Tmp0 }
+		multiply_key = { lhs = Modi_Tmp0 value = 0.5 }
+		subtract_key = { lhs = Modi_MilBUMaint which = Modi_Tmp0 }
 	}
 	if = {
 		limit = {
@@ -1320,6 +1441,30 @@ Modi_MilProvince = {
 			}
 		}
 	}
+	if = {
+		limit = {
+			has_province_modifier = desert_kings
+		}
+		change_key = { lhs = Modi_MilTRCost value = -0.25 }
+	}
+	if = {
+		limit = {
+			has_province_modifier = ally_privileges
+		}
+		subtract_key = { lhs = Modi_Manpower value = 0.85 }
+	}
+	if = {
+		limit = {
+			has_province_modifier = satraps_in_power
+		}
+		change_key = { lhs = Modi_MilNOCost value = -0.25 }
+	}
+	if = {
+		limit = {
+			has_province_modifier = reformed_satraps_in_power
+		}
+		change_key = { lhs = Modi_MilNOCost value = -0.25 }
+	}
 }
 
 #Modi_Manpower in SYS-API
@@ -1413,25 +1558,37 @@ Modi_GrowthCountry = {
 				subtract_key = { lhs = Modi_PressureMultiRE value = 0.025 }
 			}
 		}
-		7_massalian = {
+		massalian_1 = {
 			subtract_key = { lhs = Modi_PressureMultiSF value = 0.10 }
 			subtract_key = { lhs = Modi_PressureMultiRE value = 0.10 }
 			subtract_key = { lhs = Modi_PressureMultiBG value = 0.05 }
 		}
-		7_bosporan = {
+		bosporan_1 = {
 			subtract_key = { lhs = Modi_PressureMultiSF value = 0.10 }
 			subtract_key = { lhs = Modi_PressureMultiRE value = 0.05 }
 		}
-		2_roman = {
-			subtract_key = { lhs = Modi_PressureMultiRE value = 0.03 }
-		}
-		7_syrakusae = {
+		syrakusae_1 = {
 			subtract_key = { lhs = Modi_PressureMultiSF value = 0.10 }
 			subtract_key = { lhs = Modi_PressureMultiRE value = 0.10 }
 			subtract_key = { lhs = Modi_PressureMultiBG value = 0.05 }
 		}
-		7_bactrian = {
+		bactrian_1 = {
 			subtract_key = { lhs = Modi_PressureMultiSF value = 0.10 }
+		}
+		palmyrene_1 = {
+			subtract_key = { lhs = Modi_PressureMultiRE value = 0.05 }
+		}
+		westariki_1 = {
+			change_key = { lhs = Modi_Birth value = 0.01 }
+		}
+		wintarland_1 = {
+			change_key = { lhs = Modi_Birth value = 0.01 }
+		}
+		slavic_1 = {
+			change_key = { lhs = Modi_Birth value = 0.01 }
+		}
+		walhawaldis_1 = {
+			change_key = { lhs = Modi_Birth value = 0.01 }
 		}
 	}
 
@@ -1444,6 +1601,12 @@ Modi_GrowthCountry = {
 		subtract_key = { lhs = Modi_PressureMultiNO value = 0.10 }
 		subtract_key = { lhs = Modi_PressureMultiBG value = 0.10 }
 		subtract_key = { lhs = Modi_PressureMultiCL value = 0.10 }
+	}
+	if = {
+		limit = {
+			has_province_modifier = successful_urbanisation
+		}
+		subtract_key = { lhs = Modi_PressureMultiRE value = 0.05 }
 	}
 	
 	# Stability impact (-3 to 3 / 60)
@@ -1511,24 +1674,54 @@ Modi_GrowthProvince = {
 
 	if = {
 		limit = {
+			has_province_modifier = mild_drought
+		}
+		subtract_key = { lhs = Modi_BirthSF value = 0.005 }
+		subtract_key = { lhs = Modi_BirthRE value = 0.001 }
+	}
+
+	if = {
+		limit = {
+			has_province_modifier = hard_drought
+		}
+		subtract_key = { lhs = Modi_BirthSF value = 0.01 }
+		subtract_key = { lhs = Modi_BirthRE value = 0.003 }
+	}
+	if = {
+		limit = {
+			has_province_modifier = fire_consequences
+		}
+		subtract_key = { lhs = Modi_BirthRE value = 0.003 }
+	}
+
+	if = {
+		limit = {
 			Columbian_Exchange = 100 
 		}
 		change_key = { lhs = Modi_Birth value = 0.005 }
-		change_key = { lhs = Modi_BirthRE value = 0.025 }
+		change_key = { lhs = Modi_BirthRE value = 0.015 }
 	}
 	if = {
 		limit = {
 			Scientific_Method = 100 
 		}
-		change_key = { lhs = Modi_Birth value = 0.02 }
-		change_key = { lhs = Modi_BirthRE value = 0.025 }
+		change_key = { lhs = Modi_Birth value = 0.01 }
+		change_key = { lhs = Modi_BirthRE value = 0.02 }
 	}
 	if = {
 		limit = {
 			Global_Trade = 100 
 		}
-		change_key = { lhs = Modi_Birth value = 0.025 }
-		change_key = { lhs = Modi_BirthRE value = 0.05 }
+		change_key = { lhs = Modi_Birth value = 0.015 }
+		change_key = { lhs = Modi_BirthRE value = 0.025 }
+	}
+	if = {
+		limit = {
+			NOT = {
+				Banking = 100
+			} 
+		}
+		change_key = { lhs = Modi_PressureMultiRE value = 0.1 }
 	}
 	
 	trigger_switch = {
@@ -1641,7 +1834,31 @@ Modi_GrowthProvince = {
 			subtract_key = { lhs = Modi_PressureMultiSF value = 0.1 }
 			subtract_key = { lhs = Modi_PressureMultiRE value = 0.1 }
 		}
+		persian_capital = {
+			subtract_key = { lhs = Modi_PressureMultiSF value = 0.05 }
+			subtract_key = { lhs = Modi_PressureMultiRE value = 0.05 }
+		}
+		resource_based_carthage = {
+			subtract_key = { lhs = Modi_PressureMultiSF value = 0.1 }
+		}
+		trade_based_carthage = {
+			subtract_key = { lhs = Modi_PressureMultiRE value = 0.1 }
+		}
+		illiberi_port = {
+			subtract_key = { lhs = Modi_PressureMultiRE value = 0.1 }
+		}
     }
+
+	if = {
+		limit = {
+			owner = {
+				ai = yes
+			}
+			has_province_flag = ai_prioritised_development
+		}
+		subtract_key = { lhs = Modi_PressureMultiSF value = 0.05 }
+		subtract_key = { lhs = Modi_PressureMultiRE value = 0.15 }
+	}
 	
 	# Bonus to Birth rates and city migration pressure
 	# Case 1: Siberia for Siberian colonization (banking embraced + no nomad)
@@ -1802,140 +2019,300 @@ Modi_ProdCountry = {
 	set_key = { lhs = Modi_RuralSkill value = 0 }
 	set_key = { lhs = Modi_UrbanSkill value = 0 }
 	set_key = { lhs = Modi_SkillBonusReduction value = 1 }
+	
+	export_to_key = { lhs = Modi_Tmp0 value = modifier:production_efficiency }
+	change_key = { lhs = Modi_UrbanSkill which = Modi_Tmp0 }
+	
+	export_to_key = { lhs = Modi_Tmp0 value = modifier:global_trade_goods_size_modifier }
+	change_key = { lhs = Modi_RuralSkill which = Modi_Tmp0 }
+	
+	export_to_key = { lhs = Modi_Tmp0 value = modifier:center_of_trade_upgrade_cost }
+	change_key = { lhs = Modi_TradeSkill which = Modi_Tmp0 }
+	
 	if = {
 		limit = {
-			Rights_NOGov6Has = yes
+			Rights_Has = { Right=BGCom Lvl=1 }
+		}
+		subtract_key = { lhs = Modi_TradeOutput value = 0.8 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGCom Lvl=2 }
+		}
+		subtract_key = { lhs = Modi_TradeOutput value = 0.6 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGCom Lvl=3 }
+		}
+		subtract_key = { lhs = Modi_TradeOutput value = 0.45 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGCom Lvl=4 }
+		}
+		subtract_key = { lhs = Modi_TradeOutput value = 0.35 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGCom Lvl=5 }
+		}
+		subtract_key = { lhs = Modi_TradeOutput value = 0.2 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGCom Lvl=6 }
+		}
+		subtract_key = { lhs = Modi_TradeOutput value = 0.1 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGCom Lvl=8 }
+		}
+		change_key = { lhs = Modi_TradeSkill value = 0.1 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGCom Lvl=9 }
+		}
+		change_key = { lhs = Modi_TradeSkill value = 0.25 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGCom Lvl=10 }
+		}
+		change_key = { lhs = Modi_TradeSkill value = 0.45 }
+	}
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=BGPatent Lvl=0 }
+		}
+		change_key = { lhs = Modi_UrbanSkill value = 0.10 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=BGPatent Lvl=1 }
+		}
+		change_key = { lhs = Modi_UrbanSkill value = 0.05 }
+	}
+
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=BGCivic Lvl=3 }
+		}
+		subtract_key = { lhs = Modi_UrbanSkill value = 0.10 }
+	}
+
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=BGRuralOwnership Lvl=0 }
+		}
+		change_key = { lhs = Modi_AgricultureSkill value = 0.10 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=BGRuralOwnership Lvl=1 }
+		}
+		change_key = { lhs = Modi_ExoticsSkill value = 0.05 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=BGRuralOwnership Lvl=2 }
+		}
+		subtract_key = { lhs = Modi_AgricultureSkill value = 0.05 }
+		change_key = { lhs = Modi_ExoticsSkill value = 0.10 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=BGRuralOwnership Lvl=3 }
+		}
+		subtract_key = { lhs = Modi_AgricultureSkill value = 0.10 }
+		change_key = { lhs = Modi_ExoticsSkill value = 0.2 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=BGRuralOwnership Lvl=4 }
+		}
+		subtract_key = { lhs = Modi_AgricultureSkill value = 0.20 }
+		change_key = { lhs = Modi_ExoticsSkill value = 0.3 }
+	}
+
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=BGGuild Lvl=1 }
+		}
+		change_key = { lhs = Modi_UrbanSkill value = 0.03 }
+		subtract_key = { lhs = Modi_SkillBonusReduction value = 0.10 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=BGGuild Lvl=2 }
+		}
+		change_key = { lhs = Modi_UrbanSkill value = 0.075 }
+		subtract_key = { lhs = Modi_SkillBonusReduction value = 0.25 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=BGGuild Lvl=3 }
+		}
+		change_key = { lhs = Modi_UrbanSkill value = 0.165 }
+		subtract_key = { lhs = Modi_SkillBonusReduction value = 0.4 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=BGGuild Lvl=4 }
+		}
+		change_key = { lhs = Modi_UrbanSkill value = 0.30 }
+		subtract_key = { lhs = Modi_SkillBonusReduction value = 0.5 }
+	}
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=BGLicensing Lvl=2 }
+		}
+		subtract_key = { lhs = Modi_TradeSkill value = 0.10 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=BGLicensing Lvl=3 }
+		}
+		subtract_key = { lhs = Modi_TradeSkill value = 0.20 }
+	}	
+	if = {
+		limit = {
+			Rights_Has = { Right=NOGov Lvl=6 }
 		}
 		change_key = { lhs = Modi_RuralSkill value = 0.15 }
 	}
 	if = {
 		limit = {
-			Rights_NOTen4Has = yes
+			Rights_Has = { Right=NOTen Lvl=4 }
 		}
 		change_key = { lhs = Modi_RuralSkill value = 0.1 }
 	
 	}
 	if = {
 		limit = {
-			Rights_BGGov2Has = yes
+			Rights_Has = { Right=BGGov Lvl=1 }
 		}
-		subtract_key = { lhs = Modi_EducationSkill value = 0.05 }
-		subtract_key = { lhs = Modi_FashionSkill value = 0.05 }
-		subtract_key = { lhs = Modi_TradeSkill value = 0.05 }
+		change_key = { lhs = Modi_UrbanSkill value = 0.05 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov3Has = yes
+			Rights_Has = { Right=BGGov Lvl=2 }
 		}
-		subtract_key = { lhs = Modi_EducationSkill value = 0.15 }
-		subtract_key = { lhs = Modi_FashionSkill value = 0.15 }
-		subtract_key = { lhs = Modi_TradeSkill value = 0.15 }
+		subtract_key = { lhs = Modi_UrbanSkill value = 0.05 }
+	}	
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGGov Lvl=3 }
+		}
+		subtract_key = { lhs = Modi_UrbanSkill value = 0.15 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov4Has = yes
+			Rights_Has = { Right=BGGov Lvl=4 }
 		}
-		subtract_key = { lhs = Modi_EducationSkill value = 0.05 }
-		subtract_key = { lhs = Modi_FashionSkill value = 0.05 }
-		subtract_key = { lhs = Modi_TradeSkill value = 0.05 }
+		subtract_key = { lhs = Modi_UrbanSkill value = 0.05 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGGov Lvl=5 }
+		}
+		change_key = { lhs = Modi_UrbanSkill value = 0.05 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGGov Lvl=6 }
+		}
+		change_key = { lhs = Modi_UrbanSkill value = 0.05 }
+		change_key = { lhs = Modi_FashionSkill value = 0.10 }
+		change_key = { lhs = Modi_EducationSkill value = 0.15 }
+		change_key = { lhs = Modi_TradeSkill value = 0.10 }  
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGGov Lvl=7 }
+		}
+		change_key = { lhs = Modi_UrbanSkill value = 0.05 }
+		change_key = { lhs = Modi_FashionSkill value = 0.20 }
+		change_key = { lhs = Modi_EducationSkill value = 0.30 }
+		change_key = { lhs = Modi_TradeSkill value = 0.20 }  
+	}
+	# Clergy Privs
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLLearning Lvl=1 }
+		}
+		change_key = { lhs = Modi_CLLabor value = 0.05 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLLearning Lvl=2 }
+		}
+		change_key = { lhs = Modi_CLLabor value = 0.10 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLLearning Lvl=3 }
+		}
+		change_key = { lhs = Modi_CLLabor value = 0.20 }
+	}	
+	### Idea Groups
+	# Admin Idea Groups
+	if = {
+		limit = {
+			has_idea = administrative_ideas_1
+		}
+		change_key = { lhs = Modi_PotterySkill value = 0.05 }
+		change_key = { lhs = Modi_ConstructionSkill value = 0.05 }
+		if = {
+			limit = {
+				has_idea = administrative_ideas_5
+			}
+			change_key = { lhs = Modi_FashionSkill value = 0.05 } 
+		}
+	}
+	if = {
+		limit = {
+			has_idea = bureaucracy_ideas_5
+		}
+		change_key = { lhs = Modi_EducationSkill value = 0.15 }
+	}
+	if = {
+		limit = {
+			has_idea = colonialism_ideas_1
+		}
+		change_key = { lhs = Modi_ShipbuildingSkill value = 0.05 }
+		if = {
+			limit = {
+				has_idea = colonialism_ideas_4
+			}
+			change_key = { lhs = Modi_MiningSkill value = 0.05 }
+			if = {
+				limit = {
+					has_idea = colonialism_ideas_7
+				}
+			change_key = { lhs = Modi_ExoticsSkill value = 0.15 } 
+			change_key = { lhs = Modi_TrappingSkill value = 0.05 }
+			}
+		}
 	}
 	if = {
 		limit = {
 			has_idea = economic_ideas_7
 		}
 		change_key = { lhs = Modi_EducationSkill value = 0.15 }
-	}
-	if = {
-		limit = {
-			has_idea = global_empire_ideas_1
-		}
-		change_key = { lhs = Modi_ShipbuildingSkill value = 0.15 } 
-		change_key = { lhs = Modi_FishingSkill value = 0.10 } 
-	}
-	if = {
-		limit = {
-			has_idea = exploration_ideas_7
-		}
-		change_key = { lhs = Modi_ShipbuildingSkill value = 0.15 }
-	}
-	if = {
-		limit = {
-			has_idea = innovativeness_ideas_1
-		}
-		change_key = { lhs = Modi_EducationSkill value = 0.15 }
-		change_key = { lhs = Modi_MetalworkingSkill value = 0.05 }
-		change_key = { lhs = Modi_WeavingSkill value = 0.05 }
-	}
-	if = {
-		limit = {
-			has_idea = grand_army_ideas_6
-		}
-		change_key = { lhs = Modi_ConstructionSkill value = 0.10 }
-		change_key = { lhs = Modi_MetalworkingSkill value = 0.10 }
-	}
-	if = {
-		limit = {
-			has_idea = naval_ideas_1
-		}
-		change_key = { lhs = Modi_ShipbuildingSkill value = 0.10 }
-		change_key = { lhs = Modi_WoodworkingSkill value = 0.15 }
-	}
-	if = {
-		limit = {
-			has_idea = fortification_ideas_4
-		}
-		change_key = { lhs = Modi_ConstructionSkill value = 0.10 }
-	}
-	if = {
-		limit = {
-			has_idea = quantity_ideas_1
-		}
-		change_key = { lhs = Modi_MetalworkingSkill value = 0.10 }
-		change_key = { lhs = Modi_MiningSkill value = 0.10 } 
-	}
-	if = {
-		limit = {
-			has_idea = trade_ideas_4
-		}
-		change_key = { lhs = Modi_TradeSkill value = 0.20 } 
-	}
-	if = {
-		limit = {
-			has_idea = mercantilism_ideas_4
-		}
-		change_key = { lhs = Modi_UrbanSkill value = 0.10 }
-		change_key = { lhs = Modi_MiningSkill value = 0.25 } 
-	}
-	if = {
-		limit = {
-			has_idea = logistics_ideas_6
-		}
-		change_key = { lhs = Modi_WeavingSkill value = 0.15 } 
 	}	
 	if = {
 		limit = {
-			has_idea = standing_army_ideas_2
+			has_idea = empire_ideas_3
 		}
-		change_key = { lhs = Modi_EducationSkill value = 0.05 }
+		change_key = { lhs = Modi_WeavingSkill value = 0.10 }
 		if = {
 			limit = {
-				has_idea = standing_army_ideas_3
+				has_idea = empire_ideas_5
 			}
-			change_key = { lhs = Modi_WeavingSkill value = 0.20 } 
-		}
-	}	
-	if = {
-		limit = {
-			has_idea = industrial_ideas_2
-		}
-		change_key = { lhs = Modi_MiningSkill value = 0.15 }
-		change_key = { lhs = Modi_MetalworkingSkill value = 0.15 }
-		if = {
-			limit = {
-				has_idea = industrial_ideas_6
-			}
-			change_key = { lhs = Modi_FishingSkill value = 0.05 } 
-			change_key = { lhs = Modi_AgricultureSkill value = 0.05 } 
+			change_key = { lhs = Modi_ConstructionSkill value = 0.05 } 
 		}
 	}
 	if = {
@@ -1948,20 +2325,7 @@ Modi_ProdCountry = {
 				has_idea = engineering_ideas_7
 			}
 			change_key = { lhs = Modi_MiningSkill value = 0.1 } 
-			change_key = { lhs = Modi_MetalworkingSkill value = 0.1 } 
-		}
-	}
-	if = {
-		limit = {
-			has_idea = grand_fleet_ideas_1
-		}
-		change_key = { lhs = Modi_ShipbuildingSkill value = 0.25 }
-		if = {
-			limit = {
-				has_idea = grand_fleet_ideas_7
-			}
-			change_key = { lhs = Modi_MetalworkingSkill value = 0.1 }
-			change_key = { lhs = Modi_WeavingSkill value = 0.15 }
+			change_key = { lhs = Modi_MetalworkingSkill value = 0.10 } 
 		}
 	}
 	if = {
@@ -1973,33 +2337,73 @@ Modi_ProdCountry = {
 			limit = {
 				has_idea = expansion_ideas_5
 			}
-			change_key = { lhs = Modi_ExoticsSkill value = 0.1 } 
-			change_key = { lhs = Modi_WoodworkingSkill value = 0.1 } 
+			change_key = { lhs = Modi_ExoticsSkill value = 0.10 } 
+			change_key = { lhs = Modi_WoodworkingSkill value = 0.10 } 
 		}
 	}
 	if = {
 		limit = {
-			has_idea = culture_ideas_1
+			has_idea = global_empire_ideas_1
 		}
-		change_key = { lhs = Modi_FashionSkill value = 0.15 }
+		change_key = { lhs = Modi_ExoticsSkill value = 0.15 }
+	}
+	if = {
+		limit = {
+			has_idea = humanist_ideas_1
+		}
+		change_key = { lhs = Modi_WeavingSkill value = 0.05 }
 		if = {
 			limit = {
-				has_idea = culture_ideas_4
+				has_idea = humanist_ideas_6
 			}
 			change_key = { lhs = Modi_EducationSkill value = 0.10 }
 		}
-	}	
-	if = {
-		limit = {
-			has_idea = innovativeness_ideas_7
-		}
-		change_key = { lhs = Modi_Labor value = 0.05 }
 	}
 	if = {
 		limit = {
-			has_idea = scholastic_ideas_7
+			has_idea = influence_ideas_1
 		}
-		change_key = { lhs = Modi_EducationSkill value = 0.15 }
+		change_key = { lhs = Modi_FashionSkill value = 0.05 }
+		if = {
+			limit = {
+				has_idea = influence_ideas_5
+			}
+			change_key = { lhs = Modi_WeavingSkill value = 0.10 }
+		}
+	}
+	if = {
+		limit = {
+			has_idea = innovativeness_ideas_1
+		}
+		change_key = { lhs = Modi_EducationSkill value = 0.10 }
+		change_key = { lhs = Modi_MetalworkingSkill value = 0.05 }
+		if = {
+			limit = {
+				has_idea = innovativeness_ideas_7
+			}
+			change_key = { lhs = Modi_Labor value = 0.05 }
+		}		
+	}
+	if = {
+		limit = {
+			has_idea = agrarian_ideas_1
+		}
+		change_key = { lhs = Modi_AgricultureSkill value = 0.05 }
+		change_key = { lhs = Modi_HerdingSkill value = 0.05 }
+		change_key = { lhs = Modi_WoodworkingSkill value = 0.05 }
+	}
+	if = {
+		limit = {
+			has_idea = industrial_ideas_2
+		}
+		change_key = { lhs = Modi_WoodworkingSkill value = 0.15 }
+		if = {
+			limit = {
+				has_idea = industrial_ideas_6
+			}
+			change_key = { lhs = Modi_MetalworkingSkill value = 0.1 }
+			change_key = { lhs = Modi_ConstructionSkill value = 0.05 } 
+		}
 	}
 	if = {
 		limit = {
@@ -2009,55 +2413,236 @@ Modi_ProdCountry = {
 	}
 	if = {
 		limit = {
-			has_idea = aristocracy_ideas_1
+			has_idea = scholastic_ideas_7
 		}
-		change_key = { lhs = Modi_AgricultureSkill value = 0.05 }
-		change_key = { lhs = Modi_HerdingSkill value = 0.05 }
-		if = {
-			limit = {
-				has_idea = aristocracy_ideas_2
-			}
-			change_key = { lhs = Modi_MetalworkingSkill value = 0.05 }
-			change_key = { lhs = Modi_WoodworkingSkill value = 0.05 }
-		}
+		change_key = { lhs = Modi_EducationSkill value = 0.15 }
 	}
-	
 	if = {
 		limit = {
-			has_idea = agrarian_ideas_1
+			has_idea = evangelical_ideas_3
 		}
-		change_key = { lhs = Modi_AgricultureSkill value = 0.15 }
+		change_key = { lhs = Modi_FishingSkill value = 0.10 }
+		change_key = { lhs = Modi_EducationSkill value = 0.05 }
+	}								
+	# Diplo Idea Groups
+	if = {
+		limit = {
+			has_idea = aristocracy_ideas_1
+		}
+		change_key = { lhs = Modi_WoodworkingSkill value = 0.05 }
+		change_key = { lhs = Modi_AgricultureSkill value = 0.05 }
 		if = {
 			limit = {
-				has_idea = agrarian_ideas_2
+				has_idea = aristocracy_ideas_4
 			}
-			change_key = { lhs = Modi_PastureOutput value = 0.05 }
-		}
-		if = {
-			limit = {
-				has_idea = agrarian_ideas_3
-			}
-			change_key = { lhs = Modi_WoodworkingSkill value = 0.1 }
+			change_key = { lhs = Modi_HerdingSkill value = 0.10 }
+			change_key = { lhs = Modi_TrappingSkill value = 0.05 }
 		}
 	}
-	
+	if = {
+		limit = {
+			has_idea = aristocracy_ideas_2
+		}
+		change_key = { lhs = Modi_MetalworkingSkill value = 0.10 }
+	}
+	if = {
+		limit = {
+			has_idea = culture_ideas_1
+		}
+		change_key = { lhs = Modi_PotterySkill value = 0.15 }
+		if = {
+			limit = {
+				has_idea = culture_ideas_4
+			}
+			change_key = { lhs = Modi_EducationSkill value = 0.05 }
+			change_key = { lhs = Modi_FashionSkill value = 0.05 }
+		}
+	}
+	if = {
+		limit = {
+			has_idea = diplomacy_ideas_3
+		}
+		change_key = { lhs = Modi_WeavingSkill value = 0.10 }
+		if = {
+			limit = {
+				has_idea = diplomacy_ideas_5
+			}
+			change_key = { lhs = Modi_FashionSkill value = 0.05 } 
+		}
+	}
+	if = {
+		limit = {
+			has_idea = eminence_ideas_6
+		}
+		change_key = { lhs = Modi_FashionSkill value = 0.15 } 
+	}
+	if = {
+		limit = {
+			has_idea = espionage_ideas_1
+		}
+		change_key = { lhs = Modi_EducationSkill value = 0.05 }
+		if = {
+			limit = {
+				has_idea = espionage_ideas_6
+			}
+			change_key = { lhs = Modi_FashionSkill value = 0.1 }  
+		}
+	}
+	if = {
+		limit = {
+			has_idea = exploration_ideas_7
+		}
+		change_key = { lhs = Modi_ShipbuildingSkill value = 0.15 }
+	}
+	if = {
+		limit = {
+			has_idea = free_trade_ideas_2
+		}
+		change_key = { lhs = Modi_ShipbuildingSkill value = 0.10 }
+		if = {
+			limit = {
+				has_idea = free_trade_ideas_7
+			}
+			change_key = { lhs = Modi_ExoticsSkill value = 0.1 }  
+		}
+	}
+	if = {
+		limit = {
+			has_idea = mercantilism_ideas_4
+		}
+		change_key = { lhs = Modi_MiningSkill value = 0.15 } 
+	}
+	# Mili  Idea Groups
+	if = {
+		limit = {
+			has_idea = fortification_ideas_4
+		}
+		change_key = { lhs = Modi_ConstructionSkill value = 0.10 }  
+	}
+	if = {
+		limit = {
+			has_idea = grand_army_ideas_6
+		}
+		change_key = { lhs = Modi_MetalworkingSkill value = 0.10 }
+		change_key = { lhs = Modi_ConstructionSkill value = 0.10 }
+	}	
+	if = {
+		limit = {
+			has_idea = grand_fleet_ideas_1
+		}
+		change_key = { lhs = Modi_ShipbuildingSkill value = 0.25 }
+		if = {
+			limit = {
+				has_idea = grand_fleet_ideas_7
+			}
+			change_key = { lhs = Modi_MetalworkingSkill value = 0.10 }
+			change_key = { lhs = Modi_WeavingSkill value = 0.15 }
+		}
+	}
+	if = {
+		limit = {
+			has_idea = logistics_ideas_6
+		}
+		change_key = { lhs = Modi_PotterySkill value = 0.10 }
+		change_key = { lhs = Modi_ConstructionSkill value = 0.05 }
+	}
+	if = {
+		limit = {
+			has_idea = mercenary_ideas_2
+		}
+		change_key = { lhs = Modi_MiningSkill value = 0.05 }
+	}
+	if = {
+		limit = {
+			has_idea = naval_ideas_1
+		}
+		change_key = { lhs = Modi_ShipbuildingSkill value = 0.15 }
+	}
+	if = {
+		limit = {
+			has_idea = naval_leadership_ideas_6
+		}
+		change_key = { lhs = Modi_EducationSkill value = 0.15 }
+	}
+	if = {
+		limit = {
+			has_idea = naval_quality_ideas_5
+		}
+		change_key = { lhs = Modi_WoodworkingSkill value = 0.15 }
+	}
+	if = {
+		limit = {
+			has_idea = professional_army_ideas_5
+		}
+		change_key = { lhs = Modi_MetalworkingSkill value = 0.05 }
+		change_key = { lhs = Modi_ConstructionSkill value = 0.05 }
+		if = {
+			limit = {
+				has_idea = professional_army_ideas_7
+			}
+			change_key = { lhs = Modi_EducationSkill value = 0.05 } 
+		}
+	}
+	if = {
+		limit = {
+			has_idea = quality_ideas_2
+		}
+		change_key = { lhs = Modi_MetalworkingSkill value = 0.05 }
+		change_key = { lhs = Modi_EducationSkill value = 0.10 } 
+	}
+	if = {
+		limit = {
+			has_idea = quantity_ideas_1
+		}
+		change_key = { lhs = Modi_MetalworkingSkill value = 0.10 }
+		change_key = { lhs = Modi_AgricultureSkill value = 0.05 } 
+	}
+	if = {
+		limit = {
+			has_idea = standing_army_ideas_2
+		}
+		change_key = { lhs = Modi_PotterySkill value = 0.10 }
+		if = {
+			limit = {
+				has_idea = standing_army_ideas_3
+			}
+			change_key = { lhs = Modi_WeavingSkill value = 0.05 } 
+		}
+	}
+	### National Ideas
 	trigger_switch = {
 		on_trigger = has_idea
-		children_of_corn_idea = { #Unof_Traveller
-			change_key = { lhs = Modi_AgricultureSkill value = 0.30 } #Farmland Production
-			change_key = { lhs = Modi_HerdingSkill value = -0.1 } #Pasture Production
+		children_of_corn_idea = {
+			change_key = { lhs = Modi_AgricultureSkill value = 0.30 }
+			change_key = { lhs = Modi_HerdingSkill value = -0.1 }
+			if = {
+				limit = {
+					has_idea = calmecac_idea
+				}
+				change_key = { lhs = Modi_EducationSkill value = 0.15 }
+			}
+			if = {
+				limit = {
+					has_idea = mayan_literature_idea
+				}
+				change_key = { lhs = Modi_EducationSkill value = 0.15 }
+			}
 		}
-		calmecac_idea = { #Unof_Traveller
-			change_key = { lhs = Modi_EducationSkill value = 0.15 }
-		}
-		mayan_literature_idea = { #Unof_Traveller
-			change_key = { lhs = Modi_EducationSkill value = 0.15 }
-		}
-		llamas_alpacas_idea = { #Unof_Traveller
-			change_key = { lhs = Modi_HerdingSkill value = 0.1 }
-		}
-		yachaywasi_idea = { #Unof_Traveller
-			change_key = { lhs = Modi_EducationSkill value = 0.15 }
+		llamas_alpacas_idea = {
+			change_key = { lhs = Modi_HerdingSkill value = 0.20 }
+			if = {
+				limit = {
+					has_idea = yachaywasi_idea
+				}
+				change_key = { lhs = Modi_EducationSkill value = 0.15 }
+			}
+			if = {
+				limit = {
+					has_idea = khipu_idea
+				}
+				change_key = { lhs = Modi_WeavingSkill value = 0.20 }
+			}
+			
 		}
 		chinese_ideas_5 = {
 			change_key = { lhs = Modi_EducationSkill value = 0.15 }
@@ -2523,77 +3108,142 @@ Modi_ProdCountry = {
 		burmese_ideas_7 = {
 			change_key = { lhs = Modi_EducationSkill value = 0.20 }
 		}
-		6_roman = {
+		roman_1 = {
 			change_key = { lhs = Modi_EducationSkill value = 0.30 }
 			}
-		3_illyrian = {
+		illyrian_1 = {
 			change_key = { lhs = Modi_TrappingSkill value = 0.20 }
 			change_key = { lhs = Modi_ShipbuildingSkill value = 0.25 }
-			change_key = { lhs = Modi_FishingSkill value = 0.20 } 
-		}
-		5_illyrian = { 
-			subtract_key = { lhs = Modi_CEHeight value = 0.33 }
+			change_key = { lhs = Modi_FishingSkill value = 0.20 }
 			change_key = { lhs = Modi_MiningSkill value = 0.25 }
 		}
-		6_persian = {
+		persian_1 = {
 			change_key = { lhs = Modi_EducationSkill value = 0.30 }
 		}
-		2_greek = {
+		sassanid_1 = {
 			change_key = { lhs = Modi_EducationSkill value = 0.30 }
 		}
-		2_makedon = {
+		greek_1 = {
+			change_key = { lhs = Modi_EducationSkill value = 0.30 }
+		}
+		makedon_1 = {
 			change_key = { lhs = Modi_EducationSkill value = 0.15 }
 			change_key = { lhs = Modi_MiningSkill value = 0.40 }
 		}
-		3_norse = {
+		norse_1 = {
 			change_key = { lhs = Modi_ShipbuildingSkill value = 0.5 }
 			change_key = { lhs = Modi_WoodworkingSkill value = 0.25 }
 		}
-		2_spartan = {
+		ardiaei_1 = {
+			change_key = { lhs = Modi_ShipbuildingSkill value = 0.3 }
+			change_key = { lhs = Modi_WoodworkingSkill value = 0.25 }
+		}
+		getean_1 = {
+			change_key = { lhs = Modi_MiningSkill value = 0.3 }
+		}
+		pergamon_1 = {
+			change_key = { lhs = Modi_MiningSkill value = 0.2 }
+			change_key = { lhs = Modi_WoodworkingSkill value = 0.15 }
+		}
+		spartan_1 = {
 			change_key = { lhs = Modi_MetalworkingSkill value = 0.25 }
 		}
-		7_bactrian = {
+		bactrian_1 = {
 			change_key = { lhs = Modi_EducationSkill value = 0.30 }
 			change_key = { lhs = Modi_ExoticsSkill value = 0.5 }
 		}
-		2_bactrian = {
-			#change_key = { lhs = Modi_ExoticsSkill value = 1.5 } 
-		}
-		1_athens = {
+		athens_1 = {
 			change_key = { lhs = Modi_AgricultureSkill value = 0.15 }
 			change_key = { lhs = Modi_EducationSkill value = 0.30 }
 		}
-		2_brittanic = {
+		brittanic_1 = {
 			change_key = { lhs = Modi_FishingSkill value = 0.30 }
 			change_key = { lhs = Modi_MetalworkingSkill value = 0.15 }
 		}
-		3_iberian = {
+		iberian_1 = {
 			change_key = { lhs = Modi_WoodworkingSkill value = 0.30 }
 			change_key = { lhs = Modi_MiningSkill value = 0.30 }
-			subtract_key = { lhs = Modi_CEHeight value = 0.33 }	
 		}
-		2_antigonid = {
+		antigonid_1 = {
 			change_key = { lhs = Modi_MiningSkill value = 0.30 }
 		}
-		2_seleucid = {
+		seleucid_1 = {
 			change_key = { lhs = Modi_AgricultureSkill value = 0.15 }
 		}
-		2_epirus = {
+		babylon_1 = {
+			change_key = { lhs = Modi_AgricultureSkill value = 0.20 }
+		}
+		hellbab_1 = {
+			change_key = { lhs = Modi_AgricultureSkill value = 0.15 }
+		}
+		epirus_1 = {
 			change_key = { lhs = Modi_HerdingSkill value = 0.25 }
 		}
-		7_syrakusae = {
+		galatian_1 = {
+			change_key = { lhs = Modi_HerdingSkill value = 0.25 }
+		}
+		syrakusae_1 = {
 			change_key = { lhs = Modi_FashionSkill value = 0.30 }
+		}
+		palmyrene_1 = {
+			change_key = { lhs = Modi_MetalworkingSkill value = 0.25 }
+		}
+		judean_1 = {
+			change_key = { lhs = Modi_AgricultureSkill value = 0.25 }
+		}
+		egyptian_1 = {
+			change_key = { lhs = Modi_AgricultureSkill value = 0.20 }
+		}
+		westariki_1 = {
+			change_key = { lhs = Modi_WoodworkingSkill value = 0.25 }
+			change_key = { lhs = Modi_MiningSkill value = 0.25 }
+		}
+		wintarland_1 = {
+			change_key = { lhs = Modi_WoodworkingSkill value = 0.25 }
+			change_key = { lhs = Modi_FishingSkill value = 0.30 }
+			change_key = { lhs = Modi_ShipbuildingSkill value = 0.25 }
+		}
+		slavic_1 = {
+			change_key = { lhs = Modi_WoodworkingSkill value = 0.25 }
+			change_key = { lhs = Modi_MetalworkingSkill value = 0.25 }
+		}
+		walhawaldis_1 = {
+			change_key = { lhs = Modi_FashionSkill value = 0.15 }
+			change_key = { lhs = Modi_AgricultureSkill value = 0.25 }
+		}
+		paphlagonian_1 = {
+			change_key = { lhs = Modi_WoodworkingSkill value = 0.25 }
+		}
+		frisian_1 = {
+			change_key = { lhs = Modi_FishingSkill value = 0.25 }
+			change_key = { lhs = Modi_AgricultureSkill value = 0.25 }
+			change_key = { lhs = Modi_ShipbuildingSkill value = 0.25 }
+		}
+		bithynian_1 = {
+			change_key = { lhs = Modi_FishingSkill value = 0.25 }
+		}
+		termessian_1 = {
+			change_key = { lhs = Modi_HerdingSkill value = 0.25 }
+			change_key = { lhs = Modi_WoodworkingSkill value = 0.25 }
+		}
+		rhodian_1 = {
+			change_key = { lhs = Modi_Labor value = 0.05 }
 		}
 	}
 	if = {
 		limit = {
-			OR = {
-				has_country_modifier = BG_SecureMaterial_S
-				has_country_modifier = BG_SecureMaterial_M
-				has_country_modifier = BG_SecureMaterial_L
-			}
+			has_country_modifier = khipu_knot_writing
 		}
-		subtract_key = { lhs = Modi_Prod23 value = 0.05 } #Naval
+		subtract_key = { lhs = Modi_KnowledgeOutput value = 0.25 }
+		change_key = { lhs = Modi_EducationSkill value = 0.25 }
+		change_key = { lhs = Modi_WeavingSkill value = 0.25 }
+	}
+	if = {
+		limit = {
+			has_country_modifier = khipu_scripture
+		}
+		change_key = { lhs = Modi_FashionSkill value = 0.15 }
+		change_key = { lhs = Modi_WeavingSkill value = 0.10 }
 	}
 	if = {
 		limit = {
@@ -2616,167 +3266,6 @@ Modi_ProdCountry = {
 		change_key = {
 			lhs = Modi_ReligiousKnowledgeOutput value = 0.15
 		}
-	}
-	
-	export_to_key = { lhs = Modi_Tmp0 value = modifier:production_efficiency }
-	change_key = { lhs = Modi_UrbanSkill which = Modi_Tmp0 }
-	
-	export_to_key = { lhs = Modi_Tmp0 value = modifier:global_trade_goods_size_modifier }
-	change_key = { lhs = Modi_RuralSkill which = Modi_Tmp0 }
-	
-	export_to_key = { lhs = Modi_Tmp0 value = modifier:center_of_trade_upgrade_cost }
-	change_key = { lhs = Modi_TradeSkill which = Modi_Tmp0 }
-	
-
-	if = {
-		limit = {
-			Rights_BGCom1Has = yes
-		}
-		subtract_key = { lhs = Modi_TradeOutput value = 0.8 }
-	}
-	else_if = {
-		limit = {
-			Rights_BGCom2Has = yes
-		}
-		subtract_key = { lhs = Modi_TradeOutput value = 0.6 }
-	}
-	else_if = {
-		limit = {
-			Rights_BGCom3Has = yes
-		}
-		subtract_key = { lhs = Modi_TradeOutput value = 0.45 }
-	}
-	else_if = {
-		limit = {
-			Rights_BGCom4Has = yes
-		}
-		subtract_key = { lhs = Modi_TradeOutput value = 0.35 }
-	}
-	else_if = {
-		limit = {
-			Rights_BGCom5Has = yes
-		}
-		subtract_key = { lhs = Modi_TradeOutput value = 0.2 }
-	}
-	else_if = {
-		limit = {
-			Rights_BGCom6Has = yes
-		}
-		subtract_key = { lhs = Modi_TradeOutput value = 0.1 }
-	}
-	else_if = {
-		limit = {
-			Rights_BGCom8Has = yes
-		}
-		change_key = { lhs = Modi_TradeSkill value = 0.1 }
-	}
-	else_if = {
-		limit = {
-			Rights_BGCom9Has = yes
-		}
-		change_key = { lhs = Modi_TradeSkill value = 0.25 }
-	}
-	else_if = {
-		limit = {
-			Rights_BGCom10Has = yes
-		}
-		change_key = { lhs = Modi_TradeSkill value = 0.45 }
-	}
-
-	if = {
-		limit = {
-			Privilege_Has = { Privilege=BGPatent Lvl=0 }
-		}
-		change_key = { lhs = Modi_UrbanSkill value = 0.10 }
-	}
-	else_if = {
-		limit = {
-			Privilege_Has = { Privilege=BGPatent Lvl=1 }
-		}
-		change_key = { lhs = Modi_UrbanSkill value = 0.05 }
-	}
-
-	if = {
-		limit = {
-			Privilege_Has = { Privilege=BGCivic Lvl=3 }
-		}
-		subtract_key = { lhs = Modi_UrbanSkill value = 0.10 }
-	}
-
-	if = {
-		limit = {
-			Privilege_Has = { Privilege=BGRuralOwnership Lvl=0 }
-		}
-		change_key = { lhs = Modi_AgricultureSkill value = 0.10 }
-	}
-	else_if = {
-		limit = {
-			Privilege_Has = { Privilege=BGRuralOwnership Lvl=1 }
-		}
-		change_key = { lhs = Modi_ExoticsSkill value = 0.05 }
-	}
-	else_if = {
-		limit = {
-			Privilege_Has = { Privilege=BGRuralOwnership Lvl=2 }
-		}
-		subtract_key = { lhs = Modi_AgricultureSkill value = 0.05 }
-		change_key = { lhs = Modi_ExoticsSkill value = 0.10 }
-	}
-	else_if = {
-		limit = {
-			Privilege_Has = { Privilege=BGRuralOwnership Lvl=3 }
-		}
-		subtract_key = { lhs = Modi_AgricultureSkill value = 0.10 }
-		change_key = { lhs = Modi_ExoticsSkill value = 0.2 }
-	}
-	else_if = {
-		limit = {
-			Privilege_Has = { Privilege=BGRuralOwnership Lvl=4 }
-		}
-		subtract_key = { lhs = Modi_AgricultureSkill value = 0.20 }
-		change_key = { lhs = Modi_ExoticsSkill value = 0.3 }
-	}
-
-	if = {
-		limit = {
-			Privilege_Has = { Privilege=BGGuild Lvl=1 }
-		}
-		change_key = { lhs = Modi_UrbanSkill value = 0.03 }
-		subtract_key = { lhs = Modi_SkillBonusReduction value = 0.10 }
-	}
-	else_if = {
-		limit = {
-			Privilege_Has = { Privilege=BGGuild Lvl=2 }
-		}
-		change_key = { lhs = Modi_UrbanSkill value = 0.075 }
-		subtract_key = { lhs = Modi_SkillBonusReduction value = 0.25 }
-	}
-	else_if = {
-		limit = {
-			Privilege_Has = { Privilege=BGGuild Lvl=3 }
-		}
-		change_key = { lhs = Modi_UrbanSkill value = 0.165 }
-		subtract_key = { lhs = Modi_SkillBonusReduction value = 0.4 }
-	}
-	else_if = {
-		limit = {
-			Privilege_Has = { Privilege=BGGuild Lvl=4 }
-		}
-		change_key = { lhs = Modi_UrbanSkill value = 0.30 }
-		subtract_key = { lhs = Modi_SkillBonusReduction value = 0.5 }
-	}
-
-	if = {
-		limit = {
-			Privilege_Has = { Privilege=BGLicensing Lvl=2 }
-		}
-		subtract_key = { lhs = Modi_TradeSkill value = 0.10 }
-	}
-	else_if = {
-		limit = {
-			Privilege_Has = { Privilege=BGLicensing Lvl=3 }
-		}
-		subtract_key = { lhs = Modi_TradeSkill value = 0.20 }
 	}
 }
 
@@ -2851,13 +3340,13 @@ Modi_ProdProvince = {
 		multiply_key = { lhs = Modi_TradeOutput which = Modi_TradeOutputPost }
 	}
 	
-	if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 1 } } change_key = { lhs = Modi_FarmOutput value = 0.06 }	change_key = { lhs = Modi_Prod9 value = 0.12 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 2 } } change_key = { lhs = Modi_FarmOutput value = 0.12 }	change_key = { lhs = Modi_Prod9 value = 0.24 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 3 } } change_key = { lhs = Modi_FarmOutput value = 0.18 }	change_key = { lhs = Modi_Prod9 value = 0.36 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 4 } } change_key = { lhs = Modi_FarmOutput value = 0.24 }	change_key = { lhs = Modi_Prod9 value = 0.48 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 5 } } change_key = { lhs = Modi_FarmOutput value = 0.30 }	change_key = { lhs = Modi_Prod9 value = 0.60 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 6 } } change_key = { lhs = Modi_FarmOutput value = 0.35 }	change_key = { lhs = Modi_Prod9 value = 0.72 } }
-	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 7 } } change_key = { lhs = Modi_FarmOutput value = 0.4 }	change_key = { lhs = Modi_Prod9 value = 0.84 } }
+	if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 1 } } change_key = { lhs = Modi_FarmOutput value = 0.12 }	change_key = { lhs = Modi_Prod9 value = 0.12 } }
+	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 2 } } change_key = { lhs = Modi_FarmOutput value = 0.24 }	change_key = { lhs = Modi_Prod9 value = 0.24 } }
+	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 3 } } change_key = { lhs = Modi_FarmOutput value = 0.36 }	change_key = { lhs = Modi_Prod9 value = 0.36 } }
+	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 4 } } change_key = { lhs = Modi_FarmOutput value = 0.48 }	change_key = { lhs = Modi_Prod9 value = 0.48 } }
+	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 5 } } change_key = { lhs = Modi_FarmOutput value = 0.60 }	change_key = { lhs = Modi_Prod9 value = 0.60 } }
+	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 6 } } change_key = { lhs = Modi_FarmOutput value = 0.72 }	change_key = { lhs = Modi_Prod9 value = 0.72 } }
+	else_if = { limit = { is_key_equal = { lhs = Infra_Irrigation value = 7 } } change_key = { lhs = Modi_FarmOutput value = 0.84 }	change_key = { lhs = Modi_Prod9 value = 0.84 } }
 
 	# State edict effects
 	trigger_switch = {
@@ -2887,12 +3376,9 @@ Modi_ProdProvince = {
 	}
 	if = {
 		limit = {
-			OR = {
-				province_group = sr_4 #British Isles
-				area = subarctic_islands_area
-			}
+			has_province_modifier = islands_of_wool
 		}
-		change_key = { lhs = Modi_HerdingSkill value = 0.5 }
+		change_key = { lhs = Modi_HerdingSkill value = 0.50 }
 	}
 	if = {
 		limit = {
@@ -2904,6 +3390,49 @@ Modi_ProdProvince = {
 	if = {
 		limit = {
 			OR = {
+				province_id = 233
+				province_id = 1411
+				province_id = 221
+				province_id = 227
+				province_id = 2137
+				province_id = 68
+				province_id = 3884
+				province_id = 4615
+				province_id = 4942
+				province_id = 3797
+				province_id = 2581
+				province_id = 435
+				province_id = 3301
+				province_id = 198
+				province_id = 3862
+			}
+		}
+		change_key = { lhs = Modi_Prod6 value = 0.5 }
+	}
+	# if = {
+	# 	limit = {
+	# 		NOT = {
+	# 			OR = {
+	# 				has_terrain = floodplains
+	# 				continent = central_asia
+	# 				continent = north_america
+	# 				continent = south_america
+	# 				region = sicily_region
+	# 			}
+	# 		}
+	# 	}
+	# 	subtract_key = { lhs = Modi_Prod1 value = 0.1 }
+	# }	
+	# if = {
+	# 	limit = {
+	# 		NOT = {has_terrain = floodplains}
+	# 		continent = central_asia
+	# 	}
+	# 	subtract_key = { lhs = Modi_Prod1 value = 0.1 }
+	# }
+	if = {
+		limit = {
+			OR = {
 				culture_group = andean_group
 				culture_group = north_central_tradition_group
 			}
@@ -2911,7 +3440,7 @@ Modi_ProdProvince = {
 		if = {
 			limit = {
 				owner = {
-					Rights_BGCom2HasGreater = no
+					Rights_NotHasGreater = { Right=BGCom Lvl=2 }
 				}
 			}
 			change_key = { lhs = Modi_StockpileSize value = 1 }
@@ -2919,7 +3448,7 @@ Modi_ProdProvince = {
 		else_if = {
 			limit = {
 				owner = {
-					Rights_BGCom3HasGreater = no
+					Rights_NotHasGreater = { Right=BGCom Lvl=3 }
 				}
 			}
 			change_key = { lhs = Modi_StockpileSize value = 0.75 }
@@ -2979,6 +3508,112 @@ Modi_ProdProvince = {
 		hee_toob_menadir = {
 			change_key = { lhs = Modi_WeavingSkill value = 0.20 }
 		}
+		mild_drought = {
+			subtract_key = { lhs = Modi_Prod1 value = 0.5 }
+		}
+		hard_drought = {
+			subtract_key = { lhs = Modi_Prod1 value = 0.90 }
+		}
+		fire_consequences = {
+			multiply_key = { lhs = Modi_UrbanOutput value = 0.5 }
+		}
+		devastated_gallia_modifier = {
+			change_key = { lhs = Modi_TradeSkill value = 0.5 }
+			change_key = { lhs = Modi_RuralSkill value = 0.1 }
+		}
+		rural_gallia_modifier = {
+			change_key = { lhs = Modi_TradeSkill value = 0.5 }
+			change_key = { lhs = Modi_RuralSkill value = 0.25 }
+		}
+		
+
+		# new edicts
+
+		agricultural_edict = {
+			change_key = { lhs = Modi_FarmOutput value = 0.10 }
+			change_key = { lhs = Modi_AgricultureSkill value = 0.15 }
+			subtract_key = { lhs = Modi_Prod10 value = 0.25 }
+			subtract_key = { lhs = Modi_WoodworkingSkill value = 0.25 }
+			#change_key = { lhs = Modi_RuralOutput value = 0.15 }
+			#change_key = { lhs = Modi_Prod1 value = 0.20 }  # Food
+		}
+		
+		mining_edict = {
+			change_key = { lhs = Modi_MiningSkill value = 0.25 }
+			change_key = { lhs = Modi_Prod6 value = 0.25 }  # Raw
+			change_key = { lhs = Modi_Prod2 value = 0.25 }  # Salt
+			#change_key = { lhs = Modi_MineOutput value = 0.10 }
+			subtract_key = { lhs = Modi_FarmOutput value = 0.10 }
+			subtract_key = { lhs = Modi_AgricultureSkill value = 0.15 }
+		}
+		
+		fishing_edict = {
+			change_key = { lhs = Modi_FishingOutput value = 0.25 }
+			change_key = { lhs = Modi_FishingSkill value = 0.25 }
+			subtract_key = { lhs = Modi_FarmOutput value = 0.10 }
+			subtract_key = { lhs = Modi_AgricultureSkill value = 0.15 }
+		}
+		
+		forestry_edict = {
+			change_key = { lhs = Modi_Prod10 value = 0.25 }
+			change_key = { lhs = Modi_WoodworkingSkill value = 0.25 }
+			subtract_key = { lhs = Modi_FarmOutput value = 0.10 }
+			subtract_key = { lhs = Modi_AgricultureSkill value = 0.15 }
+			#change_key = { lhs = Modi_Prod10 value = 0.25 }  # Timber
+		}
+		
+		metalworking_edict = {
+			change_key = { lhs = Modi_MetalworkingSkill value = 0.35 }
+			subtract_key = { lhs = Modi_UrbanSkill value = 0.10 }
+			# change_key = { lhs = Modi_Prod22 value = 0.20 }  # Military
+			# change_key = { lhs = Modi_Prod24 value = 0.20 }  # Industrial
+		}
+		
+		textile_edict = {
+			change_key = { lhs = Modi_WeavingSkill value = 0.35 }
+			subtract_key = { lhs = Modi_UrbanSkill value = 0.10 }
+			# change_key = { lhs = Modi_Prod4 value = 0.20 }  # Fiber
+			# change_key = { lhs = Modi_Prod21 value = 0.20 }  # Consumer
+		}
+		
+		luxury_edict = {
+			change_key = { lhs = Modi_FashionSkill value = 0.35 }
+			subtract_key = { lhs = Modi_UrbanSkill value = 0.10 }
+			# change_key = { lhs = Modi_Prod9 value = 0.20 }  # Exotics
+			# change_key = { lhs = Modi_Prod25 value = 0.25 }  # Luxury
+			# change_key = { lhs = Modi_TradeOutput value = 0.15 }
+		}
+		
+		shipbuilding_edict = {
+			change_key = { lhs = Modi_ShipbuildingSkill value = 0.35 }
+			subtract_key = { lhs = Modi_UrbanSkill value = 0.05 }
+			# change_key = { lhs = Modi_Prod23 value = 0.25 }  # Naval
+			# change_key = { lhs = Modi_TimberOutput value = 0.15 }
+		}
+		
+		rural_infra_corvee_edict = {
+			subtract_key = { lhs = Modi_RuralSkill value = 0.25 }
+			subtract_key = { lhs = Modi_SkillBonusReduction value = 0.30 }
+		}
+		
+		urban_infra_corvee_edict = {
+			subtract_key = { lhs = Modi_UrbanSkill value = 0.25 }
+			subtract_key = { lhs = Modi_SkillBonusReduction value = 0.30 }
+		}
+		
+		trade_privileges_edict = {
+			change_key = { lhs = Modi_TradeSkill value = 0.40 }
+			change_key = { lhs = Modi_Prod51 value = 0.20 }  # Commerce
+			subtract_key = { lhs = Modi_UrbanSkill value = 0.1 }
+			subtract_key = { lhs = Modi_SkillBonusReduction value = 0.30 }
+		}
+		
+		land_reclamation = {
+			# change_key = { lhs = Modi_FarmOutput value = 0.30 }
+			# change_key = { lhs = Modi_Prod1 value = 0.30 }  # Food
+			# change_key = { lhs = Modi_Prod5 value = 0.20 }  # Fuel
+			# multiply_key = { lhs = Modi_RuralSkill value = 0.80 }
+		}
 	}
 	if = {
 		limit = {
@@ -2990,36 +3625,105 @@ Modi_ProdProvince = {
 				region = south_carpathia_region
 				}
 			}
-			change_key = { lhs = Modi_Prod10 value = 2 }
-			change_key = { lhs = Modi_Prod6 value = 0.5 }
-			change_key = { lhs = Modi_EWoodworkingSkill value = 0.5 }
+		change_key = { lhs = Modi_Prod10 value = 1 }
+		change_key = { lhs = Modi_Prod6 value = 0.5 }
+		change_key = { lhs = Modi_WoodworkingSkill value = 0.5 }
 	}
 	if = {
 		limit = {
+			region = south_caucasus_region
 			OR = {
-				continent = indian_continent
-				}
+				has_terrain = wood_mountains
+				has_terrain = wood_hills
+				has_terrain = wood_highlands
 			}
-			change_key = { lhs = Modi_Prod9 value = 1.5 }
+		}
+		change_key = { lhs = Modi_Prod10 value = 1 }
+		change_key = { lhs = Modi_Prod6 value = 0.5 }
+	}
+	if = {
+		limit = {
+			continent = indian_continent
+		}
+		change_key = { lhs = Modi_Prod9 value = 1 }
 	}
 	if = {
 		limit = {
 			OR = {
 				region = amodarya_region
 				region = syrdarya_region				
-				}
 			}
-			change_key = { lhs = Modi_Prod9 value = 2 }
+		}
+		change_key = { lhs = Modi_Prod9 value = 2 }
 	}
 	if = {
 		limit = {
 			OR = {
 				area = leeward_islands_area
 				area = windward_islands_area
-				}
 			}
-			change_key = { lhs = Modi_Prod9 value = 4 }
+		}
+		change_key = { lhs = Modi_Prod9 value = 0.3 }
 	}
+	if = {
+		limit = {
+			OR = {
+                region = west_maghreb_region
+                region = central_maghreb_region
+                region = east_maghreb_region
+            }
+			NOT = {
+				has_province_modifier = elephants_extinct
+			}
+		}
+		change_key = { lhs = Modi_Prod9 value = 0.5 }
+	}
+
+	if = {
+		limit = {
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+			Banking = 100
+		}
+		change_key = { lhs = Modi_Prod9 value = 0.15 }
+	}
+	if = {
+		limit = {
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+			Columbian_Exchange = 100
+		}
+		change_key = { lhs = Modi_Prod9 value = 0.15 }
+	}
+	if = {
+		limit = {
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+			Global_Trade = 100
+		}
+		change_key = { lhs = Modi_Prod9 value = 0.15 }
+	}
+
+	# if = {
+	# 	limit = {
+	# 		OR = {
+	# 			province_id = 3286
+	# 			province_id = 3291
+	# 			province_id = 3293
+	# 			province_id = 4596
+	# 			province_id = 453
+	# 			province_id = 5116
+	# 			province_id = 3370
+	# 		}
+	# 	}
+	# 	multiply_key = { lhs = Modi_MineOutput value = 0.3 }
+	# }
 	
 ### Effects of Institutions
 
@@ -3034,17 +3738,18 @@ Modi_ProdProvince = {
 		limit = {
 			Banking = 100
 		}
-		change_key = { lhs = Modi_MiningSkill value = 0.25 }
+		change_key = { lhs = Modi_MiningSkill value = 0.15 }
+		change_key = { lhs = Modi_MineOutput value = 0.10 }
 		change_key = { lhs = Modi_UrbanSkill value = 0.1 }
-		change_key = { lhs = Modi_RuralSkill value = 0.1 }
-		change_key = { lhs = Modi_TradeSkill value = 0.2 }
+		change_key = { lhs = Modi_TradeSkill value = 0.15 }
 	}
 	if = {
 		limit = {
-			Columbian_Exchange = 100  #Institution itself provides +15% rural skills
+			Columbian_Exchange = 100 
 		}
+		change_key = { lhs = Modi_AgricultureSkill value = 0.10 }
 		change_key = { lhs = Modi_HerdingSkill value = 0.15 }
-		change_key = { lhs = Modi_ExoticsSkill value = 0.15 }
+		change_key = { lhs = Modi_Prod9 value = 0.15 }
 	}
 	if = {
 		limit = {
@@ -3057,11 +3762,12 @@ Modi_ProdProvince = {
 		limit = {
 			Global_Trade = 100
 		}
-	change_key = { lhs = Modi_MiningSkill value = 0.20 }
-	change_key = { lhs = Modi_WoodworkingSkill value = 0.20 }
-	change_key = { lhs = Modi_ExoticsSkill value = 0.25 }
-	change_key = { lhs = Modi_TradeSkill value = 0.25 }
-	change_key = { lhs = Modi_ShipbuildingSkill value = 0.15 }
+		change_key = { lhs = Modi_MiningSkill value = 0.20 }
+		change_key = { lhs = Modi_MineOutput value = 0.10 }
+		change_key = { lhs = Modi_WoodworkingSkill value = 0.20 }
+		change_key = { lhs = Modi_ExoticsSkill value = 0.25 }
+		change_key = { lhs = Modi_TradeSkill value = 0.25 }
+		change_key = { lhs = Modi_ShipbuildingSkill value = 0.15 }
 	}
 	if = {
 		limit = {
@@ -3076,16 +3782,19 @@ Modi_ProdProvince = {
 			Scientific_Method = 100
 		}
 		change_key = { lhs = Modi_EducationSkill value = 0.25 }
-		change_key = { lhs = Modi_MetalworkingSkill value = 0.15 }
-		change_key = { lhs = Modi_ConstructionSkill value = 0.15 }
-		change_key = { lhs = Modi_WeavingSkill value = 0.15 }
+		change_key = { lhs = Modi_ConstructionSkill value = 0.1 }
+		change_key = { lhs = Modi_UrbanSkill value = 0.1 }
+		change_key = { lhs = Modi_MineOutput value = 0.15 }
+		change_key = { lhs = Modi_Prod10 value = 0.15 }
 	}
 	if = {
 		limit = {
 			Industrialisation = 100
 		}
-		change_key = { lhs = Modi_UrbanSkill value = 1.0 }
-		change_key = { lhs = Modi_RuralSkill value = 0.5 }
+		change_key = { lhs = Modi_UrbanSkill value = 0.25 }
+		change_key = { lhs = Modi_UrbanOutput value = 0.25 }
+		change_key = { lhs = Modi_RuralSkill value = 0.25 }
+		change_key = { lhs = Modi_RuralOutput value = 0.25 }
 	}
 
 	if = {
@@ -3115,13 +3824,17 @@ Modi_ProdProvince = {
 	}
 	if = {
 		limit = {
-			check_key = { lhs = Prov_BUPow value = 15 }
+			check_key = { lhs = Prov_BUPow value = 10 }
 		}
 		set_key = { lhs = Modi_Tmp0 which = Prov_BUPow }
-		subtract_key = { lhs = Modi_Tmp0 value = 15 } 
-		multiply_key = { lhs = Modi_Tmp0 value = 0.5 } # 0 to 50% penalty from 15 to "115" statereach
-		multiply_key = { lhs = Modi_Tmp0 value = 0.01 } # 100->1 
-		
+		subtract_key = { lhs = Modi_Tmp0 value = 10 }
+		if = {
+			limit = {
+				owner = { is_colonial_nation = yes }
+			}
+			multiply_key = { lhs = Modi_Tmp0 value = 4 } # make effect in colonials much stronger, truly disrupt nomad industry like crazy
+		} 
+		multiply_key = { lhs = Modi_Tmp0 value = 0.01 }
 		subtract_key = { lhs = Modi_NomadicOutput which = Modi_Tmp0 }
 	}
 
@@ -3134,20 +3847,14 @@ Modi_ProdProvince = {
 	subtract_key = { lhs = Modi_ProdOutput which = Modi_Tmp0 }
 	
 	# Impact from EU4 modifiers (1 +- modifier)
-	trigger_switch = { 
-		on_trigger = has_province_flag
-		edu_1 = { change_key = { lhs = Modi_KnowledgeOutput value = 0.12 } }
-		edu_7 = { change_key = { lhs = Modi_KnowledgeOutput value = 0.12 } }
-		edu_12 = { change_key = { lhs = Modi_KnowledgeOutput value = 0.12 } }
-		edu_8 = { change_key = { lhs = Modi_KnowledgeOutput value = 0.12 } }
-		edu_11 = { change_key = { lhs = Modi_KnowledgeOutput value = 0.12 } }
-	}
-	if = {
-		limit = {
-			has_province_modifier = Education_Center_Major
-		}
-		change_key = { lhs = Modi_EducationSkill value = 0.20 }
-	}
+	#trigger_switch = { 
+	#	on_trigger = has_province_flag
+	#	edu_1 = { change_key = { lhs = Modi_KnowledgeOutput value = 0.12 } }
+	#	edu_7 = { change_key = { lhs = Modi_KnowledgeOutput value = 0.12 } }
+	#	edu_12 = { change_key = { lhs = Modi_KnowledgeOutput value = 0.12 } }
+	#	edu_8 = { change_key = { lhs = Modi_KnowledgeOutput value = 0.12 } }
+	#	edu_11 = { change_key = { lhs = Modi_KnowledgeOutput value = 0.12 } }
+	#}
 	if = {
 		limit = {
 			has_province_modifier = colonial_gold_rush
@@ -3161,6 +3868,9 @@ Modi_ProdProvince = {
 	
 	export_to_key = { lhs = Modi_Tmp0 value = modifier:trade_goods_size_modifier } 
 	change_key = { lhs = Modi_RuralSkill which = Modi_Tmp0 }
+
+	export_to_key = { lhs = Modi_Tmp0 value = modifier:local_center_of_trade_upgrade_cost }
+	change_key = { lhs = Modi_TradeSkill which = Modi_Tmp0 }
 	
 	if = { #to prevent colonies from having +1000 skill from lacking city modifier
 		limit = {
@@ -3173,7 +3883,14 @@ Modi_ProdProvince = {
 		limit = {
 			OR = {
 				continent = north_america
-				continent = south_america
+				AND = {
+					continent = south_america
+					AND = {
+						NOT = { region = peru_region }
+						NOT = { region = bolivia_region }
+						NOT = { region = chile_region }
+					}
+				}
 			}
 			NOT = { Columbian_Exchange = 100 }
 			owner = {
@@ -3182,7 +3899,7 @@ Modi_ProdProvince = {
 				NOT = { has_country_flag = changed_from_colonial_nation }
 			}
 		}
-		subtract_key = { lhs = Modi_HerdingSkill value = 0.5 }
+		subtract_key = { lhs = Modi_HerdingSkill value = 0.3 }
 	}
 	if = {
 		limit = {
@@ -3216,12 +3933,20 @@ Modi_ProdProvince = {
 		change_key = { lhs = Modi_FarmOutput value = 0.25 }
 		change_key = { lhs = Modi_MineOutput value = 0.25 }
 	}
+	if = {
+		limit = {
+			has_province_modifier = terrace_farm
+		}
+		change_key = { lhs = Modi_FarmOutput value = 0.15 }
+		change_key = { lhs = Modi_ExoticsSkill value = 0.1 }
+		change_key = { lhs = Modi_HerdingSkill value = 0.1 }
+	}
 	trigger_switch = {
 		on_trigger = has_province_flag 
 		TN_Canal = { if = { limit = { NOT = { has_province_flag = TN_SpecialCanal } } change_key = { lhs = Modi_CommerceNatural value = 0.20 } } set_province_flag = TN_COT }
-		TN_Natural_Major = { change_key = { lhs = Modi_CommerceNatural value = 0.30 } }
-		TN_Natural_Important = { change_key = { lhs = Modi_CommerceNatural value = 0.20 } }
-		TN_Natural_Minor = { change_key = { lhs = Modi_CommerceNatural value = 0.10 } }
+		TN_Natural_Major = { change_key = { lhs = Modi_CommerceNatural value = 0.15 } }
+		TN_Natural_Important = { change_key = { lhs = Modi_CommerceNatural value = 0.10 } }
+		TN_Natural_Minor = { change_key = { lhs = Modi_CommerceNatural value = 0.05 } }
 	}
 	trigger_switch = {
 		on_trigger = has_province_flag 
@@ -3231,12 +3956,12 @@ Modi_ProdProvince = {
 	}
 	trigger_switch = {
 		on_trigger = has_building
-		harbour_infrastructure_2 = { change_key = { lhs = Modi_CommerceNatural value = 0.05 } }
-		harbour_infrastructure_3 = { change_key = { lhs = Modi_CommerceNatural value = 0.10 } }
-		harbour_infrastructure_4 = { change_key = { lhs = Modi_CommerceNatural value = 0.15 } }
-		harbour_infrastructure_5 = { change_key = { lhs = Modi_CommerceNatural value = 0.20 } }
-		harbour_infrastructure_6 = { change_key = { lhs = Modi_CommerceNatural value = 0.25 } }
-		harbour_infrastructure_7 = { change_key = { lhs = Modi_CommerceNatural value = 0.30 } }
+		harbour_infrastructure_2 = { change_key = { lhs = Modi_CommerceNatural value = 0.025 } }
+		harbour_infrastructure_3 = { change_key = { lhs = Modi_CommerceNatural value = 0.05 } }
+		harbour_infrastructure_4 = { change_key = { lhs = Modi_CommerceNatural value = 0.075 } }
+		harbour_infrastructure_5 = { change_key = { lhs = Modi_CommerceNatural value = 0.1 } }
+		harbour_infrastructure_6 = { change_key = { lhs = Modi_CommerceNatural value = 0.125 } }
+		harbour_infrastructure_7 = { change_key = { lhs = Modi_CommerceNatural value = 0.15 } }
 	}
 	trigger_switch = {
 		on_trigger = has_building
@@ -3246,6 +3971,16 @@ Modi_ProdProvince = {
 		road_and_rail_network = { change_key = { lhs = Modi_CommerceNatural value = 0.1 } }
 		extensive_rail_network = { change_key = { lhs = Modi_CommerceNatural value = 0.125 } }
 		modern_highway_network = { change_key = { lhs = Modi_CommerceNatural value = 0.15 } }
+	}
+	trigger_switch = {
+		on_trigger = has_building
+		modern_highway_network = { change_key = { lhs = Modi_MineOutput value = 0.25 } change_key = { lhs = Modi_Prod10 value = 0.25 } }
+		extensive_rail_network = { change_key = { lhs = Modi_MineOutput value = 0.20 } change_key = { lhs = Modi_Prod10 value = 0.20 } }
+		road_and_rail_network = { change_key = { lhs = Modi_MineOutput value = 0.15 } change_key = { lhs = Modi_Prod10 value = 0.15 } }
+		highway_network = { change_key = { lhs = Modi_MineOutput value = 0.1 } change_key = { lhs = Modi_Prod10 value = 0.1 } }
+		paved_road_network = { change_key = { lhs = Modi_MineOutput value = 0.075 } change_key = { lhs = Modi_Prod10 value = 0.075 } }
+		road_network = { change_key = { lhs = Modi_MineOutput value = 0.05 } change_key = { lhs = Modi_Prod10 value = 0.05 } } 
+		primitive_road_network = { change_key = { lhs = Modi_MineOutput value = 0.025 } change_key = { lhs = Modi_Prod10 value = 0.025 } }
 	}
 	trigger_switch = {
 		on_trigger = has_building
@@ -3278,6 +4013,18 @@ Modi_ProdProvince = {
 		potosi_1 = { change_key = { lhs = Modi_MineOutput value = 0.1 } }
 		potosi_2 = { change_key = { lhs = Modi_MineOutput value = 0.25 } }
 		potosi_3 = { change_key = { lhs = Modi_MineOutput value = 0.5 } }
+
+		ivory_hunt = { 
+			multiply_key = { lhs = Modi_Prod9 value = 1.5 } 
+			change_key = { lhs = Modi_TrappingSkill value = 0.3 } 
+		}
+		limited_ivory_hunt = { 
+			change_key = { lhs = Modi_TrappingSkill value = 0.2 } 
+		}
+		elephants_extinct = { 
+			multiply_key = { lhs = Modi_Prod9 value = 0.1 } 
+			subtract_key = { lhs = Modi_TrappingSkill value = 0.25 } 
+		}
 	}
 	
 	if = {
@@ -3351,6 +4098,12 @@ Modi_ProdProvince = {
 		}
 		set_key = { lhs = Modi_SettledOutput value = 0.1 }
 	}
+	if = {
+		limit = {
+			NOT = { check_key = { lhs = Modi_NomadicOutput value = 0.1 } }
+		}
+		set_key = { lhs = Modi_NomadicOutput value = 0.1 }
+	}
 }
 
 # Modi_$type$Max: Impacts the maximum size of a given type of property in all owned provinces
@@ -3372,97 +4125,14 @@ Modi_BuildingCountry = {
 	set_key = { lhs = Modi_ResourceSize value = 1 }
 	
 	export_to_key = { lhs = Modi_ResourceSizeIneffic value = modifier:development_cost }
-	#export_to_key = { lhs = Modi_ResourceSize value = modifier:development_cost_modifier } #this thing doesn't appear to export properly.
+	export_to_key = { lhs = Modi_ExtractionMax value = modifier:development_cost_modifier } 
+
 	export_to_key = { lhs = Modi_BuildingCost value = modifier:build_cost }
 	export_to_key = { lhs = Modi_BuildingTime value = modifier:build_time }
 	
 	change_key = { lhs = Modi_BuildingCost value = 1 }
 	change_key = { lhs = Modi_BuildingTime value = 1 }
 
-	if = { #This is represented in adm.txt under technologies as "development_cost_modifier", which is a tech-only modifier and can't be exported
-		limit = {
-			adm_tech = 59
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.35 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 55
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.325 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 50
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.3 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 45
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.275 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 40
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.25 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 35
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.225 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 30
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.2 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 25
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.175 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 20
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.15 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 18
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.125 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 15
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.1 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 12
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.075 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 10
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.05 }
-	}
-	else_if = {
-		limit = {
-			adm_tech = 7
-		}
-		change_key = { lhs = Modi_ResourceSize value = 0.025 }
-	}
 	if = {
 		limit = {
 			has_idea = culture_ideas_4
@@ -3475,11 +4145,14 @@ Modi_BuildingCountry = {
 		}
 		subtract_key = { lhs = Modi_CommercialCost value = 0.1 }
 	}
+	if = {
+		limit = {
+			has_idea = norse_1
+		}
+		subtract_key = { lhs = Modi_FisheryCost value = 0.3 }
+	}
 	trigger_switch = {
 		on_trigger = has_idea
-		terrace_farming_idea = { #Unof_Traveller #moved
-        	subtract_key = { lhs = Modi_AgricultureCost value = 0.05 }
-		}
 		egyptian_ideas_1 = {
 			subtract_key = { lhs = Modi_AgricultureCost value = 0.1 } # Farmland cost
 		}
@@ -3540,6 +4213,10 @@ Modi_BuildingCountry = {
 		lan_na_ideas_5 = {
 			multiply_key = { lhs = Modi_AgricultureMax value = 1.1 }
 		}
+		palmyrene_1 = {
+			subtract_key = { lhs = Modi_CommercialCost value = 0.2 }
+			subtract_key = { lhs = Modi_IndustrialCost value = 0.2 }
+		}
 	}
 	trigger_switch = {
 		on_trigger = has_country_modifier
@@ -3552,11 +4229,13 @@ Modi_BuildingCountry = {
 		mimar_sinan = {
 			subtract_key = { lhs = Modi_BuildingCost value = 0.10 }
 		}
+		agri_reforms = {
+			subtract_key = { lhs = Modi_AgricultureCost value = 0.20 }
+		}
+		industrial_reforms = {
+			subtract_key = { lhs = Modi_IndustrialCost value = 0.20 }
+		}
 	}
-	 
-	set_key = { lhs = Modi_Tmp0 which = Modi_ResourceSize }
-	# Make effect on Extraction much stronger
-	multiply_key = { lhs = Modi_ExtractionMax which = Modi_Tmp0 }	
 	
 	trigger_switch = {
 		on_trigger = has_country_modifier
@@ -3588,7 +4267,13 @@ Modi_BuildingCountry = {
 			NOT = { check_key = { lhs = Modi_BuildingTime value = 0.1 } }
 		}
 		set_key = { lhs = Modi_BuildingTime value = 0.1 }
-	}	
+	}
+	# if = {
+	# 	limit = {
+	# 		has_terrain = floodplains
+	# 	}
+	# 	change_key = { lhs = Modi_AgricultureMax value = 0.5 }
+	# }	
 }
 
 # Modi_$type$Max: Impacts the maximum size of a given type of property in a given province
@@ -3600,7 +4285,6 @@ Modi_BuildingProvince = {
 	set_key = { lhs = Modi_AgricultureMax which = owner }
 	set_key = { lhs = Modi_FisheryMax which = owner }
 	set_key = { lhs = Modi_ForestryMax which = owner }
-	set_key = { lhs = Modi_ExtractionMax which = owner }
 	set_key = { lhs = Modi_AgricultureCost which = owner }
 	set_key = { lhs = Modi_ForestryCost which = owner }
 	set_key = { lhs = Modi_FisheryCost which = owner }
@@ -3616,31 +4300,28 @@ Modi_BuildingProvince = {
 	set_key = { lhs = Modi_StatePropertyCommercial which = owner }
 	set_key = { lhs = Modi_StatePropertyAcademic which = owner }
 	export_to_key = { lhs = Modi_ResourceSizeIneffic value = modifier:local_development_cost }
+	export_to_key = { lhs = Modi_ExtractionMax value = modifier:local_development_cost_modifier }
 	export_to_key = { lhs = Modi_BuildingCost value = modifier:local_build_cost }
 	export_to_key = { lhs = Modi_BuildingTime value = modifier:local_build_time }
 	
 	change_key = { lhs = Modi_ResourceSizeIneffic which = owner } 
+	change_key = { lhs = Modi_ExtractionMax which = owner }
 	change_key = { lhs = Modi_BuildingCost value = 1 }
 	change_key = { lhs = Modi_BuildingTime value = 1 }
 	
-	if = {
-		limit = {
-			check_key = { lhs = Modi_ResourceSizeIneffic value = 0 }
-		}
-		change_key = { lhs = Modi_ResourceSizeIneffic value = 1 }
-		divide_key = { lhs = Modi_AgricultureMax which = Modi_ResourceSizeIneffic }
-		divide_key = { lhs = Modi_FisheryMax which = Modi_ResourceSizeIneffic }
-		divide_key = { lhs = Modi_ForestryMax which = Modi_ResourceSizeIneffic }
-		divide_key = { lhs = Modi_ExtractionMax which = Modi_ResourceSizeIneffic }
-	}
-	else = {
-		set_key = { lhs = Modi_Tmp0 value = 1 }
-		subtract_key = { lhs = Modi_Tmp0 which = Modi_ResourceSizeIneffic }
-		multiply_key = { lhs = Modi_AgricultureMax which = Modi_Tmp0 }
-		multiply_key = { lhs = Modi_FisheryMax which = Modi_Tmp0 }
-		multiply_key = { lhs = Modi_ForestryMax which = Modi_Tmp0 }
-		multiply_key = { lhs = Modi_ExtractionMax which = Modi_Tmp0 }
-	}
+	set_key = { lhs = Modi_Tmp0 value = 1 }
+	subtract_key = { lhs = Modi_Tmp0 which = Modi_ExtractionMax }
+	set_key = { lhs = Modi_ExtractionMax which = Modi_Tmp0 }
+	
+	set_key = { lhs = Modi_Tmp0 value = 0 }
+	subtract_key = { lhs = Modi_Tmp0 which = Modi_ResourceSizeIneffic }
+	set_key = { lhs = Modi_ResourceSizeIneffic which = Modi_Tmp0 }
+	set_key = { lhs = Modi_Tmp0 value = 0 }
+	
+	change_key = { lhs = Modi_AgricultureMax which = Modi_ResourceSizeIneffic }
+	change_key = { lhs = Modi_FisheryMax which = Modi_ResourceSizeIneffic }
+	change_key = { lhs = Modi_ForestryMax which = Modi_ResourceSizeIneffic }
+	change_key = { lhs = Modi_ExtractionMax which = Modi_ResourceSizeIneffic }
 	
 	multiply_key = { lhs = Modi_BuildingCost which = owner } #multiplying is more in line with vanilla behaviour
 	multiply_key = { lhs = Modi_BuildingTime which = owner }
@@ -3728,27 +4409,27 @@ Modi_BuildingProvince = {
 			multiply_key = { lhs = Modi_FisheryMax value = 0.85 }
 			}
 		harbour_infrastructure_2 = { 
-			subtract_key = { lhs = Modi_CommercialCost value = 0.04 }
+			subtract_key = { lhs = Modi_CommercialCost value = 0.02 }
 			multiply_key = { lhs = Modi_FisheryMax value = 1.0 }
 			}
 		harbour_infrastructure_3 = { 
-			subtract_key = { lhs = Modi_CommercialCost value = 0.08 }
+			subtract_key = { lhs = Modi_CommercialCost value = 0.04 }
 			multiply_key = { lhs = Modi_FisheryMax value = 1.15 }
 			}
 		harbour_infrastructure_4 = { 
-			subtract_key = { lhs = Modi_CommercialCost value = 0.12 }
+			subtract_key = { lhs = Modi_CommercialCost value = 0.06 }
 			multiply_key = { lhs = Modi_FisheryMax value = 1.3 }
 			}
 		harbour_infrastructure_5 = { 
-			subtract_key = { lhs = Modi_CommercialCost value = 0.16 } 
+			subtract_key = { lhs = Modi_CommercialCost value = 0.08 } 
 			multiply_key = { lhs = Modi_FisheryMax value = 1.45 }
 			}
 		harbour_infrastructure_6 = { 
-			subtract_key = { lhs = Modi_CommercialCost value = 0.20 } 
+			subtract_key = { lhs = Modi_CommercialCost value = 0.10 } 
 			multiply_key = { lhs = Modi_FisheryMax value = 1.6 }
 			}
 		harbour_infrastructure_7 = { 
-			subtract_key = { lhs = Modi_CommercialCost value = 0.24 }
+			subtract_key = { lhs = Modi_CommercialCost value = 0.15 }
 			multiply_key = { lhs = Modi_FisheryMax value = 1.75	}		
 			}
 	}	
@@ -3782,48 +4463,242 @@ Modi_BuildingProvince = {
 			subtract_key = { lhs = Modi_IndustrialCost value = 0.1 }
 			subtract_key = { lhs = Modi_BuildingCost value = 0.10 }
 		}
-	}
-	trigger_switch = {
-		on_trigger = has_province_modifier
-		dutch_polders_1 = { multiply_key = { lhs = Modi_AgricultureMax value = 1.25 } }
-		dutch_polders_2 = { multiply_key = { lhs = Modi_AgricultureMax value = 1.5 } }
-		dutch_polders_3 = { multiply_key = { lhs = Modi_AgricultureMax value = 2 } }
+		developed_sicily = {
+			multiply_key = { lhs = Modi_AgricultureMax value = 1.5 }
+			subtract_key = { lhs = Modi_AgricultureCost value = 0.2 }
+		}
+		tiberis_logistics = {
+			subtract_key = { lhs = Modi_IndustrialCost value = 0.1 }
+			subtract_key = { lhs = Modi_CommercialCost value = 0.1 }
+		}
 	}
 	trigger_switch = {
 		on_trigger = has_province_modifier
 		potosi_1 = { 
-			multiply_key = { lhs = Modi_ExtractionMax value = 1.25 }
+			change_key = { lhs = Modi_ExtractionMax value = 0.25 }
 			subtract_key = { lhs = Modi_StatePropertyExtraction value = 0.1 }
-			}
+		}
 		potosi_2 = {
-			multiply_key = { lhs = Modi_ExtractionMax value = 1.5 }
+			change_key = { lhs = Modi_ExtractionMax value = 0.5 }
 			subtract_key = { lhs = Modi_StatePropertyExtraction value = 0.2 }
-			}
+		}
 		potosi_3 = {
-			multiply_key = { lhs = Modi_ExtractionMax value = 2 }
+			change_key = { lhs = Modi_ExtractionMax value = 1.0 }
 			subtract_key = { lhs = Modi_StatePropertyExtraction value = 0.4 }
-			}
+		}
 	}
-	
+
 	if = {
 		limit = {
 			OR = {
 				region = west_balkan_region
 				region = east_balkan_region
 				region = central_balkan_region
-				}
 			}
-			multiply_key = { lhs = Modi_ExtractionMax value = 2 }
-			multiply_key = { lhs = Modi_ForestryMax value = 2 }
+		}
+		multiply_key = { lhs = Modi_ExtractionMax value = 2 }
+		multiply_key = { lhs = Modi_ForestryMax value = 2 }
 	}
 	if = {
 		limit = {
 			OR = {
 				region = carribeans_region
+			}
+		}
+		#multiply_key = { lhs = Modi_ForestryMax value = 0.25 }
+		multiply_key = { lhs = Modi_AgricultureMax value = 1.25 }
+	}
+	if = {
+		limit = {
+			Industrialisation = 100
+		}
+		multiply_key = { lhs = Modi_AgricultureMax value = 1.25 }
+		change_key = { lhs = Modi_AgricultureCost value = 1 }
+		change_key = { lhs = Modi_IndustrialCost value = 1 }
+		change_key = { lhs = Modi_ForestryCost value = 1 }
+		change_key = { lhs = Modi_ExtractionCost value = 1 }
+		change_key = { lhs = Modi_FisheryCost value = 1 }
+		change_key = { lhs = Modi_CommercialCost value = 1 }
+		change_key = { lhs = Modi_AcademicCost value = 1 }
+	}
+	if = {
+		limit = {
+			Global_Trade = 100
+		}
+		multiply_key = { lhs = Modi_AgricultureMax value = 1.25 }
+		# change_key = { lhs = Modi_ExtractionCost value = 0.25 }
+		# change_key = { lhs = Modi_AgricultureCost value = 0.25 }
+		# change_key = { lhs = Modi_ForestryCost value = 0.25 }
+		# change_key = { lhs = Modi_FisheryCost value = 0.25 }
+		# change_key = { lhs = Modi_IndustrialCost value = 0.25 }
+		# change_key = { lhs = Modi_AcademicCost value = 0.25 }
+		# change_key = { lhs = Modi_CommercialCost value = 0.25 }
+	}
+	if = {
+		limit = {
+			Banking = 100
+		}
+		multiply_key = { lhs = Modi_AgricultureMax value = 1.25 }
+	}
+	if = {
+		limit = {
+			region = crimea_region
+		}
+		multiply_key = { lhs = Modi_ExtractionMax value = 1.5 }
+		multiply_key = { lhs = Modi_AgricultureMax value = 1.5 }
+	}
+
+	if = {
+		limit = {
+			OR = {
+				province_id = 1413
+			}
+		}
+		multiply_key = { lhs = Modi_ExtractionMax value = 0.08 }
+	}
+
+	# if = {
+	# 	limit = {
+	# 		has_province_modifier = deforested_province
+	# 		check_key = { lhs = Land_Forest value = 100 }
+	# 		NOT = {
+	# 			check_key = { lhs = Land_Forest value = 300 }
+	# 		}
+	# 	}
+	# 	subtract_key = { lhs = Modi_ForestryMax value = 0.8 }
+	# 	multiply_key = { lhs = Modi_AgricultureMax value = 3 }
+	# }
+	# if = {
+	# 	limit = {
+	# 		has_province_modifier = deforested_province
+	# 		check_key = { lhs = Land_Forest value = 300 }
+	# 		NOT = {
+	# 			check_key = { lhs = Land_Forest value = 500 }
+	# 		}
+	# 	}
+	# 	subtract_key = { lhs = Modi_ForestryMax value = 0.8 }
+	# 	multiply_key = { lhs = Modi_AgricultureMax value = 2 }
+	# }
+	# if = {
+	# 	limit = {
+	# 		has_province_modifier = deforested_province
+	# 		check_key = { lhs = Land_Forest value = 500 }
+	# 		NOT = {
+	# 			check_key = { lhs = Land_Forest value = 1000 }
+	# 		}
+	# 	}
+	# 	subtract_key = { lhs = Modi_ForestryMax value = 0.8 }
+	# 	multiply_key = { lhs = Modi_AgricultureMax value = 1.5 }
+	# }
+
+	# deforestation
+	if = {
+		limit = {
+			Banking = 100
+			OR = {
+				has_terrain = jungle_flats
+				has_terrain = jungle_hills
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		multiply_key = { lhs = Modi_ForestryMax value = 0.75 }
+		multiply_key = { lhs = Modi_AgricultureMax value = 1.2 }
+	}
+	if = {
+		limit = {
+			Columbian_Exchange = 100
+			OR = {
+				has_terrain = jungle_flats
+				has_terrain = jungle_hills
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		multiply_key = { lhs = Modi_ForestryMax value = 0.75 }
+		multiply_key = { lhs = Modi_AgricultureMax value = 1.2 }
+	}
+	if = {
+		limit = {
+			Global_trade = 100
+			OR = {
+				has_terrain = jungle_flats
+				has_terrain = jungle_hills
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		multiply_key = { lhs = Modi_ForestryMax value = 0.75 }
+		multiply_key = { lhs = Modi_AgricultureMax value = 1.2 }
+	}
+
+	if = {
+		limit = {
+			Banking = 100
+			NOT = {
+				OR = {
+					has_terrain = jungle_flats
+					has_terrain = jungle_hills
 				}
 			}
-			multiply_key = { lhs = Modi_ForestryMax value = 0.3 }
-			multiply_key = { lhs = Modi_AgricultureMax value = 3 }
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		multiply_key = { lhs = Modi_ForestryMax value = 0.85 }
+		multiply_key = { lhs = Modi_AgricultureMax value = 1.1 }
+	}
+	if = {
+		limit = {
+			Columbian_Exchange = 100
+			NOT = {
+				OR = {
+					has_terrain = jungle_flats
+					has_terrain = jungle_hills
+				}
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		multiply_key = { lhs = Modi_ForestryMax value = 0.85 }
+		multiply_key = { lhs = Modi_AgricultureMax value = 1.1 }
+	}
+	if = {
+		limit = {
+			Global_trade = 100
+			NOT = {
+				OR = {
+					has_terrain = jungle_flats
+					has_terrain = jungle_hills
+				}
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		multiply_key = { lhs = Modi_ForestryMax value = 0.85 }
+		multiply_key = { lhs = Modi_AgricultureMax value = 1.1 }
+	}
+
+	if = {
+		limit = {
+			owner = {
+				ai = yes
+			}
+			has_province_flag = ai_prioritised_development
+		}
+		subtract_key = { lhs = Modi_IndustrialCost value = 0.3 }
+		subtract_key = { lhs = Modi_CommercialCost value = 0.25 }
 	}
 }
 
@@ -3834,16 +4709,7 @@ Modi_MerchantsCountry = {
 	set_key = { lhs = Modi_MerchantMulti value = 1 }
 
 	set_key = { lhs = Modi_Tmp0 value = 0 }
-	#export_to_key = {
-	#	lhs = Modi_Tmp0
-	#	value = modifier:trade_efficiency
-	#}
-	#multiply_key = { lhs = Modi_Tmp0 value = 5 }
-	#change_key = { lhs = Modi_Tmp0 value = 1 }
-	#change_key = { lhs = Modi_MerchantMulti which = Modi_Tmp0 }
-	# disable for now, this need checks and better bounds. unstable element.
 
-	#set_key = { lhs = Modi_Tmp0 value = 0 }
 	if = {
 		limit = {
 			has_idea = trade_ideas_1
@@ -3969,25 +4835,25 @@ Modi_MerchantsCountry = {
 	}
 	if = {
 		limit = {
-			Rights_BGCom1Has = yes
+			Rights_Has = { Right=BGCom Lvl=1 }
 		}
 		subtract_key = { lhs = Modi_MerchantFromTradeCenter value = 0.65 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom2Has = yes
+			Rights_Has = { Right=BGCom Lvl=2 }
 		}
 		subtract_key = { lhs = Modi_MerchantFromTradeCenter value = 0.5 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom3Has = yes
+			Rights_Has = { Right=BGCom Lvl=3 }
 		}
 		subtract_key = { lhs = Modi_MerchantFromTradeCenter value = 0.3 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom4Has = yes
+			Rights_Has = { Right=BGCom Lvl=4 }
 		}
 		subtract_key = { lhs = Modi_MerchantFromTradeCenter value = 0.1 }
 	}
@@ -4070,7 +4936,7 @@ Modi_MerchantsProvince = {
 		}
 		if = {
 			limit = {
-				culture_group = owner
+				owner = { culture_group = PREV }
 			}
 			multiply_key = { lhs = Modi_MerchantFromTradeCenter value = 0.5 }
 		}
@@ -4092,7 +4958,7 @@ Modi_InfraMaintenanceCountry = {
 	set_key = { lhs = Modi_CapitolMaint value = 1 }
 	#set_key = { lhs = Modi_CourthouseMaint value = 1 }
 	set_key = { lhs = Modi_GarrisonMaint value = 1 }
-	set_key = { lhs = Modi_InfraBuild value = 1 }
+	set_key = { lhs = Modi_InfraBuild value = 1.5 }
 	set_key = { lhs = Modi_PathingBuild value = 1 }
 	set_key = { lhs = Modi_HarbourageBuild value = 1 }
 	set_key = { lhs = Modi_AmenitiesBuild value = 1 }
@@ -4100,12 +4966,6 @@ Modi_InfraMaintenanceCountry = {
 	set_key = { lhs = Modi_CapitolBuild value = 1 }
 	#set_key = { lhs = Modi_CourthouseBuild value = 1 }
 	set_key = { lhs = Modi_GarrisonBuild value = 1 }
-	if = {
-		limit = {
-			has_country_modifier = Fear_Of_Turks
-		}
-		subtract_key = { lhs = Modi_GarrisonMaint value = 0.33 }
-	}
 	if = {
 		limit = {
 			has_idea = economic_ideas_2
@@ -4141,42 +5001,50 @@ Modi_InfraMaintenanceCountry = {
 			has_idea = plutocracy_ideas_1
 		}
 		subtract_key = { lhs = Modi_AmenitiesMaint value = 0.1 }
+		subtract_key = { lhs = Modi_AmenitiesBuild value = 0.1 }
 	}
 	if = {
 		limit = {
 			has_idea = quantity_ideas_3
 		}
 		subtract_key = { lhs = Modi_GarrisonMaint value = 0.10 }
+		subtract_key = { lhs = Modi_GarrisonBuild value = 0.10 }
 	}
 	if = {
 		limit = {
 			has_idea = agrarian_ideas_1
 		}
 		subtract_key = { lhs = Modi_IrrigationMaint value = 0.15 }
+		subtract_key = { lhs = Modi_IrrigationBuild value = 0.15 }
 	}
 	if = {
 		limit = {
 			has_idea = industrial_ideas_7
 		}
 		subtract_key = { lhs = Modi_PathingMaint value = 0.1 }
+		subtract_key = { lhs = Modi_PathingBuild value = 0.1 }
 	}
 	if = {
 		limit = {
 			has_idea = mercantilism_ideas_7
 		}
 		subtract_key = { lhs = Modi_HarbourageMaint value = 0.1 }
+		subtract_key = { lhs = Modi_HarbourageBuild value = 0.1 }
 		subtract_key = { lhs = Modi_PathingMaint value = 0.1 }
+		subtract_key = { lhs = Modi_PathingBuild value = 0.1 }
 	}
 	if = {
 		limit = {
 			has_idea = empire_ideas_4
 		}
 		subtract_key = { lhs = Modi_CapitolMaint value = 0.1 }
+		subtract_key = { lhs = Modi_CapitolBuild value = 0.1 }
 		if = {
 			limit = {
 				has_idea = empire_ideas_5
 			}
 			subtract_key = { lhs = Modi_PathingMaint value = 0.05 }
+			subtract_key = { lhs = Modi_PathingBuild value = 0.05 }
 		}
 	}
 	if = {
@@ -4184,13 +5052,16 @@ Modi_InfraMaintenanceCountry = {
 			has_idea = global_empire_ideas_2
 		}
 		subtract_key = { lhs = Modi_HarbourageMaint value = 0.1 }
+		subtract_key = { lhs = Modi_HarbourageBuild value = 0.1 }
 		subtract_key = { lhs = Modi_PathingMaint value = 0.1 }
+		subtract_key = { lhs = Modi_PathingBuild value = 0.1 }
 	}
 	if = {
 		limit = {
 			has_idea = industrial_ideas_2
 		}
 		subtract_key = { lhs = Modi_AmenitiesMaint value = 0.10 }
+		subtract_key = { lhs = Modi_AmenitiesBuild value = 0.10 }
 	}
 	if = {
 		limit = {
@@ -4201,276 +5072,309 @@ Modi_InfraMaintenanceCountry = {
 	}
 	trigger_switch = {
 		on_trigger = has_idea
-		calendars_idea = { #Unof_Traveller #moved
-			subtract_key = {
-				lhs = Modi_IrrigationMaint value = 0.05
-			}
-		}
-        mayapan_league_idea = { #Unof_Traveller #moved
-			subtract_key = { lhs = Modi_AmenitiesMaint value = 0.1 }
-		}
-        tambos_idea = { #Unof_Traveller #move
-            subtract_key = { lhs = Modi_PathingMaint value = -0.10 }
-		}
-        terrace_farming_idea = { #Unof_Traveller #moved
-            subtract_key = {
-				lhs = Modi_IrrigationMaint value = 0.05
-			}
-		}
-        yachaywasi_idea = { #Unof_Traveller #moved
-            subtract_key = { lhs = Modi_CapitolMaint value = 0.10 }
-		}
-		chinese_ideas_4 = {
-			subtract_key = { lhs = Modi_CapitolMaint value = 0.20 }
-		}
-		japanese_ideas_1 = {
-			subtract_key = { lhs = Modi_HarbourageMaint value = 0.1 }
+		calendars_idea = {
+			subtract_key = { lhs = Modi_IrrigationMaint value = 0.05 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.05 }
 			if = {
 				limit = {
-					has_idea = japanese_ideas_5
+					has_idea = mayapan_league_idea
 				}
-				subtract_key = { lhs = Modi_GarrisonMaint value = 0.1 }
+				subtract_key = { lhs = Modi_AmenitiesMaint value = 0.1 }
+				subtract_key = { lhs = Modi_AmenitiesBuild value = 0.1 }
 			}
 		}
-		korean_ideas_1 = {
-			subtract_key = { lhs = Modi_HarbourageMaint value = 0.1 }
-		}
-		jurchen_ideas_2 = {
-			subtract_key = { lhs = Modi_HarbourageMaint value = 0.1 }
-		}
-		southern_african_ideas_2 = {
-			subtract_key = { lhs = Modi_AmenitiesMaint value = 0.1 }
-		}
-		schweiz_ideas_7 = {
-			subtract_key = { lhs = Modi_AmenitiesMaint value = 0.1 }
-		}
-		tibetan_ideas_1 = {
-			subtract_key = { lhs = Modi_PathingMaint value = 0.10 }
+        tambos_idea = {
+            subtract_key = { lhs = Modi_PathingMaint value = 0.10 }
+			subtract_key = { lhs = Modi_PathingBuild value = 0.10 }
 			if = {
 				limit = {
-					has_idea = tibetan_ideas_5
+					has_idea = terrace_farming_idea
 				}
-				subtract_key = { lhs = Modi_GarrisonMaint value = 0.10 }
+				subtract_key = { lhs = Modi_IrrigationMaint value = 0.05 }
+				subtract_key = { lhs = Modi_IrrigationBuild value = 0.05 }
+			}
+			if = {
+				limit = {
+					has_idea = yachaywasi_idea
+				}
+				subtract_key = { lhs = Modi_CapitolMaint value = 0.10 }
+				subtract_key = { lhs = Modi_CapitolBuild value = 0.10 }
 			}
 		}
 		chamic_ideas_1 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.10 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.10 }
 			if = {
 				limit = {
 					has_idea = chamic_ideas_4
 				}
 				subtract_key = { lhs = Modi_AmenitiesMaint value = 0.10 }
+				subtract_key = { lhs = Modi_AmenitiesBuild value = 0.10 }
 				if = {
 					limit = {
 						has_idea = chamic_ideas_7
 					}
 					subtract_key = { lhs = Modi_GarrisonMaint value = 0.10 }
+					subtract_key = { lhs = Modi_GarrisonBuild value = 0.10 }
 				}
 			}
 		}
 		egyptian_ideas_1 = {
 			subtract_key = { lhs = Modi_IrrigationMaint value = 0.1 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.1 }
 		}
 		roman_ideas_2 = {
 			subtract_key = { lhs = Modi_CapitolMaint value = 0.25 }
+			subtract_key = { lhs = Modi_CapitolBuild value = 0.25 }
 		}
 		armenian_ideas_1 = {
 			subtract_key = { lhs = Modi_PathingMaint value = 0.1 }
+			subtract_key = { lhs = Modi_PathingBuild value = 0.1 }
 			if = {
 				limit = {
 					has_idea = armenian_ideas_7
 				}
 				subtract_key = { lhs = Modi_GarrisonMaint value = 0.1 }
+				subtract_key = { lhs = Modi_GarrisonBuild value = 0.1 }
 			}
 		}
 		cilician_ideas_1 = {
 			subtract_key = { lhs = Modi_IrrigationMaint value = 0.1 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.1 }
 			if = {
 				limit = {
 					has_idea = cilician_ideas_7
 				}
 				subtract_key = { lhs = Modi_GarrisonMaint value = 0.1 }
+				subtract_key = { lhs = Modi_GarrisonBuild value = 0.1 }
 			}
 		}
 		great_lakes_ideas_1 = {
 			subtract_key = { lhs = Modi_IrrigationMaint value = 0.05 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.05 }
 		}
 		somali_ideas_2 = {
 			subtract_key = { lhs = Modi_IrrigationMaint value = 0.10 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.10 }
 		}
 		bengali_ideas_1 = {
 			subtract_key = { lhs = Modi_IrrigationMaint value = 0.05 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.05 }
 			if = {
 				limit = {
 					has_idea = bengali_ideas_2
 				}
 				subtract_key = { lhs = Modi_HarbourageMaint value = 0.10 }
+				subtract_key = { lhs = Modi_HarbourageBuild value = 0.10 }
 			}
 		}
 		yuan_ideas_3 = {
 			subtract_key = { lhs = Modi_CapitolMaint value = 0.10 }
+			subtract_key = { lhs = Modi_CapitolBuild value = 0.10 }
 			if = {
 				limit = {
 					has_idea = yuan_ideas_4
 				}
 				subtract_key = { lhs = Modi_PathingMaint value = 0.10 }
+				subtract_key = { lhs = Modi_PathingBuild value = 0.10 }
 			}
 		}
 		bodo_kachari_ideas_1 = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.10 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.10 }
 			if = {
 				limit = {
 					has_idea = bodo_kachari_ideas_2
 				}
 				subtract_key = { lhs = Modi_IrrigationMaint value = 0.10 }
+				subtract_key = { lhs = Modi_IrrigationBuild value = 0.10 }
 			}
 		}
 		bodo_kachari_ideas_1_a = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.10 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.10 }
 			if = {
 				limit = {
 					has_idea = bodo_kachari_ideas_2_a
 				}
 				subtract_key = { lhs = Modi_IrrigationMaint value = 0.10 }
+				subtract_key = { lhs = Modi_IrrigationBuild value = 0.10 }
 			}
 		}
 		javanese_ideas_5 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.10 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.10 }
 		}
 		magyar_ideas_5 = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.10 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.10 }
 		}
 		russian_ideas_1 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.10 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.10 }
 		}
 		ruthenian_ideas_1 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.10 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.10 }
 		}
 		neapolitan_ideas_1 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.10 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.10 }
 			if = {
 				limit = {
 					has_idea = neapolitan_ideas_3
 				}
 				subtract_key = { lhs = Modi_GarrisonMaint value = 0.10 }
+				subtract_key = { lhs = Modi_GarrisonBuild value = 0.10 }
 			}
 		}
 		ayyubid_ideas_2 = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.20 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.20 }
 			if = {
 				limit = {
 					has_idea = ayyubid_ideas_4
 				}
 				subtract_key = { lhs = Modi_IrrigationMaint value = 0.1 }
+				subtract_key = { lhs = Modi_IrrigationBuild value = 0.10 }
 			}
 		}
 		persian_ideas_2 = {
 			subtract_key = { lhs = Modi_CapitolMaint value = 0.20 }
+			subtract_key = { lhs = Modi_CapitolBuild value = 0.20 }
 			if = {
 				limit = {
 					has_idea = persian_ideas_3
 				}
 				subtract_key = { lhs = Modi_PathingMaint value = 0.10 }
+				subtract_key = { lhs = Modi_PathingBuild value = 0.10 }
 			}
 		}
 		scandanavian_ideas_1 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.10 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.10 }
 		}
 		kannadigaru_ideas_3 = {
 			subtract_key = { lhs = Modi_CapitolMaint value = 0.20 }
+			subtract_key = { lhs = Modi_CapitolBuild value = 0.20 }
 		}
 		malayan_ideas_1 = {
-			subtract_key = { lhs = Modi_HarbourageMaint value = 0.2 }
+			subtract_key = { lhs = Modi_HarbourageMaint value = 0.20 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.20 }
 			if = {
 				limit = {
 					has_idea = malayan_ideas_6
 				}
 				subtract_key = { lhs = Modi_AmenitiesMaint value = 0.10 }
+				subtract_key = { lhs = Modi_AmenitiesBuild value = 0.10 }
 			}
 		}
 		elbe_river_german_ideas_7 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.15 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.15 }
 		}
 		danubian_alpine_german_ideas_6 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.15 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.15 }
 		}
 		basque_ideas_2 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.10 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.10 }
 		}
 		iberian_ideas_1 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.10 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.10 }
 			if = {
 				limit = {
 					has_idea = iberian_ideas_4
 				}
 				subtract_key = { lhs = Modi_AmenitiesMaint value = 0.10 }
+				subtract_key = { lhs = Modi_AmenitiesBuild value = 0.10 }
 			}
 		}
 		milanese_ideas_1 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.10 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.10 }
 			if = {
 				limit = {
 					has_idea = milanese_ideas_6
 				}
-				subtract_key = { lhs = Modi_AmenitiesMaint value = 0.1 }
+				subtract_key = { lhs = Modi_AmenitiesMaint value = 0.10 }
+				subtract_key = { lhs = Modi_AmenitiesBuild value = 0.10 }
 			}
 		}
 		yemeni_ideas_2 = {
 			subtract_key = { lhs = Modi_IrrigationMaint value = 0.10 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.10 }
 			if = {
 				limit = {
 					has_idea = yemeni_ideas_4
 				}
-				subtract_key = { lhs = Modi_AmenitiesMaint value = 0.1 }
+				subtract_key = { lhs = Modi_AmenitiesMaint value = 0.10 }
+				subtract_key = { lhs = Modi_AmenitiesBuild value = 0.10 }
 			}
 		}
 		yoruba_ideas_4 = {
 			subtract_key = { lhs = Modi_AmenitiesMaint value = 0.20 }
+			subtract_key = { lhs = Modi_AmenitiesBuild value = 0.20 }
 		}
 		wolof_ideas_1 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.15 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.15 }
 		}
 		nubia_ideas_1 = {
 			subtract_key = { lhs = Modi_IrrigationMaint value = 0.1 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.1 }
 		}
 		punjab_ideas_1 = {
 			subtract_key = { lhs = Modi_IrrigationMaint value = 0.1 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.1 }
 		}
 		tuscan_ideas_5 = {
 			subtract_key = { lhs = Modi_AmenitiesMaint value = 0.15 }
+			subtract_key = { lhs = Modi_AmenitiesBuild value = 0.15 }
 		}
 		gujarat_ideas_4 = {
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.15 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.15 }
 		}
 		oriya_ideas_1 = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.10 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.10 }
 			if = {
 				limit = {
 					has_idea = oriya_ideas_5
 				}
 				subtract_key = { lhs = Modi_HarbourageMaint value = 0.10 }
+				subtract_key = { lhs = Modi_HarbourageBuild value = 0.10 }
 			}
 		}
 		serbian_ideas_2 = {
 			subtract_key = { lhs = Modi_AmenitiesMaint value = 0.10 }
+			subtract_key = { lhs = Modi_AmenitiesBuild value = 0.10 }
 		}
 		alanian_ideas_3 = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.10 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.10 }
 			if = {
 				limit = {
 					has_idea = alanian_ideas_4
 				}
 				subtract_key = { lhs = Modi_PathingMaint value = 0.10 }
+				subtract_key = { lhs = Modi_PathingBuild value = 0.10 }
 			}
 		}
 		kanem_ideas_1 = {
 			subtract_key = { lhs = Modi_IrrigationMaint value = 0.1 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.1 }
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.1 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.1 }
 			if = {
 				limit = {
 					has_idea = kanem_ideas_2
 				}
 				subtract_key = { lhs = Modi_CapitolMaint value = 0.15 }
+				subtract_key = { lhs = Modi_CapitolBuild value = 0.15 }
 			}
 		}
 		prussian_ideas_1 = {
@@ -4479,18 +5383,23 @@ Modi_InfraMaintenanceCountry = {
 		}
 		welsh_ideas_2 = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.20 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.20 }
 		}
 		riga_ideas_4 = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.15 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.15 }
 		}
 		crusader_jerusalem_ideas_5 = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.25 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.25 }
 		}
 		crusader_egypt_ideas_5 = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.1 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.1 }
 		}
 		crusader_africa_ideas_3 = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.1 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.1 }
 			subtract_key = { lhs = Modi_InfraMaint value = 0.05 }
 			subtract_key = { lhs = Modi_InfraBuild value = 0.05 }
 			if = {
@@ -4498,31 +5407,27 @@ Modi_InfraMaintenanceCountry = {
 					has_idea = crusader_africa_ideas_7
 				}
 				subtract_key = { lhs = Modi_HarbourageMaint value = 0.1 }
+				subtract_key = { lhs = Modi_HarbourageBuild value = 0.1 }
 			}
 		}
 		morrocan_fez_ideas_5 = {
-			subtract_key = {
-				lhs = Modi_IrrigationMaint value = 0.05
-			}
-			subtract_key = {
-				lhs = Modi_IrrigationBuild value = 0.05
-			}
+			subtract_key = { lhs = Modi_IrrigationMaint value = 0.05 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.05 }
 		}
 		morrocan_arab_ideas_5 = {
-			subtract_key = {
-				lhs = Modi_IrrigationMaint value = 0.05
-			}
-			subtract_key = {
-				lhs = Modi_IrrigationBuild value = 0.05
-			}
+			subtract_key = { lhs = Modi_IrrigationMaint value = 0.05 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.05 }
 		}
 		bulgarian_ideas_6 = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.1 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.1 }
 		}
 		turkish_ideas_4 = {
 			subtract_key = { lhs = Modi_CapitolMaint value = 0.2 }
+			subtract_key = { lhs = Modi_CapitolBuild value = 0.2 }
 		}
 		khmer_ideas_1 = {
+			subtract_key = { lhs = Modi_IrrigationMaint value = 0.1 }
 			subtract_key = { lhs = Modi_IrrigationBuild value = 0.1 }
 		}
 		mapuche_ideas_3 = {
@@ -4539,41 +5444,89 @@ Modi_InfraMaintenanceCountry = {
 		burmese_ideas_1 = {
 			subtract_key = { lhs = Modi_CapitolMaint value = 0.10 }
 		}
-		6_persian = {
+		persian_1 = {
 			subtract_key = { lhs = Modi_PathingMaint value = 0.25 }
 			subtract_key = { lhs = Modi_PathingBuild value = 0.25 }
 			subtract_key = { lhs = Modi_CapitolMaint value = 0.25 }
 			subtract_key = { lhs = Modi_CapitolBuild value = 0.25 }
 		}
-		4_massalian = {
+		sassanid_1 = {
+			subtract_key = { lhs = Modi_PathingMaint value = 0.25 }
+			subtract_key = { lhs = Modi_PathingBuild value = 0.25 }
+			subtract_key = { lhs = Modi_CapitolMaint value = 0.25 }
+			subtract_key = { lhs = Modi_CapitolBuild value = 0.25 }
+		}
+		massalian_1 = {
 			subtract_key = { lhs = Modi_HarbourageBuild value = 0.25 }
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.25 }
 		}
-		7_bosporan = {
+		bosporan_1 = {
 			subtract_key = { lhs = Modi_HarbourageBuild value = 0.1 }
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.1 }
 		}
-		2_punic = {
+		bithynian_1 = {
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.15 }
+			subtract_key = { lhs = Modi_HarbourageMaint value = 0.15 }
+		}
+		punic_1 = {
 			subtract_key = { lhs = Modi_HarbourageBuild value = 0.25 }
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.25 }
 		}
-		4_bactrian = {
+		stable_punic_1 = {
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.25 }
+			subtract_key = { lhs = Modi_HarbourageMaint value = 0.25 }
+		}
+		democratic_punic_1 = {
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.25 }
+			subtract_key = { lhs = Modi_HarbourageMaint value = 0.25 }
+		}
+		autocratic_punic_1 = {
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.25 }
+			subtract_key = { lhs = Modi_HarbourageMaint value = 0.25 }
+		}
+		bactrian_1 = {
 			subtract_key = { lhs = Modi_IrrigationMaint value = 0.15 }
 			subtract_key = { lhs = Modi_IrrigationBuild value = 0.15 }
 			subtract_key = { lhs = Modi_PathingMaint value = 0.15 }
 			subtract_key = { lhs = Modi_PathingBuild value = 0.15 }
 		}
-		7_antigonid = {
+		antigonid_1 = {
 			subtract_key = { lhs = Modi_AmenitiesMaint value = 0.15 }
 			subtract_key = { lhs = Modi_AmenitiesBuild value = 0.15 }
 		}
-		2_epirus = {
+		epirus_1 = {
 			subtract_key = { lhs = Modi_HarbourageBuild value = 0.1 }
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.1 }
 		}
-		2_syrakusae = {
+		syrakusae_1 = {
 			subtract_key = { lhs = Modi_HarbourageBuild value = 0.25 }
 			subtract_key = { lhs = Modi_HarbourageMaint value = 0.25 }
+		}
+		judean_1 = {
+			subtract_key = { lhs = Modi_IrrigationMaint value = 0.15 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.15 }
+			subtract_key = { lhs = Modi_PathingMaint value = 0.15 }
+			subtract_key = { lhs = Modi_PathingBuild value = 0.15 }
+		}
+		palmyrene_1 = {
+			subtract_key = { lhs = Modi_IrrigationMaint value = 0.15 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.15 }
+			subtract_key = { lhs = Modi_PathingMaint value = 0.15 }
+			subtract_key = { lhs = Modi_PathingBuild value = 0.15 }
+		}
+		wintarland_1 = {
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.15 }
+			subtract_key = { lhs = Modi_HarbourageMaint value = 0.15 }
+		}
+		walhawaldis_1 = {
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.15 }
+			subtract_key = { lhs = Modi_HarbourageMaint value = 0.15 }
+		}
+		frisian_1 = {
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.20 }
+			subtract_key = { lhs = Modi_HarbourageMaint value = 0.20 }
+			subtract_key = { lhs = Modi_IrrigationMaint value = 0.20 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.20 }
 		}
 	}
 }
@@ -4597,41 +5550,22 @@ Modi_InfraMaintenanceProvince = {
 	set_key = { lhs = Modi_CapitolBuild which = owner }
 	#set_key = { lhs = Modi_CourthouseBuild which = owner }
 	set_key = { lhs = Modi_GarrisonBuild which = owner }
-	if = {
-		limit = {
-			check_key = { lhs = TN_Pass value = 1 }
-		}
-		subtract_key = { lhs = Modi_PathingMaint value = 0.35 }
-		if = {
-			limit = {
-				NOT = { check_key = { lhs = Infra_Pathing value = 1 } }
-			}
-			subtract_key = { lhs = Modi_PathingBuild value = 0.5 }
-		}
-	}
-	if = {
-		limit = {
-			check_key = { lhs = TN_River value = 1 }
-		}
-		subtract_key = { lhs = Modi_HarbourageMaint value = 0.15 }
-		if = {
-			limit = {
-				NOT = { check_key = { lhs = Infra_Harbourage value = 1 } }
-			}
-			subtract_key = { lhs = Modi_HarbourageBuild value = 0.25 }
-		}
-	}
+
 	trigger_switch = {
 		on_trigger = has_province_modifier
 		military_development_efforts = {
 			subtract_key = { lhs = Modi_GarrisonMaint value = 0.25 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.25 }
 			subtract_key = { lhs = Modi_PathingMaint value = 0.25 }
+			subtract_key = { lhs = Modi_PathingBuild value = 0.25 }
 		}
 		hee_tuscan_roads = {
 			subtract_key = { lhs = Modi_PathingMaint value = 0.20 }
+			subtract_key = { lhs = Modi_PathingBuild value = 0.20 }
 		}
 		hee_tuscan_toll_roads = { 
 			subtract_key = { lhs = Modi_PathingMaint value = 0.20 }
+			subtract_key = { lhs = Modi_PathingBuild value = 0.20 }
 		}
 	}
 	trigger_switch = {
@@ -4649,6 +5583,45 @@ Modi_InfraMaintenanceProvince = {
 			subtract_key = { lhs = Modi_IrrigationBuild value = 0.2 }
 		}
 	}
+	# new edicts
+	trigger_switch = {
+		on_trigger = has_province_modifier
+		rural_infra_corvee_edict = {
+			subtract_key = { lhs = Modi_IrrigationMaint value = 0.20 }
+			subtract_key = { lhs = Modi_IrrigationBuild value = 0.20 }
+			subtract_key = { lhs = Modi_PathingMaint value = 0.20 }
+			subtract_key = { lhs = Modi_PathingBuild value = 0.20 }
+			subtract_key = { lhs = Modi_GarrisonMaint value = 0.20 }
+			subtract_key = { lhs = Modi_GarrisonBuild value = 0.20 }
+		}
+		urban_infra_corvee_edict = {
+			subtract_key = { lhs = Modi_AmenitiesMaint value = 0.20 }
+			subtract_key = { lhs = Modi_AmenitiesBuild value = 0.20 }
+			subtract_key = { lhs = Modi_CapitolMaint value = 0.20 }
+			subtract_key = { lhs = Modi_CapitolBuild value = 0.20 }
+			subtract_key = { lhs = Modi_HarbourageMaint value = 0.20 }
+			subtract_key = { lhs = Modi_HarbourageBuild value = 0.20 }
+		}
+	}
+	if = {
+		limit = {
+			Industrialisation = 100
+		}
+		subtract_key = { lhs = Modi_InfraBuild value = 0.1 }
+		subtract_key = { lhs = Modi_InfraMaint value = 0.1 }
+	}
+	if = {
+		limit = {
+			NOT = { check_key = { lhs = Modi_InfraBuild value = 0.1 } }
+		}
+		set_key = { lhs = Modi_InfraBuild value = 0.1 }
+	}
+	if = {
+		limit = {
+			NOT = { check_key = { lhs = Modi_InfraMaint value = 0.1 } }
+		}
+		set_key = { lhs = Modi_InfraMaint value = 0.1 }
+	}	
 	if = {
 		limit = {
 			NOT = { check_key = { lhs = Modi_PathingMaint value = 0.1 } }
@@ -4723,10 +5696,14 @@ Modi_InfraMaintenanceProvince = {
 	}
 	if = {
 		limit = {
-			Industrialisation = 100
+			owner = {
+				ai = yes
+			}
+			is_capital = no
+			has_province_flag = ai_prioritised_development
 		}
-		subtract_key = { lhs = Modi_InfraBuild value = 0.1 }
-		subtract_key = { lhs = Modi_InfraMaint value = 0.1 }
+		subtract_key = { lhs = Modi_InfraBuild value = 0.5 }
+		subtract_key = { lhs = Modi_InfraMaint value = 0.5 }
 	}
 }
 
@@ -4934,25 +5911,33 @@ Modi_ExecutiveAuthorityCountry = {
 			change_key = { lhs = Modi_RulerPower value = 5 }
 			subtract_key = { lhs = Modi_InstitutionalPower value = 5 }
 		}
-		6_bactrian = {	
+		bactrian_1 = {	
 			change_key = { lhs = Modi_RulerPower value = 20 }
 			subtract_key = { lhs = Modi_InstitutionalPower value = 20 }
 		}
-		7_iberian = {
+		iberian_1 = {
 			subtract_key = { lhs = Modi_RulerPower value = 10 }
 			change_key = { lhs = Modi_InstitutionalPower value = 10 }
 		}
-		7_seleucid = {	
+		seleucid_1 = {	
 			change_key = { lhs = Modi_RulerPower value = 20 }
 			subtract_key = { lhs = Modi_InstitutionalPower value = 20 }
 		}
-		7_epirus = {	
+		epirus_1 = {	
 			change_key = { lhs = Modi_RulerPower value = 20 }
 			subtract_key = { lhs = Modi_InstitutionalPower value = 20 }
 		}
-		7_makedon = {
+		makedon_1 = {
 			change_key = { lhs = Modi_RulerPower value = 20 }
 			subtract_key = { lhs = Modi_InstitutionalPower value = 20 }
+		}
+		frisian_1 = {
+			subtract_key = { lhs = Modi_RulerPower value = 20 }
+			change_key = { lhs = Modi_InstitutionalPower value = 20 }
+		}
+		galatian_1 = {
+			subtract_key = { lhs = Modi_RulerPower value = 20 }
+			change_key = { lhs = Modi_InstitutionalPower value = 20 }
 		}
 	}
 	trigger_switch = {
@@ -5144,15 +6129,57 @@ Modi_AdminCountry = {
 		}
 		subtract_key = { lhs = Modi_AdminUrbanDmnd value = 0.33 }
 	}
+# Clergy Privs
 	if = {
 		limit = {
-			Rights_NOObl2Has = yes
+			Privilege_Has = { Privilege=CLLearning Lvl=1 }
+		}
+		change_key = { lhs = Modi_AdminRuralDmnd value = -0.05 }
+		change_key = { lhs = Modi_AdminUrbanDmnd value = -0.05 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLLearning Lvl=2 }
+		}
+		change_key = { lhs = Modi_AdminRuralDmnd value = -0.10 }
+		change_key = { lhs = Modi_AdminUrbanDmnd value = -0.10 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLLearning Lvl=3 }
+		}
+		change_key = { lhs = Modi_AdminRuralDmnd value = -0.20 }
+		change_key = { lhs = Modi_AdminUrbanDmnd value = -0.20 }
+	}
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLPilgrimage Lvl=1 }
+		}
+		change_key = { lhs = Modi_WagesGainCL value = 0.05 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLPilgrimage Lvl=2 }
+		}
+		change_key = { lhs = Modi_WagesGainCL value = 0.075 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLPilgrimage Lvl=3 }
+		}
+		change_key = { lhs = Modi_WagesGainCL value = 0.15 }
+	}
+	
+	# Reforms
+	if = {
+		limit = {
+			Rights_Has = { Right=NOObl Lvl=2 }
 		}
 		change_key = { lhs = Modi_WagesGainNO value = 0.5 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOObl3Has = yes
+			Rights_Has = { Right=NOObl Lvl=3 }
 		}
 		change_key = { lhs = Modi_WagesGainNO value = 1.0 }
 	}
@@ -5164,7 +6191,7 @@ Modi_AdminCountry = {
     }
 	if = {
 		limit = {
-			Rights_BUTax1Has = yes
+			Rights_Has = { Right=BUTax Lvl=1 }
 		}
 		change_key = { lhs = Modi_TaxFarmShare value = 0.2 }
 	}
@@ -5193,6 +6220,7 @@ Modi_AdminProvince = {
 	set_key = { lhs = Modi_AdminNotablesDmnd which = owner }
 	set_key = { lhs = Modi_WagesGainNO which = owner }
 	set_key = { lhs = Modi_WagesGainBG which = owner }
+	set_key = { lhs = Modi_WagesGainCL which = owner }
 	set_key = { lhs = Modi_TaxFarmShare which = owner }
 
 	set_key = { lhs = Modi_AdminReachChange which = owner }
@@ -5210,7 +6238,6 @@ Modi_AdminProvince = {
 		multiply_key = { lhs = Modi_WagesGainBG which = Post_LocalInfluence }
 		multiply_key = { lhs = Modi_WagesGainBG value = 0.01 }
 	}
-	set_key = { lhs = Modi_WagesGainCL which = owner }
 }
 
 Modi_CorruptionCountry = {
@@ -5502,6 +6529,25 @@ Modi_CorruptionCountry = {
 		}
 		change_key = { lhs = Modi_CorruptionBG value = 0.10 }
 	}
+	# CL Privileges
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLAppointments Lvl=1 }
+		}
+		change_key = { lhs = Modi_CorruptionCL value = 0.05 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLAppointments Lvl=2 }
+		}
+		change_key = { lhs = Modi_CorruptionCL value = 0.10 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLAppointments Lvl=3 }
+		}
+		change_key = { lhs = Modi_CorruptionCL value = 0.15 }
+	}	
 	trigger_switch = {
 		on_trigger = has_country_modifier
 		very_easy_difficulty = {
@@ -5548,12 +6594,30 @@ Modi_CorruptionCountry = {
 		mapuche_ideas_2 = {
 			subtract_key = { lhs = Modi_CorruptionElites value = 0.2 }
 		}
-		7_bactrian = {
-			subtract_key = { lhs = Modi_Corruption value = 0.05 }
+		bactrian_1 = {
 			subtract_key = { lhs = Modi_CorruptionElites value = 0.15 }
 		}
-		7_sassanid = {
-			subtract_key = { lhs = Modi_Corruption value = 0.1 }
+		armenian_1 = {
+			subtract_key = { lhs = Modi_CorruptionNO value = 0.33 }
+		}
+		sassanid_1 = {
+			subtract_key = { lhs = Modi_Corruption value = 0.03 }
+		}
+		phoenician_1 = {
+			subtract_key = { lhs = Modi_Corruption value = 0.02 }
+			multiply_key = { lhs = Modi_CorruptionReform value = 0.5 }
+			multiply_key = { lhs = Modi_CorruptionChange value = 0.5 }
+		}
+		babylon_1 = {
+			subtract_key = { lhs = Modi_Corruption value = 0.05 }
+		}
+		getean_1 = {
+			multiply_key = { lhs = Modi_CorruptionReform value = 0.5 }
+			multiply_key = { lhs = Modi_CorruptionChange value = 0.5 }
+		}
+		pergamon_1 = {
+			multiply_key = { lhs = Modi_CorruptionReform value = 0.7 }
+			multiply_key = { lhs = Modi_CorruptionChange value = 0.7 }
 		}
 	}
 	trigger_switch = {
@@ -5563,6 +6627,9 @@ Modi_CorruptionCountry = {
 		}
 		nezahualcoyotls_laws = {
 			subtract_key = { lhs = Modi_CorruptionElites value = 0.05 }
+		}
+		improved_legislation = {
+			subtract_key = { lhs = Modi_Corruption value = 0.05 }
 		}
 	}
     if = {
@@ -5659,6 +6726,18 @@ Modi_CorruptionProvince = {
 			}
 		}
 	}
+	if = {
+		limit = {
+			has_province_modifier = satraps_in_power
+		}
+		change_key = { lhs = Modi_Corruption value = 0.05 }
+	}
+	if = {
+		limit = {
+			has_province_modifier = reformed_satraps_in_power
+		}
+		change_key = { lhs = Modi_Corruption value = 0.02 }
+	}
 }
 
 Modi_AutonomyCountry = {
@@ -5671,12 +6750,6 @@ Modi_AutonomyCountry = {
 	set_key = { lhs = Modi_PowerFromLABG value = 1 }
 	set_key = { lhs = Modi_PowerFromLACL value = 1 }
 	set_key = { lhs = Modi_PowerFromLAElites value = 1 }
-	if = {
-		limit = {
-			has_idea = empire_ideas_4
-		}
-		subtract_key = { lhs = Modi_AutonomyElites value = 0.1 }
-	}
 	trigger_switch = {
 		on_trigger = has_idea
 		mayapan_league_idea = { #Unof_Traveller #moved
@@ -5774,7 +6847,7 @@ Modi_AutonomyCountry = {
 		hausa_ideas_7 = {
 			change_key = { lhs = Modi_PowerFromLABG value = 0.2 }
 		}
-		5_norse = {
+		norse_1 = {
 			subtract_key = { lhs = Modi_AutonomyElites value = 0.25 }
 		}
 	}
@@ -5786,25 +6859,31 @@ Modi_AutonomyCountry = {
 	}
 	if = {
 		limit = {
-			Rights_NOGov1Has = yes
+			has_idea = empire_ideas_3
+		}
+		subtract_key = { lhs = Modi_PowerFromLAElites value = 0.1 }
+	}
+	if = {
+		limit = {
+			Rights_Has = { Right=NOGov Lvl=1 }
 		}
 		change_key = { lhs = Modi_AutonomyNO value = 1.5 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov2Has = yes
+			Rights_Has = { Right=NOGov Lvl=2 }
 		}
 		change_key = { lhs = Modi_AutonomyNO value = 1.0 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov3Has = yes
+			Rights_Has = { Right=NOGov Lvl=3 }
 		}
 		change_key = { lhs = Modi_AutonomyNO value = 0.666 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov4Has = yes
+			Rights_Has = { Right=NOGov Lvl=4 }
 		}
 		change_key = { lhs = Modi_AutonomyNO value = 0.333 }
 	}
@@ -5884,25 +6963,25 @@ Modi_AutonomyCountry = {
 	}
 	if = {
 		limit = {
-			Rights_BGGov4Has = yes
+			Rights_Has = { Right=BGGov Lvl=4 }
 		}
 		change_key = { lhs = Modi_AutonomyBG value = 0.25 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov5Has = yes
+			Rights_Has = { Right=BGGov Lvl=5 }
 		}
 		change_key = { lhs = Modi_AutonomyBG value = 0.5 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov6Has = yes
+			Rights_Has = { Right=BGGov Lvl=6 }
 		}
 		change_key = { lhs = Modi_AutonomyBG value = 0.75 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov7Has = yes
+			Rights_Has = { Right=BGGov Lvl=7 }
 		}
 		change_key = { lhs = Modi_AutonomyBG value = 1 }
 	}
@@ -5962,11 +7041,11 @@ Modi_AutonomyCountry = {
 	}
 	if = {
 		limit = {
-			Rights_CLHie1Has = yes
+			Rights_Has = { Right=CLHie Lvl=1 }
 		}
 		if = {
 			limit = {
-				Rights_CLTax1Has = yes
+				Rights_Has = { Right=CLTax Lvl=1 }
 			}
 			change_key = { lhs = Modi_AutonomyCL value = 0.75 }
 		}
@@ -5976,11 +7055,11 @@ Modi_AutonomyCountry = {
 	}
 	else_if = {
 		limit = {
-			Rights_CLHie2Has = yes
+			Rights_Has = { Right=CLHie Lvl=2 }
 		}
 		if = {
 			limit = {
-				Rights_CLTax1Has = yes
+				Rights_Has = { Right=CLTax Lvl=1 }
 			}
 			change_key = { lhs = Modi_AutonomyCL value = 0.5 }
 		}
@@ -6016,6 +7095,12 @@ Modi_AutonomyCountry = {
 			change_key = { lhs = Modi_AutonomyElites value = 0.3 }
 		}
 	}
+	trigger_switch = {
+		on_trigger = has_country_modifier
+		azt_texcoco_rising = {
+			change_key = { lhs = Modi_AutonomyElites value = 0.05 }
+		}
+	}	
 	if = {
 		limit = {
 			OR = {
@@ -6245,37 +7330,29 @@ Modi_StateProperty = {
 		}
 		change_key = { lhs = Modi_StatePropertyPerc value = 0.3 }
 	}
-	else_if = {
-		limit = {
-			adm_tech = 10
-		}
+	else = {
 		change_key = { lhs = Modi_StatePropertyPerc value = 0.2 }
 	}
-	else_if = {
-		limit = {
-			adm_tech = 5
-		}
-		change_key = { lhs = Modi_StatePropertyPerc value = 0.10 }
-	}
+
 	if = {
 		limit = { 
 			government = monarchy
 		}
 		subtract_key = { lhs = Modi_StatePropertyAgriculture value = 0.2 }
 	}
-	if = {
+	else_if = {
 		limit = { 
 			government = tribal
 		}
 		subtract_key = { lhs = Modi_StatePropertyAgriculture value = 0.2 }
 	}
-	if = {
+	else_if = {
 		limit = { 
 			government = republic
 		}
 		subtract_key = { lhs = Modi_StatePropertyIndustrial value = 0.2 }
 	}
-	if = {
+	else_if = {
 		limit = { 
 			government = theocracy
 		}
@@ -6376,34 +7453,34 @@ Modi_StateProperty = {
 	# Rural Governance
 	if = {
 		limit = {
-			Rights_NOGov1Has = yes
+			Rights_Has = { Right=NOGov Lvl=1 }
 		}
 		subtract_key = { lhs = Modi_StatePropertyExtraction value = 0.25 }
 		change_key = { lhs = Modi_StatePropertyFlat value = 75 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov2Has = yes
+			Rights_Has = { Right=NOGov Lvl=2 }
 		}
 		subtract_key = { lhs = Modi_StatePropertyExtraction value = 0.225 }
 		change_key = { lhs = Modi_StatePropertyFlat value = 50 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov3Has = yes
+			Rights_Has = { Right=NOGov Lvl=3 }
 		}
 		subtract_key = { lhs = Modi_StatePropertyExtraction value = 0.2 }
 		change_key = { lhs = Modi_StatePropertyFlat value = 25 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov4Has = yes
+			Rights_Has = { Right=NOGov Lvl=4 }
 		}
 		subtract_key = { lhs = Modi_StatePropertyExtraction value = 0.175 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov5Has = yes
+			Rights_Has = { Right=NOGov Lvl=5 }
 		}
 		subtract_key = { lhs = Modi_StatePropertyExtraction value = 0.15 }
 	}
@@ -6425,7 +7502,7 @@ Modi_EliteLoyaltyCountry = {
 
 	#Add flat loyalty with 'Modi_XXLoyaltyChange' as a percentage of the 'revanchism' trigger value
 	export_to_key = { lhs = Modi_Tmp0 value = trigger_value:revanchism }
-	multiply_key = { lhs = Modi_Tmp0 value = 0.25 }	#Extra loyalty value corresponding to 25% of the 'revanchism' value
+	multiply_key = { lhs = Modi_Tmp0 value = 0.35 }	#Extra loyalty value corresponding to 25% of the 'revanchism' value
 	if = {
 		limit = {
 			NOT = { check_key = { lhs = Modi_Tmp0 value = 0.1 } }
@@ -6522,10 +7599,16 @@ Modi_EliteLoyaltyProvince = {
 		on_trigger = has_state_edict
 
 		adm_edict_centralization_effort = {
-			subtract_key = { lhs = Modi_NOLoyaltyChange value = 0.5 }
-			subtract_key = { lhs = Modi_BGLoyaltyChange value = 0.5 }
-			subtract_key = { lhs = Modi_CLLoyaltyChange value = 0.5 }
-			subtract_key = { lhs = Modi_TRLoyaltyChange value = 0.5 }
+			subtract_key = { lhs = Modi_NOLoyaltyChange value = 1 }
+			subtract_key = { lhs = Modi_BGLoyaltyChange value = 1 }
+			subtract_key = { lhs = Modi_CLLoyaltyChange value = 1 }
+			subtract_key = { lhs = Modi_TRLoyaltyChange value = 1 }
+		}
+		adm_edict_decentralization_effort = {
+			change_key = { lhs = Modi_NOLoyaltyChange value = 1 }
+			change_key = { lhs = Modi_BGLoyaltyChange value = 1 }
+			change_key = { lhs = Modi_CLLoyaltyChange value = 1 }
+			change_key = { lhs = Modi_TRLoyaltyChange value = 1 }
 		}
 		dip_edict_improve_elite_loyalty = {
 			change_key = { lhs = Modi_NOLoyaltyChange value = 0.75 }
@@ -6596,10 +7679,6 @@ Modi_ElitePowerCountry = {
 	# Modify the amount of Taxes levied by the Nobles on other classes 
 	set_key = { lhs = Modi_NobleTaxOnRural value = 1 }
 	set_key = { lhs = Modi_NobleTaxOnUrban value = 1 }
-
-	#Global balancing because Nobles are too poor:
-	change_key = { lhs = Modi_NobleTaxOnRural value = 0.1 }
-	change_key = { lhs = Modi_NobleTaxOnUrban value = 0.1 }
 	
 	#Cods and hooks avoidance desicion 
 	if = { 
@@ -6611,73 +7690,73 @@ Modi_ElitePowerCountry = {
 	# Rural Governance
 	if = {
 		limit = {
-			Rights_NOGov1Has = yes
+			Rights_Has = { Right=NOGov Lvl=1 }
 		}
 		subtract_key = { lhs = Modi_NOPowerWealth value = 0.40 }
 		change_key = { lhs = Modi_NOPowerRest value = 45 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov2Has = yes
+			Rights_Has = { Right=NOGov Lvl=2 }
 		}
 		subtract_key = { lhs = Modi_NOPowerWealth value = 0.20 }
 		change_key = { lhs = Modi_NOPowerRest value = 35 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov3Has = yes
+			Rights_Has = { Right=NOGov Lvl=3 }
 		}
 		change_key = { lhs = Modi_NOPowerRest value = 25 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov4Has = yes
+			Rights_Has = { Right=NOGov Lvl=4 }
 		}
 		change_key = { lhs = Modi_NOPowerWealth value = 0.40 }
 		change_key = { lhs = Modi_NOPowerRest value = 15 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOGov5Has = yes
+			Rights_Has = { Right=NOGov Lvl=5 }
 		}
 		change_key = { lhs = Modi_NOPowerWealth value = 0.20 }
 	}
 	# Noble Obligations
 	if = {
 		limit = {
-			Rights_NOObl1Has = yes
+			Rights_Has = { Right=NOObl Lvl=1 }
 		}
 		change_key = { lhs = Modi_NOPowerRest value = 5 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOObl2Has = yes
+			Rights_Has = { Right=NOObl Lvl=2 }
 		}
 		change_key = { lhs = Modi_NOPowerRest value = 2.5 }
 	}
 	# Military Organisation
 	if = {
 		limit = {
-			Rights_NOSer1Has = yes
+			Rights_Has = { Right=NOSer Lvl=1 }
 		}
 		change_key = { lhs = Modi_NOPowerRest value = 5 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOSer2Has = yes
+			Rights_Has = { Right=NOSer Lvl=2 }
 		}
 		change_key = { lhs = Modi_NOPowerRest value = 2.5 }
 	}
 	# Church Authority
 	if = {
 		limit = {
-			Rights_CLHie2Has = yes
+			Rights_Has = { Right=CLHie Lvl=2 }
 		}
 		change_key = { lhs = Modi_CLPowerWealth value = 0.5 }
 	}
 	else_if = {
 		limit = {
-			Rights_CLHie3Has = yes
+			Rights_Has = { Right=CLHie Lvl=3 }
 		}
 		change_key = { lhs = Modi_CLPowerWealth value = 1.0 }
 	}
@@ -6836,43 +7915,55 @@ Modi_ElitePowerCountry = {
 	# Urban Governance
 	if = {
 		limit = {
-			Rights_BGGov5HasGreater = yes
+			Rights_Has = { Right=BGGov Lvl=7 }
 		}
 		change_key = { lhs = Modi_BGPowerWealth value = 0.5 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov4Has = yes
+			Rights_Has = { Right=BGGov Lvl=6 }
 		}
-		change_key = { lhs = Modi_BGPowerWealth value = 0.25 }
+		change_key = { lhs = Modi_BGPowerWealth value = 0.35 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov2Has = yes
+			Rights_Has = { Right=BGGov Lvl=5 }
+		}
+		change_key = { lhs = Modi_BGPowerWealth value = 0.20 }
+	}		
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGGov Lvl=4 }
+		}
+		change_key = { lhs = Modi_BGPowerWealth value = 0.10 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=BGGov Lvl=2 }
 		}
 		subtract_key = { lhs = Modi_BGPowerWealth value = 0.25 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov1Has = yes
+			Rights_Has = { Right=BGGov Lvl=1 }
 		}
 		subtract_key = { lhs = Modi_BGPowerWealth value = 0.5 }
 	}
 	if = {
 		limit = {
-			Rights_BGGov5Has = yes
+			Rights_Has = { Right=BGGov Lvl=5 }
 		}
 		change_key = { lhs = Modi_BGPowerRest value = 5 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov6Has = yes
+			Rights_Has = { Right=BGGov Lvl=6 }
 		}
 		change_key = { lhs = Modi_BGPowerRest value = 10 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov7Has = yes
+			Rights_Has = { Right=BGGov Lvl=7 }
 		}
 		change_key = { lhs = Modi_BGPowerRest value = 20 }
 	}
@@ -7047,16 +8138,85 @@ Modi_ElitePowerCountry = {
 	# Church Authority
 	if = {
 		limit = {
-			Rights_CLHie1Has = yes
+			Rights_Has = { Right=CLHie Lvl=1 }
 		}
-		change_key = { lhs = Modi_CLPowerRest value = 30 }
+		change_key = { lhs = Modi_CLPowerRest value = 25 }
 	}
 	else_if = {
 		limit = {
-			Rights_CLHie2Has = yes
+			Rights_Has = { Right=CLHie Lvl=2 }
+		}
+		change_key = { lhs = Modi_CLPowerRest value = 10 }
+	}
+	# Clergy Privileges
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLImmunity Lvl=0 }
+		}
+		change_key = { lhs = Modi_CLPowerRest value = -10 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLImmunity Lvl=1 }
+		}
+		change_key = { lhs = Modi_CLPowerRest value = -5 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLImmunity Lvl=3 }
+		}
+		change_key = { lhs = Modi_CLPowerRest value = 5 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLImmunity Lvl=4 }
+		}
+		change_key = { lhs = Modi_CLPowerRest value = 10 }
+	}
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLOffice Lvl=0 }
+		}
+		change_key = { lhs = Modi_CLPowerWealth value = -0.1 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLOffice Lvl=1 }
+		}
+		change_key = { lhs = Modi_CLPowerWealth value = 0.1 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLOffice Lvl=2 }
+		}
+		change_key = { lhs = Modi_CLPowerWealth value = 0.2 }
+	}
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLAttendance Lvl=2 }
+		}
+		change_key = { lhs = Modi_CLPowerRest value = 5 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLAttendance Lvl=3 }
 		}
 		change_key = { lhs = Modi_CLPowerRest value = 15 }
 	}
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLTaxE Lvl=0 }
+		}
+		change_key = { lhs = Modi_NobleTaxOnRural value = -0.1 }
+		change_key = { lhs = Modi_NobleTaxOnUrban value = -0.1 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLTaxE Lvl=1 }
+		}
+		change_key = { lhs = Modi_NobleTaxOnRural value = -0.05 }
+		change_key = { lhs = Modi_NobleTaxOnUrban value = -0.05 }
+	}	
 	# Faith Aspects
     if = {
         limit = { western_christian = yes is_key_equal = { lhs = aspect_04 value = 1 } }
@@ -7127,13 +8287,13 @@ Modi_ElitePowerCountry = {
 		# Tax Service
 		if = {
 			limit = {
-				Rights_BUTax3Has = yes
+				Rights_Has = { Right=BUTax Lvl=3 }
 			}
 			change_key = { lhs = Modi_StateReach value = 0.15 }
 		}
 		else_if = {
 			limit = {
-				Rights_BUTax4Has = yes
+				Rights_Has = { Right=BUTax Lvl=4 }
 			}
 			change_key = { lhs = Modi_StateReach value = 0.50 }
 		}
@@ -7221,12 +8381,6 @@ Modi_ElitePowerCountry = {
 		}
 		if = {
 			limit = {
-				has_idea = 7_sassanid
-			}
-			change_key = { lhs = Modi_StateReach value = 0.1 }
-		}
-		if = {
-			limit = {
 				has_idea = algharb_ideas_5
 			}
 			change_key = { lhs = Modi_StateReach value = 0.1 }
@@ -7245,9 +8399,9 @@ Modi_ElitePowerCountry = {
 		}
 		if = {
 			limit = {
-				has_idea = 7_roman
+				has_idea = roman_1
 			}
-			change_key = { lhs = Modi_TRPowerChange value = -0.2 }
+			subtract_key = { lhs = Modi_TRPowerChange value = 0.2 }
 		}
 
 		
@@ -7285,19 +8439,19 @@ Modi_ElitePowerCountry = {
 		}
 		if = {
 			limit = {
-				Rights_NOTen1Has = yes
+				Rights_Has = { Right=NOTen Lvl=1 }
 			}
 			change_key = { lhs = Modi_SFFreedomChange value = -0.2 }
 		}
 		else_if = {
 			limit = {
-				Rights_NOTen2Has = yes
+				Rights_Has = { Right=NOTen Lvl=2 }
 			}
 			change_key = { lhs = Modi_SFFreedomChange value = -0.1 }
 		}
 		else_if = {
 			limit = {
-				Rights_NOTen4Has = yes
+				Rights_Has = { Right=NOTen Lvl=4 }
 			}
 			change_key = { lhs = Modi_SFFreedomChange value = 0.2 }
 		}
@@ -7329,6 +8483,12 @@ Modi_ElitePowerCountry = {
 			change_key = { lhs = Modi_SFFreedomChange which = Modi_Tmp0 }
 			set_key = { lhs = Modi_Tmp0 value = 0 }
 		}
+		if = {
+			limit = {
+				Privilege_Has = { Privilege=CLServiceE Lvl=0 }
+			}
+			change_key = { lhs = Modi_SFFreedomChange value = 0.1 }
+		}		
 		if = {
 			limit = {
 				has_idea = industrial_ideas_1
@@ -7393,14 +8553,17 @@ Modi_ElitePowerCountry = {
 			hausa_ideas_6 = {
 				change_key = { lhs = Modi_CLPowerWealth value = 0.15 }
 			}
-			2_bactrian = {
+			bactrian_1 = {
 				change_key = { lhs = Modi_BGPowerWealth value = 0.3 }
 			}
-			1_massalian = {
+			massalian_1 = {
 				change_key = { lhs = Modi_BGPowerWealth value = 0.50 }
 			}
-			1_syrakusae = {
+			syrakusae_1 = {
 				change_key = { lhs = Modi_BGPowerWealth value = 0.50 }
+			}
+			palmyrene_1 = {
+				change_key = { lhs = Modi_BGPowerWealth value = 0.25 }
 			}
 		}
 	}
@@ -7452,6 +8615,12 @@ Modi_ElitePowerCountry = {
 			change_key = { lhs = Modi_CivilWarStrength value = 0.2 }
 		}
 	}
+	if = {
+		limit = {
+			has_country_modifier = satrapy_network
+		}
+		subtract_key = { lhs = Modi_StateReach value = 0.05 }
+	}
 }
 
 Modi_ElitePowerProvince = {
@@ -7489,6 +8658,11 @@ Modi_ElitePowerProvince = {
 		limit = { has_state_edict = adm_edict_centralization_effort }
 
 		change_key = { lhs = Modi_StateReach value = 0.5 }
+	}
+	if = {
+		limit = { has_state_edict = adm_edict_decentralization_effort }
+
+		subtract_key = { lhs = Modi_StateReach value = 0.5 }
 	}
 
 	if = { ## for things that boost power where power already is
@@ -7592,6 +8766,25 @@ Modi_ElitePowerProvince = {
 		}
 		subtract_key = { lhs = Modi_TRPowerChange value = 1 }
 	}
+	if = {
+		limit = {
+			has_province_modifier = desert_kings
+		}
+		change_key = { lhs = Modi_TRPowerChange value = 0.05 }
+		subtract_key = { lhs = Modi_StateReach value = 0.05 }
+	}
+	if = {
+		limit = {
+			has_province_modifier = privileged_city
+		}
+		change_key = { lhs = Modi_BGPowerWealth value = 0.25 }
+	}
+	# if = {
+	# 	limit = {
+	# 		has_province_modifier = satraps_in_power
+	# 	}
+	# 	subtract_key = { lhs = Modi_StateReach value = 0.05 }
+	# }
 }
 
 # Modi_IdealBurgherSizePerc_Add: Impacts ideal burgher size in % of a cities residents additively -> should be very small
@@ -7600,7 +8793,9 @@ Modi_ElitePromotionDemotion = {
 	set_key = { lhs = Modi_IdealBurgherSizePerc_Add value = 0 }
 	set_key = { lhs = Modi_IdealBurgherSizePerc_Multi value = 1 }
 	set_key = { lhs = Modi_IdealBurgherSize_Add value = 0 }
-
+	set_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0 }
+	set_key = { lhs = Modi_IdealClergySizePerc_Add value = 0 }
+	set_key = { lhs = Modi_ResidentPromoteSpeed value = 1 }
 	set_key = { lhs = Modi_BurgherPromoteSpeed value = 1 }
 	set_key = { lhs = Modi_NobilityPromoteSpeed value = 1 }
 	set_key = { lhs = Modi_ClergyPromoteSpeed value = 1 }
@@ -7608,89 +8803,210 @@ Modi_ElitePromotionDemotion = {
 	set_key = { lhs = Modi_NobilityDemoteSpeed value = 1 }
 	set_key = { lhs = Modi_ClergyDemoteSpeed value = 1 }
 
-	if = { # Blood Nobility
-		limit = {
-			has_reform = Pol_Nobility1
-			#is_key_equal = { lhs = Pol_Nobility value = 0 }
-		}
-		subtract_key = { lhs = Modi_NobilityPromoteSpeed value = 0.5 }
-		subtract_key = { lhs = Modi_NobilityDemoteSpeed value = 0.5 }
-	}
-	else_if = { # Possession Nobility
-		limit = {
-			has_reform = Pol_Nobility2
-			#is_key_equal = { lhs = Pol_Nobility value = 1 } 
-		}
-		change_key = { lhs = Modi_NobilityPromoteSpeed value = 0.1 }
-		change_key = { lhs = Modi_NobilityDemoteSpeed value = 0.1 }
-	}
-	else_if = { # Office Nobility
-		limit = {
-			has_reform = Pol_Nobility3
-			#is_key_equal = { lhs = Pol_Nobility value = 2 }
-		}
-		change_key = { lhs = Modi_NobilityPromoteSpeed value = 0.2 }
-		change_key = { lhs = Modi_NobilityDemoteSpeed value = 0.2 }
-
-	}
-
+	# Clergy Privileges
 	if = {
 		limit = {
-			Rights_BGCom1Has = yes
+			Privilege_Has = { Privilege=CLAttendance Lvl=1 }
+		}
+		change_key = { lhs = Modi_IdealClergySizePerc_Add value = 0.002 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLAttendance Lvl=2 }
+		}
+		change_key = { lhs = Modi_IdealClergySizePerc_Add value = 0.004 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLAttendance Lvl=3 }
+		}
+		change_key = { lhs = Modi_IdealClergySizePerc_Add value = 0.006 }
+	}
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLOffice Lvl=2 }
+		}
+		change_key = { lhs = Modi_IdealClergySizePerc_Add value = 0.002 }
+	}
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLLearning Lvl=2 }
+		}
+		change_key = { lhs = Modi_IdealClergySizePerc_Add value = 0.001 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLLearning Lvl=3 }
+		}
+		change_key = { lhs = Modi_IdealClergySizePerc_Add value = 0.001 }
+	}
+	# Noble Privileges		
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=NOProcessing Lvl=1 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.002 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=NOProcessing Lvl=2 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.004 }
+	}
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=NOHierarchy Lvl=0 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.002 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=NOHierarchy Lvl=2 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = -0.002 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=NOHierarchy Lvl=3 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = -0.004 }
+	}
+	# Noble Reforms
+	if = {
+		limit = {
+			Rights_Has = { Right=NOGov Lvl=1 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.005 }
+	}			
+	else_if = {
+		limit = {
+			Rights_Has = { Right=NOGov Lvl=2 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.004 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=NOGov Lvl=3 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.003 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=NOGov Lvl=4 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.002 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=NOGov Lvl=5 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.001 }
+	}	
+	if = {
+		limit = {
+			Rights_Has = { Right=NOObl Lvl=1 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.002 }
+	}			
+	else_if = {
+		limit = {
+			Rights_Has = { Right=NOObl Lvl=2 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.001 }
+	}
+	if = {
+		limit = {
+			Rights_Has = { Right=NOTen Lvl=1 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.002 }
+	}			
+	else_if = {
+		limit = {
+			Rights_Has = { Right=NOTen Lvl=2 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.001 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=NOTen Lvl=4 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = -0.001 }
+	}
+	if = {
+		limit = {
+			Rights_Has = { Right=NOSer Lvl=1 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.003 }
+	}			
+	else_if = {
+		limit = {
+			Rights_Has = { Right=NOSer Lvl=2 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.002 }
+	}
+	else_if = {
+		limit = {
+			Rights_Has = { Right=NOSer Lvl=3 }
+		}
+		change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.001 }
+	}
+	if = {
+		limit = {
+			Rights_Has = { Right=BGCom Lvl=1 }
 		}
 		change_key = { lhs = Modi_IdealBurgherSizePerc_Multi value = -0.20 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom2Has = yes
+			Rights_Has = { Right=BGCom Lvl=2 }
 		}
 		change_key = { lhs = Modi_IdealBurgherSizePerc_Multi value = -0.15 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom3Has = yes
+			Rights_Has = { Right=BGCom Lvl=3 }
 		}
 		change_key = { lhs = Modi_IdealBurgherSizePerc_Multi value = -0.125 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom4Has = yes
+			Rights_Has = { Right=BGCom Lvl=4 }
 		}
 		change_key = { lhs = Modi_IdealBurgherSizePerc_Multi value = -0.10 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom5Has = yes
+			Rights_Has = { Right=BGCom Lvl=5 }
 		}
 		change_key = { lhs = Modi_IdealBurgherSizePerc_Multi value = -0.05 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom6Has = yes
+			Rights_Has = { Right=BGCom Lvl=6 }
 		}
 		change_key = { lhs = Modi_IdealBurgherSizePerc_Multi value = -0.025 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom7Has = yes
+			Rights_Has = { Right=BGCom Lvl=7 }
 		}
 		change_key = { lhs = Modi_IdealBurgherSizePerc_Multi value = 0.050 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom8Has = yes
+			Rights_Has = { Right=BGCom Lvl=8 }
 		}
 		change_key = { lhs = Modi_IdealBurgherSizePerc_Multi value = 0.075 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom9Has = yes
+			Rights_Has = { Right=BGCom Lvl=9 }
 		}
 		change_key = { lhs = Modi_IdealBurgherSizePerc_Multi value = 0.10 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom10Has = yes
+			Rights_Has = { Right=BGCom Lvl=10 }
 		}
 		change_key = { lhs = Modi_IdealBurgherSizePerc_Multi value = 0.125 }
 	}
@@ -7713,6 +9029,9 @@ Modi_ElitePromotionDemotion = {
 Modi_ElitePromotionDemotion_Province = {
 	set_key = { lhs = Modi_IdealBurgherSizePerc_Add which = owner }
 	set_key = { lhs = Modi_IdealBurgherSizePerc_Multi which = owner }
+	set_key = { lhs = Modi_IdealNobleSizePerc_Add which = owner }
+	set_key = { lhs = Modi_IdealClergySizePerc_Add which = owner }	
+	set_key = { lhs = Modi_ResidentPromoteSpeed which = owner }
 	set_key = { lhs = Modi_BurgherPromoteSpeed which = owner }
 	set_key = { lhs = Modi_NobilityPromoteSpeed which = owner }
 	set_key = { lhs = Modi_ClergyPromoteSpeed which = owner }
@@ -7720,6 +9039,38 @@ Modi_ElitePromotionDemotion_Province = {
 	set_key = { lhs = Modi_NobilityDemoteSpeed which = owner }
 	set_key = { lhs = Modi_ClergyDemoteSpeed which = owner }
 	set_key = { lhs = Modi_IdealBurgherSize_Add which = owner }
+
+	if = {
+		limit = {
+			is_capital = yes
+		}
+		owner = {
+			if = {
+				limit = {
+					Privilege_Has = { Privilege=NODiplomacy Lvl=1 }
+				}
+				PREV = { change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.002 } }
+			}
+			else_if = {
+				limit = {
+					Privilege_Has = { Privilege=NODiplomacy Lvl=2 }
+				}
+				PREV = { change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.004 } }
+			}
+			if = {
+				limit = {
+					Privilege_Has = { Privilege=NODynastic Lvl=1 }
+				}
+				PREV = { change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.002 } }
+			}
+			else_if = {
+				limit = {
+					Privilege_Has = { Privilege=NODynastic Lvl=2 }
+				}
+				PREV = { change_key = { lhs = Modi_IdealNobleSizePerc_Add value = 0.004 } }
+			}			
+		}
+	}	
 
 	trigger_switch = {
 		on_trigger = has_province_modifier
@@ -7981,7 +9332,6 @@ Modi_DemandProvince = {
 	change_key = { lhs = Modi_Tmp0 value = 1 }
 	multiply_key = { lhs = Modi_ClassDemand4 which = Modi_Tmp0 } # Fiber for clothes
 
-
 	### No advanced demand for nomads
     set_key = { lhs = Modi_NMDemand23 value = 0 }
     set_key = { lhs = Modi_NMDemand24 value = 0 }
@@ -7997,13 +9347,6 @@ Modi_DemandProvince = {
     multiply_key = { lhs = Modi_NODemand41 value = 3 }
     multiply_key = { lhs = Modi_BGDemand41 value = 5 }
     multiply_key = { lhs = Modi_CLDemand41 value = 7.5 }
-	
-	# Urbanised Nobles want more consumer product
-    # set_key = { lhs = Modi_Tmp0 which = RE_Ratio }
-    # multiply_key = { lhs = Modi_Tmp0 value = 0.006 }
-    # change_key = { lhs = Modi_NODemand21 which = Modi_Tmp0 }
-    # change_key = { lhs = Modi_NODemand23 which = Modi_Tmp0 }
-    # change_key = { lhs = Modi_NODemand25 which = Modi_Tmp0 }
 
 	# Nomadic Nobles dont want castles
     set_key = { lhs = Modi_Tmp0 which = NM_Ratio }
@@ -8015,22 +9358,22 @@ Modi_DemandProvince = {
     multiply_key = { lhs = Modi_NODemand41 which = Modi_Tmp0 }
 	
 	### Regional balancing, trust me bro just one more regional tweak bro this one will fix the econ I promise just one more please
-	if = {
-		limit = {
-			OR = {
-				continent = europe
-				continent = mena
-			}
-		}
-		multiply_key = { lhs = Modi_ClassDemand1 value = 0.9 }
-		if = {
-			limit = { 
-				continent = mena
-			}
-			multiply_key = { lhs = Modi_ClassDemand1 value = 0.9 }
-			#multiply_key = { lhs = Modi_ClassDemand4 value = 0.85 } no longer needed?
-		}
-	}
+	# if = {
+	# 	limit = {
+	# 		OR = {
+	# 			continent = europe
+	# 			continent = mena
+	# 		}
+	# 	}
+	# 	multiply_key = { lhs = Modi_ClassDemand1 value = 0.9 }
+	# 	if = {
+	# 		limit = { 
+	# 			continent = mena
+	# 		}
+	# 		multiply_key = { lhs = Modi_ClassDemand1 value = 0.9 }
+	# 		#multiply_key = { lhs = Modi_ClassDemand4 value = 0.85 } no longer needed?
+	# 	}
+	# }
 	else = {
 		change_key = { lhs = Modi_ClassDemand4 value = 0.1 }
 	}
@@ -8094,7 +9437,6 @@ Modi_DemandProvince = {
 			superregion = persia_superregion
 		}
 		subtract_key = { lhs = Modi_ClassDemand1 value = 0.10 }
-		subtract_key = { lhs = Modi_ClassDemand9 value = 0.5 }
 	}
 	if = {
 		limit = {
@@ -8113,6 +9455,17 @@ Modi_DemandProvince = {
 		subtract_key = { lhs = Modi_ClassDemand2 value = 0.10 }
 		subtract_key = { lhs = Modi_ClassDemand23 value = 0.5 }
 	}
+	# if = {
+	# 	limit = {
+	# 		is_year = 1550
+	# 		OR = {
+	# 			continent = europe
+	# 			continent = mena
+	# 			continent = central_asia
+	# 		}
+	# 	}
+	# 	subtract_key = { lhs = Modi_ClassDemand9 value = 0.20 }
+	# }
 ## Probably no longer needed because fiber demand now depends on temperature as well
 #	if = {
 #		limit = {
@@ -8213,26 +9566,20 @@ Modi_DemandProvince = {
 			papal_ideas_7 = {
 				PREV = { change_key = { lhs = Modi_ClassDemand25 value = 0.1 } }
 			}
-			7_spartan = {
-				PREV = { subtract_key = { lhs = Modi_ClassDemand25 value = -0.30 } }
+			spartan_1 = {
+				PREV = { subtract_key = { lhs = Modi_ClassDemand25 value = 0.30 } }
 			}
 		}
 	}
 	########################## Literacy & Education ##########################
-	trigger_switch = { 
-		on_trigger = has_province_flag
-		edu_1 = { change_key = { lhs = Modi_ClassDemand41 value = 0.2 } }
-		edu_7 = { change_key = { lhs = Modi_ClassDemand41 value = 0.2 } }
-		edu_12 = { change_key = { lhs = Modi_ClassDemand41 value = 0.2 } }
-		edu_8 = { change_key = { lhs = Modi_ClassDemand41 value = 0.2 } }
-		edu_11 = { change_key = { lhs = Modi_ClassDemand41 value = 0.2 } }
-	}
-	if = {
-		limit = {
-			has_province_modifier = Education_Center_Major
-		}
-		change_key = { lhs = Modi_ClassDemand41 value = 0.2 }
-	}
+	#trigger_switch = { 
+	#	on_trigger = has_province_flag
+	#	edu_1 = { change_key = { lhs = Modi_ClassDemand41 value = 0.2 } }
+	#	edu_7 = { change_key = { lhs = Modi_ClassDemand41 value = 0.2 } }
+	#	edu_12 = { change_key = { lhs = Modi_ClassDemand41 value = 0.2 } }
+	#	edu_8 = { change_key = { lhs = Modi_ClassDemand41 value = 0.2 } }
+	#	edu_11 = { change_key = { lhs = Modi_ClassDemand41 value = 0.2 } }
+	#}
 	if = {
 		limit = {
 			is_year = 1430
@@ -8249,17 +9596,20 @@ Modi_DemandProvince = {
 					limit = {
 						Academia = 100
 					}
-					change_key = { lhs = Modi_NODemand41 value = 0.35 }
-					change_key = { lhs = Modi_BGDemand41 value = 0.35 }
-					change_key = { lhs = Modi_CLDemand41 value = 0.35 }
+					change_key = { lhs = Modi_ClassDemand41 value = 0.30 }
+					change_key = { lhs = Modi_NODemand41 value = 0.40 }
+					change_key = { lhs = Modi_BGDemand41 value = 0.40 }
+					change_key = { lhs = Modi_CLDemand41 value = 0.40 }
 				}
 				else = {
+					change_key = { lhs = Modi_ClassDemand41 value = 0.20 }
 					change_key = { lhs = Modi_NODemand41 value = 0.25 }
 					change_key = { lhs = Modi_BGDemand41 value = 0.25 }
 					change_key = { lhs = Modi_CLDemand41 value = 0.25 }
 				}
 			}
 			else = { 
+				change_key = { lhs = Modi_ClassDemand41 value = 0.10 }
 				change_key = { lhs = Modi_NODemand41 value = 0.15 }
 				change_key = { lhs = Modi_BGDemand41 value = 0.15 }
 				change_key = { lhs = Modi_CLDemand41 value = 0.15 }
@@ -8515,6 +9865,25 @@ Modi_TreatmentCountry = {
 		}
 		change_key = { lhs = Modi_TreatHierarchy value = 0.5 }
 	}
+	# CL Privs
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLServiceE Lvl=0 }
+		}
+		change_key = { lhs = Modi_TreatWelfare value = 2 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLServiceE Lvl=1 }
+		}
+		change_key = { lhs = Modi_TreatWelfare value = 1 }
+	}
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLPilgrimage Lvl=0 }
+		}
+		subtract_key = { lhs = Modi_TreatSpirituality value = 2 }
+	}		
 	if = {
 		limit = {
 			has_idea = civic_religion_ideas_1
@@ -8973,133 +10342,133 @@ Modi_TreatmentCountry = {
 	}
 	if = {
 		limit = {
-			Rights_NOTen1Has = yes
+			Rights_Has = { Right=NOTen Lvl=1 }
 		}
 		change_key = { lhs = Modi_TreatWelfare value = 2 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOTen2Has = yes
+			Rights_Has = { Right=NOTen Lvl=2 }
 		}
 		change_key = { lhs = Modi_TreatWelfare value = -2 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOTen3Has = yes
+			Rights_Has = { Right=NOTen Lvl=3 }
 		}
 		change_key = { lhs = Modi_TreatWelfare value = -1 }
 	}
 	else_if = {
 		limit = {
-			Rights_NOTen4Has = yes
+			Rights_Has = { Right=NOTen Lvl=4 }
 		}
 		change_key = { lhs = Modi_TreatWelfare value = 1 }
 	}
 	if = {
 		limit = {
-			Rights_BUTax1Has = yes
+			Rights_Has = { Right=BUTax Lvl=1 }
 		}
 		change_key = { lhs = Modi_TreatWelfare value = -1 }
 	}
 	if = {
 		limit = {
-			Rights_BUDir1Has = yes
+			Rights_Has = { Right=BUDir Lvl=1 }
 		}
 		change_key = { lhs = Modi_TreatWelfare value = -0.5 }
 	}
 	else_if = {
 		limit = {
-			Rights_BUInd1Has = yes
+			Rights_Has = { Right=BUInd Lvl=1 }
 		}
 		change_key = { lhs = Modi_TreatWelfare value = -0.5 }
 	}
 	if = {
 		limit = {
-			Rights_CLHie1Has = yes
+			Rights_Has = { Right=CLHie Lvl=1 }
 		}
 		change_key = { lhs = Modi_TreatSpirituality value = 2 }
 	}
 	if = {
 		limit = {
-			Rights_CLHie2Has = yes
+			Rights_Has = { Right=CLHie Lvl=2 }
 		}
 		change_key = { lhs = Modi_TreatSpirituality value = 1 }
 	}
 	else_if = {
 		limit = {
-			Rights_CLHie3Has = yes
+			Rights_Has = { Right=CLHie Lvl=3 }
 		}
 		change_key = { lhs = Modi_TreatSpirituality value = -2 }
 	}
 	if = {
 		limit = {
-			Rights_CLTax1Has = yes
+			Rights_Has = { Right=CLTax Lvl=1 }
+		}
+		change_key = { lhs = Modi_TreatSpirituality value = 1 }
+	}
+	if = {
+		limit = {
+			Rights_Has = { Right=CLObl Lvl=1 }
 		}
 		change_key = { lhs = Modi_TreatSpirituality value = 1 }
 	}
 	else_if = {
 		limit = {
-			Rights_CLObl1Has = yes
-		}
-		change_key = { lhs = Modi_TreatSpirituality value = 1 }
-	}
-	else_if = {
-		limit = {
-			Rights_CLObl3Has = yes
+			Rights_Has = { Right=CLObl Lvl=3 }
 		}
 		change_key = { lhs = Modi_TreatSpirituality value = -1 }
 	}
 	if = {
 		limit = {
-			Rights_BGCom4Has = yes
+			Rights_Has = { Right=BGCom Lvl=4 }
 		}
 		change_key = { lhs = Modi_TreatConsultation value = -0.5 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom5Has = yes
+			Rights_Has = { Right=BGCom Lvl=5 }
 		}
 		change_key = { lhs = Modi_TreatConsultation value = -1 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom7Has = yes
+			Rights_Has = { Right=BGCom Lvl=7 }
 		}
 		change_key = { lhs = Modi_TreatConsultation value = 0.5 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom8Has = yes
+			Rights_Has = { Right=BGCom Lvl=8 }
 		}
 		change_key = { lhs = Modi_TreatConsultation value = 1 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom9Has = yes
+			Rights_Has = { Right=BGCom Lvl=9 }
 		}
 		change_key = { lhs = Modi_TreatConsultation value = 1.5 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGCom10Has = yes
+			Rights_Has = { Right=BGCom Lvl=10 }
 		}
 		change_key = { lhs = Modi_TreatConsultation value = 2 }
 	}
 	if = {
 		limit = {
-			Rights_BGGov1Has = yes
+			Rights_Has = { Right=BGGov Lvl=1 }
 		}
 		change_key = { lhs = Modi_TreatConsultation value = 1 }
 	}
 	else_if = {
 		limit = {
-			Rights_BGGov3Has = yes
+			Rights_Has = { Right=BGGov Lvl=3 }
 		}
 		change_key = { lhs = Modi_TreatConsultation value = -2 }
 	}
 	if = {
 		limit = {
-			Rights_BUSer1Has = yes
+			Rights_Has = { Right=BUSer Lvl=1 }
 		}
 		change_key = { lhs = Modi_TreatHierarchy value = 1 }
 	}
@@ -9179,10 +10548,10 @@ Modi_TreatmentProvince = {
 		stpeter_cathedral_1 = {
 			change_key = { lhs = Modi_TreatSpirituality value = 1 }
 		}
-		stpeter_cathedral_1 = {
+		stpeter_cathedral_2 = {
 			change_key = { lhs = Modi_TreatSpirituality value = 2 }
 		}
-		stpeter_cathedral_1 = {
+		stpeter_cathedral_3 = {
 			change_key = { lhs = Modi_TreatSpirituality value = 3 }
 		}
 		kaaba_1 = {
@@ -9237,23 +10606,25 @@ Modi_CECountry = {
 	}
 	trigger_switch = {
 		on_trigger = has_country_modifier
-		BYZ_Bureaucracy_3 = {
-			change_key = { lhs = Modi_CE value = 0.40 }
-		}
-		BYZ_Bureaucracy_2 = {
-			change_key = { lhs = Modi_CE value = 0.25 }
-		}
-		BYZ_Bureaucracy_1 = {
-			change_key = { lhs = Modi_CE value = 0.15 }
-		}
 		defeated_carthage = {
 			subtract_key = { lhs = Modi_CEEmbark value = 0.30 }
+		}
+		troubled_ce = { 
+			change_key = { lhs = Modi_CE value = 0.33 }
 		}
 	}
 	trigger_switch = {
 		on_trigger = has_idea
-		tambos_idea = { #Unof_Traveller #moved
+		tambos_idea = { 
 			subtract_key = { lhs = Modi_CEHeight value = 0.33 }
+		}
+		mca_idea_6 = { 
+			subtract_key = { lhs = Modi_CEHeight value = 0.2 }
+			subtract_key = { lhs = Modi_CEForest value = 0.2 }
+		}
+		cbc_idea_3 = {
+			subtract_key = { lhs = Modi_CEHeight value = 0.2 }
+			subtract_key = { lhs = Modi_CEForest value = 0.2 }
 		}
 		tibetan_ideas_1 = {
 			subtract_key = { lhs = Modi_CEHeight value = 0.33 }
@@ -9302,7 +10673,7 @@ Modi_CECountry = {
 			subtract_key = { lhs = Modi_CEHeight value = 0.20 }
 		}
 		yoruba_ideas_1 = {
-			subtract_key = { lhs = Modi_CEForest value = 0.25 }
+			multiply_key = { lhs = Modi_CEForest value = 0.75 }
 		}
 		akan_ideas_2 = {
 			subtract_key = { lhs = Modi_CEForest value = 0.20 }
@@ -9349,6 +10720,34 @@ Modi_CECountry = {
 		monic_ideas_1 = {
 			subtract_key = { lhs = Modi_CEForest value = 0.10 }
 		}
+		sassanid_1 = {
+			subtract_key = { lhs = Modi_CEHeight value = 0.33 }
+		}
+		parthian_1 = {
+			subtract_key = { lhs = Modi_CEHeight value = 0.33 }
+		}
+		persian_1 = {
+			subtract_key = { lhs = Modi_CEHeight value = 0.33 }
+		}
+		illyrian_1 = {
+			subtract_key = { lhs = Modi_CEHeight value = 0.33 }
+		}
+		iberian_1 = {
+			subtract_key = { lhs = Modi_CEHeight value = 0.33 }
+		}
+		judean_1 = {
+			subtract_key = { lhs = Modi_CEHeight value = 0.33 }
+		}
+		norse_1 = {
+			subtract_key = { lhs = Modi_CEForest value = 0.33 }
+			subtract_key = { lhs = Modi_CEEmbark value = 0.15 }
+		}
+		paphlagonian_1 = {
+			subtract_key = { lhs = Modi_CEForest value = 0.25 }
+		}
+		galatian_1 = {
+			subtract_key = { lhs = Modi_CEHeight value = 0.33 }
+		}
 	}
 	if = {
 		limit = {
@@ -9358,17 +10757,15 @@ Modi_CECountry = {
 	}
 	if = {
 		limit = {
+			has_idea = naval_ideas_3
+		}
+		subtract_key = { lhs = Modi_CEEmbark value = 0.15 }
+	}
+	if = {
+		limit = {
 			OR = {
 				is_nomad = yes
 				#Steppe cultures, or with extensive experience on the steppe
-				culture_group = east_slavic
-				culture_group = tartar_group
-				culture_group = old_turkic
-				culture_group = altaic
-				primary_culture = turkmeni
-				culture_group = jurchen_group
-				primary_culture = najdi
-				culture_group = berber_group
 			}
 		}
 		set_country_flag = Modi_NomadCE
@@ -9419,6 +10816,116 @@ Modi_CEProvince = {
 		}
 		subtract_key = { lhs = Modi_CEEmbark value = 0.5 }
 	}
+	if = {
+		limit = {
+			has_province_modifier = local_terrain_specialists
+		}
+		subtract_key = { lhs = Modi_CE value = 0.3 }
+	}
+	if = {
+		limit = {
+			Banking = 100
+			OR = {
+				has_terrain = jungle_flats
+				has_terrain = jungle_hills
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		#subtract_key = { lhs = Modi_CE value = 0.1 }
+		multiply_key = { lhs = Modi_CEForest value = 0.75 }
+	}
+	if = {
+		limit = {
+			Columbian_Exchange = 100
+			OR = {
+				has_terrain = jungle_flats
+				has_terrain = jungle_hills
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		#subtract_key = { lhs = Modi_CE value = 0.1 }
+		multiply_key = { lhs = Modi_CEForest value = 0.75 }
+	}
+	if = {
+		limit = {
+			Global_Trade = 100
+			OR = {
+				has_terrain = jungle_flats
+				has_terrain = jungle_hills
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		#subtract_key = { lhs = Modi_CE value = 0.1 }
+		multiply_key = { lhs = Modi_CEForest value = 0.75 }
+	}
+
+	if = {
+		limit = {
+			Banking = 100
+			NOT = {
+				OR = {
+					has_terrain = jungle_flats
+					has_terrain = jungle_hills
+				}
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		#subtract_key = { lhs = Modi_CE value = 0.05 }
+		multiply_key = { lhs = Modi_CEForest value = 0.85 }
+	}
+	if = {
+		limit = {
+			Columbian_Exchange = 100
+			NOT = {
+				OR = {
+					has_terrain = jungle_flats
+					has_terrain = jungle_hills
+				}
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		#subtract_key = { lhs = Modi_CE value = 0.05 }
+		multiply_key = { lhs = Modi_CEForest value = 0.85 }
+	}
+	if = {
+		limit = {
+			Global_Trade = 100
+			NOT = {
+				OR = {
+					has_terrain = jungle_flats
+					has_terrain = jungle_hills
+				}
+			}
+			OR = {
+				continent = north_america
+				continent = south_america
+			}
+		}
+		#subtract_key = { lhs = Modi_CE value = 0.05 }
+		multiply_key = { lhs = Modi_CEForest value = 0.85 }
+	}
+	# if = {
+	# 	limit = {
+	# 		has_province_modifier = deforested_province
+	# 	}
+	# 	subtract_key = { lhs = Modi_CE value = 0.1 }
+	# 	subtract_key = { lhs = Modi_CEForest value = 0.8 }
+	# }
 }
 
 Modi_FactionsCountry = {
@@ -9446,11 +10953,11 @@ Modi_FactionsCountry = {
 	set_key = { lhs = Modi_FCTRInertia value = 1 }
 	set_key = { lhs = Modi_FCBUInertia value = 1 }
 	# Boost is a flat addition to faction influence after all modifiers in integer
-	change_key = { lhs = Modi_FCNOBoost value = 0 }
-	change_key = { lhs = Modi_FCBGBoost value = 0 }
-	change_key = { lhs = Modi_FCCLBoost value = 0 }
-	change_key = { lhs = Modi_FCTRBoost value = 0 }
-	change_key = { lhs = Modi_FCBUBoost value = 0 }
+	set_key = { lhs = Modi_FCNOBoost value = 0 }
+	set_key = { lhs = Modi_FCBGBoost value = 0 }
+	set_key = { lhs = Modi_FCCLBoost value = 0 }
+	set_key = { lhs = Modi_FCTRBoost value = 0 }
+	set_key = { lhs = Modi_FCBUBoost value = 0 }
 
 
 	if = {
@@ -9533,7 +11040,7 @@ Modi_FactionsCountry = {
 	}
 	if = {
 		limit = {
-			Rights_BGCom7HasGreater = no
+			Rights_NotHasGreater = { Right=BGCom Lvl=7 }
 		}
 		subtract_key = { lhs = Modi_FCBGInertia value = 0.33 }
 	}
@@ -9551,7 +11058,7 @@ Modi_TaxCountry = {
 	}
 	set_key = { lhs = Modi_ManaCostFromPop value = 1 }
 	set_key = { lhs = Modi_LevyDraftCost value = 1 }
-	set_key = { lhs = Modi_LevyVoluntCost value = 1 }
+	set_key = { lhs = Modi_LevyVoluntCost value = 0.6 }
 	set_key = { lhs = Modi_LevyFeudalCost value = 1 }
 	set_key = { lhs = Modi_LevyNobleCost value = 1 }
 	set_key = { lhs = Modi_LevyUrbanCost value = 1 }
@@ -9623,7 +11130,7 @@ Modi_TaxCountry = {
 		}
 		change_key = { lhs = Modi_TaxAI_ADM_RatioSpendingMulti value = 0.05 }
 		change_key = { lhs = Modi_TaxAI_DIP_RatioSpendingMulti value = 0.05 }
-		change_key = { lhs = Modi_TaxAI_MIL_RatioSpendingMulti value = 0.05 }
+		change_key = { lhs = Modi_TaxAI_MIL_RatioSpendingMulti value = 0.10 }
 	}
 
 	# Increase if you perceive threats
@@ -9758,31 +11265,31 @@ Modi_TaxCountry = {
 		limit = {
 			Privilege_Has = { Privilege=BGTaxE Lvl=5 }
 		}
-		change_key = { lhs = Modi_TaxTollCost value = 1 }
+		change_key = { lhs = Modi_TaxCharterCost value = 1 }
 	}
 	else_if = {
 		limit = {
 			Privilege_Has = { Privilege=BGTaxE Lvl=4 }
 		}
-		change_key = { lhs = Modi_TaxTollCost value = 0.8 }
+		change_key = { lhs = Modi_TaxCharterCost value = 0.8 }
 	}
 	else_if = {
 		limit = {
 			Privilege_Has = { Privilege=BGTaxE Lvl=3 }
 		}
-		change_key = { lhs = Modi_TaxTollCost value = 0.6 }
+		change_key = { lhs = Modi_TaxCharterCost value = 0.6 }
 	}
 	else_if = {
 		limit = {
 			Privilege_Has = { Privilege=BGTaxE Lvl=2 }
 		}
-		change_key = { lhs = Modi_TaxTollCost value = 0.4 }
+		change_key = { lhs = Modi_TaxCharterCost value = 0.4 }
 	}
 	else_if = {
 		limit = {
 			Privilege_Has = { Privilege=BGTaxE Lvl=1 }
 		}
-		change_key = { lhs = Modi_TaxTollCost value = 0.2 }
+		change_key = { lhs = Modi_TaxCharterCost value = 0.2 }
 	}
 	if = {
 		limit = {
@@ -9814,6 +11321,50 @@ Modi_TaxCountry = {
 		}
 		change_key = { lhs = Modi_LevyUrbanCost value = 0.2 }
 	}
+	if = {
+		limit = {
+			Privilege_Has = { Privilege=CLServiceE Lvl=5 }
+		}
+		subtract_key = { lhs = Modi_LevyVoluntCost value = 0.15 }
+		subtract_key = { lhs = Modi_LevyFeudalCost value = 0.15 }
+		subtract_key = { lhs = Modi_LevyNobleCost value = 0.15 }
+		subtract_key = { lhs = Modi_LevyDraftCost value = 0.15 }
+		subtract_key = { lhs = Modi_LevyUrbanCost value = 0.15 }
+		subtract_key = { lhs = Modi_LevyHordeCost value = 0.15 }
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLServiceE Lvl=4 }
+		}
+		subtract_key = { lhs = Modi_LevyVoluntCost value = 0.10 }
+		subtract_key = { lhs = Modi_LevyFeudalCost value = 0.10 }
+		subtract_key = { lhs = Modi_LevyNobleCost value = 0.10 }
+		subtract_key = { lhs = Modi_LevyDraftCost value = 0.10 }
+		subtract_key = { lhs = Modi_LevyUrbanCost value = 0.10 }
+		subtract_key = { lhs = Modi_LevyHordeCost value = 0.10 }		
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLServiceE Lvl=3 }
+		}
+		subtract_key = { lhs = Modi_LevyVoluntCost value = 0.05 }
+		subtract_key = { lhs = Modi_LevyFeudalCost value = 0.05 }
+		subtract_key = { lhs = Modi_LevyNobleCost value = 0.05 }
+		subtract_key = { lhs = Modi_LevyDraftCost value = 0.05 }
+		subtract_key = { lhs = Modi_LevyUrbanCost value = 0.05 }
+		subtract_key = { lhs = Modi_LevyHordeCost value = 0.05 }	
+	}
+	else_if = {
+		limit = {
+			Privilege_Has = { Privilege=CLServiceE Lvl=2 }
+		}
+		subtract_key = { lhs = Modi_LevyVoluntCost value = 0.025 }
+		subtract_key = { lhs = Modi_LevyFeudalCost value = 0.025 }
+		subtract_key = { lhs = Modi_LevyNobleCost value = 0.025 }
+		subtract_key = { lhs = Modi_LevyDraftCost value = 0.025 }
+		subtract_key = { lhs = Modi_LevyUrbanCost value = 0.025 }
+		subtract_key = { lhs = Modi_LevyHordeCost value = 0.0275 }	
+	}		
 	trigger_switch = {
 		on_trigger = has_country_modifier
 		very_easy_difficulty = {
@@ -9830,6 +11381,9 @@ Modi_TaxCountry = {
 		}
 		Jean_ransom_fra = {
 			subtract_key = { lhs = Modi_TaxMana value = 0.20 }
+		}
+		hellenisation = {
+			subtract_key = { lhs = Modi_LevyNobleCost value = 0.25 }
 		}
 	}
 	trigger_switch = {
@@ -9851,6 +11405,9 @@ Modi_TaxCountry = {
 		}
 		savoyard_ideas_6 = {
 			subtract_key = { lhs = Modi_TaxTollCost value = 0.1 }
+		}
+		punic_1 = {
+			subtract_key = { lhs = Modi_LevyVoluntCost value = 0.5 }
 		}
 	}
 	if = {
@@ -9917,7 +11474,7 @@ Modi_TaxCountry = {
 	}
 	if = {
 		limit = {
-			Rights_BUTax3HasGreater = yes
+			Rights_HasGreater = { Right=BUTax Lvl=3 }
 		}
 		subtract_key = { lhs = Modi_LevyDraftCost value = 0.30 }
 		subtract_key = { lhs = Modi_LevyVoluntCost value = 0.30 }
@@ -9941,11 +11498,11 @@ Modi_TaxCountry = {
 	}
 	else_if = {
 		limit = {
-			Rights_BUTax2HasGreater = yes
+			Rights_HasGreater = { Right=BUTax Lvl=2 }
 		}
 		if = {
 			limit = {
-				Rights_BUDir3HasGreater = yes
+				Rights_HasGreater = { Right=BUDir Lvl=3 }
 			}
 			subtract_key = { lhs = Modi_LevyDraftCost value = 0.20 }
 			subtract_key = { lhs = Modi_LevyVoluntCost value = 0.20 }
@@ -9964,7 +11521,7 @@ Modi_TaxCountry = {
 		}
 		else_if = {
 			limit = {
-				Rights_BUDir2HasGreater = yes
+				Rights_HasGreater = { Right=BUDir Lvl=2 }
 			}
 			subtract_key = { lhs = Modi_LevyDraftCost value = 0.10 }
 			subtract_key = { lhs = Modi_LevyVoluntCost value = 0.10 }
@@ -9999,7 +11556,7 @@ Modi_TaxCountry = {
 		}
 		if = {
 			limit = {
-				Rights_BUInd3HasGreater = yes
+				Rights_HasGreater = { Right=BUInd Lvl=3 }
 			}
 			subtract_key = { lhs = Modi_TaxTollCost value = 0.20 }
 			subtract_key = { lhs = Modi_TaxSaltCost value = 0.20 }
@@ -10009,7 +11566,7 @@ Modi_TaxCountry = {
 		}
 		else_if = {
 			limit = {
-				Rights_BUInd2HasGreater = yes
+				Rights_HasGreater = { Right=BUInd Lvl=2 }
 			}
 			subtract_key = { lhs = Modi_TaxTollCost value = 0.10 }
 			subtract_key = { lhs = Modi_TaxSaltCost value = 0.10 }
@@ -10086,7 +11643,7 @@ Modi_TaxProvince = {
 				}
 			}
 		}
-		multiply_key = { lhs = Modi_LevyHordeCost value = 0.8 }
+		multiply_key = { lhs = Modi_LevyHordeCost value = 0.666 }
 	}
 	if = {
 		limit = {
@@ -10119,8 +11676,8 @@ Modi_TaxProvince = {
 				tag = VEN
 				tag = MLO
 			}
-			multiply_key = { lhs = Modi_LevyHordeCost value = 2 }
 		}
+		multiply_key = { lhs = Modi_LevyHordeCost value = 1.2 }
 	}
 
 
@@ -10195,7 +11752,12 @@ Modi_TaxProvince = {
 		}
 		set_key = { lhs = Modi_TaxMana value = 0.1 }
 	}
-
+	if = {
+		limit = {
+			has_province_modifier = desert_kings
+		}
+		subtract_key = { lhs = Modi_LevyHordeCost value = 0.75 }
+	}
 }
 ## $class$_Lit will be multiplied by Tmp_7
 #Modi_Literacy = {
@@ -10297,6 +11859,13 @@ Modi_DiplomacyCountry = {
 		change_key = { lhs = Modi_Diplo_Ally_Limit value = 1 }
 	}
 
+	if = {
+		limit = {
+			tag = NOR
+		}
+		change_key = { lhs = Modi_Diplo_Range_Multi value = 3 }
+	}
+
 	trigger_switch = {
 		on_trigger = government_rank
 		6 = { change_key = { lhs = Modi_Diplo_Range_Multi value = -0.1 } }
@@ -10357,31 +11926,35 @@ Effect_CloseProd = {
 
 Pol_ChangeGovMonarchy = {
 	change_government = monarchy
-	[[Succession] add_government_reform = Pol_Succession$Succession$ ]
-	Pol_FamilyInit = yes
-	Pol_SetGovernmentHelper1 = yes
-	[[Assembly] add_government_reform = Pol_Assembly$Assembly$ ]
-	Pol_SetGovernmentHelper2 = yes
-	add_government_reform = Pol_Privileges1
-	[[SpecialArrangement] 
-		add_government_reform = $SpecialArrangement$
-		remove_government_reform = Pol_Privileges1
-	]
+	hidden_effect = {
+		[[Succession] add_government_reform = Pol_Succession$Succession$ ]
+		Pol_FamilyInit = yes
+		Pol_SetGovernmentHelper1 = yes
+		[[Assembly] add_government_reform = Pol_Assembly$Assembly$ ]
+		Pol_SetGovernmentHelper2 = yes
+		add_government_reform = Pol_Privileges1
+		[[SpecialArrangement] 
+			add_government_reform = $SpecialArrangement$
+			remove_government_reform = Pol_Privileges1
+		]
+	}
 }
 Pol_ChangeGovRepublic = {
-    change_government = republic
-    [[Mandate] add_government_reform = Pol_Mandate$Mandate$ ]
-    [[Stylings] add_government_reform = Pol_Stylings$Stylings$ ]
-    [[ExtraPowers] add_government_reform = Pol_ExtraPowers$ExtraPowers$ ]
-    [[Assembly] add_government_reform = Pol_Assembly$Assembly$ ]
-    [[TermOfOffice] add_government_reform = Pol_TermOfOffice$TermOfOffice$ ]
-    Pol_SetGovernmentHelper1 = yes ## Nobility
-    Pol_SetGovernmentHelper2 = yes ## Core
-    add_government_reform = Pol_Privileges1
-    [[SpecialArrangement] 
-        add_government_reform = $SpecialArrangement$
-        remove_government_reform = Pol_Privileges1
-    ]
+	hidden_effect = {
+		change_government = republic
+		[[Mandate] add_government_reform = Pol_Mandate$Mandate$ ]
+		[[Stylings] add_government_reform = Pol_Stylings$Stylings$ ]
+		[[ExtraPowers] add_government_reform = Pol_ExtraPowers$ExtraPowers$ ]
+		[[Assembly] add_government_reform = Pol_Assembly$Assembly$ ]
+		[[TermOfOffice] add_government_reform = Pol_TermOfOffice$TermOfOffice$ ]
+		Pol_SetGovernmentHelper1 = yes ## Nobility
+		Pol_SetGovernmentHelper2 = yes ## Core
+		add_government_reform = Pol_Privileges1
+		[[SpecialArrangement] 
+			add_government_reform = $SpecialArrangement$
+			remove_government_reform = Pol_Privileges1
+		]
+	}
 }
 Pol_ChangeGovTheocracy = {
 	change_government = theocracy
@@ -10660,5 +12233,5 @@ ModiImportBottleneck = {
 }
 
 #modify key Modi_ExportBottleneck here
-ModiExportBottlneck = {
+ModiExportBottleneck = {
 }

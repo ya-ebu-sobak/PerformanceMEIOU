@@ -1,6 +1,6 @@
 # No previous file for Kalina
 
-capital = "Kalina"
+#capital = "Kalina"
 trade_goods = unknown
 culture = kalina
 religion = iocauna
@@ -43,14 +43,14 @@ native_hostileness = 2
 #1645.1.1 = {
 #	citysize = 500
 #	change_province_name = "Nueva Tarragona"
-#	rename_capital = "San Antonio"
+#	rename_#capital = "San Antonio"
 #	set_province_flag = trade_good_set
 #} # Pedro de Heredia
 #1700.1.1 = {
 #	citysize = 678
 #}
 #1722.1.1 = {
-#	rename_capital = "Maturín"
+#	rename_#capital = "Maturín"
 #	is_city = yes
 #}
 #1760.12.7 = {

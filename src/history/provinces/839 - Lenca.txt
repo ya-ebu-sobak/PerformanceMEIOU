@@ -1,7 +1,7 @@
 # 839 - Lenca
 # GG - 22/07/2008
 
-capital = "Lenca"
+#capital = "Lenca"
 trade_goods = unknown
 culture = xinca
 religion = mayan

@@ -4,7 +4,7 @@ owner = CZC
 controller = CZC
 add_core = CZC
 
-capital = "Vilcabamba"
+#capital = "Vilcabamba"
 trade_goods = maize
 culture = inca
 religion = inti

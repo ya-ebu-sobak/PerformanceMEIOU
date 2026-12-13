@@ -4,7 +4,7 @@ owner = MAM
 controller = MAM
 add_core = MAM
 
-capital = "Al Qahira"
+#capital = "Al Qahira"
 trade_goods = wheat #carpet
 culture = egyptian
 
@@ -32,6 +32,9 @@ set_key = { lhs = Infra_Harbourage value = 2 }
 
 discovered_by = east_african
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -83,7 +86,7 @@ discovered_by = ottoman
 #	#owner = MAM
 #	#controller = MAM
 #	add_core = MAM
-#	#regional_capital = yes
+#	#regional_#capital = yes
 #	#remove_core = TUR
 #}
 #1530.1.3 = {

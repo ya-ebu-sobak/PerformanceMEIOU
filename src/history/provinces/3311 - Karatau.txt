@@ -5,7 +5,7 @@ controller = BLU
 add_core = BLU
 add_core = BLU
 
-capital = "Taraz"
+#capital = "Taraz"
 trade_goods = wool
 culture = east_scythian
 religion = tengri_pagan
@@ -20,7 +20,7 @@ set_key = { lhs = Infra_Garrison value = 1 }
 #marketplace = yes
 #workshop = yes
 
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian

@@ -1,6 +1,6 @@
 # 1538 - Xaragua
 
-capital = "Xaragua"
+#capital = "Xaragua"
 trade_goods = unknown
 culture = arawak
 religion = iocauna
@@ -18,8 +18,9 @@ native_hostileness = 2
 450.1.1 = {
     add_province_triggered_modifier = land2x
 	# Features
-	set_province_flag = TN_Harbour_Minor
+	set_province_flag = TN_Harbour_Important
 	set_province_flag = TN_Natural_Minor
+	set_province_flag = sugar
 	set_key = { lhs = pop_level value = 3.5 }
 	#set_province_flag = tribals_control_province
 }
@@ -31,12 +32,12 @@ native_hostileness = 2
 #	religion = catholic
 #	citysize = 350
 #	trade_goods = sugar
-#	#capital = "La Romana"
+#	##capital = "La Romana"
 #	add_core = CAS
 #	set_province_flag = trade_good_set
 #} # Christopher Columbus's arrival
 #1498.1.1 = {
-#	capital = "Santo Domingo"
+#	#capital = "Santo Domingo"
 #} # Founded by Bartolomeo Columbus
 #1499.1.1 = {
 #	unrest = 6

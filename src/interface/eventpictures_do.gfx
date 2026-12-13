@@ -75,14 +75,14 @@ spriteTypes = {
 	}
 	
 	spriteType = {
-		name = "EA_BUR_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_POP/EA_BUR_eventPicture.dds"
+		name = "WE_BUR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_POP/WE_BUR_eventPicture.dds"
 		alwaystransparent = yes
 	}
 	
 	spriteType = {
-		name = "EA_GN_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_POP/EA_GN_eventPicture.dds"
+		name = "WE_GN_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_POP/WE_GN_eventPicture.dds"
 		alwaystransparent = yes
 	}
 	

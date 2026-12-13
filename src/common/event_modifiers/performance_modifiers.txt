@@ -1,21 +1,1376 @@
+light_looting = {
+	land_morale = -0.1
+	siege_ability = -0.1
+	war_exhaustion = 0.02
+}
+
+heavy_looting = {
+	land_morale = 0.1
+	siege_ability = 0.1
+	war_exhaustion = -0.02
+}
+
 defeated_carthage = {
-	province_warscore_cost = -0.25
-	ae_impact = -0.25
+	province_warscore_cost = -0.15
+	ae_impact = -0.15
 	trade_efficiency = 0.15
 	core_creation = -0.25
 	overextension_impact_modifier = -0.30
-	}
-colonia = {
+}
+coastal_fort_modifier = {
+	local_warscore_cost_modifier = 50
+}
+unocuppied_province_modifier = {
+	local_warscore_cost_modifier = 0.5
+}
+
+roman_greece_modifier = {
+	technology_cost = -0.03
+	idea_cost = -0.03
+	global_missionary_strength = 0.01
+	prestige_decay = -0.01
+	missionaries = 1
+}
+
+rural_gallia_modifier = {
+	#trade_goods_size_modifier = 0.25 # in sys-api
+	local_production_efficiency = -0.5
+}
+
+developing_gallia_modifier = {
+	local_build_cost = -0.1
+	local_build_time = -0.1
+	local_unrest = -5
 	local_culture_conversion_cost = -0.25
+}
+
+devastated_gallia_modifier = {
+	#trade_goods_size_modifier = 0.1 # in sys-api
+	local_production_efficiency = -0.75
+	local_unrest = 5
+	local_monthly_devastation = 0.05
+	# reduced local freedom?
+}
+
+spoils_from_gallia = {
+	local_unrest = -10
+	local_build_time = -0.05
+	local_build_cost = -0.05
+	local_monthly_devastation = -0.03
+	local_gold_depletion_chance_modifier = -0.1
+}
+
+invasion = {
+	stability_cost_modifier = -0.25
+	#global_autonomy = -0.1
+	land_morale = 0.1
+	land_attrition = -0.25
+	siege_ability = 0.25
+	core_creation = -1
+	#years_of_nationalism = -20
+	global_unrest = -10
+	#missionaries = 2
+	#global_missionary_strength = 0.1
+	reinforce_cost_modifier = -0.3
+	loot_amount = 1
+	global_monthly_devastation = 0.05
+	technology_cost = 0.5
+	relation_with_other_culture = -100
+	improve_relation_modifier = -0.5
+	#envoy_travel_time = -0.25
+	embracement_cost = 1000
+	#move_capital_cost_modifier = 1000
+	missionaries = -3
+}
+
+unstoppable_progress = {
+	stability_cost_modifier = -0.15
+	global_autonomy = -0.05
+	global_institution_spread = 0.5
+	all_power_cost = -0.05
+	global_monthly_devastation = -0.05
+}
+tiberis_logistics = {
+	local_production_efficiency = 0.05
+	local_build_time = -0.05
+	# industrial district cost -10%
+	# commercial district cost -10%
+}
+
+tiberis_works = {
+	local_build_cost = -0.05
+	local_build_time = -0.05
+}
+improved_harbours = {
+	global_ship_cost = -0.25
+	global_ship_repair = 0.25
+	trade_efficiency = 0.1
+	center_of_trade_upgrade_cost = 0.15
+}
+
+prepared_military = {
+	drill_gain_modifier = 0.5
+	drill_decay_modifier = -0.25
+	siege_ability = 0.15
+	land_attrition = -0.10
+}
+
+prepared_navy = {
+	navy_tradition_decay = -0.03
+	light_ship_power = 0.1
+	galley_power = 0.15
+	heavy_ship_power = 0.1
+	sailors_recovery_speed = 0.25
+	siege_blockade_progress = 1
+}
+
+defeated_hellenes = {
+	technology_cost = -0.1
+	prestige = 0.25
+	republican_tradition = 0.25
+}
+
+control_gaul_trade = {
+	center_of_trade_upgrade_cost = 0.1
+	trade_efficiency = 0.1
+}
+
+safe_border = {
+	global_unrest = -5
+	defensiveness = 0.20
+	stability_cost_modifier = -0.1
+	culture_conversion_cost = -0.20
+}
+
+lybian_port = {
+	local_build_cost = -0.1
+	local_production_efficiency = 0.1
+	local_defensiveness = 0.25
+	blockade_force_required = 0.5
+}
+
+egypt_secured = {
+	global_trade_goods_size_modifier = 0.05
+	stability_cost_modifier = -0.05
+}
+
+mare_nostrum_modifier = {
+	center_of_trade_upgrade_cost = 0.1
+	global_autonomy = -0.01
+	culture_conversion_cost = -0.25
+	administrative_efficiency = 0.025
+}
+developing_britain = {
+	local_culture_conversion_cost = -0.25
+	local_autonomy = -0.05
+	local_build_time = -0.3
+	local_unrest = -5
+	local_production_efficiency = 0.1
+}
+
+cisalpine_border_modifier = {
+	fort_level = 1
+	local_defensiveness = 0.3
+	local_garrison_size = 0.25
+	local_hostile_movement_speed = -0.5
+}
+successful_urbanisation = {
+	stability_cost_modifier = -0.10
+	build_cost = -0.1
+	build_time = -0.1
+	# resident attraction +5%
+	global_unrest = -5
+}
+urbanised_country = {
+	production_efficiency = 0.1
+	build_cost = -0.1
+}
+improved_legislation = {
+	stability_cost_modifier = -0.10
+	global_autonomy = -0.05
+	yearly_corruption = -0.25
+	# provincial corruption -0.05
+}
+road_to_adriatic = {
+	local_build_cost = -0.1
+	local_production_efficiency = 0.1
+}
+roman_capitol_modifier = {
+	global_unrest = -2
+	stability_cost_modifier = -0.10
+	global_autonomy = -0.05
+}
+efficient_romanisation = {
+	culture_conversion_cost = -0.25
+	years_of_nationalism = -5
+	harsh_treatment_cost = -0.25
+	global_rebel_suppression_efficiency = 0.25
+}
+roman_civilization = {
+	stability_cost_modifier = -0.05
+	global_autonomy = -0.01
+	global_unrest = -2
+}
+broken_tribes = {
+	expand_administration_cost = -0.1
+	global_autonomy = -0.05
+}
+roman_law_modifier = {
+	administrative_efficiency = 0.05
+	adm_tech_cost_modifier = -0.05
+	yearly_corruption = -0.1
+}
+onwards_to_greatness = {
+	administrative_efficiency = 0.05
+	yearly_absolutism = 0.1
+	republican_tradition = 0.5
+	stability_cost_modifier = -0.15
+	land_morale = 0.1
+}
+roman_megapolis_modifier = {
+	local_gold_depletion_chance_modifier = -0.25
+	local_build_cost = -0.1
+}
+developed_sicily = {
+	local_build_cost = -0.1
+	local_monthly_devastation = -0.05
+	# agriculture size increase +50%
+	# agriculture district cost -20%
+}
+naval_logistics_modifier = {
+	global_ship_cost = -0.10
+	global_ship_repair = 0.1
+	global_ship_recruit_speed = -0.1
+	sailors_recovery_speed = 0.25
+	center_of_trade_upgrade_cost = 0.1
+}
+roads_network_modifier = {
+	envoy_travel_time = -0.05
+	movement_speed = 0.10
+	global_autonomy = -0.01
+}
+pax_romana_modifier = {
+	global_unrest = -5
+	global_autonomy = -0.02
+	center_of_trade_upgrade_cost = 0.20
+	global_trade_goods_size_modifier = 0.1
+	stability_cost_modifier = -0.1
+	global_monthly_devastation = -0.03
+}
+victory_over_etruria = {
+	army_tradition_decay = -0.02
+	drill_gain_modifier = 0.25
+	land_morale = 0.10
+}
+
+stoic_virtue = {
+    # militarism stuff (perflavour.104)
+    land_morale = 0.05
+    discipline = 0.01
+}
+
+epicurean_contentment = {
+    # diplo stuff (perflavour.104)
+    improve_relation_modifier = 0.1
+    global_unrest = -1
+}
+
+improved_administration = {
+    # perflavour.115.b
+    expand_administration_cost = -0.1
+	global_autonomy = -0.02
+}
+
+great_ambassador = {
+    # perflavour.116.b
+    improve_relation_modifier = 0.3
+}
+
+great_diplomat = {
+    # perflavour.116.c
+    diplomatic_reputation = 1
+    prestige = 0.5
+}
+
+reformed_army = {
+    # perflavour.117.b
+    land_morale = 0.1
+    land_maintenance_modifier = 0.1
+}
+
+great_officers = {
+    # perflavour.117.c
+    army_tradition = 0.5
+}
+
+military_advisor = {
+	country_military_power = 1
+	heir_chance = 0.01
+}
+
+diplomatic_advisor = {
+	country_diplomatic_power = 1
+	heir_chance = 0.01
+}
+
+administrator_advisor = {
+	country_admin_power = 1
+	heir_chance = 0.01
+}
+
+motivated_troops = {
+	land_morale = 0.05
+}
+
+hellenisation = {
+	global_unrest = -3
+	global_missionary_strength = 0.05
+	culture_conversion_cost = -0.25
+	missionaries = 1
+	stability_cost_modifier = 0.10
+	global_rebel_suppression_efficiency = 0.5
+	global_autonomy = -0.1
+	expand_administration_cost = -0.15
+	war_exhaustion = 0.03
+}
+integration = {
+	global_unrest = -5
+	culture_conversion_cost = 0.5
+	global_missionary_strength = 0.025
+	yearly_absolutism = -0.25
+	FC_NO_influence = 0.1
+}
+babylonian_legacy = {
+	global_unrest = -5
+	culture_conversion_cost = 1
+	tolerance_heathen = 2
+	religious_unity = 0.50
+	stability_cost_modifier = 0.1
+}
+hellenic_babylon = {
+	tolerance_own = 1
+	missionaries = 1
+	global_missionary_strength = 0.025
+}
+zoroastrian_sympathies = {
+	tolerance_heathen = 1
+	global_missionary_strength = -0.05
+	tolerance_of_heathens_capacity=1
+}
+
+babylonian_religion = {
+	tolerance_heathen = 1
+	global_missionary_strength = -0.05
+	tolerance_of_heathens_capacity=1
+}
+
+silk_road_development = {
+	global_trade_goods_size_modifier = 0.05
+}
+
+ptolemaioi_rule = {
+	tolerance_heathen = 2
+	tolerance_of_heathens_capacity = 4
+	tolerance_own = -3
+	global_missionary_strength = -0.05
+	religious_unity = 0.75
+	stability_cost_modifier = -0.1
+	yearly_absolutism = -0.25
+}
+
+hellenic_egypt = {
+	tolerance_own = 1
+	missionaries = 1
+	global_missionary_strength = 0.05
+	stability_cost_modifier = 0.15
+	reinforce_cost_modifier = -0.2
+}
+
+reliance_on_nobility = {
+	global_unrest = -5
+	yearly_absolutism = -0.3
+	stability_cost_modifier = -0.15
+	global_autonomy = 0.02
+	reinforce_cost_modifier = -0.1
+	defensiveness = 0.15
+	FC_NO_influence = 0.1
+}
+
+satrapy_network = {
+	global_unrest = -2
+	envoy_travel_time = -0.10
+	yearly_corruption = 1
+	FC_NO_influence = 0.05
+	years_of_nationalism = 20
+	# -0.05 state reach
+}
+
+reformed_satrapies = {
+	envoy_travel_time = -0.10
+	yearly_corruption = 0.5
+	global_autonomy = -0.02
+}
+
+benign_neglect = {
+    local_center_of_trade_upgrade_cost = 0.25
+	local_production_efficiency = 0.1
+	trade_goods_size_modifier = 0.1
+}
+
+satrap_manpower = {
+    reinforce_cost_modifier = -0.2
+	manpower_recovery_speed = 0.5
+}
+
+satrap_defense = {
+    defensiveness = 0.25
+	hostile_attrition = 0.5
+}
+
+satrap_supplies = {
+    land_morale = 0.1
+	land_attrition = -0.25
+}
+
+satrap_renovated = {
+    local_build_cost = -0.1
+	local_build_time = -0.1
+	local_production_efficiency = 0.15
+}
+
+satrap_investing = {
+    local_build_cost = 0.05
+	local_build_time = 0.05
+	local_production_efficiency = -0.1
+	local_unrest = 5
+}
+
+satrap_tyrant = {
+    local_unrest = 10
+	local_monthly_devastation = 0.03
+	local_gold_depletion_chance_modifier = -0.25
+	local_autonomy = -0.05
+	trade_goods_size_modifier = 0.15
+	local_build_time = -0.15
+}
+
+satraps_trade_pact = {
+    local_autonomy = 0.05
+	local_center_of_trade_upgrade_cost = 0.4
+	local_production_efficiency = 0.1
+	local_institution_spread = 0.3
+	local_monthly_devastation = -0.03
+}
+
+poor_logistics = {
+	land_attrition = 0.2
+	land_morale = -0.05
+}
+
+poor_offensive = {
+	siege_ability = -0.15
+}
+
+population_support = {
+	expand_administration_cost = -0.05
+	defensiveness = 0.1
+}
+
+population_hate_war = {
+	expand_administration_cost = 0.1
+	global_unrest = 2
+}
+
+popular_resistance = {
+	hostile_attrition = 1
+	defensiveness = 0.15
+	own_territory_dice_roll_bonus = 1
+}
+
+population_collaborates = {
+	defensiveness = -0.1
+	hostile_attrition = -0.5
+}
+
+desert_kings = {
+	local_autonomy = 0.05
+	local_gold_depletion_chance_modifier = 0.25
+	# reduces state reach
+	# increased tribal power growth
+	picture = tribes_settled_1
+}
+
+ally_privileges = {
+	local_autonomy = 0.1
+	local_missionary_strength = -0.1
+	local_religious_unity_contribution = -1
+	local_unrest = -10
+	local_gold_depletion_chance_modifier = 0.25
+	local_center_of_trade_upgrade_cost = 0.3
+	local_production_efficiency = 0.1
+	local_tolerance_of_heretics = 3
+}
+
+kolkhis_privileges = {
+	local_autonomy = 0.05
+	local_gold_depletion_chance_modifier = 0.25
+	local_unrest = -5
+	local_production_efficiency = 0.1
+	local_center_of_trade_upgrade_cost = 0.25
+	picture = MAPMODE_education_level_3
+}
+
+block_shipbuilding = {
+	local_ship_cost = 10000
+}
+
+epirote_help = {
+	defensiveness = 0.3
+	own_territory_dice_roll_bonus = 2
+	hostile_attrition = 2
+	reinforce_cost_modifier = -0.3
+	land_morale = 0.1
+}
+
+fortification_efforts = {
+	local_defensiveness = 0.5
+	local_hostile_movement_speed = -0.5
+	local_hostile_attrition = 1.5
+}
+
+privileged_cities = {
+	local_autonomy = 0.1
+	local_unrest = -10
+	local_gold_depletion_chance_modifier = 0.25
+	local_center_of_trade_upgrade_cost = 0.3
+	local_production_efficiency = 0.1
+	picture = MAPMODE_city_infrastructure_level_8
+}
+
+protect_the_republic = {
+	manpower_recovery_speed = 1
+	recover_army_morale_speed = 0.25
+	reinforce_speed = 0.25
+	ae_impact = -0.5
+	province_warscore_cost = -0.5
+	land_morale = 0.1
+	war_exhaustion = -0.05
+}
+
+battle_elephants = {
+	morale_damage = 0.1
+	shock_damage = 0.1
+	discipline = -0.02
+}
+
+krotonian_support = {
+	land_attrition = -0.1
+	siege_ability = 0.05
+}
+
+neapolitan_support = {
+	reinforce_cost_modifier = -0.03
+	land_morale = 0.05
+	manpower_recovery_speed = 0.1
+}
+
+rhegion_support = {
+	reinforce_cost_modifier = -0.03
+	land_morale = 0.03
+	siege_ability = 0.05
+}
+
+sybarite_support = {
+	reinforce_cost_modifier = -0.03
+	defensiveness = 0.1
+	morale_damage_received = -0.03
+}
+
+samnitic_resistance = {
+	movement_speed = -0.1
+	land_attrition = 0.15
+}
+
+samnitic_support = {
+	land_attrition = -0.15
+	siege_ability = 0.10
+}
+
+samnitic_privileges = {
+	local_autonomy = 0.1
+	local_unrest = -10
+	local_gold_depletion_chance_modifier = 0.25
+	local_culture_conversion_cost = 1
+}
+
+carthaginian_support = {
+	reinforce_cost_modifier = -0.1
+	war_exhaustion = -0.02
+	ship_durability = 0.02
+}
+
+syrakusean_support = {
+	reinforce_speed = 0.1
+	fire_damage = 0.15
+}
+
+developing_capital = {
+	local_build_cost = -0.15
+	local_build_time = -0.15
+}
+
+illyrian_forest_clans = {
+	local_hostile_movement_speed = -0.5
+	local_hostile_attrition = 2
+	local_defensiveness = 0.25
+	supply_limit_modifier = -0.6
+	local_build_cost = 0.15
+	local_build_time = 0.15
+}
+
+satraps_in_power = {
+	# corruption +0.05
+	local_gold_depletion_chance_modifier = -0.30
+	local_unrest = -4
+	local_defensiveness = 0.15
+	picture = estate_high_nobility
+}
+
+reformed_satraps_in_power = {
+	# corruption +0.02
+	local_gold_depletion_chance_modifier = -0.30
+	picture = estate_nobility
+}
+
+troubled_ce = {
+	# CE decrease in sys-api
+	envoy_travel_time = 0.2
+}
+
+nepotism_rampant = {
+	yearly_corruption = 2
+}
+
+corrupted_officers = {
+	land_morale = -0.05
+	discipline = -0.01
+	leader_land_fire = -1
+	leader_land_manuever = -1
+	leader_land_shock = -1
+	leader_siege = -1
+}
+
+rotted_defenses = {
+	defensiveness = -0.2
+}
+
+debased_currency = {
+	inflation_reduction = -0.5
+}
+
+smuggling_boom = {
+	trade_efficiency = -0.15
+	center_of_trade_upgrade_cost = -0.1
+}
+
+bought_verdicts = {
+	global_unrest = 5
+	stability_cost_modifier = 0.1
+}
+
+stolen_supplies = {
+	reinforce_cost_modifier = 0.2
+	reinforce_speed = -0.33
+	drill_gain_modifier = -0.5
+	drill_decay_modifier = 0.25
+	siege_ability = -0.1
+	land_attrition = 0.25
+	movement_speed = -0.1
+	land_morale = -0.1
+}
+
+aristocratic_dominance = {
+	FC_NO_influence = 0.1
+}
+
+ineffective_construction = {
+	build_cost = 0.1
+	build_time = 0.1
+}
+
+ineffective_administration = {
+	administrative_efficiency = -0.05
+}
+
+managing_troubles = {
+	all_power_cost = 0.05
+	free_policy = -2
+}
+
+army_in_decay = {
+	army_tradition = -2
+	yearly_army_professionalism = -0.05
+}
+
+broken_authority = {
+	yearly_absolutism = -1
+	legitimacy = -0.5
+	republican_tradition = -0.5
+	devotion = -0.5
+	meritocracy = -1
+}
+
+successful_diplomacy = {
+	diplomatic_reputation = 1
+	improve_relation_modifier = 0.15
+}
+
+needs_reforms = {
+}
+
+ruler_in_power = {
+    yearly_absolutism = 0.3
+	all_power_cost = -0.05
+	FC_BU_influence = 0.1
+	max_absolutism = 5
+}
+
+ruler_army_reforms = {
+    discipline = 0.02
+	yearly_army_professionalism = 0.02
+	military_tactics = 0.1
+	land_morale = 0.1
+}
+
+ruler_royal_courts = {
+    global_autonomy = -0.05
+	expand_administration_cost = -0.1
+	FC_BU_influence = 0.1
+	max_absolutism = 5
+}
+
+ruler_conflicted = {
+    all_power_cost = 0.1
+	legitimacy = -0.25
+	FC_BU_influence = -0.05
+}
+
+merchants_harassed = {
+    trade_efficiency = -0.25
+}
+
+church_harassed = {
+    legitimacy = -0.5
+	global_unrest = 4
+}
+
+agri_reforms = {
+    # agri skill 10%
+	# agri district cost -20%
+}
+
+industrial_reforms = {
+    production_efficiency = 0.1
+	# district costs -20%
+}
+
+coinage_reforms = {
+    # mining skill +25%
+	inflation_reduction = 0.05
+}
+
+infra_focus = {
+    build_cost = -0.1
+	build_time = -0.1
+}
+
+small_tax_boost = {
+    expand_administration_cost = -0.05
+}
+
+trade_focus = {
+	trade_efficiency = 0.15
+	center_of_trade_upgrade_cost = 0.3
+}
+
+demoralized_army = {
+	land_morale = -0.1
+}
+
+preparing_invasion = {
+	reinforce_cost_modifier = -0.15
+	defensiveness = 0.1
+}
+
+had_ruler_event = {}
+
+persian_capital = {
+	build_cost = -0.1
+	build_time = -0.1
+	local_center_of_trade_upgrade_cost = 0.1
+	local_gold_depletion_chance_modifier = -0.25
+	local_institution_spread = 0.5
+	# migration attraction
+}
+
+claims_cooldown = {}
+
+punic_emporiums = {
+	local_autonomy = -0.05
+	local_institution_spread = 0.3
+}
+
+local_terrain_specialists = {
+	local_autonomy = -0.05
+	local_unrest = -5
+	# -local CE cost
+}
+
+local_infra_investments = {
+	local_build_cost = -0.1
+}
+
+privileged_city = { # punic
+	local_build_cost = -0.05
+	local_production_efficiency = 0.15
+	local_autonomy = 0.1
+	picture = MAPMODE_city_infrastructure_level_8
+	# burgher power
+}
+
+light_privileges = {
+	local_autonomy = 0.02
+	local_production_efficiency = 0.05
+	local_center_of_trade_upgrade_cost = 0.05
+	picture = MAPMODE_city_infrastructure_level_8
+}
+
+military_wharf = {
+	local_defensiveness = 0.25
+	global_ship_cost = -0.05
+	ship_recruit_speed = -0.25
+	local_ship_repair = 0.25
+}
+
+loyal_tribes = {
+	local_unrest = -5
+	local_autonomy = -0.05
+}
+
+ibero_punism = {
+	local_culture_conversion_cost = -0.5
 	local_autonomy = -0.2
-	local_unrest = 15
-	local_missionary_strength = 0.05
-	local_defensiveness = 0.20
-	expand_administration_cost = 0.01
-	local_tolerance_heathen = -2
-	local_tolerance_heretic = -2
-	# local build cost -10%
-	# local industrial district cost = -10%
-	# +10% migration attraction
-	# tribal power reduction
+	local_gold_depletion_chance_modifier = 0.5
+	local_tolerance_of_heathens = 2
+}
+
+extraction_economy = {
+	trade_goods_size_modifier = 0.25
+}
+
+resource_based_carthage = {
+	trade_goods_size_modifier = 0.5
+}
+
+trade_based_carthage = {
+	production_efficiency = 0.1
+	local_center_of_trade_upgrade_cost = 0.3
+	local_build_time = -0.1
+}
+
+military_carthage = {
+	local_defensiveness = 0.4
+	local_hostile_attrition = 1
+	local_hostile_movement_speed = -0.25
+	global_ship_cost = -0.03
+	hostile_fleet_attrition = 5
+	army_tradition = 0.2
+	local_autonomy = -0.2
+}
+
+illiberi_port = {
+	local_build_cost = -0.1
+	local_center_of_trade_upgrade_cost = 0.25
+}
+
+ivory_hunt = {
+	# local exotics prod
+	# local game skill
+	picture = goodivory
+	trade_goods_size = 1
+}
+
+limited_ivory_hunt = {
+	# local game skill
+	picture = goodivory
+	trade_goods_size = 1
+}
+
+elephants_extinct = {
+}
+
+germanic_settlement = {
+	local_defensiveness = 0.25
+	local_gold_depletion_chance_modifier = -0.25
+	local_monthly_devastation = 0.05
+}
+
+slavic_settlement = {
+	local_defensiveness = 0.25
+	local_gold_depletion_chance_modifier = -0.25
+	local_monthly_devastation = 0.05
+}
+
+germanic_onslaught = {
+	movement_speed = 0.1
+	siege_ability = 0.15
+	reinforce_cost_modifier = -0.15
+	land_morale = 0.1
+	global_monthly_devastation = 0.05
+}
+
+migrating_settlers = {
+	stability_cost_modifier = -0.15
+	global_autonomy = -0.05
+	global_monthly_devastation = -0.05
+	global_trade_goods_size_modifier = 0.1
+	build_cost = -0.1
+	build_time = -0.25
+}
+
+slavic_onslaught = {
+	movement_speed = 0.1
+	siege_ability = 0.15
+	reinforce_cost_modifier = -0.15
+	land_morale = 0.1
+	global_monthly_devastation = 0.05
+}
+
+immortal_ruler = {
+	monarch_lifespan = 10000
+}
+agricultural_edict = {
+	# agri skill
+	# agri output
+	picture = "MAPMODE_farming_efficiency_7"
+	trade_goods_size = 1
+	local_autonomy = 0.05
+}
+
+mining_edict = {
+	# raw output
+	# mining skill
+	picture = "goodiron"
+	trade_goods_size = 1
+	local_autonomy = 0.05
+}
+
+fishing_edict = {
+	# fishery output
+	# fishery skill
+	picture = "herring_edict"
+	trade_goods_size = 1
+	local_autonomy = 0.05
+}
+
+forestry_edict = {
+	# timber output
+	# forestry skill
+	picture = "state_forest"
+	trade_goods_size = 1
+	local_autonomy = 0.05
+}
+
+metalworking_edict = {
+	# metalworking skill
+	picture = "urban_goods_steel"
+	trade_goods_size = 1
+	local_autonomy = 0.05
+}
+
+textile_edict = {
+	# weaving skill
+	picture = "urban_goods_luxury_cloth"
+	trade_goods_size = 1
+	local_autonomy = 0.05
+}
+
+luxury_edict = {
+	# fashion skill
+	picture = "urban_goods_silk"
+	trade_goods_size = 1
+	local_autonomy = 0.05
+}
+
+shipbuilding_edict = {
+	# ship skill
+	picture = "urban_goods_naval_supplies"
+	trade_goods_size = 1
+	local_autonomy = 0.05
+}
+
+rural_infra_corvee_edict = {
+	# reduced skill and reduced build cost
+	picture = "mapmode_new_rural_pop_7"
+	trade_goods_size = 1
+	local_autonomy = 0.05
+}
+
+urban_infra_corvee_edict = {
+	# reduced skill and reduced build cost
+	picture = "mapmode_new_urban_pop_10"
+	trade_goods_size = 1
+	local_autonomy = 0.05
+	# mapmode_new_urban_pop_8
+}
+
+trade_privileges_edict = {
+	# trade skill
+	picture = "services"
+	trade_goods_size = 1
+	local_autonomy = 0.05
+}
+
+land_reclamation = { # not sure
+	# reduced rural skill forever but more agri land
+}
+
+celtic_stronghold = {
+	local_defensiveness = 0.75
+	fort_level = 1
+	local_hostile_attrition = 2
+	local_hostile_movement_speed = -0.5
+	local_warscore_cost_modifier = 1000
+}
+
+second_bosporus = {
+	local_build_cost = -0.1
+	local_production_efficiency = 0.1
+	local_ship_repair = 0.25
+}
+defenders_of_bosporus = {
+	land_morale = 0.1
+	defensiveness = 0.15
+	land_attrition = -0.15
+}
+burghers_subdued = {
+	global_autonomy = -0.02
+	yearly_corruption = -0.25
+	stability_cost_modifier = -0.05
+}
+bosporan_capital = {
+	local_build_time = -0.15
+	local_center_of_trade_upgrade_cost = 0.25
+	local_institution_spread = 0.25
+}
+developed_chersonesus = {
+	global_trade_goods_size_modifier = 0.1
+	center_of_trade_upgrade_cost = 0.1
+	global_monthly_devastation = -0.02
+}
+bosporan_economic_boom = {
+	global_trade_goods_size_modifier = 0.15
+	production_efficiency = 0.15
+}
+bosporan_autocracy = {
+	legitimacy = 0.25
+	yearly_absolutism = 0.1
+	yearly_corruption = -0.25
+	global_autonomy = -0.02
+}
+nobility_subdued = {
+	global_autonomy = -0.02
+	yearly_corruption = -0.25
+	stability_cost_modifier = -0.05
+}
+taming_steppes = {
+	local_institution_spread = 0.5
+	local_autonomy = -0.05
+	local_culture_conversion_cost = -0.3
+	local_monthly_devastation = -0.03
+}
+steppe_integration = {
+	local_build_cost = -0.1
+	local_build_time = -0.1
+	local_autonomy = -0.05
+}
+bosporan_harbours = {
+	global_ship_cost = -0.25
+	global_ship_repair = 0.25
+	movement_speed_onto_off_boat_modifier = 0.25
+	trade_efficiency = 0.1
+	center_of_trade_upgrade_cost = 0.15
+}
+prospering_pontic_port = {
+	local_center_of_trade_upgrade_cost = 0.25
+	local_production_efficiency = 0.1
+	local_institution_spread = 0.5
+	local_monthly_devastation = -0.03
+	local_build_cost = -0.1
+	local_build_time = -0.1
+}
+prosperous_chersonesus = {
+	local_center_of_trade_upgrade_cost = 0.2
+	local_production_efficiency = 0.1
+	local_monthly_devastation = -0.03
+	local_build_cost = -0.05
+	local_build_time = -0.05
+}
+
+
+unlimited_deforestation = {
+	icon = lumber_bad
+	global_trade_goods_size_modifier = 0.05
+}
+
+removing_jungles = {
+	icon = lumber_bad
+	global_trade_goods_size_modifier = 0.05
+}
+
+preserving_forests = {
+	icon = lumber_good
+	global_trade_goods_size_modifier = 0.02
+}
+
+deforested_province = {
+	icon = lumber_bad
+}
+
+american_future = {
+	tolerance_heathen = 5
+	global_autonomy = 0.02
+	no_religion_penalty = yes
+}
+
+norse_shipbuilding = {
+	global_ship_cost = -0.25
+	global_ship_recruit_speed = -0.3
+}
+
+iranian_shipbuilding = {
+	global_ship_cost = -0.25
+	ship_durability = 0.05
+	naval_forcelimit_modifier = 0.5
+}
+
+war_dictator = {
+	reinforce_cost_modifier = -0.3
+	war_exhaustion = -0.02
+	army_tradition = 1
+	manpower_recovery_speed = 1
+	republican_tradition = -1
+	stability_cost_modifier = 0.2
+}
+
+slavic_capital = {
+	local_build_cost = -0.05
+	local_build_time = -0.1
+	local_center_of_trade_upgrade_cost = 0.1
+	local_gold_depletion_chance_modifier = -0.25
+	local_institution_spread = 0.5
+}
+
+walhaland_capital = {
+	local_build_cost = -0.05
+	local_build_time = -0.1
+	local_center_of_trade_upgrade_cost = 0.1
+	local_gold_depletion_chance_modifier = -0.25
+	local_institution_spread = 0.5
+}
+
+westarikisk_capital = {
+	local_build_cost = -0.05
+	local_build_time = -0.1
+	local_center_of_trade_upgrade_cost = 0.1
+	local_gold_depletion_chance_modifier = -0.25
+	local_institution_spread = 0.5
+}
+
+wintarland_capital = {
+	local_build_cost = -0.05
+	local_build_time = -0.1
+	local_center_of_trade_upgrade_cost = 0.1
+	local_gold_depletion_chance_modifier = -0.25
+	local_institution_spread = 0.5
+}
+
+trading_with_south = {
+	center_of_trade_upgrade_cost = 0.2
+	diplomatic_reputation = 1
+	improve_relation_modifier = 0.1
+}
+
+raiding_south = {
+	naval_forcelimit_modifier = 0.5
+	naval_forcelimit = 10
+	global_ship_cost = -0.1
+	landing_penalty = -1
+	sailors_recovery_speed = 0.3
+	diplomatic_reputation = -1
+}
+
+heirs_to_phoenicia = {
+	land_morale = 0.15
+	defensiveness = 0.25
+	reinforce_cost_modifier = -0.15
+	hostile_attrition = 1
+	own_territory_dice_roll_bonus = 1
+	republican_tradition = 1
+	prestige = 1
+	global_regiment_recruit_speed = -0.75
+}
+
+carthage_supported_phoenicia = {
+	land_morale = 0.1
+	defensiveness = 0.15
+	reinforce_cost_modifier = -0.1
+	reinforce_speed = 0.33
+	recover_army_morale_speed = 0.05
+}
+
+supporting_overlords_war = {
+	reinforce_cost_modifier = 0.1
+	country_military_power = -1
+	expand_administration_cost = 0.15
+}
+
+arados_war_support = {
+	expand_administration_cost = -0.05
+	reinforce_cost_modifier = -0.05
+	land_attrition = -0.05
+}
+
+tyre_war_support = {
+	expand_administration_cost = -0.05
+	reinforce_cost_modifier = -0.05
+	land_attrition = -0.05
+}
+
+seleucid_fleet_hosted = {
+	global_ship_cost = -0.25
+	global_ship_recruit_speed = -0.25
+	ship_durability = 0.025
+}
+
+maintaining_seleucid_fleet = {
+	global_ship_cost = 0.15
+	center_of_trade_upgrade_cost = -0.1
+}
+
+trade_monopoly_seized = {
+	center_of_trade_upgrade_cost = -0.2
+	trade_efficiency = -0.15
+}
+
+trade_monopoly_gained = {
+	center_of_trade_upgrade_cost = 0.1
+	trade_efficiency = 0.1
+}
+
+cd_publically_recognize_overlord = {
+}
+
+cd_organise_traditional_festivities = {
+}
+
+cd_send_gift_to_overlord = {
+}
+
+cd_shelter_dissidents = {
+}
+
+cd_harass_overlords_merchants = {
+}
+
+cd_send_envoys_to_carthage = {
+}
+
+cd_proclaim_heirs_to_phoenicia = {
+}
+
+cd_placate_phoenicians = {
+}
+
+cd_donate_to_phoenicians = {
+}
+
+cd_sponsor_phoenician_art = {
+}
+
+cd_sponsor_phoenician_temples = {
+}
+
+hegemon_of_the_west = {
+	trade_efficiency = 0.1
+	stability_cost_modifier = -0.05
+	global_unrest = -2
+	center_of_trade_upgrade_cost = 0.1
+}
+
+autocratic_hegemon_of_the_west = {
+	yearly_absolutism = 0.05
+	max_absolutism = 5
+	administrative_efficiency = 0.025
+	culture_conversion_cost = -0.2
+}
+
+iberian_prosperity = {
+	local_institution_spread = 0.5
+	local_build_time = -0.15
+	local_center_of_trade_upgrade_cost = 0.1
+}
+
+carthage_successful_trade = {
+	trade_efficiency = 0.1
+	center_of_trade_upgrade_cost = 0.15
+}
+
+developed_carthage = {
+	local_build_time = -0.1
+	local_build_cost = -0.1
+	local_monthly_devastation = -0.02
+}
+
+carthage_new_army = {
+	reinforce_cost_modifier = -0.1
+	reinforce_speed = 0.25
+	siege_ability = 0.1
+	yearly_army_professionalism = 0.001
+	army_tradition_decay = -0.01
+}
+
+shield_of_tanit = {
+	local_center_of_trade_upgrade_cost = 0.1
+	local_build_cost = -0.05
+	local_build_time = -0.05
+	local_ship_repair = 0.5
+}
+
+carthage_naval_network = {
+	global_ship_cost = -0.33
+	global_ship_repair = 0.25
+	navy_tradition = 1
+	movement_speed_onto_off_boat_modifier = 0.1
+	center_of_trade_upgrade_cost = 0.25
+	global_autonomy = -0.05
+}
+
+
+carthaginian_egypt = {
+	global_trade_goods_size_modifier = 0.05
+}
+
+hegemon_of_the_east = {
+	trade_efficiency = 0.1
+	stability_cost_modifier = -0.05
+	global_unrest = -2
+	center_of_trade_upgrade_cost = 0.1
+}
+
+autocratic_hegemon_of_the_east = {
+	yearly_absolutism = 0.05
+	max_absolutism = 5
+	administrative_efficiency = 0.025
+	culture_conversion_cost = -0.2
 }

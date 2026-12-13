@@ -11,7 +11,7 @@ mercantilism = 0.0
 primary_culture = iapyges
 
 religion = theravada
-technology_group = eastern
+technology_group = chinese
 capital = 139	# Sarajevo
 
 1000.1.1 = {

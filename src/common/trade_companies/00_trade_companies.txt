@@ -17,7 +17,7 @@ colonial_the_carribean = {
 	color = { 61 49 165 }
 	
 	provinces = {
-		481 494 495 496 497 498 499 500 501 502 2593 2594 2595 
+		481 494 495 496 497 498 499 500 501 502 2594 2595 
 	}
 	
 	# Specific
@@ -26,5 +26,21 @@ colonial_the_carribean = {
 	}
 	names = {
 		name = "TRADE_COMPANY_CARRIBEAN_Carribean_Trade_Company"
+	}
+}
+
+trade_company_atlantic = {
+	color = { 61 49 65 }
+	
+	provinces = {
+		2751 2049 368 367 1417 369 1250 
+	}
+	
+	# Specific
+	names = {
+		name = "TRADE_COMPANY_ATLANTIC_Root_GetName"
+	}
+	names = {
+		name = "TRADE_COMPANY_ATLANTIC_Atlantic_Trade_Company"
 	}
 }

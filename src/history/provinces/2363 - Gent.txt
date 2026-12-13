@@ -5,7 +5,7 @@ owner = FLA
 controller = FLA
 add_core = FLA
 
-capital = "Ghent"
+#capital = "Ghent"
 trade_goods = wool #cloth
 culture = belgae
 religion = theravada
@@ -30,6 +30,9 @@ set_key = { lhs = Infra_Harbourage value = 2 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 500.1.1 = {

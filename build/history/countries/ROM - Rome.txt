@@ -15,23 +15,26 @@ religion = orthodox
 technology_group = western
 capital = 2530
 #fixed_capital = 2530 # Roma
+change_national_focus = MIL
 
 historical_rival = MLO
 historical_rival = FIR
 historical_rival = EPI
+historical_rival = EPI2
 historical_rival = CEP
 historical_rival = GEN
 historical_rival = VEN
 historical_rival = PEA
 historical_rival = URB
+historical_rival = LCA
 
 historical_friend = PRO
-historical_friend = ATH
+#historical_friend = ATH
 
 1000.1.1 = {
 	add_country_modifier = { name = title_5 duration = -1 }
 	add_absolutism = -100
-	add_absolutism = 20
+	add_absolutism = 30
 }
 
 1356.11.22 = {
@@ -41,5 +44,11 @@ historical_friend = ATH
 		ADM = 5
 		DIP = 3
 		MIL = 6
+	}
+	set_country_flag = rome
+	add_army_professionalism = 0.1
+	add_army_tradition = 50
+	every_owned_province = {
+		add_local_autonomy = -20
 	}
 }

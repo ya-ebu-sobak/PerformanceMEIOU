@@ -4,7 +4,7 @@ owner = SDB
 controller = SDB
 add_core = SDB
 
-capital = "Khucan"
+#capital = "Khucan"
 trade_goods = wool
 culture = parthian
 religion = zoroastrian
@@ -15,6 +15,9 @@ base_manpower = 0
 
 discovered_by = steppestech
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = ottoman
 discovered_by = muslim
 

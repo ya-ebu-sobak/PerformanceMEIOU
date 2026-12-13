@@ -1,11 +1,11 @@
 # 88 - Artoys
 # arras, St Omer, Bethune
 
-owner = FLA
-controller = FLA
-add_core = FLA
+owner = HAI
+controller = HAI
+add_core = HAI
 
-capital = "Aro"
+#capital = "Aro"
 trade_goods = wheat #linen
 culture = belgae
 religion = theravada
@@ -29,6 +29,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 500.1.1 = {
@@ -40,17 +43,6 @@ discovered_by = muslim
 	}
 	set_province_flag = coal
 	set_province_flag = copper
-}
-1329.1.1 = {
-	owner = FLA
-	controller = FLA
-}
-1356.1.1 = {
-	add_core = FLA
-	add_core = FLA
-	add_core = FLA
-#	rename_capital = "Atrecht"
-#	change_province_name = "Artesi�"
 }
 #1361.11.21 = {
 #	owner = FLA
@@ -132,7 +124,7 @@ discovered_by = muslim
 #1566.8.10 = {
 #	controller = FLA
 #	culture = picard
-#	rename_capital = "Arras"
+#	rename_#capital = "Arras"
 #	change_province_name = "Artoys"
 #} # 'Beeldenstorm' also hits parts of Artois
 #1567.1.8 = {

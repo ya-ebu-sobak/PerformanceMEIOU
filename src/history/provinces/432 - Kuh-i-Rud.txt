@@ -4,7 +4,7 @@ owner = MIH
 controller = MIH
 add_core = MIH
 
-capital = "Qaen"
+#capital = "Qaen"
 trade_goods = palm_date
 culture = hyrcanian
 

@@ -1,10 +1,10 @@
 # 1268 - Doniji Kraji
 
-owner = CRO
-controller = CRO
-add_core = CRO
+owner = BOS
+controller = BOS
+add_core = BOS
 
-capital = "Banja Luka"
+#capital = "Banja Luka"
 trade_goods = lumber
 culture = iapyges
 
@@ -20,6 +20,9 @@ is_city = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -36,11 +39,7 @@ discovered_by = ottoman
 	set_key = { lhs = TN_River value = 110 }
 	set_key = { lhs = pop_level value = 3 }
 	set_province_flag = iron
-}
-1356.1.1 = {
-	owner = BOS
-	controller = BOS
-	add_core = BOS
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1394.1.1 = {
 #	owner = CRO

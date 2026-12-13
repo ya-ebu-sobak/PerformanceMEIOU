@@ -93,7 +93,23 @@ guiTypes = {
 			spacing = 1
 			scrollbartype = "standardlistbox_slider"
 			borderSize = { x = 0 y = 0 }
-		}		
+		}	
+		# windowType = {
+		# 	name = "superevent_window"
+		# 	backGround = ""
+		# 	size = { x = 547 y = 30 }
+		# 	moveable = 0
+		# 	fullScreen = no
+		# 	#scripted = yes
+
+		# 	iconType =
+		# 	{
+		# 		name ="superevent"
+		# 		spriteType = "superevent1"
+		# 		position = { x = 100 y = 100 }
+		# 		Orientation = "UPPER_LEFT"
+		# 	}
+		# }	
 	}
 	
 	### Listbox entry for events
@@ -125,4 +141,5 @@ guiTypes = {
 		name = "event_option_start"
 		position = { x = 13 y = 33 }
 	}
+
 }

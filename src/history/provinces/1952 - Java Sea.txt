@@ -1,7 +1,7 @@
 #Province: Java Sea
 #file name: 1952 - Java Sea
 # MEIOU-FB Indonesia mod
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian

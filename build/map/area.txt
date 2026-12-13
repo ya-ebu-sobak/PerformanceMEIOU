@@ -402,11 +402,11 @@ champagne_area = {
 }
 
 ardennes_area = {
-	3815 2331 5137 
+	3815 5137 
 }
 
 normandy_area = {
-	1386 2240 168 3374 2330 
+	2240 168 2330 
 }
 
 brittany_area = {
@@ -422,11 +422,11 @@ anjou_poitou_area = {
 }
 
 picardy_area = {
-	89 167 3375 
+	89 167 
 }
 
 artois_area = {
-	88 63 2307 2353 
+	88 2307 
 }
 
 ile_de_france_area = {
@@ -438,15 +438,15 @@ lorraine_area = {
 }
 
 bourgogne_area = {
-	191 192 2332 2365 5138 
+	191 192 5138 
 }
 
 franc_comte_area = {
-	193 2366 4228 5654 
+	193 2366 4228 #5654 
 }
 
 saintonge_area = {
-	172 2239 173 194 
+	172 2239 173  
 }
 
 guyenne_area = {
@@ -462,7 +462,7 @@ languedoc_area = {
 }
 
 provence_area = {
-	201 3377 3860 1512 202 
+	201 3377 3860 1512  
 }
 
 massif_central_area = {
@@ -470,7 +470,7 @@ massif_central_area = {
 }
 
 savoy_dauphine_area = {
-	2335 1382 204 205 5640 
+	2335 1382 204 205  
 }
 
 lyonnais_area = {
@@ -486,31 +486,31 @@ toulouse_area = {
 ########################################
 
 wallonia_area = {
-	91 93 1511 2364 
+	91 93 1511 
 }
 
 flanders_area = {
-	87 90 2363 
+	87 2363 
 }
 
 south_brabant_area = {
-	92 2360 2367 2451 
+	2360 
 }
 
 north_brabant_area = {
-	95 2449 2795 
+	95 2449 
 }
 
 holland_area = {
-	96 97 98 2370 
+	96 97 2370 
 }
 
 gelderland_area = {
-	99 1372 4004 
+	99 1372 
 }
 
 frisia_area = {
-	100 1371 2450 3863 
+	100 1371 3863 
 }
 
 ########################################
@@ -522,11 +522,11 @@ aragon_area = {
 }
 
 catalonia_area = {
-	1420 2369 197 212 2368 213 181 
+	2369 212 2368 213 181 
 }
 
 valencia_area = {
-	1284 220 2565 3366 1845 
+	1284 220 2565 
 }
 
 baleares_area = {
@@ -534,7 +534,7 @@ baleares_area = {
 }
 
 euskal_area = {
-	3370 210 2514 2550 1421  
+	210 2514 1421  
 }
 
 murcia_area = {
@@ -546,11 +546,11 @@ lower_guadalquivir_area = {
 }
 
 upper_guadalquivir_area = {
-	3358 225 3360 227 
+	225 227 
 }
 
 upper_andalucia_area = {
-	222 3359 223 226 2314 1407 
+	222 3359 223 226 1407 
 }
 
 castille_area = {
@@ -570,23 +570,23 @@ leon_area = {
 }
 
 extremadura_area = {
-	3865 182 2448 3356 218 3355 
+	3865 182 2448 3356 3355 
 }
 
 galicia_area = {
-	2454 3351 143 206 3350 
+	2454 3351 143 3350 
 }
 
 alentejo_area = {
-	3347 229 3348 1423 2309 3346 228 
+	3347 229 3348 1423 2309   
 }
 
 beieras_area = {
-	230 232 3349 1422 1508 231 2308 
+	230 3349 1422 1508 231 2308 
 }
 
 macaronesia_area = {
-	367 368 2751 366 
+	367 368 366 #2751
 }
 
 ########################################
@@ -594,15 +594,15 @@ macaronesia_area = {
 ########################################
 
 venetia_area = {
-	108 1858 107 112 1348 3382 110 
+	108 1858 107 112 1348 110 
 }
 
 friuli_area = {
-	111 1355 2452
+	111 1355 
 }
 
 padan_area = {
-	109 2372 1345 1346 3866 
+	109 2372 1345 1346  
 }
 
 lombardy_area = {
@@ -610,19 +610,19 @@ lombardy_area = {
 }
 
 piedmont_area = {
-	1376 103 1377 3703 68 5140 
+	 103 1377 68 5140 
 }
 
 tuscany_area = {
-	115 116 2563 1380 
+	116 1380 
 }
 
 siena_area = {
-	117 3698 3697 3868 
+	117 3698 3868 
 }
 
 liguria_area = {
-	102 1513 101 2564 
+	102 1513 101 115
 }
 
 corsica_sardinia_area = {
@@ -638,11 +638,11 @@ east_sicily_area = {
 }
 
 calabria_area = { # three provinces pending addition of Catanzaro
-	120 123 2534 
+	120 123 2534 3703 1376
 }
 
 naples_area = {
-	2562 2531 121 2532 
+	2562 2531 121 2532 3697
 }
 
 apulia_area = {
@@ -654,15 +654,15 @@ abruzzi_area = {
 }
 
 emilia_romagna_area = {
-	106 1378 113 114 3867 2453 
+	106 1378 113 3867 2453 
 }
 
 lazio_area = {
-	3869 2530 118 3699 1379 5641
+	3869 2530 118 1379 5641
 }
 
 marche_area = {
-	3702 105 1414 3700 3701 
+	3702 105 1414   
 }
 
 ########################################
@@ -686,7 +686,7 @@ connacht_area = {
 }
 
 isles_area = {
-	369 1250 1417 1514
+	369 1250 1417
 }
 
 highlands_area = {
@@ -694,11 +694,11 @@ highlands_area = {
 }
 
 lowlands_area = {
-	248 249 1416 3337 3719
+	248 1416 3337 3719
 }
 
 north_lowlands_area = {
-	250 251 3005 3336
+	250 3336
 }
 
 east_anglia_area = {
@@ -710,11 +710,11 @@ east_midlands_area = {
 }
 
 west_midlands_area = {
-	240 244 247 427 
+	240 244 247
 }
 
 northumbria_area = {
-	238 246 409 
+	246 409
 }
 
 home_counties_area = {
@@ -730,7 +730,7 @@ west_country_area = {
 }
 
 ########################################
-# Scandinavia# # #  # # ## #
+# Scandinavia# # # # # ## #
 ########################################
 
 denmark_area = {
@@ -786,7 +786,7 @@ subarctic_islands_area = {
 }
 
 ########################################
-# Germany# # #  # # # ## #
+# Germany# # # # # # ## #
 ########################################
 
 weser_area = {
@@ -846,7 +846,7 @@ northern_saxony_area = {
 }
 
 west_thuringia_area = {
-	71 3737 3741 3822  
+	71 3737 3741 3822 
 }
 
 central_thuringia_area = {
@@ -934,7 +934,7 @@ carinthia_area = {
 }
 
 switzerland_area = {
-	165 166 1254 1448 2611  
+	165 166 1254 1448 2611 
 }
 
 romandie_area = {
@@ -944,17 +944,16 @@ romandie_area = {
 ########################################
 # South Eastern Europe # # # ## #
 ########################################
-
 macedonia_area = {
 	3871 2387 147 155
 }
 
 north_macedonia_area = {
-	148 2137 2124 3779 1401 
+	148 2137 2124 1401 
 }
 
 albania_area = {
-	1424 2374 2373 3778 805 5142
+	1424 2373 3778 805 5142
 }
 
 thessalia_area = {
@@ -966,15 +965,15 @@ epirus_area = {
 }
 
 morea_area = {
-	1425 3873 145 3384 3874 
+	1425 145 3874 
 }
 
 thrace_area = {
-	3876 151 1402 2238 3877 2501
+	3876 151 1402 3877 2501
 }
 
 muntenia_area = {
-	3785 3786 3783 3784 2378 
+	3785 3786 3783 3784
 }
 
 west_muntenia_area = {
@@ -994,7 +993,7 @@ north_moldavia_area = {
 }
 
 basarabia_area = {
-	3794 160 1400 2626 
+	3794 160 1400  
 }
 
 north_bulgaria_area = {
@@ -1038,11 +1037,11 @@ south_serbia_area = {
 }
 
 west_serbia_area = {
-	1397 1392 1396 2237 
+	1397 1392 1396  
 }
 
 east_serbia_area = {
-	156 3774 3776 4532 
+	156 3776
 }
 
 north_serbia_area = {
@@ -1050,7 +1049,7 @@ north_serbia_area = {
 }
 
 bosnia_area = {
-	2392 139 2391 1268 1767 2389
+	139 2391 1268 1767 2389
 }
 
 croatia_area = {
@@ -1058,7 +1057,7 @@ croatia_area = {
 }
 
 east_adriatic_coast_area = {
-	2571 2388 136 137 138 
+	2571 2388 136 137
 }
 
 alfold_area = {
@@ -1078,7 +1077,7 @@ transdanubia_area = {
 }
 
 aegean_area = {
-	164 320 2572 1435 3875
+	164 320 1435
 }
 
 crete_area = {
@@ -1086,7 +1085,7 @@ crete_area = {
 }
 
 ########################################
-# Eastern Europe# # # #  ## #
+# Eastern Europe# # # # ## #
 ########################################
 
 estonia_ingria_area = {
@@ -1134,15 +1133,15 @@ red_ruthenia_area = {
 }
 
 podolia_volhynia_area = {
-	1429 1433 2838 3761
+	3761
 }
 
 polesie_area = {
-	2836 2837 2839 3764 
+	2836 3764 
 }
 
 black_ruthenia_area = {
-	283 1394 1395 3762 
+	283 1395 3762 
 }
 
 white_ruthenia_area = {
@@ -1162,19 +1161,19 @@ lithuania_area = {
 }
 
 west_dniepr_area = {
-	261 276 280 2848 4944 
+	261 280 4944 
 }
 
 east_dniepr_area = {
-	289 299 311 4943 
+	299 4943 
 }
 
 sloboda_ukraine_area = {
-	2545 1287 4110 4018 
+	2545 1287 4110 
 }
 
 azov_area = {
-	285 1298 302 286
+	285 1298 302 286 311
 }
 
 crimea_area = {
@@ -1182,11 +1181,19 @@ crimea_area = {
 }
 
 zaporizhia_area = {
-	300 4615 4942 
+	300 4615 4942 289
 }
 
 cherson_area = {
-	284 1431 2537 3760 4019 4021 
+	2537 4019 4021 1429 1394
+}
+
+western_scythia_area = {
+	284 3760 1433 2838
+}
+
+south_cherson_area = {
+	2837 1431 2839
 }
 
 gomel_area = {
@@ -1271,7 +1278,7 @@ briansk_area = {
 }
 
 majar_area = {
-	287 1304 303 4941 4114 1303
+	287 4941 2848 276
 }
 onega_area = {
 	3994 4017 3401
@@ -1282,15 +1289,15 @@ onega_area = {
 ########################################
 
 east_georgia_area = {
-	422 423 2576 3797 5075 5076 
+	422 423 2576 5075  
 }
 
 west_georgia_area = {
-	3799 1300 2549 3798 1301
+	3799 2549 1301
 }
 
 meskheti_area = {
-	 1449 3800 3802 4027 3801 
+	  3800 3802 3801 
 }
 
 shirvan_area = {
@@ -1302,7 +1309,7 @@ shemakha_area = {
 }
 
 west_circassia_area = {
-	3796 1302 999 3795 
+	3796 1302 999 3795 4018
 }
 
 east_circassia_area = {
@@ -1314,7 +1321,7 @@ west_armenia_area = {
 }
 
 east_armenia_area = {
-	2577 3806 1316 
+	2577 3806  
 }
 
 van_area = {
@@ -1326,15 +1333,15 @@ upper_armenia_area = {
 }
 
 derbant_area = {
-	425 2579 2656  1009 
+	425 2579 2656 1009 
 }
 
 ########################################
-# Anatolia, The Levant & Mesopotamia   #
+# Anatolia, The Levant & Mesopotamia #
 ########################################
 
 rum_area = {
-	2664 3883 1441 3882
+	2664 3883 1441 3882 327
 }
 
 sophene_area = { # Erzurum and Trebizond
@@ -1366,7 +1373,7 @@ trebizond_area = {
 }
 
 sinope_area = {
-	328 3881 1326 2574
+	328 3881 1326
 }
 
 manisa_area = {
@@ -1378,10 +1385,10 @@ karaman_area = {
 }
 
 teke_area = {
-	4060 325 3391 
+	325 3391
 }
 caria_area = {
-	4063 4064 1439
+	4064 3390
 }
 
 ankara_area = { # (Anatolia Eyalet except for Kastamonu and the future Aydin eyalet)
@@ -1389,19 +1396,19 @@ ankara_area = { # (Anatolia Eyalet except for Kastamonu and the future Aydin eya
 }
 
 iznik_area = {
-	316 1446 5081
+	316 1446
 }
 
 prusa_area = {
-	2553 2552 4067 3387 3386
+	2553 2552 4067 3386
 }
 
-aydin_area = {
-	1325 1438 3389 3390 4065 
+aydin_area = {	
+	#3390
 }
 
 aleppo_area = {
-	332 377 3886 1327 
+	332 377 3886 1327 2665
 }
 
 badia_area = {
@@ -1417,11 +1424,11 @@ dimashq_area = {
 }
 
 palestine_area = {
-	364 379 1331 2634 2635 
+	364 379 1331 2634 2635 1332
 }
 
 jordan_area = {
-	2575 2636 4540 4645 4646 
+	2636 4540 2575 #4645
 }
 
 cappadocia_area = {
@@ -1429,7 +1436,7 @@ cappadocia_area = {
 }
 
 cilicia_area = {
-	4059 327 1755 
+	4059 1755
 }
 
 cyprus_area = {
@@ -1437,7 +1444,7 @@ cyprus_area = {
 }
 
 kastamonu_area = {
-	1437 1447 2541 
+	1447 2541 
 }
 
 kutahya_area = {
@@ -1445,7 +1452,7 @@ kutahya_area = {
 }
 
 tairahan_area = {
-	2654 411 1329 3087 
+	2654 1329 3087
 }
 
 radhan_area = {
@@ -1461,7 +1468,7 @@ khuzestan_area = {
 }
 
 south_kurdistan_area = {
-	3825 412 2559 2724  
+	3825 412 2559 2724 
 }
 taurus_area = {
 	2542 326 
@@ -1495,7 +1502,7 @@ hejaz_area = {
 }
 
 tabuk_area = {
-	380 470 1332 2665 
+	380 470 
 }
 
 yemen_area = {
@@ -1599,7 +1606,7 @@ north_saharan_area = {
 }
 
 tafilalt_area = {
-	346 349 1535 1548 5104 
+	346 349 1535 1548 
 }
 
 sus_area = {
@@ -1619,7 +1626,7 @@ marrekesh_area = {
 }
 
 fez_area = {
-	343 336 2972 2941 4070 
+	343 336 2972 2941 4070 5104
 }
 
 elrif_area = {
@@ -2027,7 +2034,7 @@ west_niger_area = {
 }
 
 east_niger_area = {
-	1552 1561 2788 4986 4987  
+	1552 1561 2788 4986 4987 
 }
 
 niger_delta_area = {
@@ -2083,7 +2090,7 @@ south_darfur_area = {
 }
 
 western_sahara_area = {
-	1547 2504 1115 4115 1116 2923  
+	1547 2504 1115 4115 1116 2923 
 }
 
 azbin_area = {
@@ -2183,7 +2190,7 @@ baluchi_area = {
 }
 
 quetta_area = {
-	448 577 2715 3834 
+	448 577 3834 #2715
 }
 
 zahedan_area = {
@@ -2199,7 +2206,7 @@ tashkent_area = {
 }
 
 arys_area = {
-	3297 3847 3311 471 4955   
+	3297 3847 3311 471 4955 
 }
 
 kabulistan_area = {
@@ -2207,7 +2214,7 @@ kabulistan_area = {
 }
 
 sistan_area = {
-	452 3097 3094 3095 
+	452 3097 3095 #3094
 	# CA
 	4563 
 }
@@ -2233,11 +2240,11 @@ syrdarya_area = {
 }
 
 transcaspia_area = {
-	441 439 462 1083 
+	441 439
 }
 
 ahel_area = {
-	387 2220 3281 3657 
+	387 2220 3281 
 }
 
 merv_area = {
@@ -2257,11 +2264,11 @@ khorasan_area = {
 }
 
 luristan_area = {
-	413 2470 3080 
+	413 2470 
 }
 
 farsistan_area = {
-	3827 429 3836 3081 
+	429 3836 3081 3080
 }
 
 larestan_area = {
@@ -2317,7 +2324,7 @@ upper_sindh_area = {
 }
 
 lower_sindh_area = {
-	504 505 2716 5243 
+	504 505 2716 #5243 
 }
 
 cholistan_area = {
@@ -2361,7 +2368,7 @@ upper_doab_area = {		#Panipat
 }
 
 delhi_area = {		#Delhi
-	2163 3115 3123 3126 2705
+	2163 3115 3123 3126 2705 3094 5243
 }
 
 bikaner_area = {
@@ -2501,7 +2508,7 @@ purniah_area = {		#Purniah
 }
 
 muzzaffarpur_area = {		#Muzzaffarpur
-	3136 5340 5342 5343   
+	3136 5340 5342 5343 
 }
 
 baghalpur_area = { #Tirhut
@@ -2648,7 +2655,7 @@ indore_area = {
 # Indo-China #
 ########################################
 
-upper_burma_area = {
+upper_burma_area = { # for placeholders
 	3903 2429 584 2428 580 3217
 }
 
@@ -2789,7 +2796,7 @@ chonburi_area = {
 ########################################
 
 mindanao_area = {
-	652 2213 653 2586 4984 
+	652 2213 653 2586 4984 2751
 }
 
 visayas_area = {
@@ -2969,7 +2976,7 @@ ryukyu_area = {
 }
 
 ########################################
-# North Asia#  ## # # # # #
+# North Asia# ## # # # # #
 ########################################
 
 kamchatka_area = {
@@ -2993,7 +3000,7 @@ central_siberia_area = {
 }
 
 lower_ob_area = {
-	1072 4203 4209 4204 
+	1072 4203 4209 
 }
 
 upper_ob_area = {
@@ -3017,7 +3024,7 @@ kazakhstan_area = {
 }
 
 torghay_area = {
-	 475 1076 3304 3312 
+	475 1076 3304 3312 
 }
 
 yrtesh_area = {
@@ -3037,7 +3044,7 @@ ishim_area = {
 }
 
 ########################################
-# China#  #
+# China# #
 ########################################
 
 
@@ -3089,7 +3096,7 @@ fenshui_area = { 2476 2471 5478 5479 }
 south_shanxi_area = { 2467 2246 5480 5481 }
 
 luxinan_area = { 5385 5386 2491 }
-laizhou_bandao_area = { 2492 697 5378 5379  }
+laizhou_bandao_area = { 2492 697 5378 5379 }
 south_shandong_area = { 2148 5384 698 5387 }
 north_shandong_area = { 5388 5389 1041 699 }
 ju_area = { 5380 5381 5382 5383 }
@@ -3129,7 +3136,7 @@ north_hunan_area = { 686 5455 5460 5461 }
 east_hunan_area = { 670 683 5458 5459 }
 west_hunan_area = { 669 2250 5456 5457 }
 west_hubei_area = {	684 687 688 5462 5463 }
-east_hubei_area = { 1172 5464 5465 5466 5467 5468  }
+east_hubei_area = { 1172 5464 5465 5466 5467 5468 }
 
 hanzhong_area = { 2170 5488 5121 }
 shaanbei_area = { 2251 2254 5491 5493 5119 }
@@ -3145,7 +3152,7 @@ xishu_area = {	1337 2255 5450 5505 5506 }
 northeast_sichuan_area = {	665 2797 5449 5451 }
 southwest_sichuan_area = {	664 2510 2793 5446 5122 5123 }
 ba_area = { 685 1143 }
-buzhou_area = { 5124 5447 5448  }
+buzhou_area = { 5124 5447 5448 }
 guizhou_area = { 668 667 2085 1043 5444 5445 }
 
 west_guangxi_area = { 2078 2082 5442 5443 5125 }
@@ -3181,7 +3188,7 @@ lower_amur_area = {
 	1048 1050 1049 3249 1047 3250 
 }
 sakhalin_area = {
-	2301 2744  
+	2301 2744 
 }
 amgun_area = {
 	3252 3251 4033 
@@ -3326,7 +3333,7 @@ banda_oriental_area = {
 }
 
 guyana_area = {
-	747 746 1482 745 1490 744 
+	746 1482 745 1490 744 
 }
 
 upper_guyana_area = {
@@ -3342,11 +3349,11 @@ caqueta_area = {
 }
 
 venezuela_area = {
-	829 3503 3501 831 3500 
+	829 3503 3501 831 3500 2596
 }
 
 unare_area = {
-	741 3499 1481 5240 
+	741 3499 1481 
 }
 
 eastern_llanos = {
@@ -3354,7 +3361,7 @@ eastern_llanos = {
 }
 
 western_llanos = {
-	830 3502 1478 833 825 
+	830 3502 
 }
 
 bogota_area = {
@@ -3366,7 +3373,7 @@ popayan_area = {
 }
 
 coquivacoa_area = {
-	3505 827 3504 2165 826 
+	3505 827 3504 2165 826 491
 }
 
 ayavaca_area = {
@@ -3462,7 +3469,7 @@ connecticut_valley_area = {
 }
 
 hudson_valley_area = {
-	965 939 966 964 2197
+	965 966 964 2197
 }
 
 delaware_valley_area = {
@@ -3502,7 +3509,7 @@ carolinas_area = {
 }
 
 american_georgia_area = {
-	931 1453 3605 3604 3606 
+	931 1453 3605 3604 3606 481
 }
 
 western_georgia_area = {
@@ -3514,7 +3521,7 @@ appalachia_area = {
 }
 
 florida_area = {
-	3598 927 3597 3696 929 1456 
+	3598 927 3597 929 1456 
 }
 
 west_florida_area = {
@@ -3598,7 +3605,7 @@ west_texas_area = {
 }
 
 east_texas_area = {
-	1663 1419 893 3553 
+	1663 1419 893 
 }
 
 rio_grande_area = {
@@ -3606,7 +3613,7 @@ rio_grande_area = {
 }
 
 matagorda_area = {
-	1418 3552 892 3551 
+	3552 892 
 }
 
 california_area = {
@@ -3614,7 +3621,7 @@ california_area = {
 }
 
 arizona_area = {
-	886 1823 2161 2166 
+	1823 2161 2166 
 }
 
 new_mexico_area = {
@@ -3758,11 +3765,11 @@ mexico_area = {
 }
 
 guerrero_area = {
-	3527 3526 3525 854 3524 1470
+	3526 3525 854 1470
 }
 
 oaxaca_area = {
-	849 851 847 2205 
+	849 847 2205 
 }
 
 eastern_mexico_area = {
@@ -3770,15 +3777,15 @@ eastern_mexico_area = {
 }
 
 yucatan_area = {
-	846 2414 3512 3513 5273 
+	846 2414 5273 3514
 }
 
 mayapan_area = {
-	845 2415 5276 5522
+	845 2415
 }
 
 hocaba_area = {
-	3514 5274 5275 5521 
+
 }
 
 chiapas_area = {
@@ -3786,11 +3793,11 @@ chiapas_area = {
 }
 
 belize_area = {
-	843 2647 3511 3516 
+	843 2647 3511 
 }
 
 campeche_area = {
-	2411 2413 2648 3515 5277 
+	2411 2413 2648 5277 
 }
 
 tabasco_area = {
@@ -3798,7 +3805,7 @@ tabasco_area = {
 }
 
 guatemala_area = {
-	840 841 844 2208 3518 5518 
+	840 841 844 3518 5518 
 }
 
 honduras_area = {
@@ -3810,11 +3817,11 @@ copan_area = {
 }
 
 salvador_area = {
-	834 3510 5279 5280 
+	834 3510 5280 
 }
 
 pipil_area = {
-	2208 5281 5282 5515 5516 
+	5282 5515 5516 
 }
 
 nicaragua_area = {
@@ -3822,19 +3829,19 @@ nicaragua_area = {
 }
 
 panama_area = {
-	3507 835 836 
+	3507 835 836 3516 5240 939
 }
 
 cuba_area = {
-	484 2591 1540 485 3546 1539 486 
+	484 2591 1540 485 3546 3696 747 2592 1539 3513
 }
 
 huastec_area = {
-	3534 2402 3535 3536 848 
+	2402 3535 848 
 }
 
 hispaniola_area = {
-	1537 488 1536 490 489 1538 
+	1537 488 1536 490 489 1538 483 2593
 }
 
 tlaxcala_area = {
@@ -3842,7 +3849,7 @@ tlaxcala_area = {
 }
 
 greater_antilles_area = {
-	491 487 483 482 481 2592 
+	487 486 3551 3553 1418 
 }
 
 chontal_area = {
@@ -3850,15 +3857,15 @@ chontal_area = {
 }
 
 leeward_islands_area = {
-	492 493 2596 494 495 496 497 
+	492 494 495 496 497 
 }
 
 teotitlan_area = {
-	2204 2203 2645 850 3522
+	2204 2645 850 3522
 }
 
 windward_islands_area = {
-	498 499 500 2595 501 2594 2593 502 
+	498 499 500 2595 2594 502 
 }
 
 zapotec_area = {
@@ -3866,7 +3873,7 @@ zapotec_area = {
 }
 
 valhalla_area = {
-	5511 
+	5511 501 493
 }
 
 adventure_area = {

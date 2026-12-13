@@ -1,6 +1,6 @@
 # 486 - Karib
 
-capital = "Bayaquitiri"
+#capital = "Bayaquitiri"
 trade_goods = unknown
 culture = arawak
 religion = iocauna
@@ -18,9 +18,11 @@ native_hostileness = 3
 450.1.1 = {
     add_province_triggered_modifier = land2x
 	# Features
-	set_province_flag = TN_Harbour_Important
-	set_province_flag = TN_Natural_Minor
+	# set_province_flag = TN_Harbour_Important
+	# set_province_flag = TN_Natural_Minor
 	set_key = { lhs = pop_level value = 1.5 }
+	set_province_flag = coffee
+	set_province_flag = copper
 	#set_province_flag = tribals_control_province
 }
 #1492.10.24 = {
@@ -32,7 +34,7 @@ native_hostileness = 3
 #	culture = castillian
 #	religion = catholic
 #	citysize = 600
-#	capital = "Santiago de Cuba"
+#	#capital = "Santiago de Cuba"
 #	trade_goods = sugar
 #	set_province_flag = trade_good_set
 #} # Founded by Diego Velázquez

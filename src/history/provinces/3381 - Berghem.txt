@@ -1,10 +1,10 @@
 # 3381 - Brghem
 
-owner = VEN
-controller = VEN
-add_core = VEN
+owner = LAN
+controller = LAN
+add_core = LAN
 
-capital = "Brghem"
+#capital = "Brghem"
 trade_goods = wheat
 culture = rutuli
 
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -34,6 +37,7 @@ discovered_by = ottoman
 	set_province_flag = mined_goods
 	set_province_flag = iron
 	set_province_flag = cotton
+	set_key = { lhs = NM_Ratio value = 30.000 }
 }
 1356.1.1 = {
 	#add_claim = VER
@@ -73,7 +77,7 @@ discovered_by = ottoman
 #	owner = VEN
 #	controller = VEN
 #	add_core = VEN
-#	remove_core = HAB
+#	remove_core = LAN
 #	remove_core = VER
 #} # Transpadane Republic
 #1797.6.29 = {

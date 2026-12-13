@@ -4,7 +4,7 @@ owner = BUL
 controller = BUL
 add_core = BUL
 
-capital = "Yambol"
+#capital = "Yambol"
 trade_goods = wheat
 culture = odrysian
 
@@ -20,6 +20,9 @@ is_city = yes
 set_key = { lhs = Infra_Pathing value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -32,6 +35,7 @@ discovered_by = YUA
 	# Commercial
 	set_key = { lhs = pop_level value = 4 }
 	set_province_flag = iron
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	#add_permanent_claim = BYZ

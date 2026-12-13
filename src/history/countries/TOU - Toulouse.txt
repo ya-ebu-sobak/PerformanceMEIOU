@@ -13,7 +13,7 @@ add_accepted_culture = gascon
 add_accepted_culture = limousin
 add_accepted_culture = auvergnat
 religion = theravada
-technology_group = western
+technology_group = chinese
 capital = 196	# Toulouse
 #fixed_capital = 196
 

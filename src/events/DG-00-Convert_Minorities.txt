@@ -1067,1624 +1067,1624 @@ country_event = {
 }
 
 #Religion of the Realm - triggered by Prov_UI.436 for the player, by xxxxx for the AI 
-country_event = {
-	id = DG_Convert.301
-	title = DG_Convert.301.title
-	desc = DG_Convert.301.desc
-	picture = all_church_state
+# country_event = {
+# 	id = DG_Convert.301
+# 	title = DG_Convert.301.title
+# 	desc = DG_Convert.301.desc
+# 	picture = all_church_state
 
-	is_triggered_only = yes
+# 	is_triggered_only = yes
 
-	mean_time_to_happen = {
-		days = 1
-	}
+# 	mean_time_to_happen = {
+# 		days = 1
+# 	}
 
-	trigger = {
-		western_christian = yes
-		OR = {
-			ai = no  
-			AND = { is_force_converted = no NOT = { dominant_religion = ROOT } OR = { is_subject = no NOT = { overlord = { religion = ROOT } } } }
-		}
-	}
+# 	trigger = {
+# 		western_christian = yes
+# 		OR = {
+# 			ai = no  
+# 			AND = { is_force_converted = no NOT = { dominant_religion = ROOT } OR = { is_subject = no NOT = { overlord = { religion = ROOT } } } }
+# 		}
+# 	}
 	
-	option = {
-		name = "DG_Convert.301.opta"
-		trigger = {
-			western_christian = yes
-			NOT = { religion = catholic }
-			NOT = { religion = avignonist }
-			OR = { ai = no is_subject = no overlord = { religion = catholic } }
-		}
-		ai_chance = {
-			factor = 10
-			modifier = {
-				NOT = { dominant_religion = catholic }
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = silence_01
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = accept_01
-				factor = 2.0
-			}
-			modifier = {
-				has_country_flag = support_01
-				factor = 3.0
-			}
-			modifier = {
-				capital_scope = { religion = catholic }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 0 }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 2 }
-				factor = 2
-			}
-		}
-		if = {
-			limit = { religion = waldensian }
-			UnrestPerSize = { religion = 5 }
-			if = {
-				limit = { ai = no has_country_flag = DG_Catholic_Revival }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = DG_Religious_Compromise }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = lollard }
-			UnrestPerSize = { religion = 6 }
-			if = {
-				limit = { ai = no has_country_flag = support_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = hussite }
-			UnrestPerSize = { religion = 4 }
-			if = {
-				limit = { ai = no has_country_flag = support_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = protestant }
-			UnrestPerSize = { religion = 2 }
-			if = {
-				limit = { ai = no has_country_flag = support_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = reformed }
-			UnrestPerSize = { religion = 3 }
-			if = {
-				limit = { ai = no has_country_flag = support_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		change_religion = catholic
-		force_converted = yes
-		if = {
-			limit = { NOT = { is_religion_enabled = reformed } }
-			add_reform_desire = -0.0001
-		}
-		if = {
-			limit = { ai = no dominant_religion = catholic }
-			if = {
-				limit = { has_country_flag = DG_Catholic_Revival }
-				Stab_Add1 = yes
-				add_adm_power = -100
-			}
-			else = {
-				Stab_Subtract1 = yes
-				add_adm_power = -150
-			}
-		}
-		else_if = {
-			limit = { ai = no }
-			if = {
-				limit = { has_country_flag = DG_Catholic_Revival }
-				Stab_Subtract1 = yes
-				add_adm_power = -150
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -250
-			}
-		}
-		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Papist" }
-	}
-	option = {
-		name = "DG_Convert.301.optb"
-		trigger = {
-			always = no
-			western_christian = yes
-			NOT = { religion = avignonist }
-			NOT = { religion = waldensian }
-			is_religion_enabled = waldensian
-			OR = { ai = no is_subject = no overlord = { religion = waldensian } }
-		}
-		ai_chance = {
-			factor = 10
-			modifier = {
-				NOT = { dominant_religion = waldensian }
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = silence_05
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = accept_05
-				factor = 2.0
-			}
-			modifier = {
-				has_country_flag = support_05
-				factor = 3.0
-			}
-			modifier = {
-				capital_scope = { religion = waldensian }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 0 }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 2 }
-				factor = 2
-			}
-		}
-		if = {
-			limit = { religion = catholic }
-			UnrestPerSize = { religion = 1 }
-			if = {
-				limit = { ai = no has_country_flag = DG_Catholic_Revival }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = DG_Religious_Compromise }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			if = {
-				limit = { NOT = { is_religion_enabled = reformed } }
-				add_reform_desire = 0.0001
-			}
-		}
-		else_if = {
-			limit = { religion = lollard }
-			UnrestPerSize = { religion = 6 }
-			if = {
-				limit = { ai = no has_country_flag = support_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = hussite }
-			UnrestPerSize = { religion = 4 }
-			if = {
-				limit = { ai = no has_country_flag = support_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = protestant }
-			UnrestPerSize = { religion = 2 }
-			if = {
-				limit = { ai = no has_country_flag = support_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = reformed }
-			UnrestPerSize = { religion = 3 }
-			if = {
-				limit = { ai = no has_country_flag = support_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		change_religion = waldensian
-		force_converted = yes
-		if = {
-			limit = { ai = no dominant_religion = waldensian }
-			if = {
-				limit = { has_country_flag = support_05 }
-				Stab_Add1 = yes
-				add_adm_power = -75
-			}
-			else_if = {
-				limit = { has_country_flag = accept_05 }
-				Stab_Subtract1 = yes
-				add_adm_power = -100
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -150
-			}
-		}
-		else_if = {
-			limit = { ai = no }
-			if = {
-				limit = { has_country_flag = support_05 }
-				add_adm_power = -150
-			}
-			else_if = {
-				limit = { has_country_flag = accept_05 }
-				Stab_Subtract1 = yes
-				add_adm_power = -200
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -300
-			}
-		}
-		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Waldensian" }
-	}
-	option = {
-		name = "DG_Convert.301.optc"
-		trigger = {
-			western_christian = yes
-			NOT = { religion = avignonist }
-			NOT = { religion = lollard }
-			is_religion_enabled = lollard
-			OR = { ai = no is_subject = no overlord = { religion = lollard } }
-		}
-		ai_chance = {
-			factor = 10
-			modifier = {
-				NOT = { dominant_religion = lollard }
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = silence_06
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = accept_06
-				factor = 2.0
-			}
-			modifier = {
-				has_country_flag = support_06
-				factor = 3.0
-			}
-			modifier = {
-				capital_scope = { religion = lollard }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 0 }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 2 }
-				factor = 2
-			}
-		}
-		if = {
-			limit = { religion = catholic }
-			UnrestPerSize = { religion = 1 }
-			if = {
-				limit = { ai = no has_country_flag = DG_Catholic_Revival }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = DG_Religious_Compromise }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			if = {
-				limit = { NOT = { is_religion_enabled = reformed } }
-				add_reform_desire = 0.0001
-			}
-		}
-		else_if = {
-			limit = { religion = waldensian }
-			UnrestPerSize = { religion = 5 }
-			if = {
-				limit = { ai = no has_country_flag = support_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = hussite }
-			UnrestPerSize = { religion = 4 }
-			if = {
-				limit = { ai = no has_country_flag = support_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = protestant }
-			UnrestPerSize = { religion = 2 }
-			if = {
-				limit = { ai = no has_country_flag = support_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = reformed }
-			UnrestPerSize = { religion = 3 }
-			if = {
-				limit = { ai = no has_country_flag = support_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		change_religion = lollard
-		force_converted = yes
-		if = {
-			limit = { ai = no dominant_religion = lollard }
-			if = {
-				limit = { has_country_flag = support_06 }
-				Stab_Add1 = yes
-				add_adm_power = -75
-			}
-			else_if = {
-				limit = { has_country_flag = accept_06 }
-				Stab_Subtract1 = yes
-				add_adm_power = -100
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -150
-			}
-		}
-		else_if = {
-			limit = { ai = no }
-			if = {
-				limit = { has_country_flag = support_06 }
-				add_adm_power = -150
-			}
-			else_if = {
-				limit = { has_country_flag = accept_06 }
-				Stab_Subtract1 = yes
-				add_adm_power = -200
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -300
-			}
-		}
-		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Wycliffite" }
-	}
-	option = {
-		name = "DG_Convert.301.optd"
-		trigger = {
-			western_christian = yes
-			NOT = { religion = avignonist }
-			NOT = { religion = hussite }
-			is_religion_enabled = hussite
-			OR = { ai = no is_subject = no overlord = { religion = hussite } }
-		}
-		ai_chance = {
-			factor = 10
-			modifier = {
-				NOT = { dominant_religion = hussite }
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = silence_04
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = accept_04
-				factor = 2.0
-			}
-			modifier = {
-				has_country_flag = support_04
-				factor = 3.0
-			}
-			modifier = {
-				capital_scope = { religion = hussite }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 0 }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 2 }
-				factor = 2
-			}
-		}
-		if = {
-			limit = { religion = catholic }
-			UnrestPerSize = { religion = 1 }
-			if = {
-				limit = { ai = no has_country_flag = DG_Catholic_Revival }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = DG_Religious_Compromise }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			if = {
-				limit = { NOT = { is_religion_enabled = reformed } }
-				add_reform_desire = 0.0001
-			}
-		}
-		else_if = {
-			limit = { religion = waldensian }
-			UnrestPerSize = { religion = 5 }
-			if = {
-				limit = { ai = no has_country_flag = support_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = lollard }
-			UnrestPerSize = { religion = 6 }
-			if = {
-				limit = { ai = no has_country_flag = support_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = protestant }
-			UnrestPerSize = { religion = 2 }
-			if = {
-				limit = { ai = no has_country_flag = support_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = reformed }
-			UnrestPerSize = { religion = 3 }
-			if = {
-				limit = { ai = no has_country_flag = support_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		change_religion = hussite
-		force_converted = yes
-		if = {
-			limit = { ai = no dominant_religion = hussite }
-			if = {
-				limit = { has_country_flag = support_04 }
-				Stab_Add1 = yes
-				add_adm_power = -75
-			}
-			else_if = {
-				limit = { has_country_flag = accept_04 }
-				Stab_Subtract1 = yes
-				add_adm_power = -100
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -150
-			}
-		}
-		else_if = {
-			limit = { ai = no }
-			if = {
-				limit = { has_country_flag = support_04 }
-				add_adm_power = -150
-			}
-			else_if = {
-				limit = { has_country_flag = accept_04 }
-				Stab_Subtract1 = yes
-				add_adm_power = -200
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -300
-			}
-		}
-		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Hussite" }
-	}
-	option = {
-		name = "DG_Convert.301.opte"
-		trigger = {
-			western_christian = yes
-			NOT = { religion = avignonist }
-			NOT = { religion = protestant }
-			is_religion_enabled = protestant
-			OR = { ai = no is_subject = no overlord = { religion = protestant } }
-		}
-		ai_chance = {
-			factor = 10
-			modifier = {
-				NOT = { dominant_religion = protestant }
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = silence_02
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = accept_02
-				factor = 2.0
-			}
-			modifier = {
-				has_country_flag = support_02
-				factor = 3.0
-			}
-			modifier = {
-				capital_scope = { religion = protestant }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 0 }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 2 }
-				factor = 2
-			}
-		}
-		if = {
-			limit = { religion = catholic }
-			UnrestPerSize = { religion = 1 }
-			if = {
-				limit = { ai = no has_country_flag = DG_Catholic_Revival }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = DG_Religious_Compromise }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			if = {
-				limit = { NOT = { is_religion_enabled = reformed } }
-				add_reform_desire = 0.0001
-			}
-		}
-		else_if = {
-			limit = { religion = waldensian }
-			UnrestPerSize = { religion = 5 }
-			if = {
-				limit = { ai = no has_country_flag = support_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = lollard }
-			UnrestPerSize = { religion = 6 }
-			if = {
-				limit = { ai = no has_country_flag = support_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = hussite }
-			UnrestPerSize = { religion = 4 }
-			if = {
-				limit = { ai = no has_country_flag = support_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = reformed }
-			UnrestPerSize = { religion = 3 }
-			if = {
-				limit = { ai = no has_country_flag = support_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_03 }
-				if = {
-					limit = { dominant_religion = reformed }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		change_religion = protestant
-		force_converted = yes
-		if = {
-			limit = { ai = no dominant_religion = protestant }
-			if = {
-				limit = { has_country_flag = support_02 }
-				Stab_Add1 = yes
-				add_adm_power = -75
-			}
-			else_if = {
-				limit = { has_country_flag = accept_02 }
-				Stab_Subtract1 = yes
-				add_adm_power = -100
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -150
-			}
-		}
-		else_if = {
-			limit = { ai = no }
-			if = {
-				limit = { has_country_flag = support_02 }
-				add_adm_power = -150
-			}
-			else_if = {
-				limit = { has_country_flag = accept_02 }
-				Stab_Subtract1 = yes
-				add_adm_power = -200
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -300
-			}
-		}
-		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Lutheran" }
-	}
-	option = {
-		name = "DG_Convert.301.optf"
-		trigger = {
-			western_christian = yes
-			NOT = { religion = avignonist }
-			NOT = { religion = reformed }
-			is_religion_enabled = reformed
-			OR = { ai = no is_subject = no overlord = { religion = reformed } }
-		}
-		ai_chance = {
-			factor = 10
-			modifier = {
-				NOT = { dominant_religion = reformed }
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = silence_03
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = accept_03
-				factor = 2.0
-			}
-			modifier = {
-				has_country_flag = support_03
-				factor = 3.0
-			}
-			modifier = {
-				capital_scope = { religion = reformed }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 0 }
-				factor = 2
-			}
-			modifier = {
-				NOT = { stability = 2 }
-				factor = 2
-			}
-		}
-		if = {
-			limit = { religion = catholic }
-			UnrestPerSize = { religion = 1 }
-			if = {
-				limit = { ai = no has_country_flag = DG_Catholic_Revival }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = DG_Religious_Compromise }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			if = {
-				limit = { NOT = { is_religion_enabled = reformed } }
-				add_reform_desire = 0.0001
-			}
-		}
-		else_if = {
-			limit = { religion = waldensian }
-			UnrestPerSize = { religion = 5 }
-			if = {
-				limit = { ai = no has_country_flag = support_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = lollard }
-			UnrestPerSize = { religion = 6 }
-			if = {
-				limit = { ai = no has_country_flag = support_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = hussite }
-			UnrestPerSize = { religion = 4 }
-			if = {
-				limit = { ai = no has_country_flag = support_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = protestant }
-			UnrestPerSize = { religion = 2 }
-			if = {
-				limit = { ai = no has_country_flag = support_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		change_religion = reformed
-		force_converted = yes
-		if = {
-			limit = { ai = no dominant_religion = reformed }
-			if = {
-				limit = { has_country_flag = support_03 }
-				Stab_Add1 = yes
-				add_adm_power = -75
-			}
-			else_if = {
-				limit = { has_country_flag = accept_03 }
-				Stab_Subtract1 = yes
-				add_adm_power = -100
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -150
-			}
-		}
-		else_if = {
-			limit = { ai = no }
-			if = {
-				limit = { has_country_flag = support_03 }
-				add_adm_power = -150
-			}
-			else_if = {
-				limit = { has_country_flag = accept_03 }
-				Stab_Subtract1 = yes
-				add_adm_power = -200
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -300
-			}
-		}
-		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Calvinist" }
-	}
-	option = {
-		name = "DG_Convert.301.optf"
-		trigger = {
-			always = no #religion = avignonist
-		}
-		ai_chance = {
-			factor = 10
-			modifier = {
-				NOT = { dominant_religion = avignonist }
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = silence_07
-				factor = 0.0
-			}
-			modifier = {
-				has_country_flag = accept_07
-				factor = 2.0
-			}
-			modifier = {
-				has_country_flag = support_07
-				factor = 3.0
-			}
-		}
-		if = {
-			limit = { religion = catholic }
-			UnrestPerSize = { religion = 1 }
-			if = {
-				limit = { ai = no has_country_flag = DG_Catholic_Revival }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = DG_Religious_Compromise }
-				if = {
-					limit = { dominant_religion = catholic }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = waldensian }
-			UnrestPerSize = { religion = 5 }
-			if = {
-				limit = { ai = no has_country_flag = support_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_05 }
-				if = {
-					limit = { dominant_religion = waldensian }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = lollard }
-			UnrestPerSize = { religion = 6 }
-			if = {
-				limit = { ai = no has_country_flag = support_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_06 }
-				if = {
-					limit = { dominant_religion = lollard }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = hussite }
-			UnrestPerSize = { religion = 4 }
-			if = {
-				limit = { ai = no has_country_flag = support_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_04 }
-				if = {
-					limit = { dominant_religion = hussite }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		else_if = {
-			limit = { religion = protestant }
-			UnrestPerSize = { religion = 2 }
-			if = {
-				limit = { ai = no has_country_flag = support_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract4 = yes
-				}
-				else = {
-					Stab_Subtract2 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = accept_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract2 = yes
-				}
-				else = {
-					Stab_Subtract1 = yes
-				}
-			}
-			else_if = {
-				limit = { ai = no has_country_flag = silence_02 }
-				if = {
-					limit = { dominant_religion = protestant }
-					Stab_Subtract1 = yes
-				}
-			}
-		}
-		change_religion = avignonist
-		every_owned_province = {
-			if = {
-				limit = { religion = avignonist }
-				change_religion = catholic
-			}
-			hidden_effect = { MN_RlgChange = { from = 7 to = 1 } }
-		}
-		if = {
-			limit = { ai = no dominant_religion = reformed }
-			if = {
-				limit = { has_country_flag = support_03 }
-				Stab_Add1 = yes
-				add_adm_power = -75
-			}
-			else_if = {
-				limit = { has_country_flag = accept_03 }
-				Stab_Subtract1 = yes
-				add_adm_power = -100
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -150
-			}
-		}
-		else_if = {
-			limit = { ai = no }
-			if = {
-				limit = { has_country_flag = support_03 }
-				add_adm_power = -150
-			}
-			else_if = {
-				limit = { has_country_flag = accept_03 }
-				Stab_Subtract1 = yes
-				add_adm_power = -200
-			}
-			else = {
-				Stab_Subtract2 = yes
-				add_adm_power = -300
-			}
-		}
-	}
-	option = {
-		name = PTM_BACK
-		highlight = yes
-		country_event = { id = Prov_UI.436 }
-		ai_chance = { factor = 0 }
-	}
-	option = {
-		name = PTM_EXIT
-		highlight = yes
-		#if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went for not changing" }
-		ai_chance = {
-			factor = 200
-			modifier = {
-				NOT = { dominant_religion_plus = yes }
-				factor = 0.5
-			}
-		}
-	}
-}
+# 	option = {
+# 		name = "DG_Convert.301.opta"
+# 		trigger = {
+# 			western_christian = yes
+# 			NOT = { religion = catholic }
+# 			NOT = { religion = avignonist }
+# 			OR = { ai = no is_subject = no overlord = { religion = catholic } }
+# 		}
+# 		ai_chance = {
+# 			factor = 10
+# 			modifier = {
+# 				NOT = { dominant_religion = catholic }
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = silence_01
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = accept_01
+# 				factor = 2.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = support_01
+# 				factor = 3.0
+# 			}
+# 			modifier = {
+# 				capital_scope = { religion = catholic }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 0 }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 2 }
+# 				factor = 2
+# 			}
+# 		}
+# 		if = {
+# 			limit = { religion = waldensian }
+# 			UnrestPerSize = { religion = 5 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = DG_Catholic_Revival }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = DG_Religious_Compromise }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = lollard }
+# 			UnrestPerSize = { religion = 6 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = hussite }
+# 			UnrestPerSize = { religion = 4 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = protestant }
+# 			UnrestPerSize = { religion = 2 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = reformed }
+# 			UnrestPerSize = { religion = 3 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		change_religion = catholic
+# 		force_converted = yes
+# 		if = {
+# 			limit = { NOT = { is_religion_enabled = reformed } }
+# 			add_reform_desire = -0.0001
+# 		}
+# 		if = {
+# 			limit = { ai = no dominant_religion = catholic }
+# 			if = {
+# 				limit = { has_country_flag = DG_Catholic_Revival }
+# 				Stab_Add1 = yes
+# 				add_adm_power = -100
+# 			}
+# 			else = {
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -150
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { ai = no }
+# 			if = {
+# 				limit = { has_country_flag = DG_Catholic_Revival }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -150
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -250
+# 			}
+# 		}
+# 		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Papist" }
+# 	}
+# 	option = {
+# 		name = "DG_Convert.301.optb"
+# 		trigger = {
+# 			always = no
+# 			western_christian = yes
+# 			NOT = { religion = avignonist }
+# 			NOT = { religion = waldensian }
+# 			is_religion_enabled = waldensian
+# 			OR = { ai = no is_subject = no overlord = { religion = waldensian } }
+# 		}
+# 		ai_chance = {
+# 			factor = 10
+# 			modifier = {
+# 				NOT = { dominant_religion = waldensian }
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = silence_05
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = accept_05
+# 				factor = 2.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = support_05
+# 				factor = 3.0
+# 			}
+# 			modifier = {
+# 				capital_scope = { religion = waldensian }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 0 }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 2 }
+# 				factor = 2
+# 			}
+# 		}
+# 		if = {
+# 			limit = { religion = catholic }
+# 			UnrestPerSize = { religion = 1 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = DG_Catholic_Revival }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = DG_Religious_Compromise }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			if = {
+# 				limit = { NOT = { is_religion_enabled = reformed } }
+# 				add_reform_desire = 0.0001
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = lollard }
+# 			UnrestPerSize = { religion = 6 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = hussite }
+# 			UnrestPerSize = { religion = 4 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = protestant }
+# 			UnrestPerSize = { religion = 2 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = reformed }
+# 			UnrestPerSize = { religion = 3 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		change_religion = waldensian
+# 		force_converted = yes
+# 		if = {
+# 			limit = { ai = no dominant_religion = waldensian }
+# 			if = {
+# 				limit = { has_country_flag = support_05 }
+# 				Stab_Add1 = yes
+# 				add_adm_power = -75
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_05 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -100
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -150
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { ai = no }
+# 			if = {
+# 				limit = { has_country_flag = support_05 }
+# 				add_adm_power = -150
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_05 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -200
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -300
+# 			}
+# 		}
+# 		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Waldensian" }
+# 	}
+# 	option = {
+# 		name = "DG_Convert.301.optc"
+# 		trigger = {
+# 			western_christian = yes
+# 			NOT = { religion = avignonist }
+# 			NOT = { religion = lollard }
+# 			is_religion_enabled = lollard
+# 			OR = { ai = no is_subject = no overlord = { religion = lollard } }
+# 		}
+# 		ai_chance = {
+# 			factor = 10
+# 			modifier = {
+# 				NOT = { dominant_religion = lollard }
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = silence_06
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = accept_06
+# 				factor = 2.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = support_06
+# 				factor = 3.0
+# 			}
+# 			modifier = {
+# 				capital_scope = { religion = lollard }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 0 }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 2 }
+# 				factor = 2
+# 			}
+# 		}
+# 		if = {
+# 			limit = { religion = catholic }
+# 			UnrestPerSize = { religion = 1 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = DG_Catholic_Revival }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = DG_Religious_Compromise }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			if = {
+# 				limit = { NOT = { is_religion_enabled = reformed } }
+# 				add_reform_desire = 0.0001
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = waldensian }
+# 			UnrestPerSize = { religion = 5 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = hussite }
+# 			UnrestPerSize = { religion = 4 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = protestant }
+# 			UnrestPerSize = { religion = 2 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = reformed }
+# 			UnrestPerSize = { religion = 3 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		change_religion = lollard
+# 		force_converted = yes
+# 		if = {
+# 			limit = { ai = no dominant_religion = lollard }
+# 			if = {
+# 				limit = { has_country_flag = support_06 }
+# 				Stab_Add1 = yes
+# 				add_adm_power = -75
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_06 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -100
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -150
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { ai = no }
+# 			if = {
+# 				limit = { has_country_flag = support_06 }
+# 				add_adm_power = -150
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_06 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -200
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -300
+# 			}
+# 		}
+# 		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Wycliffite" }
+# 	}
+# 	option = {
+# 		name = "DG_Convert.301.optd"
+# 		trigger = {
+# 			western_christian = yes
+# 			NOT = { religion = avignonist }
+# 			NOT = { religion = hussite }
+# 			is_religion_enabled = hussite
+# 			OR = { ai = no is_subject = no overlord = { religion = hussite } }
+# 		}
+# 		ai_chance = {
+# 			factor = 10
+# 			modifier = {
+# 				NOT = { dominant_religion = hussite }
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = silence_04
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = accept_04
+# 				factor = 2.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = support_04
+# 				factor = 3.0
+# 			}
+# 			modifier = {
+# 				capital_scope = { religion = hussite }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 0 }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 2 }
+# 				factor = 2
+# 			}
+# 		}
+# 		if = {
+# 			limit = { religion = catholic }
+# 			UnrestPerSize = { religion = 1 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = DG_Catholic_Revival }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = DG_Religious_Compromise }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			if = {
+# 				limit = { NOT = { is_religion_enabled = reformed } }
+# 				add_reform_desire = 0.0001
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = waldensian }
+# 			UnrestPerSize = { religion = 5 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = lollard }
+# 			UnrestPerSize = { religion = 6 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = protestant }
+# 			UnrestPerSize = { religion = 2 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = reformed }
+# 			UnrestPerSize = { religion = 3 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		change_religion = hussite
+# 		force_converted = yes
+# 		if = {
+# 			limit = { ai = no dominant_religion = hussite }
+# 			if = {
+# 				limit = { has_country_flag = support_04 }
+# 				Stab_Add1 = yes
+# 				add_adm_power = -75
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_04 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -100
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -150
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { ai = no }
+# 			if = {
+# 				limit = { has_country_flag = support_04 }
+# 				add_adm_power = -150
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_04 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -200
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -300
+# 			}
+# 		}
+# 		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Hussite" }
+# 	}
+# 	option = {
+# 		name = "DG_Convert.301.opte"
+# 		trigger = {
+# 			western_christian = yes
+# 			NOT = { religion = avignonist }
+# 			NOT = { religion = protestant }
+# 			is_religion_enabled = protestant
+# 			OR = { ai = no is_subject = no overlord = { religion = protestant } }
+# 		}
+# 		ai_chance = {
+# 			factor = 10
+# 			modifier = {
+# 				NOT = { dominant_religion = protestant }
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = silence_02
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = accept_02
+# 				factor = 2.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = support_02
+# 				factor = 3.0
+# 			}
+# 			modifier = {
+# 				capital_scope = { religion = protestant }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 0 }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 2 }
+# 				factor = 2
+# 			}
+# 		}
+# 		if = {
+# 			limit = { religion = catholic }
+# 			UnrestPerSize = { religion = 1 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = DG_Catholic_Revival }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = DG_Religious_Compromise }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			if = {
+# 				limit = { NOT = { is_religion_enabled = reformed } }
+# 				add_reform_desire = 0.0001
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = waldensian }
+# 			UnrestPerSize = { religion = 5 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = lollard }
+# 			UnrestPerSize = { religion = 6 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = hussite }
+# 			UnrestPerSize = { religion = 4 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = reformed }
+# 			UnrestPerSize = { religion = 3 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_03 }
+# 				if = {
+# 					limit = { dominant_religion = reformed }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		change_religion = protestant
+# 		force_converted = yes
+# 		if = {
+# 			limit = { ai = no dominant_religion = protestant }
+# 			if = {
+# 				limit = { has_country_flag = support_02 }
+# 				Stab_Add1 = yes
+# 				add_adm_power = -75
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_02 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -100
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -150
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { ai = no }
+# 			if = {
+# 				limit = { has_country_flag = support_02 }
+# 				add_adm_power = -150
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_02 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -200
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -300
+# 			}
+# 		}
+# 		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Lutheran" }
+# 	}
+# 	option = {
+# 		name = "DG_Convert.301.optf"
+# 		trigger = {
+# 			western_christian = yes
+# 			NOT = { religion = avignonist }
+# 			NOT = { religion = reformed }
+# 			is_religion_enabled = reformed
+# 			OR = { ai = no is_subject = no overlord = { religion = reformed } }
+# 		}
+# 		ai_chance = {
+# 			factor = 10
+# 			modifier = {
+# 				NOT = { dominant_religion = reformed }
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = silence_03
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = accept_03
+# 				factor = 2.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = support_03
+# 				factor = 3.0
+# 			}
+# 			modifier = {
+# 				capital_scope = { religion = reformed }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 0 }
+# 				factor = 2
+# 			}
+# 			modifier = {
+# 				NOT = { stability = 2 }
+# 				factor = 2
+# 			}
+# 		}
+# 		if = {
+# 			limit = { religion = catholic }
+# 			UnrestPerSize = { religion = 1 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = DG_Catholic_Revival }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = DG_Religious_Compromise }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			if = {
+# 				limit = { NOT = { is_religion_enabled = reformed } }
+# 				add_reform_desire = 0.0001
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = waldensian }
+# 			UnrestPerSize = { religion = 5 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = lollard }
+# 			UnrestPerSize = { religion = 6 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = hussite }
+# 			UnrestPerSize = { religion = 4 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = protestant }
+# 			UnrestPerSize = { religion = 2 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		change_religion = reformed
+# 		force_converted = yes
+# 		if = {
+# 			limit = { ai = no dominant_religion = reformed }
+# 			if = {
+# 				limit = { has_country_flag = support_03 }
+# 				Stab_Add1 = yes
+# 				add_adm_power = -75
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_03 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -100
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -150
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { ai = no }
+# 			if = {
+# 				limit = { has_country_flag = support_03 }
+# 				add_adm_power = -150
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_03 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -200
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -300
+# 			}
+# 		}
+# 		if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went Calvinist" }
+# 	}
+# 	option = {
+# 		name = "DG_Convert.301.optf"
+# 		trigger = {
+# 			always = no #religion = avignonist
+# 		}
+# 		ai_chance = {
+# 			factor = 10
+# 			modifier = {
+# 				NOT = { dominant_religion = avignonist }
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = silence_07
+# 				factor = 0.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = accept_07
+# 				factor = 2.0
+# 			}
+# 			modifier = {
+# 				has_country_flag = support_07
+# 				factor = 3.0
+# 			}
+# 		}
+# 		if = {
+# 			limit = { religion = catholic }
+# 			UnrestPerSize = { religion = 1 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = DG_Catholic_Revival }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = DG_Religious_Compromise }
+# 				if = {
+# 					limit = { dominant_religion = catholic }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = waldensian }
+# 			UnrestPerSize = { religion = 5 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_05 }
+# 				if = {
+# 					limit = { dominant_religion = waldensian }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = lollard }
+# 			UnrestPerSize = { religion = 6 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_06 }
+# 				if = {
+# 					limit = { dominant_religion = lollard }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = hussite }
+# 			UnrestPerSize = { religion = 4 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_04 }
+# 				if = {
+# 					limit = { dominant_religion = hussite }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { religion = protestant }
+# 			UnrestPerSize = { religion = 2 }
+# 			if = {
+# 				limit = { ai = no has_country_flag = support_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract4 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract2 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = accept_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract2 = yes
+# 				}
+# 				else = {
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = { ai = no has_country_flag = silence_02 }
+# 				if = {
+# 					limit = { dominant_religion = protestant }
+# 					Stab_Subtract1 = yes
+# 				}
+# 			}
+# 		}
+# 		change_religion = avignonist
+# 		every_owned_province = {
+# 			if = {
+# 				limit = { religion = avignonist }
+# 				change_religion = catholic
+# 			}
+# 			hidden_effect = { MN_RlgChange = { from = 7 to = 1 } }
+# 		}
+# 		if = {
+# 			limit = { ai = no dominant_religion = reformed }
+# 			if = {
+# 				limit = { has_country_flag = support_03 }
+# 				Stab_Add1 = yes
+# 				add_adm_power = -75
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_03 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -100
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -150
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = { ai = no }
+# 			if = {
+# 				limit = { has_country_flag = support_03 }
+# 				add_adm_power = -150
+# 			}
+# 			else_if = {
+# 				limit = { has_country_flag = accept_03 }
+# 				Stab_Subtract1 = yes
+# 				add_adm_power = -200
+# 			}
+# 			else = {
+# 				Stab_Subtract2 = yes
+# 				add_adm_power = -300
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = PTM_BACK
+# 		highlight = yes
+# 		country_event = { id = Prov_UI.436 }
+# 		ai_chance = { factor = 0 }
+# 	}
+# 	option = {
+# 		name = PTM_EXIT
+# 		highlight = yes
+# 		#if = { limit = { ai = yes } log = "DG - Religion of the Realm:[GetYear]:[This.GetName]: as AI went for not changing" }
+# 		ai_chance = {
+# 			factor = 200
+# 			modifier = {
+# 				NOT = { dominant_religion_plus = yes }
+# 				factor = 0.5
+# 			}
+# 		}
+# 	}
+# }
 
 province_event = {
 	id = DG_Convert.901

@@ -1,9 +1,10 @@
 # 2307 - Guines
 
-owner = FLA
-controller = FLA
+owner = HAI
+controller = HAI
+add_core = HAI
 
-capital = "Boulonne"
+#capital = "Boulonne"
 trade_goods = fish
 culture = belgae
 religion = theravada
@@ -20,23 +21,15 @@ set_key = { lhs = Infra_Garrison value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 100.1.1 = {
     add_province_triggered_modifier = land3x
 	set_province_flag = alum
 	set_province_flag = no_mines
-}
-1329.1.1 = {
-	owner = FLA
-	controller = FLA
-}
-1356.1.1 = {
-	add_core = FLA
-	add_core = FLA
-	add_core = FLA
-	add_core = FLA
-	add_core = FLA
 }
 #1361.11.21 = {
 #	owner = FLA
@@ -106,7 +99,7 @@ discovered_by = muslim
 #	unrest = 0
 #} # The Union of Arras is formed
 #1610.1.1 = {
-#	capital = "Lille"
+#	#capital = "Lille"
 #} # Lille becomes more important than Arras
 #1630.1.1 = {
 #	fort_14th = no
@@ -137,7 +130,7 @@ discovered_by = muslim
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 45.960 }
 	set_key = { lhs = starting_urban_pop_1300 value = 0.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 45.960 }
+	set_key = { lhs = starting_rural_pop_1350 value = 160.960 }
 	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
 	set_key = { lhs = starting_rural_pop_1400 value = 31.597 }
 	set_key = { lhs = starting_urban_pop_1400 value = 0.000 }

@@ -4,7 +4,7 @@ owner = GHD
 controller = GHD
 add_core = GHD
 
-capital = "Tiaret"
+#capital = "Tiaret"
 trade_goods = olive
 culture = numidian
 religion = shiite
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 fort_14th = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = soudantech

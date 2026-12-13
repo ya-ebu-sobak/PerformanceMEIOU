@@ -1,6 +1,6 @@
 # 3538 - Coahuiltecan
 
-capital = "Coahuilteca"
+#capital = "Coahuilteca"
 trade_goods = unknown
 culture = coahuiltec
 religion = cocijo
@@ -33,7 +33,7 @@ discovered_by = mesoamerican
 #	culture = castillian
 #	religion = catholic
 #	set_province_flag = trade_good_set
-#	capital = "Ciudad Victoria"
+#	#capital = "Ciudad Victoria"
 #	trade_goods = maize
 #	#marketplace = yes
 #	#courthouse = yes

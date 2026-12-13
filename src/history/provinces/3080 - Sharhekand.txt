@@ -4,7 +4,7 @@ owner = MUZ
 controller = MUZ
 add_core = MUZ
 
-capital = "Shahr Kord"
+#capital = "Shahr Kord"
 trade_goods = wool
 culture = lullubi
 

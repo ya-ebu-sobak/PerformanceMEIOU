@@ -1,0 +1,2939 @@
+namespace = invader
+
+# country_event = {
+#     id = invader.1 # settlers
+#     title = invader.1.t
+#     desc = invader.1.d
+#     is_triggered_only = yes
+#     picture = italicgfx_romanization
+#     trigger = {
+#         has_country_flag = invader
+#         any_owned_province = {
+#             NOT = {
+#                 culture_group = ROOT
+#             }
+#             check_key = { lhs = pv_ce value = 30 }
+#         }
+#     }
+
+#     option = {
+#         trigger = {
+#             capital_scope = {
+#                 superregion = france_superregion
+#             }
+#             OR = {
+#                 culture = irminonic
+#                 culture = istvaeonic
+#                 culture = ingaevones
+#             }
+#         }
+#         name = invader.1.a
+#         hidden_effect = {
+#             random_list = {
+#                 40 = {
+#                     random_owned_province = {
+#                         limit = {
+#                             NOT = {
+#                                 culture_group = ROOT
+#                             }
+#                             check_key = { lhs = pv_ce value = 30 }
+#                         }
+#                         change_culture = irminonic
+#                         change_religion = ROOT
+#                         change_key = { lhs = NM_Total value = 25 }
+#                         change_key = { lhs = Class_Total value = 25 }
+#                         change_key = { lhs = NM_Wealth value = 50 }
+#                         add_province_modifier = {
+#                             name = germanic_settlement
+#                             duration = 18250
+#                         }
+#                         add_devastation = 30
+#                     }
+#                 }
+#                 25 = {
+#                     random_owned_province = {
+#                         limit = {
+#                             NOT = {
+#                                 culture_group = ROOT
+#                             }
+#                             check_key = { lhs = pv_ce value = 30 }
+#                         }
+#                         change_culture = istvaeonic
+#                         change_religion = ROOT
+#                         change_key = { lhs = NM_Total value = 25 }
+#                         change_key = { lhs = Class_Total value = 25 }
+#                         change_key = { lhs = NM_Wealth value = 50 }
+#                         add_province_modifier = {
+#                             name = germanic_settlement
+#                             duration = 18250
+#                         }
+#                         add_devastation = 30
+#                     }
+#                 }
+#                 25 = {
+#                     random_owned_province = {
+#                         limit = {
+#                             NOT = {
+#                                 culture_group = ROOT
+#                             }
+#                             check_key = { lhs = pv_ce value = 30 }
+#                         }
+#                         change_culture = ingaevones
+#                         change_religion = ROOT
+#                         change_key = { lhs = NM_Total value = 25 }
+#                         change_key = { lhs = Class_Total value = 25 }
+#                         change_key = { lhs = NM_Wealth value = 50 }
+#                         add_province_modifier = {
+#                             name = germanic_settlement
+#                             duration = 18250
+#                         }
+#                         add_devastation = 30
+#                     }
+#                 }
+#             }
+#         }
+#     }
+
+#     option = {
+#         trigger = {
+#             capital_scope = {
+#                 superregion = british_isles_superregion
+#             }
+#         }
+#         name = invader.1.b
+#         hidden_effect = {
+#             random_list = {
+#                 40 = {
+#                     random_owned_province = {
+#                         limit = {
+#                             NOT = {
+#                                 culture_group = ROOT
+#                             }
+#                             check_key = { lhs = pv_ce value = 30 }
+#                         }
+#                         change_culture = saxonic
+#                         change_religion = ROOT
+#                         change_key = { lhs = NM_Total value = 25 }
+#                         change_key = { lhs = Class_Total value = 25 }
+#                         change_key = { lhs = NM_Wealth value = 50 }
+#                         add_province_modifier = {
+#                             name = germanic_settlement
+#                             duration = 18250
+#                         }
+#                         add_devastation = 30
+#                     }
+#                 }
+#                 25 = {
+#                     random_owned_province = {
+#                         limit = {
+#                             NOT = {
+#                                 culture_group = ROOT
+#                             }
+#                             check_key = { lhs = pv_ce value = 30 }
+#                         }
+#                         change_culture = nordic
+#                         change_religion = ROOT
+#                         change_key = { lhs = NM_Total value = 25 }
+#                         change_key = { lhs = Class_Total value = 25 }
+#                         change_key = { lhs = NM_Wealth value = 50 }
+#                         add_province_modifier = {
+#                             name = germanic_settlement
+#                             duration = 18250
+#                         }
+#                         add_devastation = 30
+#                     }
+#                 }
+#                 25 = {
+#                     random_owned_province = {
+#                         limit = {
+#                             NOT = {
+#                                 culture_group = ROOT
+#                             }
+#                             check_key = { lhs = pv_ce value = 30 }
+#                         }
+#                         change_culture = ingaevones
+#                         change_religion = ROOT
+#                         change_key = { lhs = NM_Total value = 25 }
+#                         change_key = { lhs = Class_Total value = 25 }
+#                         change_key = { lhs = NM_Wealth value = 50 }
+#                         add_province_modifier = {
+#                             name = germanic_settlement
+#                             duration = 18250
+#                         }
+#                         add_devastation = 30
+#                     }
+#                 }
+#             }
+#         }
+#     }
+
+#     option = {
+#         trigger = {
+#             capital_scope = {
+#                 superregion = italy_superregion
+#             }
+#         }
+#         name = invader.1.c
+#         hidden_effect = {
+#             random_list = {
+#                 10 = {
+#                     random_owned_province = {
+#                         limit = {
+#                             NOT = {
+#                                 culture_group = ROOT
+#                             }
+#                             check_key = { lhs = pv_ce value = 30 }
+#                         }
+#                         change_culture = saxonic
+#                         change_religion = ROOT
+#                         change_key = { lhs = NM_Total value = 25 }
+#                         change_key = { lhs = Class_Total value = 25 }
+#                         change_key = { lhs = NM_Wealth value = 50 }
+#                         add_province_modifier = {
+#                             name = germanic_settlement
+#                             duration = 18250
+#                         }
+#                         add_devastation = 30
+#                     }
+#                 }
+#                 40 = {
+#                     random_owned_province = {
+#                         limit = {
+#                             NOT = {
+#                                 culture_group = ROOT
+#                             }
+#                             check_key = { lhs = pv_ce value = 30 }
+#                         }
+#                         change_culture = langobardic
+#                         change_religion = ROOT
+#                         change_key = { lhs = NM_Total value = 25 }
+#                         change_key = { lhs = Class_Total value = 25 }
+#                         change_key = { lhs = NM_Wealth value = 50 }
+#                         add_province_modifier = {
+#                             name = germanic_settlement
+#                             duration = 18250
+#                         }
+#                         add_devastation = 30
+#                     }
+#                 }
+#                 25 = {
+#                     random_owned_province = {
+#                         limit = {
+#                             NOT = {
+#                                 culture_group = ROOT
+#                             }
+#                             check_key = { lhs = pv_ce value = 30 }
+#                         }
+#                         change_culture = gotones
+#                         change_religion = ROOT
+#                         change_key = { lhs = NM_Total value = 25 }
+#                         change_key = { lhs = Class_Total value = 25 }
+#                         change_key = { lhs = NM_Wealth value = 50 }
+#                         add_province_modifier = {
+#                             name = germanic_settlement
+#                             duration = 18250
+#                         }
+#                         add_devastation = 30
+#                     }
+#                 }
+#                 25 = {
+#                     random_owned_province = {
+#                         limit = {
+#                             NOT = {
+#                                 culture_group = ROOT
+#                             }
+#                             check_key = { lhs = pv_ce value = 30 }
+#                         }
+#                         change_culture = irminonic
+#                         change_religion = ROOT
+#                         change_key = { lhs = NM_Total value = 25 }
+#                         change_key = { lhs = Class_Total value = 25 }
+#                         change_key = { lhs = NM_Wealth value = 50 }
+#                         add_province_modifier = {
+#                             name = germanic_settlement
+#                             duration = 18250
+#                         }
+#                         add_devastation = 30
+#                     }
+#                 }
+#             }
+#         }
+#     }
+
+#     option = {
+#         trigger = {
+#             NOT = {
+#                 capital_scope = {
+#                     superregion = france_superregion
+#                 }
+#             }
+#             NOT = {
+#                 capital_scope = {
+#                     superregion = british_isles_superregion
+#                 }
+#             }
+#             NOT = {
+#                 capital_scope = {
+#                     superregion = italy_superregion
+#                 }
+#             }
+#         }
+#         name = invader.1.d
+#         hidden_effect = {
+#             random_owned_province = {
+#                 limit = {
+#                     NOT = {
+#                         culture_group = ROOT
+#                     }
+#                     check_key = { lhs = pv_ce value = 30 }
+#                 }
+#                 change_culture = ROOT
+#                 change_religion = ROOT
+#                 change_key = { lhs = NM_Total value = 25 }
+#                 change_key = { lhs = Class_Total value = 25 }
+#                 change_key = { lhs = NM_Wealth value = 50 }
+#             }
+#         }
+#     }
+# }
+
+country_event = {
+    id = invader.1 # settlers - hidden selector and executor
+    title = invader.1.t
+    desc = invader.1.d
+    is_triggered_only = yes
+    hidden = yes
+    picture = italicgfx_romanization
+
+    trigger = {
+        has_country_modifier = invasion
+        any_owned_province = {
+            NOT = { culture_group = ROOT }
+            check_key = { lhs = pv_ce value = 30 }
+            OR = {
+                check_key = { lhs = NM_Total value = 0.001 }
+                superregion = italy_superregion
+            }
+        }
+    }
+
+    immediate = {
+        random_owned_province = {
+            limit = {
+                NOT = { culture_group = ROOT }
+                check_key = { lhs = pv_ce value = 30 }
+                OR = {
+                    check_key = { lhs = NM_Total value = 0.001 }
+                    superregion = italy_superregion
+                }
+            }
+
+            if = {
+                limit = {
+                    owner = {
+                        capital_scope = { superregion = france_superregion }
+                        OR = {
+                            culture = irminonic
+                            culture = istvaeonic
+                            culture = ingaevones
+                        }
+                    }
+                }
+
+                MN_StartUpProv = {
+                    rural0 = 0.30 urban0 = 0.75 notables0 = 0
+                    religion1 = 22 rural1 = 0.70 urban1 = 0.25 notables1 = 1
+                }
+                MN_PostStartUp = yes
+
+                if = {
+                    limit = { has_province_flag = settler_irminonic }
+                    change_culture = irminonic
+                    change_religion = owner
+                    change_key = { lhs = NM_Total value = 25 }
+                    change_key = { lhs = Class_Total value = 25 }
+                    change_key = { lhs = NM_Wealth value = 50 }
+                    add_devastation = 30
+                }
+                else_if = {
+                    limit = { has_province_flag = settler_istvaeonic }
+                    change_culture = istvaeonic
+                    change_religion = owner
+                    change_key = { lhs = NM_Total value = 25 }
+                    change_key = { lhs = Class_Total value = 25 }
+                    change_key = { lhs = NM_Wealth value = 50 }
+                    add_devastation = 30
+                }
+                else_if = {
+                    limit = { has_province_flag = settler_ingaevones }
+                    change_culture = ingaevones
+                    change_religion = owner
+                    change_key = { lhs = NM_Total value = 25 }
+                    change_key = { lhs = Class_Total value = 25 }
+                    change_key = { lhs = NM_Wealth value = 50 }
+                    add_devastation = 30
+                }
+                else = {
+                    random_list = {
+                        40 = {
+                            change_culture = irminonic
+                            change_religion = owner
+                            change_key = { lhs = NM_Total value = 25 }
+                            change_key = { lhs = Class_Total value = 25 }
+                            change_key = { lhs = NM_Wealth value = 50 }
+                            add_devastation = 30
+                            area = {
+                                set_province_flag = settler_irminonic
+                            }
+                        }
+                        25 = {
+                            change_culture = istvaeonic
+                            change_religion = owner
+                            change_key = { lhs = NM_Total value = 25 }
+                            change_key = { lhs = Class_Total value = 25 }
+                            change_key = { lhs = NM_Wealth value = 50 }
+                            add_devastation = 30
+                            area = {
+                                set_province_flag = settler_istvaeonic
+                            }
+                        }
+                        25 = {
+                            change_culture = ingaevones
+                            change_religion = owner
+                            change_key = { lhs = NM_Total value = 25 }
+                            change_key = { lhs = Class_Total value = 25 }
+                            change_key = { lhs = NM_Wealth value = 50 }
+                            add_devastation = 30
+                            area = {
+                                set_province_flag = settler_ingaevones
+                            }
+                        }
+                    }
+                }
+            }
+
+            if = {
+                limit = {
+                    owner = {
+                        capital_scope = { superregion = british_isles_superregion }
+                    }
+                }
+
+                MN_StartUpProv = {
+                    rural0 = 0.30 urban0 = 0.75 notables0 = 0
+                    religion1 = 22 rural1 = 0.70 urban1 = 0.25 notables1 = 1
+                }
+                MN_PostStartUp = yes
+
+                if = {
+                    limit = { has_province_flag = settler_nordic }
+                    change_culture = nordic
+                    change_religion = owner
+                    change_key = { lhs = NM_Total value = 25 }
+                    change_key = { lhs = Class_Total value = 25 }
+                    change_key = { lhs = NM_Wealth value = 50 }
+                    add_devastation = 30
+                }
+                else_if = {
+                    limit = { has_province_flag = settler_saxonic }
+                    change_culture = saxonic
+                    change_religion = owner
+                    change_key = { lhs = NM_Total value = 25 }
+                    change_key = { lhs = Class_Total value = 25 }
+                    change_key = { lhs = NM_Wealth value = 50 }
+                    add_devastation = 30
+                }
+                else_if = {
+                    limit = { has_province_flag = settler_ingaevones }
+                    change_culture = ingaevones
+                    change_religion = owner
+                    change_key = { lhs = NM_Total value = 25 }
+                    change_key = { lhs = Class_Total value = 25 }
+                    change_key = { lhs = NM_Wealth value = 50 }
+                    add_devastation = 30
+                }
+                else = {
+                    random_list = {
+                        40 = {
+                            change_culture = saxonic
+                            change_religion = owner
+                            change_key = { lhs = NM_Total value = 25 }
+                            change_key = { lhs = Class_Total value = 25 }
+                            change_key = { lhs = NM_Wealth value = 50 }
+                            add_devastation = 30
+                            area = {
+                                set_province_flag = settler_saxonic
+                            }
+                        }
+                        25 = {
+                            change_culture = nordic
+                            change_religion = owner
+                            change_key = { lhs = NM_Total value = 25 }
+                            change_key = { lhs = Class_Total value = 25 }
+                            change_key = { lhs = NM_Wealth value = 50 }
+                            add_devastation = 30
+                            area = {
+                                set_province_flag = settler_nordic
+                            }
+                        }
+                        25 = {
+                            change_culture = ingaevones
+                            change_religion = owner
+                            change_key = { lhs = NM_Total value = 25 }
+                            change_key = { lhs = Class_Total value = 25 }
+                            change_key = { lhs = NM_Wealth value = 50 }
+                            add_devastation = 30
+                            area = {
+                                set_province_flag = settler_ingaevones
+                            }
+                        }
+                    }
+                }
+            }
+
+            if = {
+                limit = {
+                    owner = {
+                        capital_scope = { superregion = italy_superregion }
+                    }
+                }
+
+                MN_StartUpProv = {
+                    rural0 = 0.30 urban0 = 0.75 notables0 = 0
+                    religion1 = 22 rural1 = 0.70 urban1 = 0.25 notables1 = 1
+                }
+                MN_PostStartUp = yes
+
+                if = {
+                    limit = { has_province_flag = settler_langobardic }
+                    change_culture = langobardic
+                    change_religion = owner
+                    change_key = { lhs = SF_Total value = 25 }
+                    change_key = { lhs = Class_Total value = 25 }
+                    change_key = { lhs = SF_Wealth value = 50 }
+                    add_devastation = 30
+                }
+                else_if = {
+                    limit = { has_province_flag = settler_gotones }
+                    change_culture = gotones
+                    change_religion = owner
+                    change_key = { lhs = SF_Total value = 25 }
+                    change_key = { lhs = Class_Total value = 25 }
+                    change_key = { lhs = SF_Wealth value = 50 }
+                    add_devastation = 30
+                }
+                else_if = {
+                    limit = { has_province_flag = settler_saxonic }
+                    change_culture = saxonic
+                    change_religion = owner
+                    change_key = { lhs = SF_Total value = 25 }
+                    change_key = { lhs = Class_Total value = 25 }
+                    change_key = { lhs = SF_Wealth value = 50 }
+                    add_devastation = 30
+                }
+                else_if = {
+                    limit = { has_province_flag = settler_irminonic }
+                    change_culture = irminonic
+                    change_religion = owner
+                    change_key = { lhs = SF_Total value = 25 }
+                    change_key = { lhs = Class_Total value = 25 }
+                    change_key = { lhs = SF_Wealth value = 50 }
+                    add_devastation = 30
+                }
+                else = {
+                    random_list = {
+                        10 = {
+                            change_culture = saxonic
+                            change_religion = owner
+                            change_key = { lhs = SF_Total value = 25 }
+                            change_key = { lhs = Class_Total value = 25 }
+                            change_key = { lhs = SF_Wealth value = 50 }
+                            add_devastation = 30
+                            area = {
+                                set_province_flag = settler_saxonic
+                            }
+                        }
+                        40 = {
+                            change_culture = langobardic
+                            change_religion = owner
+                            change_key = { lhs = SF_Total value = 25 }
+                            change_key = { lhs = Class_Total value = 25 }
+                            change_key = { lhs = SF_Wealth value = 50 }
+                            add_devastation = 30
+                            area = {
+                                set_province_flag = settler_langobardic
+                            }
+                        }
+                        25 = {
+                            change_culture = gotones
+                            change_religion = owner
+                            change_key = { lhs = SF_Total value = 25 }
+                            change_key = { lhs = Class_Total value = 25 }
+                            change_key = { lhs = SF_Wealth value = 50 }
+                            add_devastation = 30
+                            area = {
+                                set_province_flag = settler_gotones
+                            }
+                        }
+                        25 = {
+                            change_culture = irminonic
+                            change_religion = owner
+                            change_key = { lhs = SF_Total value = 25 }
+                            change_key = { lhs = Class_Total value = 25 }
+                            change_key = { lhs = SF_Wealth value = 50 }
+                            add_devastation = 30
+                            area = {
+                                set_province_flag = settler_irminonic
+                            }
+                        }
+                    }
+                }
+            }
+
+            if = {
+                limit = {
+                    owner = {
+                        NOT = { capital_scope = { superregion = france_superregion } }
+                        NOT = { capital_scope = { superregion = british_isles_superregion } }
+                        NOT = { capital_scope = { superregion = italy_superregion } }
+                    }
+                }
+
+                MN_StartUpProv = {
+                    rural0 = 0.30 urban0 = 0.75 notables0 = 0
+                    religion1 = 23 rural1 = 0.70 urban1 = 0.25 notables1 = 1
+                }
+                MN_PostStartUp = yes
+
+                change_culture = owner
+                change_religion = owner
+                change_key = { lhs = NM_Total value = 25 }
+                change_key = { lhs = Class_Total value = 25 }
+                change_key = { lhs = NM_Wealth value = 50 }
+            }
+
+            province_event = { id = invader.2 }
+        }
+    }
+
+    option = {
+        name = ok
+    }
+}
+
+province_event = {
+    id = invader.2 # germanic settlement - notification
+    title = invader.2.t
+    desc = invader.2.d
+    is_triggered_only = yes
+    picture = italicgfx_romanization
+    trigger = {
+        owner = { has_country_flag = invader }
+    }
+
+    option = {
+        name = invader.2.a
+        add_core = owner
+        add_nationalism = -50
+        if = {
+            limit = {
+                owner = {
+                    culture_group = germanic_group
+                }
+            }
+            add_province_modifier = {
+                name = germanic_settlement
+                duration = 18250
+            }
+        }
+        else_if = {
+            limit = {
+                owner = {
+                    culture_group = balto_slavic_group
+                }
+            }
+            add_province_modifier = {
+                name = slavic_settlement
+                duration = 18250
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.3 # germanic hordes
+    title = invader.3.t
+    desc = invader.3.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        has_country_flag = invader
+        tag = LUX
+        num_of_owned_provinces_with = {
+            superregion = france_superregion
+            value = 25
+        }
+    }
+
+    option = { # germanic tribes follow our banner and bolster our ranks
+        name = invader.3.a
+        add_country_modifier = {
+            name = germanic_onslaught
+            duration = 36850
+        }
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    check_key = { lhs = NM_Total value = 0.001 }
+                }
+                change_key = { lhs = NM_Total value = 25 }
+                change_key = { lhs = Class_Total value = 25 }
+                change_key = { lhs = NM_Wealth value = 50 }
+            }
+            every_owned_province = {
+                limit = {
+                    NOT = {
+                        religion = ROOT
+                    }
+                }
+                change_religion = ROOT
+            }
+        }
+    }
+
+    option = { # use them to settle our current lands instead
+        name = invader.3.b
+        add_country_modifier = {
+            name = migrating_settlers
+            duration = 36850
+        }
+        add_stability = 1
+        hidden_effect = {
+            every_owned_province = {
+                change_key = { lhs = SF_Total value = 25 }
+                change_key = { lhs = Class_Total value = 25 }
+                change_key = { lhs = SF_Wealth value = 50 }
+            }
+            every_owned_province = {
+                limit = {
+                    NOT = {
+                        religion = ROOT
+                    }
+                }
+                change_religion = ROOT
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.4 # the western rike
+    title = invader.4.t
+    desc = invader.4.d
+    is_triggered_only = yes
+    picture = asatru_kings
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        has_country_flag = invader
+        tag = LUX
+        num_of_owned_provinces_with = {
+            superregion = france_superregion
+            value = 30
+        }
+    }
+
+    option = { # proclaim Kuningadomaz Westarikis
+        name = invader.4.a
+        change_tag = WES
+        add_prestige = 50
+        add_legitimacy = 25
+        add_stability = 1
+        hidden_effect = {
+            every_province = {
+                limit = {
+                    superregion = france_superregion
+                    NOT = {
+                        owned_by = FRI
+                    }
+                }
+                add_claim = ROOT
+            }
+            every_country = {
+                country_event = {
+                    id = invader.11
+                    days = 30
+                }
+            }
+            country_event = {
+                id = ideagroups.9000
+            }
+            if = { # needs to happen before post-collapse
+                limit = {
+                    NOT = { is_year = 1381 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1825
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1381
+                    NOT = { is_year = 1382 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1460
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1382
+                    NOT = { is_year = 1383 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1095
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1383
+                    NOT = { is_year = 1384 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 730
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1384
+                    NOT = { is_year = 1385 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 365
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1385
+                }
+                country_event = {
+                    id = invader.15
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.5 # germanic hordes flood britain
+    title = invader.5.t
+    desc = invader.5.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = ENG
+        has_country_flag = invader
+        num_of_owned_provinces_with = {
+            superregion = british_isles_superregion
+            value = 12
+        }
+    }
+
+    option = { # germanic tribes follow our banner and bolster our ranks
+        name = invader.5.a
+        add_country_modifier = {
+            name = germanic_onslaught
+            duration = 36850
+        }
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    check_key = { lhs = NM_Total value = 0.001 }
+                }
+                change_key = { lhs = NM_Total value = 25 }
+                change_key = { lhs = Class_Total value = 25 }
+                change_key = { lhs = NM_Wealth value = 50 }
+            }
+            every_owned_province = {
+                limit = {
+                    NOT = {
+                        religion = ROOT
+                    }
+                }
+                change_religion = ROOT
+            }
+        }
+    }
+
+    option = { # use them to settle our current lands instead
+        name = invader.5.b
+        add_country_modifier = {
+            name = migrating_settlers
+            duration = 36850
+        }
+        add_stability = 1
+        hidden_effect = {
+            every_owned_province = {
+                change_key = { lhs = SF_Total value = 25 }
+                change_key = { lhs = Class_Total value = 25 }
+                change_key = { lhs = SF_Wealth value = 50 }
+            }
+            every_owned_province = {
+                limit = {
+                    NOT = {
+                        religion = ROOT
+                    }
+                }
+                change_religion = ROOT
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.6 # the wintarland
+    title = invader.6.t
+    desc = invader.6.d
+    is_triggered_only = yes
+    picture = asatru_kings
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        has_country_flag = invader
+        OR = {
+            tag = ENG
+            tag = NOR
+        }
+        num_of_owned_provinces_with = {
+            superregion = british_isles_superregion
+            value = 20
+        }
+    }
+
+    option = { # proclaim Konungriki Wintarlandis
+        name = invader.6.a
+        change_tag = WIN
+        add_prestige = 50
+        add_legitimacy = 25
+        add_stability = 1
+        hidden_effect = {
+            every_province = {
+                limit = {
+                    superregion = british_isles_superregion
+                    NOT = {
+                        owned_by = NOR
+                    }
+                }
+                add_claim = ROOT
+            }
+            every_country = {
+                country_event = {
+                    id = invader.12
+                    days = 30
+                }
+            }
+            country_event = {
+                id = ideagroups.9000
+            }
+            if = { # needs to happen before post-collapse
+                limit = {
+                    NOT = { is_year = 1381 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1825
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1381
+                    NOT = { is_year = 1382 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1460
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1382
+                    NOT = { is_year = 1383 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1095
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1383
+                    NOT = { is_year = 1384 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 730
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1384
+                    NOT = { is_year = 1385 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 365
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1385
+                }
+                country_event = {
+                    id = invader.15
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.7 # germanic hordes flood italia
+    title = invader.7.t
+    desc = invader.7.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        has_country_flag = invader
+        tag = LAN
+        num_of_owned_provinces_with = {
+            superregion = italy_superregion
+            value = 22
+        }
+    }
+
+    option = { # germanic tribes follow our banner and bolster our ranks
+        name = invader.7.a
+        add_country_modifier = {
+            name = germanic_onslaught
+            duration = 36850
+        }
+        hidden_effect = {
+            every_owned_province = {
+                # limit = {
+                #     check_key = { lhs = NM_Total value = 0.001 }
+                # }
+                change_key = { lhs = SF_Total value = 25 }
+                change_key = { lhs = Class_Total value = 25 }
+                change_key = { lhs = SF_Wealth value = 50 }
+            }
+            every_owned_province = {
+                limit = {
+                    NOT = {
+                        religion = ROOT
+                    }
+                }
+                change_religion = ROOT
+            }
+        }
+    }
+
+    option = { # use them to settle our current lands instead
+        name = invader.7.b
+        add_country_modifier = {
+            name = migrating_settlers
+            duration = 36850
+        }
+        add_stability = 1
+        hidden_effect = {
+            every_owned_province = {
+                change_key = { lhs = SF_Total value = 25 }
+                change_key = { lhs = Class_Total value = 25 }
+                change_key = { lhs = SF_Wealth value = 50 }
+            }
+            every_owned_province = {
+                limit = {
+                    NOT = {
+                        religion = ROOT
+                    }
+                }
+                change_religion = ROOT
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.8 # walhawaldis
+    title = invader.8.t
+    desc = invader.8.d
+    is_triggered_only = yes
+    picture = asatru_kings
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = LAN
+        has_country_flag = invader
+        num_of_owned_provinces_with = {
+            superregion = italy_superregion
+            value = 40
+        }
+    }
+
+    option = { # proclaim Konungriki Walhawaldis
+        name = invader.8.a
+        change_tag = WLH
+        add_prestige = 50
+        add_legitimacy = 25
+        add_stability = 1
+        hidden_effect = {
+            every_province = {
+                limit = {
+                    superregion = italy_superregion
+                }
+                add_claim = ROOT
+            }
+            every_country = {
+                country_event = {
+                    id = invader.13
+                    days = 30
+                }
+            }
+            country_event = {
+                id = ideagroups.9000
+            }
+            if = { # needs to happen before post-collapse
+                limit = {
+                    NOT = { is_year = 1381 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1825
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1381
+                    NOT = { is_year = 1382 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1460
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1382
+                    NOT = { is_year = 1383 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1095
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1383
+                    NOT = { is_year = 1384 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 730
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1384
+                    NOT = { is_year = 1385 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 365
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1385
+                }
+                country_event = {
+                    id = invader.15
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.9 # slavic savages flood illyria
+    title = invader.9.t
+    desc = invader.9.d
+    is_triggered_only = yes
+    picture = asatru_blot
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = SER
+        has_country_flag = invader
+        num_of_owned_provinces_with = {
+            superregion = balkan_superregion
+            value = 25
+        }
+    }
+
+    option = { # slavic tribes follow our banner and bolster our ranks
+        name = invader.9.a
+        add_country_modifier = {
+            name = slavic_onslaught
+            duration = 36850
+        }
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    check_key = { lhs = NM_Total value = 0.001 }
+                }
+                change_key = { lhs = NM_Total value = 25 }
+                change_key = { lhs = Class_Total value = 25 }
+                change_key = { lhs = NM_Wealth value = 50 }
+            }
+            every_owned_province = {
+                limit = {
+                    NOT = {
+                        religion = ROOT
+                    }
+                }
+                change_religion = ROOT
+            }
+        }
+    }
+
+    option = { # use them to settle our current lands instead
+        name = invader.9.b
+        add_country_modifier = {
+            name = migrating_settlers
+            duration = 36850
+        }
+        add_stability = 1
+        hidden_effect = {
+            every_owned_province = {
+                change_key = { lhs = SF_Total value = 25 }
+                change_key = { lhs = Class_Total value = 25 }
+                change_key = { lhs = SF_Wealth value = 50 }
+            }
+            every_owned_province = {
+                limit = {
+                    NOT = {
+                        religion = ROOT
+                    }
+                }
+                change_religion = ROOT
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.10 # slavic knyazhestvo
+    title = invader.10.t
+    desc = invader.10.d
+    is_triggered_only = yes
+    picture = asatru_kings
+    major = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = SER
+        has_country_flag = invader
+        num_of_owned_provinces_with = {
+            superregion = balkan_superregion
+            value = 35
+        }
+    }
+
+    option = { # proclaim slavic knyazhestvo
+        name = invader.10.a
+        change_tag = SLV
+        add_prestige = 50
+        add_legitimacy = 25
+        add_stability = 1
+        hidden_effect = {
+            every_province = {
+                limit = {
+                    superregion = balkan_superregion
+                }
+                add_claim = ROOT
+            }
+            every_country = {
+                country_event = {
+                    id = invader.14
+                    days = 30
+                }
+            }
+            country_event = {
+                id = ideagroups.9000
+            }
+            if = { # needs to happen before post-collapse
+                limit = {
+                    NOT = { is_year = 1381 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1825
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1381
+                    NOT = { is_year = 1382 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1460
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1382
+                    NOT = { is_year = 1383 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 1095
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1383
+                    NOT = { is_year = 1384 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 730
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1384
+                    NOT = { is_year = 1385 }
+                }
+                country_event = {
+                    id = invader.15
+                    days = 365
+                }
+            }
+            if = {
+                limit = {
+                    is_year = 1385
+                }
+                country_event = {
+                    id = invader.15
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.11 # germanic kingdom in gallia
+    title = invader.11.t
+    desc = invader.11.d
+    is_triggered_only = yes
+    picture = BORDER_TENSION_eventPicture
+
+    trigger = {
+        any_owned_province = {
+            OR = {
+                superregion = france_superregion
+                superregion = italy_superregion
+                superregion = iberia_superregion
+                superregion = british_isles_superregion
+            }
+        }
+        NOT = {
+            religion = vajrayana
+        }
+    }
+
+    option = {
+        name = invader.11.a
+        Stab_Subtract25Percent = yes
+    }
+}
+
+country_event = {
+    id = invader.12 # germanic kingdom in britain
+    title = invader.12.t
+    desc = invader.12.d
+    is_triggered_only = yes
+    picture = BORDER_TENSION_eventPicture
+
+    trigger = {
+        any_owned_province = {
+            OR = {
+                superregion = france_superregion
+                superregion = iberia_superregion
+                superregion = british_isles_superregion
+            }
+        }
+        NOT = {
+            religion = vajrayana
+        }
+    }
+
+    option = {
+        name = invader.12.a
+        Stab_Subtract25Percent = yes
+    }
+}
+
+country_event = {
+    id = invader.13 # germanic kingdom in italia
+    title = invader.13.t
+    desc = invader.13.d
+    is_triggered_only = yes
+    picture = BORDER_TENSION_eventPicture
+
+    trigger = {
+        any_owned_province = {
+            OR = {
+                superregion = france_superregion
+                superregion = iberia_superregion
+                superregion = italy_superregion
+                superregion = balkan_superregion
+            }
+        }
+        NOT = {
+            has_country_flag = invader
+            religion = vajrayana
+        }
+    }
+
+    option = {
+        name = invader.13.a
+        Stab_Subtract25Percent = yes
+    }
+}
+
+country_event = {
+    id = invader.14 # slavic kingdom arises
+    title = invader.14.t
+    desc = invader.14.d
+    is_triggered_only = yes
+    picture = BORDER_TENSION_eventPicture
+
+    trigger = {
+        any_owned_province = {
+            superregion = balkan_superregion
+        }
+        NOT = {
+            has_country_flag = invader
+            religion = vajrayana
+        }
+    }
+
+    option = {
+        name = invader.14.a
+        Stab_Subtract25Percent = yes
+    }
+}
+
+country_event = {
+    id = invader.15 # centralised kingdom?
+    title = invader.15.t
+    desc = invader.15.d
+    is_triggered_only = yes
+    picture = ECONOMY_eventPicture
+    major = yes
+
+    trigger = {
+        OR = {
+            tag = WES
+            tag = WIN
+            tag = WLH
+            tag = SLV
+        }
+        NOT = {
+            has_country_flag = invader_choice_centralise
+        }
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_country_flag = invader_choice_centralise
+            add_country_modifier = {
+                name = needs_reforms
+                duration = 10
+                hidden = yes
+            }
+        }
+    }
+
+
+    option = { # we need a heavily militarised governance system
+        name = invader.15.a
+        if = {
+            limit = {
+                government = tribal
+            }
+            Pol_ChangeGovMonarchy = { Succession=1 Assembly=1 } 
+            Rights_NOGov2Apply = yes
+            Rights_NOObl1Apply = yes
+            Rights_NOSer3Apply = yes
+            Rights_BUSer3Apply = yes
+            Privilege_NOServiceE0Apply = yes
+        }
+        else = {
+            Rights_NOSer2Apply = yes
+            Rights_BUSer2Apply = yes
+        }
+
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=TR Amount=-75 }
+
+        add_stability = -5
+        add_legitimacy = -50
+        custom_tooltip = "We will get military reforms"
+        custom_tooltip = easier_post_invasion
+        set_country_flag = militarised_invader
+        every_owned_province = {
+            Public_ChangePowBU = { type=value inp=10 }
+        }
+        hidden_effect = {
+            every_owned_province = {
+                Public_ChangePowTR = { type=value inp=-30 }
+                Public_ChangePowNO = { type=value inp=60 }
+            }
+        }
+        custom_tooltip = POP_BUPowProv_10
+        if = {
+            limit = {
+                ai = yes
+            }
+            random_list = {
+                60 = {
+                    Rights_BGCom8Apply = yes
+                    Rights_BGGov4Apply = yes
+                }
+                40 = {
+                }
+            }
+        }
+    }
+
+    option = { # we need to focus on state-building and economy
+        name = invader.15.b
+        if = {
+            limit = {
+                government = tribal
+            }
+            Pol_ChangeGovMonarchy = { Succession=1 Assembly=1 } 
+
+            Rights_NOGov3Apply = yes
+            Rights_NOObl2Apply = yes
+        }
+
+        Privilege_BUOffice1Apply = yes
+        Privilege_BUFarm1Apply = yes
+        Privilege_BUWages1Apply = yes
+        Privilege_BUStructure1Apply = yes
+        Rights_BUTax2Apply = yes
+
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=TR Amount=-75 }
+        every_owned_province = {
+            Public_ChangePowBU = { type=value inp=20 }
+        }
+        hidden_effect = {
+            every_owned_province = {
+                Public_ChangePowTR = { type=value inp=-30 }
+                Public_ChangePowNO = { type=value inp=40 }
+            }
+        }
+        custom_tooltip = POP_BUPowProv_20
+        custom_tooltip = "We will get some bureaucratic reforms"
+
+        add_stability = -5
+        add_legitimacy = -50
+
+        if = {
+            limit = {
+                ai = yes
+            }
+            random_list = {
+                60 = {
+                    Rights_BGCom8Apply = yes
+                    Rights_BGGov4Apply = yes
+                }
+                40 = {
+                }
+            }
+        }
+    }
+
+    option = { # we cant abandon our roots!
+        name = invader.15.c
+        add_stability = 1
+        add_legitimacy = 25
+        Public_ChangePowerbrokerLoyaltyTooltipProv = { Powerbroker=TR Amount=25 }
+    }
+
+}
+
+country_event = {
+    id = invader.16 # post invasion
+    title = invader.16.t
+    desc = invader.16.d
+    is_triggered_only = yes
+    picture = OVEREXTENSION_eventPicture
+    major = yes
+    #fire_only_once = yes
+
+    immediate = {
+        hidden_effect = {
+            set_country_flag = invader_had_collapse_event
+        }
+    }
+
+    trigger = {
+        NOT = {
+            has_country_flag = invader_had_collapse_event
+        }
+        has_country_flag = invader
+        NOT = {
+            has_country_modifier = invasion
+        }
+        NOT = {
+            is_year = 1410
+        }
+        # any_owned_province = {
+        #     NOT = {
+        #         check_key = { lhs = pv_ce value = 30 }
+        #     }
+        # }
+    }
+
+    option = { # we have to hold it
+        name = invader.16.a
+        trigger = {
+            num_of_owned_provinces_with = {
+                value = 4
+                NOT = {
+                    check_key = { lhs = pv_ce value = 30 }
+                }
+            }
+        }
+        highlight = yes
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    NOT = {
+                        culture_group = ROOT
+                    }
+                }
+                add_nationalism = 25
+            }
+        }
+        add_stability = -2
+        add_legitimacy = -15
+        add_adm_power = -100
+        add_dip_power = -50
+        add_mil_power = -100
+        random_owned_province = {
+            limit = {
+                NOT = {
+                    culture_group = owner
+                }
+            }
+            spawn_rebels = {
+                type = nationalist_rebels
+                size = 6
+            }
+        }
+        random_owned_province = {
+            limit = {
+                NOT = {
+                    culture_group = owner
+                }
+            }
+            spawn_rebels = {
+                type = nationalist_rebels
+                size = 6
+            }
+        }
+    }
+
+    option = { # we have to hold it!
+        name = invader.16.a
+        trigger = {
+            num_of_owned_provinces_with = {
+                value = 4
+                NOT = {
+                    check_key = { lhs = pv_ce value = 30 }
+                }
+            }
+        }
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    NOT = {
+                        culture_group = ROOT
+                    }
+                }
+                add_nationalism = 40
+            }
+        }
+        add_stability = -6
+        add_legitimacy = -30
+        add_adm_power = -250
+        add_dip_power = -100
+        add_mil_power = -250
+        random_owned_province = {
+            limit = {
+                NOT = {
+                    culture_group = owner
+                }
+            }
+            spawn_rebels = {
+                type = nationalist_rebels
+                size = 10
+            }
+        }
+        random_owned_province = {
+            limit = {
+                NOT = {
+                    culture_group = owner
+                }
+            }
+            spawn_rebels = {
+                type = nationalist_rebels
+                size = 10
+            }
+        }
+        random_owned_province = {
+            limit = {
+                NOT = {
+                    culture_group = owner
+                }
+            }
+            spawn_rebels = {
+                type = nationalist_rebels
+                size = 10
+            }
+        }
+        random_owned_province = {
+            limit = {
+                NOT = {
+                    culture_group = owner
+                }
+            }
+            spawn_rebels = {
+                type = nationalist_rebels
+                size = 10
+            }
+        }
+    }
+
+    option = { # leave the lands we cant reach in time
+        name = invader.16.b
+        custom_tooltip = lose_provs_30_ce
+        trigger = {
+            num_of_owned_provinces_with = {
+                value = 4
+                NOT = {
+                    check_key = { lhs = pv_ce value = 30 }
+                }
+            }
+        }
+        hidden_effect = {
+            every_owned_province = {
+                limit = {
+                    NOT = {
+                        check_key = { lhs = pv_ce value = 30 }
+                        culture_group = ROOT
+                    }
+                    any_core_country = {
+                        NOT = { tag = ROOT }
+                        culture = PREV
+                    }
+                }
+
+                save_event_target_as = province_to_cede
+                clear_global_event_target = cession_receiver
+
+                random_core_country = {
+                    limit = {
+                        NOT = { tag = ROOT }
+                        culture = PREV
+                    }
+                    save_global_event_target_as = cession_receiver
+                }
+                if = {
+                    limit = { has_global_event_target = cession_receiver }
+                    remove_core = ROOT
+                    add_claim = ROOT
+                    cede_province = event_target:cession_receiver
+                }
+
+                clear_global_event_target = cession_receiver
+                clear_event_target = province_to_cede
+            }
+            country_event = { id = invader.32 }
+        }
+        add_prestige = -50
+        every_subject_country = {
+            limit = {
+                liberty_desire = 10
+            }
+            ROOT = { free_vassal = PREV }
+        }
+    }
+    option = { # we managed our resources right so no collapse, yay
+        highlight = yes
+        name = invader.16.c
+        trigger = {
+            NOT = {
+                num_of_owned_provinces_with = {
+                    value = 4
+                    NOT = {
+                        check_key = { lhs = pv_ce value = 30 }
+                    }
+                }
+            }
+        }
+        add_stability = 1
+        add_legitimacy = 10
+        custom_tooltip = "Available when we don't have more than 4 provinces of foreign culture with less than 30% CE"
+    }
+}
+
+country_event = {
+    id = invader.32
+    title = "cession.2.t"
+    desc = "cession.2.d"
+    is_triggered_only = yes
+    hidden = yes
+
+    immediate = {
+        every_owned_province = {
+            limit = {
+                NOT = {
+                    check_key = { lhs = pv_ce value = 30 }
+                    culture_group = ROOT
+                }
+                any_core_country = {
+                    NOT = { tag = ROOT }
+                }
+            }
+
+            save_event_target_as = province_to_cede
+            clear_global_event_target = cession_receiver
+
+            random_core_country = {
+                limit = { NOT = { tag = ROOT } }
+                save_global_event_target_as = cession_receiver
+            }
+
+            if = {
+                limit = { has_global_event_target = cession_receiver }
+                remove_core = ROOT
+                add_claim = ROOT
+                cede_province = event_target:cession_receiver
+            }
+
+            clear_global_event_target = cession_receiver
+            clear_event_target = province_to_cede
+        }
+    }
+}
+
+country_event = {
+    id = invader.17 # turn off invasions
+    title = invader.17.t
+    desc = invader.17.d
+    is_triggered_only = yes
+    picture = asatru_kings
+    fire_only_once = yes
+
+    trigger = {
+        ai = no
+        NOT = {
+            is_year = 1358
+        }  
+    } 
+
+    option = { # keep it enabled
+        name = invader.17.a
+    }
+
+    option = { # disable it
+        name = invader.17.b
+        hidden_effect = {
+            every_country = {
+                limit = {
+                    ai = yes
+                }
+                remove_country_modifier = invasion
+                clr_country_flag = invader
+            }
+        }
+        set_global_flag = invaders_disabled
+    }
+}
+
+country_event = {
+    id = invader.18 # help ai to actually invade
+    title = invader.16.t
+    desc = invader.16.d
+    is_triggered_only = yes
+    picture = OVEREXTENSION_eventPicture
+
+    trigger = {
+        tag = ENG
+        is_at_war = no
+        has_country_modifier = invasion
+        ai = yes
+        any_country = {
+            is_neighbor_of = ROOT
+            NOT = {
+                army_size = ROOT
+                truce_with = ROOT
+                is_subject_of = ROOT
+                alliance_with = ROOT
+                tag = WLS
+            }
+        }
+    }
+
+    immediate = {
+        random_neighbor_country = {
+            limit = {
+                NOT = {
+                    army_size = ROOT
+                    truce_with = ROOT
+                    is_subject_of = ROOT
+                    alliance_with = ROOT
+                }
+            }
+            save_event_target_as = saxonic_target
+        }
+    }
+
+    option = {
+        name = ok
+        declare_war_with_cb = {
+            who = event_target:saxonic_target
+            casus_belli = cb_invader
+        }
+        ai_chance = {
+            factor = 75
+        }
+    }
+
+    option = {
+        name = ok
+        ai_chance = {
+            factor = 25
+        }
+    }
+
+}
+
+country_event = {
+    id = invader.19 # help ai to actually invade
+    title = invader.16.t
+    desc = invader.16.d
+    is_triggered_only = yes
+    picture = OVEREXTENSION_eventPicture
+
+    trigger = {
+        OR = {
+            tag = LUX
+            tag = WES
+        }
+        is_at_war = no
+        has_country_modifier = invasion
+        ai = yes
+        any_country = {
+            is_neighbor_of = ROOT
+            capital_scope = {
+                superregion = france_superregion
+            }
+            NOT = {
+                army_size = ROOT
+                truce_with = ROOT
+                is_subject_of = ROOT
+                alliance_with = ROOT
+            }
+        }
+    }
+
+    immediate = {
+        random_neighbor_country = {
+            limit = {
+                NOT = {
+                    army_size = ROOT
+                    truce_with = ROOT
+                    is_subject_of = ROOT
+                    alliance_with = ROOT
+                }
+                capital_scope = {
+                    superregion = france_superregion
+                }
+            }
+            save_event_target_as = marcomanni_target
+        }
+    }
+
+    option = {
+        name = ok
+        declare_war_with_cb = {
+            who = event_target:marcomanni_target
+            casus_belli = cb_invader
+        }
+        ai_chance = {
+            factor = 75
+        }
+    }
+
+    option = {
+        name = ok
+        ai_chance = {
+            factor = 25
+        }
+    }
+
+}
+
+country_event = {
+    id = invader.20 # help ai to actually invade
+    title = invader.16.t
+    desc = invader.16.d
+    is_triggered_only = yes
+    picture = OVEREXTENSION_eventPicture
+
+    trigger = {
+        tag = LAN
+        is_at_war = no
+        has_country_modifier = invasion
+        ai = yes
+        any_country = {
+            is_neighbor_of = ROOT
+            capital_scope = {
+                superregion = italy_superregion
+            }
+            NOT = {
+                #army_size = ROOT
+                truce_with = ROOT
+                is_subject_of = ROOT
+                alliance_with = ROOT
+            }
+        }
+    }
+
+    immediate = {
+        random_neighbor_country = {
+            limit = {
+                OR = {
+                    is_neighbor_of = ROOT
+                    NOT = {
+                        #army_size = ROOT
+                        truce_with = ROOT
+                        is_subject_of = ROOT
+                        alliance_with = ROOT
+                    }
+                    tag = VEN
+                }
+            }
+            save_event_target_as = langobard_target
+        }
+    }
+
+    option = {
+        name = ok
+        declare_war_with_cb = {
+            who = event_target:langobard_target
+            casus_belli = cb_invader
+        }
+        ai_chance = {
+            factor = 75
+        }
+    }
+
+    option = {
+        name = ok
+        ai_chance = {
+            factor = 25
+        }
+    }
+
+}
+
+country_event = {
+    id = invader.21 # help ai to actually invade
+    title = invader.16.t
+    desc = invader.16.d
+    is_triggered_only = yes
+    picture = OVEREXTENSION_eventPicture
+
+    trigger = {
+        tag = SER
+        is_at_war = no
+        has_country_modifier = invasion
+        ai = yes
+        any_country = {
+            is_neighbor_of = ROOT
+            NOT = {
+                army_size = ROOT
+                truce_with = ROOT
+                is_subject_of = ROOT
+                alliance_with = ROOT
+                tag = WAL
+            }
+        }
+    }
+
+    immediate = {
+        random_neighbor_country = {
+            limit = {
+                NOT = {
+                    army_size = ROOT
+                    truce_with = ROOT
+                    is_subject_of = ROOT
+                    alliance_with = ROOT
+                }
+            }
+            save_event_target_as = slavic_target
+        }
+    }
+
+    option = {
+        name = ok
+        declare_war_with_cb = {
+            who = event_target:slavic_target
+            casus_belli = cb_invader
+        }
+        ai_chance = {
+            factor = 75
+        }
+    }
+
+    option = {
+        name = ok
+        ai_chance = {
+            factor = 25
+        }
+    }
+
+}
+
+country_event = {
+    id = invader.22 # capital for westariki
+    title = invader.22.t
+    desc = invader.22.d
+    is_triggered_only = yes
+    picture = asatru_althing_chiefs
+    fire_only_once = yes
+
+    trigger = {
+        tag = WES
+        NOT = { has_country_modifier = invasion }
+        has_country_flag = invader_had_collapse_event
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_country_flag = chosen_capital
+        }
+    }
+
+    option = { # lutetia 183
+        name = invader.22.a
+        trigger = { owns = 111 }
+        set_capital = 111
+        goto = 111
+        111 = {
+            add_province_modifier = {
+                name = westarikisk_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # diviodun 192
+        name = invader.22.b
+        trigger = { owns = 192 }
+        set_capital = 192
+        goto = 192
+        192 = {
+            add_province_modifier = {
+                name = westarikisk_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # gesorborg 167
+        name = invader.22.c
+        trigger = { owns = 167 }
+        set_capital = 167
+        goto = 167
+        167 = {
+            add_province_modifier = {
+                name = westarikisk_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # julmagheim 178
+        name = invader.22.e
+        trigger = { owns = 178 }
+        set_capital = 178
+        goto = 178
+        178 = {
+            add_province_modifier = {
+                name = westarikisk_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # segusiborg 976
+        name = invader.22.f
+        trigger = { owns = 976 }
+        set_capital = 976
+        goto = 976
+        976 = {
+            add_province_modifier = {
+                name = westarikisk_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # massalheim 201
+        name = invader.22.g
+        trigger = { owns = 201 }
+        set_capital = 201
+        goto = 201
+        201 = {
+            add_province_modifier = {
+                name = westarikisk_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # burdigalheim 176
+        name = invader.22.h
+        trigger = { owns = 176 }
+        set_capital = 176
+        goto = 176
+        176 = {
+            add_province_modifier = {
+                name = westarikisk_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # dariorheim 170
+        name = invader.22.i
+        trigger = { owns = 170 }
+        set_capital = 170
+        goto = 170
+        170 = {
+            add_province_modifier = {
+                name = westarikisk_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # keep it where it is
+        name = invader.22.j
+        capital_scope = {
+            add_province_modifier = {
+                name = westarikisk_capital
+                duration = -1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.23 # capital for walhaland
+    title = invader.23.t
+    desc = invader.23.d
+    is_triggered_only = yes
+    picture = asatru_althing_chiefs
+    fire_only_once = yes
+
+    trigger = {
+        tag = WLH
+        NOT = { has_country_modifier = invasion }
+        has_country_flag = invader_had_collapse_event
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_country_flag = chosen_capital
+        }
+    }
+
+    option = { # 104 mailandorf
+        name = invader.23.a
+        trigger = { owns = 104 }
+        set_capital = 104
+        goto = 104
+        104 = {
+            add_province_modifier = {
+                name = walhaland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 101 ligurheim
+        name = invader.23.b
+        trigger = { owns = 101 }
+        set_capital = 101
+        goto = 101
+        101 = {
+            add_province_modifier = {
+                name = walhaland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 112 wenetland
+        name = invader.23.c
+        trigger = { owns = 112 }
+        set_capital = 112
+        goto = 112
+        112 = {
+            add_province_modifier = {
+                name = walhaland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 116 arretheim
+        name = invader.23.e
+        trigger = { owns = 116 }
+        set_capital = 116
+        goto = 116
+        116 = {
+            add_province_modifier = {
+                name = walhaland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 2530 rom
+        name = invader.23.f
+        trigger = { owns = 2530 }
+        set_capital = 2530
+        goto = 2530
+        2530 = {
+            add_province_modifier = {
+                name = walhaland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 2531 neapel
+        name = invader.23.g
+        trigger = { owns = 2531 }
+        set_capital = 2531
+        goto = 2531
+        2531 = {
+            add_province_modifier = {
+                name = walhaland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # keep where it is
+        name = invader.23.h
+        capital_scope = {
+            add_province_modifier = {
+                name = walhaland_capital
+                duration = -1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.24 # capital for slavs
+    title = invader.24.t
+    desc = invader.24.d
+    is_triggered_only = yes
+    picture = asatru_althing_chiefs
+    fire_only_once = yes
+
+    trigger = {
+        tag = SLV
+        NOT = { has_country_modifier = invasion }
+        has_country_flag = invader_had_collapse_event
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_country_flag = chosen_capital
+        }
+    }
+
+    option = { # 2612
+        name = invader.24.a
+        trigger = { owns = 2612 }
+        set_capital = 2612
+        goto = 2612
+        2612 = {
+            add_province_modifier = {
+                name = slavic_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 137
+        name = invader.24.b
+        trigger = { owns = 137 }
+        set_capital = 137
+        goto = 137
+        137 = {
+            add_province_modifier = {
+                name = slavic_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 2373
+        name = invader.24.c
+        trigger = { owns = 2373 }
+        set_capital = 2373
+        goto = 2373
+        2373 = {
+            add_province_modifier = {
+                name = slavic_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 157
+        name = invader.24.e
+        trigger = { owns = 157 }
+        set_capital = 157
+        goto = 157
+        157 = {
+            add_province_modifier = {
+                name = slavic_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 131
+        name = invader.24.f
+        trigger = { owns = 131 }
+        set_capital = 131
+        goto = 131
+        131 = {
+            add_province_modifier = {
+                name = slavic_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 2317
+        name = invader.24.g
+        trigger = { owns = 2317 }
+        set_capital = 2317
+        goto = 2317
+        2317 = {
+            add_province_modifier = {
+                name = slavic_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 147
+        name = invader.24.h
+        trigger = { owns = 147 }
+        set_capital = 147
+        goto = 147
+        147 = {
+            add_province_modifier = {
+                name = slavic_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 1402
+        name = invader.24.i
+        trigger = { owns = 1402 }
+        set_capital = 1402
+        goto = 1402
+        1402 = {
+            add_province_modifier = {
+                name = slavic_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 139
+        name = invader.24.j
+        trigger = { owns = 139 }
+        set_capital = 139
+        goto = 139
+        139 = {
+            add_province_modifier = {
+                name = slavic_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 112
+        name = invader.24.k
+        trigger = { owns = 112 }
+        set_capital = 112
+        goto = 112
+        112 = {
+            add_province_modifier = {
+                name = slavic_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # keep where it is
+        name = invader.24.l
+        capital_scope = {
+            add_province_modifier = {
+                name = slavic_capital
+                duration = -1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.25 # capital for wintarland
+    title = invader.25.t
+    desc = invader.25.d
+    is_triggered_only = yes
+    picture = asatru_althing_chiefs
+    fire_only_once = yes
+
+    trigger = {
+        tag = WIN
+        NOT = { has_country_modifier = invasion }
+        has_country_flag = invader_had_collapse_event
+    }
+
+    immediate = {
+        hidden_effect = {
+            set_country_flag = chosen_capital
+        }
+    }
+
+    option = { # 245 eborakborg
+        name = invader.25.a
+        trigger = { owns = 245 }
+        set_capital = 245
+        goto = 245
+        245 = {
+            add_province_modifier = {
+                name = wintarland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 244 bremmetenak
+        name = invader.25.b
+        trigger = { owns = 244 }
+        set_capital = 244
+        goto = 244
+        244 = {
+            add_province_modifier = {
+                name = wintarland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 239 glevheim
+        name = invader.25.c
+        trigger = { owns = 239 }
+        set_capital = 239
+        goto = 239
+        239 = {
+            add_province_modifier = {
+                name = wintarland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 236 lundinborg
+        name = invader.25.e
+        trigger = { owns = 236 }
+        set_capital = 236
+        goto = 236
+        236 = {
+            add_province_modifier = {
+                name = wintarland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 235 kantheim
+        name = invader.25.f
+        trigger = { owns = 235 }
+        set_capital = 235
+        goto = 235
+        235 = {
+            add_province_modifier = {
+                name = wintarland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # 234 dumnonborg
+        name = invader.25.g
+        trigger = { owns = 234 }
+        set_capital = 234
+        goto = 234
+        234 = {
+            add_province_modifier = {
+                name = wintarland_capital
+                duration = -1
+            }
+        }
+    }
+
+    option = { # keep where it is
+        name = invader.25.h
+        capital_scope = {
+            add_province_modifier = {
+                name = wintarland_capital
+                duration = -1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.27 # celts retreat
+    title = invader.27.t
+    desc = invader.27.d
+    is_triggered_only = yes
+    picture = asatru_althing_chiefs
+
+    trigger = {
+        OR = {
+            tag = WLS
+            tag = CRN
+        }
+        war_with = ENG
+        NOT = {
+            war_score = -50
+        }
+        ai = yes
+        NOT = {
+            has_country_flag = celts_retreat
+        }
+    }
+
+    option = { # retreat!
+        every_owned_province = {
+            limit = {
+                OR = {
+                    area = wales_area
+                    province_id = 233
+                }
+            }
+            add_province_modifier = {
+                name = celtic_stronghold
+                duration = -1
+            }
+        }
+        every_owned_province = {
+            limit = {
+                NOT = {
+                    OR = {
+                        area = wales_area
+                        province_id = 233
+                    }
+                }
+            }
+            cede_province = ENG
+        }
+        white_peace = ENG
+        ai_chance = {
+            factor = 100
+        }
+        set_country_flag = celts_retreat
+    }
+
+    option = { # keep fighting!
+
+    }
+
+}
+
+country_event = {
+    id = invader.28 # langobards break through veneti
+    title = invader.28.t
+    desc = invader.28.d
+    is_triggered_only = yes
+    picture = asatru_althing_chiefs
+    fire_only_once = yes
+    hidden = yes
+
+    trigger = {
+        tag = LAN
+        war_with = VEN
+        war_score = 50
+        has_country_flag = invader
+        VEN = {
+            ai = yes
+        }
+    }
+
+    option = {
+        name = ok
+        VEN = {
+            white_peace = ROOT
+            every_owned_province = {
+                cede_province = ROOT
+            }
+            every_subject_country = {
+                VEN = { free_vassal = PREV }
+            }
+        }
+        if = {
+            limit = {
+                TTE = {
+                    ai = yes
+                }
+            }
+            ROOT = {
+                create_subject = {
+                    subject_type = tributary_state
+                    subject = TTE
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = invader.29 # marcomanni cant handle invasion, sender
+    title = invader.28.t
+    desc = invader.28.d
+    is_triggered_only = yes
+    picture = asatru_althing_chiefs
+    fire_only_once = yes
+    hidden = yes
+
+    trigger = {
+        has_country_modifier = invasion
+        OR = {
+            tag = LUX
+            tag = WES
+        }
+        ai = yes
+        is_in_war = {
+            attacker_leader = ROOT
+        }
+        war_score = 60
+    }
+
+    option = {
+        name = ok
+        every_country = {
+            limit = {
+                is_in_war = {
+                    attacker_leader = ROOT
+                }
+                NOT = {
+                    war_score = -60
+                }
+            }
+            country_event = { id = invader.30 }
+        }
+    }
+}
+
+country_event = {
+    id = invader.30 # receiver
+    title = invader.28.t
+    desc = invader.28.d
+    is_triggered_only = yes
+    picture = asatru_althing_chiefs
+    hidden = yes
+
+    trigger = {
+        is_in_war = {
+            attacker_leader = FROM
+            defender_leader = ROOT
+        }
+        NOT = {
+            war_score = -60
+        }
+    }
+
+    option = {
+        name = ok
+        white_peace = FROM
+        every_owned_province = {
+            cede_province = FROM
+        }
+    }
+}
+
+country_event = {
+    id = invader.31 # union of nords and saxons
+    title = invader.31.t
+    desc = invader.31.d
+    is_triggered_only = yes
+    picture = asatru_althing_chiefs
+    major = yes
+
+    trigger = {
+        has_country_flag = invader
+        NOR = {
+            is_at_war = no
+            exists = yes
+            has_country_flag = invader
+        }
+        OR = {
+            ENG = {
+                is_at_war = no
+                exists = yes
+                is_neighbor_of = NOR
+            }
+            WIN = {
+                is_at_war = no
+                exists = yes
+                is_neighbor_of = NOR
+            }
+        }
+        OR = {
+            AND = {
+                ai = no
+                OR = {
+                    ENG = {
+                        ai = yes
+                    }
+                    NOR = {
+                        ai = yes
+                    }
+                    WIN = {
+                        ai = yes
+                    }
+                }
+            }
+            AND = {
+                ENG = {
+                    ai = yes
+                }
+                NOR = {
+                    ai = yes
+                }
+                WIN = {
+                    ai = yes
+                }
+            }
+        }
+    }
+
+    option = { # suggest union
+        name = invader.31.a
+        if = {
+            limit = {
+                tag = NOR
+            }
+            if = {
+                limit = { ENG = { exists = yes is_at_war = no } }
+                inherit = ENG
+                country_event = {
+                    id = invader.6
+                    days = 3
+                }
+                set_capital = 245
+            }
+            if = {
+                limit = { 
+                    NOT = { ENG = { exists = yes is_at_war = no } }
+                    WIN = { exists = yes is_at_war = no }
+                }
+                inherit = WIN
+                change_tag = WIN
+            }
+            add_accepted_culture = saxonic
+        }
+        
+        if = {
+            limit = {
+                OR = { tag = ENG tag = WIN }
+            }
+            inherit = NOR
+            add_accepted_culture = nordic
+        }
+        
+        add_dip_power = -50
+    }
+
+    option = { # no reason
+        name = invader.31.b
+    }
+}
+
+
+
+# event gallia devastated
+
+# italia devastated
+
+# brittania devastated
+
+# iberia devastated
+
+# illyria devastated
+
+# hellas devastated
+
+# egypt devastated

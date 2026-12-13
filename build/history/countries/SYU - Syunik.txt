@@ -21,7 +21,7 @@ government_rank = 1 #Principality with Melik as its ruler title
 mercantilism = 0.0
 primary_culture = eastern_armenian #Probably the right one
 religion = oriental
-technology_group = byzantine
+technology_group = eastern
 unit_type = eastern
 capital = 3806
 

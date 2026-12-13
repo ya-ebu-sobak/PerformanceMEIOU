@@ -4,7 +4,7 @@
 #controller = CKP
 #add_core = CKP
 
-capital = "Calakmul"
+#capital = "Calakmul"
 trade_goods = maize
 culture = cholan
 religion = mayan
@@ -37,7 +37,7 @@ discovered_by = mesoamerican
 #}
 #1596.1.1 = {
 #	religion = catholic
-#	capital = "Calakmul"
+#	#capital = "Calakmul"
 #}
 #1750.1.1 = {
 #	add_core = MEX

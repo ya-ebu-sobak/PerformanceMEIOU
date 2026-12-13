@@ -1,23 +1,23 @@
 # 2715 - Kharan
 
-owner = MUZ
-controller = MUZ
-add_core = MUZ
+# owner = MUZ
+# controller = MUZ
+# add_core = MUZ
 
-capital = "Kharan"
-trade_goods = wool
-culture = baloch
+# #capital = "Kharan"
+# trade_goods = wool
+# culture = baloch
 
 
-religion = zoroastrian
+# religion = zoroastrian
 
-hre = no
+# hre = no
 
-base_tax = 1
-base_production = 0
-base_manpower = 0
+# base_tax = 1
+# base_production = 0
+# base_manpower = 0
 
-is_city = yes
+# is_city = yes
 
 discovered_by = indian
 discovered_by = muslim
@@ -25,17 +25,17 @@ discovered_by = steppestech
 discovered_by = YUA
 discovered_by = ottoman
 
-200.1.1 = {
-    add_province_triggered_modifier = land2x
-	set_key = { lhs = NM_Ratio value = 90.000 }
-	set_key = { lhs = Prov_TRPow value = 100.000 }
-}
-450.1.1 = {
-	set_key = { lhs = pop_level value = 1.5 }
-	#set_province_flag = tribals_control_province
-	set_province_flag = copper
-	set_province_flag = no_mines
-}
+# 200.1.1 = {
+#     add_province_triggered_modifier = land2x
+# 	set_key = { lhs = NM_Ratio value = 90.000 }
+# 	set_key = { lhs = Prov_TRPow value = 100.000 }
+# }
+# 450.1.1 = {
+# 	set_key = { lhs = pop_level value = 1.5 }
+# 	#set_province_flag = tribals_control_province
+# 	set_province_flag = copper
+# 	set_province_flag = no_mines
+# }
 #1384.1.1 = {
 #	owner = TIM
 #	controller = TIM

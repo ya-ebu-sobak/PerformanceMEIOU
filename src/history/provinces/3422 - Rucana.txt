@@ -4,7 +4,7 @@ owner = NZC
 controller = NZC
 add_core = NZC
 
-capital = "Rucana"
+#capital = "Rucana"
 trade_goods = wool
 culture = nazca
 religion = inti
@@ -58,7 +58,7 @@ discovered_by = south_american
 #	religion = catholic
 #	culture = castillian
 #	change_province_name = "Lucanas"
-#	rename_capital = "Lucanas"
+#	rename_#capital = "Lucanas"
 #}
 #1750.1.1 = {
 #	add_core = PEU

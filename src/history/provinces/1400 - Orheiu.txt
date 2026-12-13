@@ -1,12 +1,12 @@
 # 1400 -Orhieu
 
-owner = WHI
-controller = WHI
-add_core = WHI
+owner = KAL
+controller = KAL
+add_core = KAL
 
-capital = "Orheiu"
+#capital = "Orheiu"
 trade_goods = wine
-culture = scythian
+culture = getoscythian
 religion = tengri_pagan
 
 hre = no
@@ -18,6 +18,9 @@ base_manpower = 0
 is_city = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -39,9 +42,6 @@ discovered_by = ottoman
 	set_province_flag = salt
 	#set_key = { lhs = tribals_ratio value = 32 }
 	set_province_flag = coal
-}
-1356.1.1 = {
-	add_core = MOL
 }
 #1390.1.1 = {
 #	owner = MOL

@@ -2,9 +2,9 @@
 
 owner = MUL
 controller = MUL
-add_core = MUL
+#add_core = MUL
 
-capital = "Sibi"
+#capital = "Sibi"
 trade_goods = wool #carpet
 culture = multani
 religion = hinduism
@@ -44,25 +44,25 @@ discovered_by = ottoman
 	set_province_flag = spices
 }
 1356.1.1 = {
-	owner = DLH
-	controller = DLH
-	add_core = DLH
+	owner = MUL
+	controller = MUL
+	add_core = MUL
 }
 #1398.8.1 = {
 #	owner = MUL
 #	controller = MUL
 #}
 #1414.1.1 = {
-#	owner = DLH
-#	controller = DLH
+#	owner = MUL
+#	controller = MUL
 #	remove_core = MUL
 #}
 #1437.1.1 = {
 #	owner = MUL
 #	controller = MUL
-#	add_core = MUL
+#	#add_core = MUL
 #	remove_core = PUN
-#	remove_core = DLH
+#	remove_core = MUL
 #} # Captured by Langas and separated from Sultanate
 #1498.1.1 = {
 #	discovered_by = POR

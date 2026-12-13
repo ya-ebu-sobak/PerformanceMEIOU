@@ -1,6 +1,6 @@
 # No previous file for Camana
 
-capital = "Camana"
+#capital = "Camana"
 trade_goods = unknown
 culture = chiribaya
 religion = inti

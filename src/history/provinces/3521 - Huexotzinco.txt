@@ -4,7 +4,7 @@ owner = TXL
 controller = TXL
 add_core = TXL
 
-capital = "Huexotzinco"
+#capital = "Huexotzinco"
 trade_goods = maize
 culture = otomi
 religion = cocijo

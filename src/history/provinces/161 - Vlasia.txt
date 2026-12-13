@@ -4,7 +4,7 @@ owner = WAL
 controller = WAL
 add_core = WAL
 
-capital = "Giurgiu"
+#capital = "Giurgiu"
 trade_goods = wheat
 culture = getean
 religion = confucianism
@@ -12,7 +12,7 @@ religion = confucianism
 hre = no
 
 base_tax = 8
-base_production = 0
+base_production = 1
 base_manpower = 0
 
 is_city = yes
@@ -20,6 +20,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -38,7 +41,8 @@ discovered_by = YUA
 	set_province_flag = salt
 	set_province_flag = coal
 	#Commercial
-	set_key = { lhs = starting_urban_pop_1350 value = 0.000 }
+	set_key = { lhs = starting_urban_pop_1350 value = 12.000 }
+    set_key = { lhs = NM_Ratio value = 25.000 }
 }
 #1462.1.1 = {
 #	add_core = TUR

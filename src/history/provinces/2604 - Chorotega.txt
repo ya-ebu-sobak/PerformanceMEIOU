@@ -1,6 +1,6 @@
 # 2604 - Chorotega
 
-capital = "Acahualinca" # capital = "Xolotlan" # ?
+#capital = "Acahualinca" # #capital = "Xolotlan" # ?
 trade_goods = unknown
 culture = manguean
 religion = chiminigagua
@@ -40,7 +40,7 @@ discovered_by = mesoamerican
 #1524.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Managua"
+#	#capital = "Managua"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic

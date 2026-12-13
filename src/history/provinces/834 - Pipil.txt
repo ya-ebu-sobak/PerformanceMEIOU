@@ -4,7 +4,7 @@ owner = PIP
 controller = PIP
 add_core = PIP
 
-capital = "Kuskatan"
+#capital = "Kuskatan"
 trade_goods = maize
 culture = pipil
 religion = nahuatl
@@ -44,7 +44,7 @@ discovered_by = mesoamerican
 #	owner = SPA
 #	controller = SPA
 #	change_province_name = "Cuzcatlan"
-#	rename_capital = "San Salvador"
+#	rename_#capital = "San Salvador"
 #	#citysize = 200
 #	culture = castillian
 #	religion = catholic

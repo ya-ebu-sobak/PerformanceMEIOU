@@ -3,7 +3,7 @@
 owner = VLT
 controller = VLT
 
-capital = "Vina"
+#capital = "Vina"
 trade_goods = lumber
 culture = southern_gaul
 religion = theravada
@@ -21,6 +21,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
@@ -36,6 +39,7 @@ discovered_by = muslim
 		name = Knights_Commandery_Low
 		duration = -1
 	}
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 1349.1.1 = {
 	add_core = VLT

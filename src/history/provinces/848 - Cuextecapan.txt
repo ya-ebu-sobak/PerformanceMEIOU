@@ -5,7 +5,7 @@ owner = TEE
 controller = TEE
 add_core = TEE
 
-capital = "Tamtoc"
+#capital = "Tamtoc"
 trade_goods = maize
 culture = huastec
 religion = cocijo
@@ -36,7 +36,7 @@ discovered_by = mesoamerican
 #	#owner = AZT
 #	#controller = AZT
 #	#add_core = AZT
-#	capital = "Cuextecapan"
+#	#capital = "Cuextecapan"
 #}
 #1519.3.13 = {
 #	discovered_by = SPA
@@ -44,7 +44,7 @@ discovered_by = mesoamerican
 #1521.8.13 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "El Tajín"
+#	#capital = "El Tajín"
 #	add_core = SPA
 #	#naval_arsenal = yes
 #	#marketplace = yes

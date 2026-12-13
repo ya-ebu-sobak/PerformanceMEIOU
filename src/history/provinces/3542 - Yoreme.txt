@@ -1,6 +1,6 @@
 # 3542 - Yoreme
 
-capital = "Yoreme"
+#capital = "Yoreme"
 trade_goods = unknown
 culture = mayo
 religion = kachina
@@ -29,7 +29,7 @@ discovered_by = mesoamerican
 #1641.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Ciudad Obregón"
+#	#capital = "Ciudad Obregón"
 #	citysize = 200
 #	culture = castillian
 #	religion = catholic

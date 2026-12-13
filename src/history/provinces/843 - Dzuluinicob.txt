@@ -6,7 +6,7 @@ owner = CTM
 controller = CTM
 add_core = CTM
 
-capital = "Ch'aak Temal"
+#capital = "Ch'aak Temal"
 trade_goods = maize
 culture = yucatecan
 religion = mayan
@@ -59,7 +59,7 @@ discovered_by = mesoamerican
 #	discovered_by = ENG
 #	owner = ENG
 #	controller = ENG
-#	capital = "Belize"
+#	#capital = "Belize"
 #	citysize = 200
 #	religion = protestant #anglican
 #	culture = english

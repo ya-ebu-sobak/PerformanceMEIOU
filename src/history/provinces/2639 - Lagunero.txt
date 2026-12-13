@@ -1,6 +1,6 @@
 # 2639 - Lagunero
 
-capital = "Tlahuililo"
+#capital = "Tlahuililo"
 trade_goods = unknown
 culture = coahuiltec
 religion = kachina

@@ -1,0 +1,326 @@
+namespace = drought
+namespace = fire_event
+
+country_event = { # initiate fire
+    id = fire_event.1
+    title = fire_event.1.t
+    desc = fire_event.1.desc
+    picture = BURNING_CITY_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+
+    trigger = {
+        tag = AAA
+    }
+
+    immediate = {
+        random_province = {
+            limit = {
+                base_production = 1
+                is_city = yes
+                check_key = { lhs = RE_Total value = 30 }
+                NOT = {
+                    check_key = { lhs = RE_Total value = 100 }
+                }
+                NOT = {
+                    has_province_modifier = fire_consequences
+                }	
+            }
+            if = {
+                limit = {
+                    check_key = { lhs = RE_Total value = 30 }
+                    NOT = {
+                        check_key = { lhs = RE_Total value = 100 }
+                    }
+                }
+                province_event = {
+                    id = fire_event.2 # small fire
+                }
+            }
+            if = {
+                limit = {
+                    check_key = { lhs = RE_Total value = 100 }
+                }
+                province_event = {
+                    id = fire_event.3 # big fire
+                }
+            }
+        }
+    }
+
+    option = {
+        name = fire_event.1.a
+    }
+}
+
+province_event = { # small fire
+    id = fire_event.2
+    title = fire_event.2.t
+    desc = fire_event.2.desc
+    picture = BURNING_CITY_eventPicture
+    is_triggered_only = yes
+
+    immediate = {
+    }
+
+    option = {
+        name = fire_event.2.a
+
+        add_devastation = 25
+
+        add_province_modifier = {
+            name = fire_consequences
+            duration = 500
+        }
+        hidden_effect = {
+            random_list = {
+                50 = {
+                    multiply_key = { lhs = BG_Wealth value = 0.9 }
+                    multiply_key = { lhs = RE_Wealth value = 0.9 }
+                    subtract_key = { lhs = RE_Total value = 5 }	
+                    subtract_key = { lhs = Class_Total value = 5 }
+                }
+                25 = {
+                    multiply_key = { lhs = BG_Wealth value = 0.85 }
+                    multiply_key = { lhs = RE_Wealth value = 0.85 }
+                    subtract_key = { lhs = RE_Total value = 8 }	
+                    subtract_key = { lhs = Class_Total value = 8 }
+                }
+                25 = {
+                    multiply_key = { lhs = BG_Wealth value = 0.8 }
+                    multiply_key = { lhs = RE_Wealth value = 0.8 }
+                    subtract_key = { lhs = RE_Total value = 10 }	
+                    subtract_key = { lhs = Class_Total value = 10 }
+                }
+            }
+        }
+    }
+}
+
+province_event = { # big fire
+    id = fire_event.3
+    title = fire_event.2.t
+    desc = fire_event.2.desc
+    picture = BURNING_CITY_eventPicture
+    is_triggered_only = yes
+
+    immediate = {
+    }
+
+    option = {
+        name = fire_event.3.a
+
+        add_devastation = 25
+
+        add_province_modifier = {
+            name = fire_consequences
+            duration = 500
+        }
+        hidden_effect = {
+            random_list = {
+                50 = {
+                    multiply_key = { lhs = BG_Wealth value = 0.9 }
+                    multiply_key = { lhs = RE_Wealth value = 0.9 }
+                    subtract_key = { lhs = RE_Total value = 12 }	
+                    subtract_key = { lhs = Class_Total value = 12 }
+                }
+                35 = {
+                    multiply_key = { lhs = BG_Wealth value = 0.85 }
+                    multiply_key = { lhs = RE_Wealth value = 0.85 }
+                    subtract_key = { lhs = RE_Total value = 17 }	
+                    subtract_key = { lhs = Class_Total value = 17 }
+                }
+                15 = {
+                    multiply_key = { lhs = BG_Wealth value = 0.8 }
+                    multiply_key = { lhs = RE_Wealth value = 0.8 }
+                    subtract_key = { lhs = RE_Total value = 25 }	
+                    subtract_key = { lhs = Class_Total value = 25 }
+                }
+            }
+        }
+    }
+}
+
+# every_province_in_state = {
+#     add_devastation = 100
+#     every_neighbor_province = {
+#         add_devastation = 100
+#         every_neighbor_province = {
+#             add_devastation = 100
+#         }
+#     }
+# }
+country_event = {
+    id = drought.1
+    title = drought.1.t
+    desc = drought.1.d
+    
+    is_triggered_only = yes 
+    hidden = yes
+
+    trigger = {
+        tag = AAA
+    }
+    
+    option = {
+        random_province = {
+            limit = {
+                is_city = yes
+                NOT = {
+                    OR = {
+                        has_province_modifier = mild_drought
+                        has_province_modifier = hard_drought
+                    }
+                }
+            }
+            region = {
+                random_list = {
+                    60 = {
+                        add_province_modifier = {
+                            name = mild_drought
+                            duration = 395
+                        }
+                        add_devastation = 15
+                    }
+                    40 = {
+                        add_province_modifier = {
+                            name = hard_drought
+                            duration = 876
+                        }
+                        add_devastation = 40
+                    }
+                }
+            }
+        }
+    }
+}
+
+# east_france_region
+
+# provence_region
+
+# languedoc_region
+
+# aquitaine_region
+
+# ouest_france_region
+
+# high_countries_region
+
+# belgii_region
+
+# low_countries_region
+
+# aragon_region
+
+# castille_region
+
+# leon_region
+
+# andalucia_region
+
+# portugal_region
+
+# naples_region
+
+# sicily_region
+
+# central_italy_region
+
+# west_italy_region
+
+# east_italy_region
+
+# south_england_region
+
+# north_england_region
+
+# scotland_region
+
+# ireland_region
+
+# austrian_circle_region
+
+# west_balkan_region
+
+# east_balkan_region
+
+# central_balkan_region
+
+# greece_region
+
+# magyar_plains_region
+
+# north_carpathia_region
+
+# south_carpathia_region
+
+# east_carpathia_region
+
+# crimea_region
+
+# steppes_region
+
+# north_caucasus_region
+
+# volga_region
+
+# kazakh_region
+
+# syrdarya_region
+
+# amodarya_region
+
+# zungaria_region
+
+# west_maghreb_region
+
+# central_maghreb_region
+
+# east_maghreb_region
+
+# east_sahara_region
+
+# chile_region
+
+# peru_region
+
+# bolivia_region
+
+# colombia_region
+
+# guyana_region
+
+# zacatecas_region
+
+# mexico_region
+
+# zapotec_region
+
+# egypt_region
+
+# syria_region
+
+# lower_mesopotamia_region
+
+# upper_mesopotamia_region
+
+# arabia_region
+
+# hadhramaut_region
+
+# iran_region
+
+# fars_region
+
+# khorasani_region
+
+# sistan_region
+
+# west_anatolia_region
+
+# north_anatolia_region
+
+# south_anatolia_region
+
+# south_caucasus_region

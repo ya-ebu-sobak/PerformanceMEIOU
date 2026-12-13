@@ -3,7 +3,7 @@
 owner = BUL
 controller = BUL
 
-capital = "Varna"
+#capital = "Varna"
 trade_goods = fish
 culture = odrysian
 
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 #marketplace = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -38,6 +41,7 @@ discovered_by = YUA
 	set_province_flag = TN_Natural_Minor
 	set_province_flag = TN_Estuary
 	set_key = { lhs = pop_level value = 5 }
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1111.1.1 = {
 	set_province_flag = mined_goods
@@ -100,7 +104,7 @@ discovered_by = YUA
 100.1.1 = {
 	set_key = { lhs = starting_rural_pop_1300 value = 17.305 }
 	set_key = { lhs = starting_urban_pop_1300 value = 5.000 }
-	set_key = { lhs = starting_rural_pop_1350 value = 16.305 }
+	set_key = { lhs = starting_rural_pop_1350 value = 35.305 }
 	set_key = { lhs = starting_urban_pop_1350 value = 13.167 }
 	set_key = { lhs = starting_rural_pop_1400 value = 10.844 }
 	set_key = { lhs = starting_urban_pop_1400 value = 7.000 }

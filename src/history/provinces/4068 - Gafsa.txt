@@ -4,7 +4,7 @@ owner = HAF
 controller = HAF
 add_core = HAF
 
-capital = "Gafsa"
+#capital = "Gafsa"
 trade_goods = wheat
 culture = numidian
 religion = shiite
@@ -18,6 +18,9 @@ base_manpower = 1
 is_city = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine

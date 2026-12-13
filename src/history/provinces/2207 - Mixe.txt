@@ -4,7 +4,7 @@ owner = ZAP
 controller = ZAP
 add_core = ZAP
 
-capital = "Totontepec"
+#capital = "Totontepec"
 trade_goods = cotton
 culture = mixean
 religion = cocijo
@@ -45,10 +45,10 @@ discovered_by = mesoamerican
 #	#marketplace = yes
 #}
 #1535.3.1 = {
-#	capital = "San Cristóbal de los Llanos"
+#	#capital = "San Cristóbal de los Llanos"
 #}
 #1536.7.7 = {
-#	capital = "Ciudad Real de Chiapa"
+#	#capital = "Ciudad Real de Chiapa"
 #}
 #1553.1.1 = {
 #	add_core = SPA
@@ -64,7 +64,7 @@ discovered_by = mesoamerican
 #	remove_core = SPA
 #} # Treaty of Cordba
 #1829.7.27 = {
-#	capital = "Ciudad de San Cristóbal"
+#	#capital = "Ciudad de San Cristóbal"
 #}
 #1832.10.1 = {
 #	unrest = 3

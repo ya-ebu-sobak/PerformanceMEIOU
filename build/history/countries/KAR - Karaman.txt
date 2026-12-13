@@ -10,7 +10,7 @@ government_rank = 1
 mercantilism = 0.0
 primary_culture = macedon
 religion = lollard
-technology_group = western
+technology_group = eastern
 #unit_type = muslim #dharper
 capital = 1333
 

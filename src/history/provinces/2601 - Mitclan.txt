@@ -4,7 +4,7 @@ owner = ZAP
 controller = ZAP
 add_core = ZAP
 
-capital = "Mictlan"
+#capital = "Mictlan"
 trade_goods = carmine
 culture = zapotec
 religion = cocijo

@@ -4,7 +4,7 @@
 owner = FER
 controller = FER
 
-capital = "Bulggna"
+#capital = "Bulggna"
 trade_goods = hemp
 culture = oenotrian
 
@@ -27,6 +27,9 @@ set_province_flag = medium_university	# Founded 1088 # Completed 1135
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

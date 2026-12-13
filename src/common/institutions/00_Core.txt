@@ -50,7 +50,11 @@ Legalism = {
 			province_id = 127
 			province_id = 2852
 			province_id = 2851
-			province_id = 1247
+			province_id = 1316
+			province_id = 3806
+			province_id = 2577
+			province_id = 3809
+			province_id = 3090
 
 			# half tribal tags, problematic
 			# they have to purchase it day 0
@@ -60,6 +64,7 @@ Legalism = {
 					region = west_anatolia_region
 					region = north_anatolia_region
 					region = south_anatolia_region
+					region = south_caucasus_region
 				}
 			}
 			continent = central_asia
@@ -106,9 +111,28 @@ Legalism = {
 			owned_by = JOL
 			owned_by = JHO
 			culture_group = old_turkic
+
+			province_id = 1316
+			province_id = 3806
+			province_id = 2577
+			province_id = 3809
+			province_id = 3090
+			province_id = 4029
+			province_id = 2470
+			#province_id = 3827
+			province_id = 3081
+			province_id = 3080
+			province_id = 1445
+			owned_by = ARM
+			owned_by = SRN
+			owned_by = SHI
 		}
 		NOT = { check_key = { lhs = Prov_TRPow value = 12 } }
 		province_id = 201
+		province_id = 2573
+		province_id = 1344
+		province_id = 2274
+		province_id = 3795
 	}
 
 	can_start = {
@@ -548,7 +572,7 @@ Banking = {
 			#scale = yes
 			potential = {
 				owner = {
-					NOT = { Rights_BGCom8HasGreater = yes }
+					Rights_NotHasGreater = { Right=BGCom Lvl=8 }
 					NOT = { has_institution = Banking }
 				}
 			}
@@ -565,7 +589,7 @@ Banking = {
 			#scale = yes
 			potential = {
 				owner = {
-					NOT = { Rights_BGCom8HasGreater = yes }
+					Rights_NotHasGreater = { Right=BGCom Lvl=8 }
 					has_institution = Banking
 				}
 			}
@@ -585,7 +609,7 @@ Banking = {
 			#scale = yes
 			potential = {
 				owner = {
-					Rights_BGCom8HasGreater = yes
+					Rights_HasGreater = { Right=BGCom Lvl=8 }
 					NOT = { has_institution = Banking }
 				}
 			}
@@ -602,7 +626,7 @@ Banking = {
 			#scale = yes
 			potential = {
 				owner = {
-					Rights_BGCom8HasGreater = yes
+					Rights_HasGreater = { Right=BGCom Lvl=8 }
 					has_institution = Banking
 				}
 			}
@@ -622,7 +646,7 @@ Banking = {
 			#scale = yes
 			potential = {
 				owner = {
-					NOT = { Rights_BGCom8HasGreater = yes }
+					Rights_NotHasGreater = { Right=BGCom Lvl=8 }
 				}
 			}
 			custom_trigger_tooltip = {
@@ -658,7 +682,7 @@ Banking = {
 			#scale = yes
 			potential = {
 				owner = {
-					Rights_BGCom8HasGreater = yes
+					Rights_HasGreater = { Right=BGCom Lvl=8 }
 				}
 			}
 			custom_trigger_tooltip = {
@@ -1092,7 +1116,8 @@ Casual_Literacy = {
 
 Columbian_Exchange = {
 	bonus = {
-		global_trade_goods_size_modifier = 0.15
+		#global_trade_goods_size_modifier = 0.10
+		# Gives 10% Agriculture, 15% Herding and Exotics
 	}
 
 	#historical_start_date = 1500.1.1
@@ -2271,7 +2296,7 @@ Industrialisation = {
 				Inst_Can_Industrialisation_Spread = yes
 			}
 			custom_trigger_tooltip = {
-				tooltip = PORT_OR_CAPITAL_IN_COLONY_INDUSTRIALIZATION
+				tooltip = PORT_OR_CAPITAL_IN_COLONY_INDUSTRIALISATION
 				OR = {
 					has_province_flag = TN_COT
 					has_port = yes

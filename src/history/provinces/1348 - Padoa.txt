@@ -4,7 +4,7 @@ owner = VEN
 controller = VEN
 add_core = VEN
 
-capital = "Pdova"
+#capital = "Pdova"
 trade_goods = wheat #leather #Italian leather
 culture = rutuli
 
@@ -27,6 +27,9 @@ set_key = { lhs = Infra_Irrigation value = 2 }
 set_province_flag = small_university # University of Padua
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

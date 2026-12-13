@@ -4,7 +4,7 @@ owner = COY
 controller = COY
 add_core = COY
 
-capital = "Coyatoc" #capital = "Tuxtlan" # in nahuatl
+#capital = "Coyatoc" ##capital = "Tuxtlan" # in nahuatl
 trade_goods = cotton
 culture = zoque
 religion = cocijo
@@ -33,7 +33,7 @@ discovered_by = mesoamerican
 #1530.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Tuxtla"
+#	#capital = "Tuxtla"
 #	base_tax = 4
 #	base_production = 4
 #	base_manpower = 3

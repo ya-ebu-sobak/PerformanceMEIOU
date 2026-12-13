@@ -14,27 +14,19 @@
 # anatolian_group
 # armenian_group
 # semitic
-# malay_group
+# viet_group
 # north_african_group
 # western_iranian
 # steppe_people
 # caucasian_group
 # cushitic_group
 # dravidian_group
-# xiongnu_group
-# chinese_group
-# jingman_group
-# dongyi_group
-# beidixirong_group
-# baipu_group
-# viet_group
-# tibetan_group
 # eastern_iranian_group
 # egyptian_group
 # akkadian_group
 # aquitani_group
+# ibero_celtic_group
 # eastern_celtic
-# arabic_group
 # britannic_group
 # lusitanian_group
 # ligures_group
@@ -42,28 +34,15 @@
 # macedon_group
 # turdetani_group
 # thraco_phrygian_group
-# tungusic_group
 # balto_slavic_group
-# central_african_group
-# western_african_group
 # elamite_group
 # zargos_group
 # nubian_group
-# korean_group
-# japonic_group
-# minoan_group
-# lanka_group
-# mleccha_group
-# siberian_group
-# urarto_hurrian_group
-# tai_group
 # tocharian_group
-# orang_asli_group
 # bosporan_group
-# ibero_celtic_group
-# north_atlantic_group
-# mongolic_group
-# turkic_group
+# lusatian_group
+# north_east_caucasian_group
+# north_west_caucasian_group
 
 italic_group = {
 	graphical_culture = italicgfx
@@ -71,12 +50,12 @@ italic_group = {
 	lucani = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = LCA
+		#primary =LCA
 	}
 	umbri = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = UMB
+		#primary =UMB
 		male_names = {
 			Spuriis Dekis Gaviis Puntiis Siuttiis Pupidiis Kampaniis Aadirans Viinikiis Trebiis Avdiis Seppiis Atiniis Aadiriis Kastrikiis
 			Ahvdiis Sadiriis Kluvatiis Pakis Steni Plasis Uppiis Luvikis Statiis Virriis Anniis Upfals Miinis Salaviis Vibis Marahis
@@ -90,12 +69,12 @@ italic_group = {
 	piceni = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = PIC
+		#primary =PIC
 	}
 	samnitic = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = PTR
+		#primary =PTR
 		male_names = {
 			Spuriis Dekis Gaviis Puntiis Siuttiis Pupidiis Kampaniis Aadirans Viinikiis Trebiis Avdiis Seppiis Atiniis Aadiriis Kastrikiis
 			Ahvdiis Sadiriis Kluvatiis Pakis Steni Plasis Uppiis Luvikis Statiis Virriis Anniis Upfals Miinis Salaviis Vibis Marahis
@@ -111,7 +90,7 @@ italic_group = {
 	oscan = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = VOL
+		#primary =VOL
 		male_names = {
 			Spuriis Dekis Gaviis Puntiis Siuttiis Pupidiis Kampaniis Aadirans Viinikiis Trebiis Avdiis Seppiis Atiniis Aadiriis Kastrikiis
 			Ahvdiis Sadiriis Kluvatiis Pakis Steni Plasis Uppiis Luvikis Statiis Virriis Anniis Upfals Miinis Salaviis Vibis Marahis
@@ -127,12 +106,12 @@ italic_group = {
 	latin = {
 		#country = { has_banners = no }
 		#province = { local_has_banners = yes }
-		primary = LAT
+		#primary =LAT
 	}
 	sicels = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = SCC
+		#primary =SCC
 		male_names = {
 			Nanerotos Otylos Tanirantos Kailios Pykeleios Pomis Minatos Korouios Atos Rotylos Titelos Sapis Ponios Apelos Elos Katelos Magon Heios Souettios Pipa
 			Phimes Grosphos Matylaios Ekotis Kadasis Ata Tuka Halos Eielos Kipos Pakkios Leukios Nannelaios
@@ -141,7 +120,7 @@ italic_group = {
 	elymi = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = SGT
+		#primary =SGT
 		male_names = {
 			Nanerotos Otylos Tanirantos Kailios Pykeleios Pomis Minatos Korouios Atos Rotylos Titelos Sapis Ponios Apelos Elos Katelos Magon Heios Souettios Pipa
 			Phimes Grosphos Matylaios Ekotis Kadasis Ata Tuka Halos Eielos Kipos Pakkios Leukios Nannelaios
@@ -151,7 +130,7 @@ italic_group = {
 		graphical_culture = thraciangfx
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = LI1
+		#primary =LI1
 		male_names = {
 			Lemetor Voltignos Kvartio Ukos Volmnos Voltiionmos Egestos Veimes Ostos Kellos Suros Votos Oppos Aviro Houvos Huttos Hovo
 			Enno Turico Padros Hostihavos Buticakos Goltanos Siionmnos Ollos Arbos Ostis Moldo Moloto Segtio Kvito Katulstos Vants
@@ -171,7 +150,7 @@ italic_group = {
 		graphical_culture = celticgfx
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = VE2
+		#primary =VE2
 		male_names = {
 			Lemetor Voltignos Kvartio Ukos Volmnos Voltiionmos Egestos Veimes Ostos Kellos Suros Votos Oppos Aviro Houvos Huttos Hovo
 			Enno Turico Padros Hostihavos Buticakos Goltanos Siionmnos Ollos Arbos Ostis Moldo Moloto Segtio Kvito Katulstos Vants
@@ -238,6 +217,10 @@ italic_group = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 	}
+	rhomaioi = {
+
+	}
+	
 
 	male_names = {
 		# Patrizier
@@ -273,12 +256,12 @@ hellenic_group = {
 	attic = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = ATH
+		#primary =ATH
 	}
 	doric = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = SP1
+		#primary =SP1
 		dynasty_names = {
 			Inachai Danai Abantai Pelopai Heraclai Cypselai
 		}
@@ -286,67 +269,67 @@ hellenic_group = {
 	achaean = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = ACH
+		#primary =ACH
 	}
 	aeolic = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = SMY
+		#primary =SMY
 	}
 	arcadian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = ARC
+		#primary =ARC
 	}
 	ionic = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = ION
+		#primary =ION
 	}
 	thessalian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = PLG
+		#primary =PLG
 	}
 	cypriot = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = ZYP
+		#primary =ZYP
 	}
 	rhodian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = RHO
+		#primary =RHO
 	}
 	chalcidian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = OLN
+		#primary =OLN
 	}
 	boeotian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = THH
+		#primary =THH
 	}
 	elean = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = ELI
+		#primary =ELI
 	}
 	euboeo_cycladic = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = NXS
+		#primary =NXS
 	}
 	kerkyran = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = COC
+		#primary =COC
 	}
 	pamphylian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = PMH
+		#primary =PMH
 		male_names = {
 			Athimiwus Apelavruvis Aphastus Aphordisiius Balus Bobas Goukalis Dexiwus Dibotus Diwidorus Diwonousius Ellothemis Estlegiius
 			Zowamus Zoweitous Wanaxadrus Warnitous Wechidamus Wechitous Wouko Thanadorus Kedaiwis Keskeus Keskiwous Korragus Aspediius Kourasio
@@ -363,19 +346,19 @@ hellenic_group = {
 	lyttian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = POL
+		#primary =POL
 	}
 
 	knossian_culture = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = KNO
+		#primary =KNO
 	}
 
 	cretan = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = KRT
+		#primary =KRT
 	}
 
 	####
@@ -386,7 +369,7 @@ hellenic_group = {
 	italiote = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = SYR
+		#primary =SYR
 	}
 	cimmerian_greek = {
 		#country = { has_banners = yes }
@@ -399,9 +382,9 @@ hellenic_group = {
 	greco_bactrian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = GBK
+		#primary =GBK
 		dynasty_names = {
-			Diodotid Argeadai Antipatridai Antigonidai Stasanid Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
+			Diodotid Argeadai Antipatridai Stasanid Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
 		}
 		male_names = {
 			Aristonous Arybbas Balacrus Demetrius Hephaestion Leonnatus Lysmachus Menes Pausanias
@@ -418,9 +401,9 @@ hellenic_group = {
 	greco_indian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = IGK
+		#primary =IGK
 		dynasty_names = {
-			Diodotid Argeadai Antipatridai Antigonidai Stasanid Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
+			Diodotid Argeadai Antipatridai Stasanid Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
 		}
 		male_names = {
 			Aristonous Arybbas Balacrus Demetrius Hephaestion Leonnatus Lysmachus Menes Pausanias
@@ -437,9 +420,9 @@ hellenic_group = {
 	macedon = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = MAC
+		#primary =MAC
 		dynasty_names = {
-			Argeadai Antipatridai Ptolemaioi Antigonidai Seleucidae Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
+			Argeadai Antipatridai Eurypontidai Atreidai Melanthidai Dionysii Deinomenidai Hieronidai
 		}
 		male_names = {
 			Aristonous Arybbas Balacrus Demetrius Hephaestion Leonnatus Lysmachus Menes Pausanias
@@ -463,9 +446,9 @@ hellenic_group = {
 	seleucid = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = SEL
+		#primary =SEL
 		dynasty_names = {
-			Argeadai Antipatridai Antigonidai Seleucidae Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
+			Argeadai Antipatridai Eurypontidai Atreidai Melanthidai Dionysii Deinomenidai Hieronidai
 		}
 		male_names = {
 			Aristonous Arybbas Balacrus Demetrius Hephaestion Leonnatus Lysmachus Menes Pausanias
@@ -482,9 +465,9 @@ hellenic_group = {
 	ptolemaic = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = PTO
+		#primary =PTO
 		dynasty_names = {
-			Argeadai Antipatridai Antigonidai Ptolemaioi Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
+			Argeadai Antipatridai Eurypontidai Atreidai Melanthidai Dionysii Deinomenidai Hieronidai
 		}
 		male_names = {
 			Aristonous Arybbas Balacrus Demetrius Hephaestion Leonnatus Lysmachus Menes Pausanias
@@ -501,7 +484,7 @@ hellenic_group = {
 	epirot = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = EPI
+		#primary =EPI
 		dynasty_names = {
 			Aiakidis Parauaea Tharrhypaea Pelignaea
 		}
@@ -518,7 +501,7 @@ hellenic_group = {
 	massaliote = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = MSZ
+		#primary =MSZ
 		dynasty_names = {
 			Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
 		}
@@ -541,7 +524,7 @@ hellenic_group = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 		dynasty_names = {
-			Argeadai Antipatridai Antigonidai Seleucidae Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
+			Argeadai Antipatridai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
 		}
 		male_names = {
 			Aristonous Arybbas Balacrus Demetrius Hephaestion Leonnatus Lysmachus Menes Pausanias
@@ -559,7 +542,7 @@ hellenic_group = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 		dynasty_names = {
-			Argeadai Antipatridai Antigonidai Seleucidae Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
+			Argeadai Antipatridai Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
 		}
 		male_names = {
 			Aristonous Arybbas Balacrus Demetrius Hephaestion Leonnatus Lysmachus Menes Pausanias
@@ -646,7 +629,7 @@ hellenic_group = {
 		Demadid Eupolemid Gorgid Gylippid Hekataid  Hektid Helenid Heliodorid Helioklid Herakid Hermogenid Hippalid Hyperbatid Kalliarchid Kebalinid
 		Kephisodotid Kleomenid Ktesiklid Leontid Leosthenid Lydiadid Lykurgid Menedemid Menid Menippid Mnesidemid Nearchid Nikagorid Niketid Nikid Olympiodorid
 		Onomarchid Onomastid Ophellid Orestid Parmenid Polyperchid Proteid Stratonid Xenophid Zeuxid Pheraeid Argead Airopid Agaid Agathoklid Agathonid Agelaid
-		Agenorid Agisid Aischinid Aknonid Akrotatid Alkimachid Amyntid Andragorid Andromachid Andromenid Androsthenid Antenorid Antialkidas Antigonid Antiklid
+		Agenorid Agisid Aischinid Aknonid Akrotatid Alkimachid Amyntid Andragorid Andromachid Andromenid Androsthenid Antenorid Antialkidas Antiklid
 		Antimachid Antiochid Antipatrid Antiphatid Antiphilid Antisthenid Aphrodisid Apollodotid Apollonid Apollophanid
 		Archagathid Archebid Archelaid Archid Archidamid Archimedid Archippid Aretid Aristarchid Aristobulid Aristomachid Aristonid
 		Aristophanid Aristophonid Arrhabaid Arsid Artemidorid Athenodorid Attalid Audoleonid Bakchid Balakrid
@@ -674,17 +657,17 @@ illyrian_group = {
 	graphical_culture = thraciangfx
 
 	iapyges = {
-		primary = MSS
+		#primary =MSS
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 	}
 	illyrian = {
-		primary = DE1
+		#primary =DE1
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 	}
 	dardani = {
-		primary = EN1
+		#primary =EN1
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 	}
@@ -715,7 +698,7 @@ dacothracian_group = {
 
 	#thracian
 	odrysian = {
-		primary = ODR
+		#primary =ODR
 		male_names = {
 			Abendeinos Abezelmis Agatho Aulousoukos Aulouzenis Bergoule Bithys Bitoulousos Byzantas Dorpanas Drakolas Dromichaites Dyntas Dyrpanais Ebruzelmis Keilaebithys
 			Koseitrales Kozeimases Mokapores Mokasos Mucatra Pulpu Sadalas Sese Seuthes Scoris Scorinis Teres Tyrimmas Zeilas Spartakos
@@ -729,13 +712,13 @@ dacothracian_group = {
 		}
 	}
 	dacian = {
-		primary = DAC
+		#primary =DAC
 		dynasty_names = {
 			Getoi Dakoi Buridensis Serres Ratacensis Albocensis Bielphi Ansamonsis Caucoensis Potulaensis
 		}
 	}
 	getean = {
-		primary = GET
+		#primary =GET
 		male_names = {
 			Burebista Dromichetes Zalmodegicus Zoltes Rhemaxos Rholes Dapyx
 		}
@@ -744,13 +727,13 @@ dacothracian_group = {
 		}
 	}
 	carpian = {
-		primary = CA3
+		#primary =CA3
 		dynasty_names = {
 			Karpoi Carpioi Getoi Dakoi Buridensis Serres Ratacensis Albocensis Bielphi Ansamonsis Caucoensis Potulaensis
 		}
 	}
 	getodacian = {
-		primary = DAC
+		#primary =DAC
 		male_names = {
 			Burebista Dromichetes Zalmodegicus Zoltes Rhemaxos Rholes Dapyx Decebalus
 		}
@@ -764,8 +747,11 @@ dacothracian_group = {
 		}
 	}
 	ardiaei = {
-		primary = AR1
+		#primary =AR1
 		#country = { has_banners = yes }
+	}
+	bithynian = {
+		primary = BIT
 	}
 
 	male_names = {
@@ -781,198 +767,29 @@ dacothracian_group = {
 	}
 }
 
-gaulish_group = {
-	graphical_culture = celticgfx
-
-	preceltic_gaul = { # to be more accurate it would be pre-gaulish celt
-		graphical_culture = celticgfx
-		primary = GE2
-	}
-	cisalpine_gaul = {
-		primary = SE2
-		male_names = {
-			Artebuds Brogduos Eripochios Runelos Setupokios Ateratos Kasikos Auos Arkomos Sunis Makos Metos Piuotios Tisios Uerkos Slania Tekios Biuon Alkouinos Minuku
-			Komos Uikos Kaialos Baniabios Dubnos Koisis Drutos Ategnatos Esopnos Kepios Arima Atilos Antesilos Teromos Kuos Kuasu Derios Akios Kasilos Gosios Dannotalos
-			Annocombogios Setubogios Essannecottos Anarevisos Dannotalos Komeuios Galatos Segedos Pirakos Anarekartos Sekenis Kaledos Letios Siuilos Ritukalos Uitilios
-			Plios Takos Uvamokozis Plialethos Alios Kopios Pusos
-		}
-		female_names = {
-			Asuesa Noreia Adsalluta Aericura Epona Chiomara Aventia Reitia
-		}
-		dynasty_names = {
-			Brogdalui Runelui Ateratalui Kasikalui Arkomalui Makalui Metalui Aualui Metalui Tisialui Tekialui Komalui Minukalui Komalui Uikalui Kepialui Atilalui
-			Kualui Akialui Gosialui Galatalui Pirakalui Kaledalui Letialui Takalui Plialui Kopialui Pusalui Derialui
-		}
-	}
-	gaul = {
-		primary = GLI
-	}
-	southern_gaul = {
-		primary = RUZ
-	}
-	belgae = {
-		primary = BEL
-	}
-	armorican = {
-		primary = VE3
-	}
-
-	western_hallstat = {
-		primary = RAU
-		male_names = {
-			Artebuds Brogduos Eripochios Runelos Setupokios Ateratos Kasikos Auos Arkomos Sunis Makos Metos Piuotios Tisios Uerkos Slania Tekios Biuon Alkouinos Minuku
-			Komos Uikos Kaialos Baniabios Dubnos Koisis Drutos Ategnatos Esopnos Kepios Arima Atilos Antesilos Teromos Kuos Kuasu Derios Akios Kasilos Gosios Dannotalos
-			Annocombogios Setubogios Essannecottos Anarevisos Dannotalos Komeuios Galatos Segedos Pirakos Anarekartos Sekenis Kaledos Letios Siuilos Ritukalos Uitilios
-			Plios Takos Uvamokozis Plialethos Alios Kopios Pusos
-		}
-		female_names = {
-			Asuesa Noreia Adsalluta Aericura Epona Chiomara Aventia Reitia
-		}
-		dynasty_names = {
-			Brogdalui Runelui Ateratalui Kasikalui Arkomalui Makalui Metalui Aualui Metalui Tisialui Tekialui Komalui Minukalui Komalui Uikalui Kepialui Atilalui
-			Kualui Akialui Gosialui Galatalui Pirakalui Kaledalui Letialui Takalui Plialui Kopialui Pusalui Derialui Piouotios
-		}
-	}
-	vindelici = {
-		primary = VIN
-	}
-	noric = {
-		primary = NOR
-		male_names = {
-			Cincibilus Voccio Helico Nammeius Orgetorix Verucloetius Viridomarus Caturix Divico Raetus
-		}
-		female_names = {
-			Noreia Adsalluta Aericura Epona
-		}
-	}
-	boiian = {
-		primary = BOI
-	}
-	volci = {
-		primary = VAZ
-	}
-	helvetii = {
-		primary = HEV
-		male_names = {
-			Cincibilus Voccio Helico Nammeius Orgetorix Verucloetius Viridomarus Caturix Divico Raetus
-		}
-	}
-
-	eastern_hallstat = {
-		male_names = {
-			Artebuds Brogduos Eripochios Runelos Setupokios Ateratos Kasikos Auos Arkomos Sunis Makos Metos Piuotios Tisios Uerkos Slania Tekios Biuon Alkouinos Minuku
-			Komos Uikos Kaialos Baniabios Dubnos Koisis Drutos Ategnatos Esopnos Kepios Arima Atilos Antesilos Teromos Kuos Kuasu Derios Akios Kasilos Gosios Dannotalos
-			Annocombogios Setubogios Essannecottos Anarevisos Dannotalos Komeuios Galatos Segedos Pirakos Anarekartos Sekenis Kaledos Letios Siuilos Ritukalos Uitilios
-			Plios Takos Uvamokozis Plialethos Alios Kopios Pusos
-		}
-		female_names = {
-			Asuesa Noreia Adsalluta Aericura Epona Chiomara Aventia Reitia
-		}
-		dynasty_names = {
-			Brogdalui Runelui Ateratalui Kasikalui Arkomalui Makalui Metalui Aualui Metalui Tisialui Tekialui Komalui Minukalui Komalui Uikalui Kepialui Atilalui
-			Kualui Akialui Gosialui Galatalui Pirakalui Kaledalui Letialui Takalui Plialui Kopialui Pusalui Derialui
-		}
-	}
-	lepontic = {
-		primary = LEP
-		male_names = {
-			#Lepontic
-			Aeso Akiui Akur Alios Amashilu Ariuonepos Atekua Atios Auos Asheshios Ashounos Ciposhis Ekr Enu Derios Deromos Ieikr Ishos Kalatos Keleshu Kepios Kipisos
-			Klanos Koshio Krasanos Kuashoni Kuimitros Latumaros Lutou Lutu Maeshilos Metelos Namu Oletu Otios Oshorix Pelkui Pianu Piuotios Plialethu Plioiso Plios Remu
-			Retos Uerkomui Sasamos Sexethu Suloikei Sunis Tekios Telios Teu Tiris Tisios Tonos Tunos Uerkos Uesa Uikos Ulkos Uvamokozis Vemetuvis Vixu Xosioio
-			#Cisalpine Gaulish
-			Akisios Anareuisheos Anokopokios Ateknatos Dannotalos Drutos Esanekotos Eskiko Eskingorixs Esobnos Koisis Kuitos Matopokios Nemetiesh Nimu Poikani Prikou
-			Tanotalos Toutoris
-			#Celtic
-			Akeshi Aklushamoualos Alaukos Alkouinos Anarekartos Anatikou Anteshilu Artebuthz Artu Ateporix Atepu Ateratos Ateuloibitis Atiekos Atilu Atlatu Aunmos
-			Azus Ashkonetio Banuabios Broxthuos Biu Caledu Iailkouesos Iazus Inou Inutu Irumelos Iucos Kaialos Kaputus Kasikos Kasilos Kasios Kiami Kiketu Kiratos
-			Koliu Koliuetu Komeuios Komu Kopiu Kulopos Kuvei Laniakos Letiu Leukururitu Luto Maeloni Matiu Metos Minos Minuku Nerios Onesi Paiei Pekushia Pelesi
-			Pazros Petu Pirakos Pirauixesh Piretos Pireuos Piuon Piuos Piuot Poinu Pusiu Ranenios Reshu Rikoi Ritilios Ritukalos Runelos Setupokios Seuuonis Siki
-			Siuilios Sutiuakos Tikou Timirios Toutiopouos Trosos Tuni Turokos Tutio Uarsilos Uasi Ueconis Uerkou Uinios Uiro Uitili Uitilios Zuphni Shuro Xothios
-		}
-		female_names = {
-			#Celtic
-			Aai Aesia Atepa Auia Atai Autesai Ashmina Ashuesa Dugiaua Exobna Katua Koimila Koisha Krasanika Mauila Mita Mokku Penilas Pisa Peuesa Piuonta Pritua Pruiam
-			Rikanas Riashana Skarpia Sapsutai Slaniai Sola Surika Taka Tokra Tokua Toutas Uasekia Ueca Uenia Uisa Vesia
-		}
-		dynasty_names = {
-			Brogdalui Runelui Ateratalui Kasikalui Arkomalui Makalui Metalui Aualui Tisialui Tekialui Komalui Minukalui Komalui Uikalui Kepialui Atilalui
-			Akialui Gosialui Galatalui Pirakalui Kaledalui Letialui Takalui Plialui Kopialui Pusalui Derialui Trosi Trutikni Trutiknos Uarsileos Phanuaphi
-			Xothioi Pompetexuaios Pusionis Terkomui Alkouesi Arkatokomaterekos Artonis Aruki Ateknati Atiaki Atieki Atilonei Aunmi Ashkoneti Ashouni Broxthui
-			Caledonos Drutei Druti Esanekoti Eskikorikos Iailkouesi Iknos Irumeli Iucui Kaialoiso Kalatiknos Ciami Kiketi Kirati Komoneos Komonos Koneu Kopenatis
-			Kulopoui Laniakios Lekatos Maeloni Mationalui Minui Moconis Nimonikna Oisapi Latumarui Latusharui Pesoui
-			#Lepontic
-			Aniui Aui Ciposhis Kepi Kiphisi Klanalui Kuimitrui Krasanikna Kualui Maeshilalui Metelikna Meshiolano Natom Natosh Nashom Nialui Pelkui Penini Piuotialu
-			Telialui Tekialui Terialui Teromui Tiasui Tisiui Tunal Xosioiso
-		}
-	}
-	la_tene_celtic = {
-		primary = TRV
-	}
-	male_names = {
-		Acco Atebodwos Arleno Ariogaisos Brennos Brogimaros Camulos Carmanos
-		Carmo Celunno Cerdo Cilurnos Contessilo Dago Dagodubnos Dagodurnos Dosso
-		Dubnorix Garomaros Magurix Oclinos Samorix Segomaros Talos Tanisius Tasco
-		Garos Iantumaros Katumaros Kintugenos Kintugnatos Lukotorix Lutumaros Maguno
-		Wirogalos Abesias Akatos Akkatorix Adinos Apillos Aremagios Arivos Artoiamos
-		Ateiatos Atesos Attiorix Apamos Aviacos Aurtemaros Auscrocos Belenos Bollos
-		Branderix Brigios Cannatos Carantios Carantos Carbios Carilos Cattos Ceavacos
-		Cintullos Cintumaros Comios Connos Ategnatos Diarilos Giamos Licutanos Lugurix
-		Maratillos Mutinos Nertibritos Vindiorix Imirix Rupios Setubogios Sollos
-		Sutticos Tatinos Tessilos Togiantos Togosa Toutorix Vabros Vanaicos Vigedos Voronantos Vrippanos
-
-		Commios Caliaco Camulos Canauos Cano Caros Caruos Catumaros Cauaros Catuuolcos Cunobarros Ceno Cenobarbi Cintugenos Circos Cocos Coilos Couiros Comaros
-		Cobnertos Comagios Comargos Comnertos Condollos Contessos Contutos Corolamos Cotillos Craxsantos Cridiantos Crixos Crodios Cunomaros Cunobelinos Curmissos
-		Curmisagios Dagodurnos Deiotaros Dagomaros Dammo Damanos Drutalos Deprosagios Dervios Deuos Diacos Donnios Drucco Drutos Dructinos Dumnorix Dunnon Ducarios
-		Eburo Egeios Enignos Eporedo Eporedorix Eporenos Epos Eribogios Eridubnos Ernos Etnos Etios Excingos Excingomaros Eloppo Gabros Gaisio Gargo Garomaros Gartos
-		Genos Giamos Gnatos Gobannitio Iaccos Iannutios Iago Iaros Iblio Ico Iemmos Iestinos Iurcos Iuantos Iuincos Isarnos Iugo Iuinos Iuocatos Iutumaros
-		Labrios Ladanos Lamatutos Lamaueros Lanoualos Latis Latomaros Lauenos Lemonios Letios Leucanos Leuacos Liccaios Lisco Litanos Litogenos Liomaros
-		Lionos Luernios Loscios Louocatos Lucotios Lucterios Lutumaros Magalos Maglocune Magetio Magios Magos Mallo Catumandos Mantos Maponos Marcos Maros Martalos
-		Matugenos Medugenos Mellissos Meros Moccios Moricos Mottos Namantobogios Nantios Nemedios Nemesios Nimo Nertomaros Ninnos Nitiogenos Neobios
-		Oclos Odobeccos Odomottos Oinos Ollos Ollodagos Onomaros Onnios Orbios Orcos Ordilos Oico Oimnos Oxos Orgetorix Pennos Poppo Prinnilettios Prittio
-		Retugenos Remos Remicos Renicos Ritogenos Ritomaros Rotalos Rotanos Rudos Roburos Sagarios Segouesos Saguros Salico Samicios Samillos Samos Samogenos Sattos
-		Satigenos Sucellos Scublios Sedullos Segomaros Segos Senos Sentubogios Sergios Serros Silos Siros Smerios Sounos Suagros Subaros Sucaros Sumotto Suadugenos
-		Succos Tancos Tannogenos Taranucos Tartos Taruos Tasgos Tascos Tauenos Teutos Toutios Trexios Trenos Troucetimaros Turcos Uallo Uanos Uassos Uiridorrix
-		Uebrumaros Uenicaros Uepolitanos Uerno Uesos Uimpos Uindos Uitto Ulatos Uolcos Uolcenios Uoltios Uritto Uros Urogenos Urogenonertos Uxellos Ussomaros Ussos
-		Uendubarros
-	}
-	female_names = {
-		Aingeal Allium Aoibh Arely Brianda Caol Cessily Eimh Kiarra
-		Sabia Seang Shanell Auni
-		Boudilatis Abbula Abrexta Abrext Acaunissa Adbugissa Banna Blanda Boudiaca Cantismerta Carata Cloustria Contuinda Dousonna Dunnonia
-		Lita Luguselwa Manta Oclauia Peccia Sucaria Uesuca Uinda Uindilla Uiscareua
-	}
-	dynasty_names = {
-		Adari Biorachae Brani Breanai Brigh Maccae Faoli Chadhi Artoi
-		Craegoi Cadi Caoli Brani Brianoi Brighoi Chadhoi Faoli Fearoi
-		Keelandoi Edganoi Eganoi Eimhi Dorranoi Dougalae Lugoi Maccui
-		Raigoi Seaghoi Teigoi
-	}
-}
-
 iberian_group = {
 	graphical_culture = iberiangfx
 
 	ilercavonian = {
-		primary = ILQ
+		#primary =ILQ
 	}
 	bastetanian = {
-		primary = BAQ
+		#primary =BAQ
 	}
 	oretanian = {
-		primary = ORQ
+		#primary =ORQ
 	}
 	edetanian = {
-		primary = EDQ
+		#primary =EDQ
 	}
 	north_iberian = {
-		primary = NIZ
+		#primary =NIZ
 	}
 	east_iberian = {
-		primary = AUQ
+		#primary =AUQ
 	}
 	cantabri = {
-		primary = CBQ
+		#primary =CBQ
 	}
 	cessetani ={
 	}
@@ -994,63 +811,6 @@ iberian_group = {
 	}
 }
 
-germanic_group = {
-	graphical_culture = celticgfx
-
-	# Nordsee germanen
-	ingaevones = {
-		primary = AUI
-	}
-	# Westrhein germanen
-	istvaeonic = {
-		primary = CHA
-	}
-	# Sueben
-	irminonic = {
-		primary = SEM
-	}
-	# Lugi
-	lugian = { # lugian arch culture, germanized lusatians
-		primary = HLV
-	}
-	# Gotones
-	gotones = {
-		primary = GOT
-	}
-	# Northern Germanic
-	nordic = {
-		primary = DAN
-	}
-	saxonic = {
-		primary = ENG
-		}
-
-	male_names = {
-		Agilaz Agithewaz Alariks Albigaizaz Albiharjaz Andaswaraz Ansulaibaz Audariks Audawarduz Audawiniz Athalaberhtaz Athalagaizaz Athalawulfaz
-		Erknabalthaz Frithugaizaz Frithuriks Frodo Gaizaharduz Gaizariks Gautafrithuz Grimaz Gunthilaibaz Gunthiwulfaz Haimariks Harjamodaz Harjawaldaz
-		Helpariks Hildiriks Hludawiga Hrothiberhtaz Hrothigaizaz Hrothilanda Hrothiriks Hrothiwulfaz Kunjamunduz Merijawiga Raginaharduz Raginaharjaz
-		Raginawalda Redawulfaz Rikaharduz Sigiwarduz Stainawarjaz Uzdagaizaz Uzdawulfaz Waldaharjaz Wiljahelmaz Theudariks Theudobalthaz Theudoberhtaz
-		Wulfagangaz Othalariks Wulfariks Karlaz Karilaz Widuhundaz Wulthuthuwaz Welahanduz Sawiligaz Laguthewaz Halethewaz Harkilaz Hagiradaz Harjabokiz
-		Hadaz Habukaz Gabaharjaz Bidawarjiaz Akaz Aniwulfaz Audagisilaz Wagagastiz Widuhundaz Karlaz Hugiberhtaz
-		Ado Adujislu Aebi Aeko Aeniwulf Aib Aigil Akaz Arogisl Arwi Awimund Bekka Bera Bidawarijaz
-		Boso Dado Danilo Datha Eda Epa Gabar Habukaz Hada Haeriboki Hagiradaz Hahwar Hamal Hariso
-		Hariuha Harkilaz Halethewaz Kolo Laguthewa Lamo Lethro Leubo Liano Ludda Muha
-		Nithijo Noru Oka Pada Rasuwamund Sawilagaz Segalo Sekka Sigibald Sigimer Siethaebald
-		Skanomodu Swarta Taepa Tuda Ura Wagagastiz Wagnijo Wekka Welandu Widuhundaz Witro
-		Wiwogan Wolthuthewaz
-	}
-	female_names = {
-		Hathuwiga Thusnelda Athalahaiduz Berhta Brunahilda Theudolinda Linda Thrutha Albithrutha Ermana Ermagarda Erthomoda Aizariko Frithuriko Rikahardo
-		Raginawalda Frawjo Berhta Hiltjagardaz Gaizathruthitho Grewahildiz Sigifridaz Ingwifridaz Linthiz Frithulinthiz Ermulinthiz Theudalinthiz Sigilinthiz
-		Agilathruth Alagunth Aergunth Agilathruth Aielrun Alagunth Arsiboda Awa Awijabirg Bada
-		Birgina Blithgunth Buriso Eho Feha Fiaginth Goda Godahild Haribrig Hiba Idda Iduni Imuba
-		Jisuhild Leuba Thuruthhild Winka Brunjahildiz Ermunagardaz Ermunahildiz Gundagebo Kunjagunthiz
-	}
-	dynasty_names = {
-		Beroning Theuding Audaring Frithing Hrothing Amal Terving Greuthung Aizarikijaz Ermunasunuz Ermuning Agilwulfing
-	}
-}
-
 
 # Vedic
 indian_group = {
@@ -1058,10 +818,10 @@ indian_group = {
 	graphical_culture = indiangfx
 
 	gandharan = {
-		primary = GAN
+		#primary =GAN
 	}
 	avantis = {
-		primary = AVA
+		#primary =AVA
 		dynasty_names = {
 			Vedi Vasu Gupta Arya Jyotish Ikshvaku Chandravamsha Dhruyu Keshin Yadavas Bharata Pauravas Twipra Purus Yavana Suryavamsha Kuru Kumari Jha Mehta
 			Pandit Sakhisena Sarman Singh Varma Agnihotri Adhikari Bal Balakrishna Bhagavata Dayalu Somavamsha Nagavamsha Agnivamsha Indravamsha Maheshvari Vidyarthi
@@ -1073,19 +833,19 @@ indian_group = {
 		}
 	}
 	trigartas = {
-		primary = TRG
+		#primary =TRG
 	}
 	kurunite = {
-		primary = PNC
+		#primary =PNC
 	}
 	matsyanite = {
-		primary = MAT
+		#primary =MAT
 	}
 	saurashtranite = {
-		primary = SUR
+		#primary =SUR
 	}
 	sindhi = {
-		primary = NIS
+		#primary =NIS
 		dynasty_names = {
 			Vedi Vasu Gupta Arya Jyotish Ikshvaku Chandravamsha Dhruyu Keshin Yadavas Bharata Pauravas Twipra Purus Yavana Suryavamsha Kuru Kumari Jha Mehta
 			Pandit Sakhisena Sarman Singh Varma Agnihotri Adhikari Bal Balakrishna Bhagavata Dayalu Somavamsha Nagavamsha Agnivamsha Indravamsha Maheshvari Vidyarthi
@@ -1097,7 +857,7 @@ indian_group = {
 		}
 	}
 	ashmakan = {
-		primary = ASH
+		#primary =ASH
 		dynasty_names = {
 			Vedi Vasu Gupta Arya Jyotish Ikshvaku Chandravamsha Dhruyu Keshin Yadavas Bharata Pauravas Twipra Purus Yavana Suryavamsha Kuru Kumari Jha Mehta
 			Pandit Sakhisena Sarman Singh Varma Agnihotri Adhikari Bal Balakrishna Bhagavata Dayalu Somavamsha Nagavamsha Agnivamsha Indravamsha Maheshvari Vidyarthi
@@ -1109,7 +869,7 @@ indian_group = {
 		}
 	}
 	magadhi = {
-		primary = MAU
+		#primary =MAU
 		dynasty_names = {
 			Vedi Vasu Gupta Arya Jyotish Ikshvaku Chandravamsha Dhruyu Keshin Yadavas Bharata Pauravas Twipra Purus Yavana Suryavamsha Kuru Kumari Jha Mehta
 			Pandit Sakhisena Sarman Singh Varma Agnihotri Adhikari Bal Balakrishna Bhagavata Dayalu Somavamsha Nagavamsha Agnivamsha Indravamsha Maheshvari Vidyarthi
@@ -1121,7 +881,7 @@ indian_group = {
 		}
 	}
 	kosalanite = {
-		primary = KOS
+		#primary =KOS
 		dynasty_names = {
 			Vedi Vasu Gupta Arya Jyotish Ikshvaku Chandravamsha Dhruyu Keshin Yadavas Bharata Pauravas Twipra Purus Yavana Suryavamsha Kuru Kumari Jha Mehta
 			Pandit Sakhisena Sarman Singh Varma Agnihotri Adhikari Bal Balakrishna Bhagavata Dayalu Somavamsha Nagavamsha Agnivamsha Indravamsha Maheshvari Vidyarthi
@@ -1133,10 +893,10 @@ indian_group = {
 		}
 	}
 	sinhala = {
-		primary = ANJ
+		#primary =ANJ
 	}
 	vatsanite = {
-		primary = SRA
+		#primary =SRA
 		dynasty_names = {
 			Vedi Vasu Gupta Arya Jyotish Ikshvaku Chandravamsha Dhruyu Keshin Yadavas Bharata Pauravas Twipra Purus Yavana Suryavamsha Kuru Kumari Jha Mehta
 			Pandit Sakhisena Sarman Singh Varma Agnihotri Adhikari Bal Balakrishna Bhagavata Dayalu Somavamsha Nagavamsha Agnivamsha Indravamsha Maheshvari Vidyarthi
@@ -1148,7 +908,7 @@ indian_group = {
 		}
 	}
 	vanganite = {
-		primary = VAG
+		#primary =VAG
 		dynasty_names = {
 			Vedi Vasu Gupta Arya Jyotish Ikshvaku Chandravamsha Dhruyu Keshin Yadavas Bharata Pauravas Twipra Purus Yavana Suryavamsha Kuru Kumari Jha Mehta
 			Pandit Sakhisena Sarman Singh Varma Agnihotri Adhikari Bal Balakrishna Bhagavata Dayalu Somavamsha Nagavamsha Agnivamsha Indravamsha Maheshvari Vidyarthi
@@ -1160,7 +920,7 @@ indian_group = {
 		}
 	}
 	odranite = {
-		primary = ODA
+		#primary =ODA
 		dynasty_names = {
 			Vedi Vasu Gupta Arya Jyotish Ikshvaku Chandravamsha Dhruyu Keshin Yadavas Bharata Pauravas Twipra Purus Yavana Suryavamsha Kuru Kumari Jha Mehta
 			Pandit Sakhisena Sarman Singh Varma Agnihotri Adhikari Bal Balakrishna Bhagavata Dayalu Somavamsha Nagavamsha Agnivamsha Indravamsha Maheshvari Vidyarthi
@@ -1172,7 +932,7 @@ indian_group = {
 		}
 	}
 	mithilas = {
-		primary = VJJ
+		#primary =VJJ
 		dynasty_names = {
 			Vedi Vasu Gupta Arya Jyotish Ikshvaku Chandravamsha Dhruyu Keshin Yadavas Bharata Pauravas Twipra Purus Yavana Suryavamsha Kuru Kumari Jha Mehta
 			Pandit Sakhisena Sarman Singh Varma Agnihotri Adhikari Bal Balakrishna Bhagavata Dayalu Somavamsha Nagavamsha Agnivamsha Indravamsha Maheshvari Vidyarthi
@@ -1184,7 +944,7 @@ indian_group = {
 		}
 	}
 	konkani = {
-		primary = BHR
+		#primary =BHR
 		dynasty_names = {
 			Vedi Vasu Gupta Arya Jyotish Ikshvaku Chandravamsha Dhruyu Keshin Yadavas Bharata Pauravas Twipra Purus Yavana Suryavamsha Kuru Kumari Jha Mehta
 			Pandit Sakhisena Sarman Singh Varma Agnihotri Adhikari Bal Balakrishna Bhagavata Dayalu Somavamsha Nagavamsha Agnivamsha Indravamsha Maheshvari Vidyarthi
@@ -1196,7 +956,7 @@ indian_group = {
 		}
 	}
 	assamese = {
-		primary = KMP
+		#primary =KMP
 	}
 
 	male_names = {
@@ -1258,6 +1018,175 @@ indian_group = {
 	}
 }
 
+gaulish_group = {
+	graphical_culture = celticgfx
+
+	preceltic_gaul = { # to be more accurate it would be pre-gaulish celt
+		graphical_culture = celticgfx
+		#primary =GE2
+	}
+	cisalpine_gaul = {
+		#primary =SE2
+		male_names = {
+			Artebuds Brogduos Eripochios Runelos Setupokios Ateratos Kasikos Auos Arkomos Sunis Makos Metos Piuotios Tisios Uerkos Slania Tekios Biuon Alkouinos Minuku
+			Komos Uikos Kaialos Baniabios Dubnos Koisis Drutos Ategnatos Esopnos Kepios Arima Atilos Antesilos Teromos Kuos Kuasu Derios Akios Kasilos Gosios Dannotalos
+			Annocombogios Setubogios Essannecottos Anarevisos Dannotalos Komeuios Galatos Segedos Pirakos Anarekartos Sekenis Kaledos Letios Siuilos Ritukalos Uitilios
+			Plios Takos Uvamokozis Plialethos Alios Kopios Pusos
+		}
+		female_names = {
+			Asuesa Noreia Adsalluta Aericura Epona Chiomara Aventia Reitia
+		}
+		dynasty_names = {
+			Brogdalui Runelui Ateratalui Kasikalui Arkomalui Makalui Metalui Aualui Metalui Tisialui Tekialui Komalui Minukalui Komalui Uikalui Kepialui Atilalui
+			Kualui Akialui Gosialui Galatalui Pirakalui Kaledalui Letialui Takalui Plialui Kopialui Pusalui Derialui
+		}
+	}
+	gaul = {
+		#primary =GLI
+	}
+	southern_gaul = {
+		#primary =RUZ
+	}
+	belgae = {
+		#primary =BEL
+	}
+	armorican = {
+		#primary =VE3
+	}
+
+	western_hallstat = {
+		#primary =RAU
+		male_names = {
+			Artebuds Brogduos Eripochios Runelos Setupokios Ateratos Kasikos Auos Arkomos Sunis Makos Metos Piuotios Tisios Uerkos Slania Tekios Biuon Alkouinos Minuku
+			Komos Uikos Kaialos Baniabios Dubnos Koisis Drutos Ategnatos Esopnos Kepios Arima Atilos Antesilos Teromos Kuos Kuasu Derios Akios Kasilos Gosios Dannotalos
+			Annocombogios Setubogios Essannecottos Anarevisos Dannotalos Komeuios Galatos Segedos Pirakos Anarekartos Sekenis Kaledos Letios Siuilos Ritukalos Uitilios
+			Plios Takos Uvamokozis Plialethos Alios Kopios Pusos
+		}
+		female_names = {
+			Asuesa Noreia Adsalluta Aericura Epona Chiomara Aventia Reitia
+		}
+		dynasty_names = {
+			Brogdalui Runelui Ateratalui Kasikalui Arkomalui Makalui Metalui Aualui Metalui Tisialui Tekialui Komalui Minukalui Komalui Uikalui Kepialui Atilalui
+			Kualui Akialui Gosialui Galatalui Pirakalui Kaledalui Letialui Takalui Plialui Kopialui Pusalui Derialui Piouotios
+		}
+	}
+	vindelici = {
+		#primary =VIN
+	}
+	noric = {
+		#primary =NOR
+		male_names = {
+			Cincibilus Voccio Helico Nammeius Orgetorix Verucloetius Viridomarus Caturix Divico Raetus
+		}
+		female_names = {
+			Noreia Adsalluta Aericura Epona
+		}
+	}
+	boiian = {
+		#primary =BOI
+	}
+	volci = {
+		#primary =VAZ
+	}
+	helvetii = {
+		#primary =HEV
+		male_names = {
+			Cincibilus Voccio Helico Nammeius Orgetorix Verucloetius Viridomarus Caturix Divico Raetus
+		}
+	}
+
+	eastern_hallstat = {
+		male_names = {
+			Artebuds Brogduos Eripochios Runelos Setupokios Ateratos Kasikos Auos Arkomos Sunis Makos Metos Piuotios Tisios Uerkos Slania Tekios Biuon Alkouinos Minuku
+			Komos Uikos Kaialos Baniabios Dubnos Koisis Drutos Ategnatos Esopnos Kepios Arima Atilos Antesilos Teromos Kuos Kuasu Derios Akios Kasilos Gosios Dannotalos
+			Annocombogios Setubogios Essannecottos Anarevisos Dannotalos Komeuios Galatos Segedos Pirakos Anarekartos Sekenis Kaledos Letios Siuilos Ritukalos Uitilios
+			Plios Takos Uvamokozis Plialethos Alios Kopios Pusos
+		}
+		female_names = {
+			Asuesa Noreia Adsalluta Aericura Epona Chiomara Aventia Reitia
+		}
+		dynasty_names = {
+			Brogdalui Runelui Ateratalui Kasikalui Arkomalui Makalui Metalui Aualui Metalui Tisialui Tekialui Komalui Minukalui Komalui Uikalui Kepialui Atilalui
+			Kualui Akialui Gosialui Galatalui Pirakalui Kaledalui Letialui Takalui Plialui Kopialui Pusalui Derialui
+		}
+	}
+	lepontic = {
+		#primary =LEP
+		male_names = {
+			#Lepontic
+			Aeso Akiui Akur Alios Amashilu Ariuonepos Atekua Atios Auos Asheshios Ashounos Ciposhis Ekr Enu Derios Deromos Ieikr Ishos Kalatos Keleshu Kepios Kipisos
+			Klanos Koshio Krasanos Kuashoni Kuimitros Latumaros Lutou Lutu Maeshilos Metelos Namu Oletu Otios Oshorix Pelkui Pianu Piuotios Plialethu Plioiso Plios Remu
+			Retos Uerkomui Sasamos Sexethu Suloikei Sunis Tekios Telios Teu Tiris Tisios Tonos Tunos Uerkos Uesa Uikos Ulkos Uvamokozis Vemetuvis Vixu Xosioio
+			#Cisalpine Gaulish
+			Akisios Anareuisheos Anokopokios Ateknatos Dannotalos Drutos Esanekotos Eskiko Eskingorixs Esobnos Koisis Kuitos Matopokios Nemetiesh Nimu Poikani Prikou
+			Tanotalos Toutoris
+			#Celtic
+			Akeshi Aklushamoualos Alaukos Alkouinos Anarekartos Anatikou Anteshilu Artebuthz Artu Ateporix Atepu Ateratos Ateuloibitis Atiekos Atilu Atlatu Aunmos
+			Azus Ashkonetio Banuabios Broxthuos Biu Caledu Iailkouesos Iazus Inou Inutu Irumelos Iucos Kaialos Kaputus Kasikos Kasilos Kasios Kiami Kiketu Kiratos
+			Koliu Koliuetu Komeuios Komu Kopiu Kulopos Kuvei Laniakos Letiu Leukururitu Luto Maeloni Matiu Metos Minos Minuku Nerios Onesi Paiei Pekushia Pelesi
+			Pazros Petu Pirakos Pirauixesh Piretos Pireuos Piuon Piuos Piuot Poinu Pusiu Ranenios Reshu Rikoi Ritilios Ritukalos Runelos Setupokios Seuuonis Siki
+			Siuilios Sutiuakos Tikou Timirios Toutiopouos Trosos Tuni Turokos Tutio Uarsilos Uasi Ueconis Uerkou Uinios Uiro Uitili Uitilios Zuphni Shuro Xothios
+		}
+		female_names = {
+			#Celtic
+			Aai Aesia Atepa Auia Atai Autesai Ashmina Ashuesa Dugiaua Exobna Katua Koimila Koisha Krasanika Mauila Mita Mokku Penilas Pisa Peuesa Piuonta Pritua Pruiam
+			Rikanas Riashana Skarpia Sapsutai Slaniai Sola Surika Taka Tokra Tokua Toutas Uasekia Ueca Uenia Uisa Vesia
+		}
+		dynasty_names = {
+			Brogdalui Runelui Ateratalui Kasikalui Arkomalui Makalui Metalui Aualui Tisialui Tekialui Komalui Minukalui Komalui Uikalui Kepialui Atilalui
+			Akialui Gosialui Galatalui Pirakalui Kaledalui Letialui Takalui Plialui Kopialui Pusalui Derialui Trosi Trutikni Trutiknos Uarsileos Phanuaphi
+			Xothioi Pompetexuaios Pusionis Terkomui Alkouesi Arkatokomaterekos Artonis Aruki Ateknati Atiaki Atieki Atilonei Aunmi Ashkoneti Ashouni Broxthui
+			Caledonos Drutei Druti Esanekoti Eskikorikos Iailkouesi Iknos Irumeli Iucui Kaialoiso Kalatiknos Ciami Kiketi Kirati Komoneos Komonos Koneu Kopenatis
+			Kulopoui Laniakios Lekatos Maeloni Mationalui Minui Moconis Nimonikna Oisapi Latumarui Latusharui Pesoui
+			#Lepontic
+			Aniui Aui Ciposhis Kepi Kiphisi Klanalui Kuimitrui Krasanikna Kualui Maeshilalui Metelikna Meshiolano Natom Natosh Nashom Nialui Pelkui Penini Piuotialu
+			Telialui Tekialui Terialui Teromui Tiasui Tisiui Tunal Xosioiso
+		}
+	}
+	la_tene_celtic = {
+		#primary =TRV
+	}
+	male_names = {
+		Acco Atebodwos Arleno Ariogaisos Brennos Brogimaros Camulos Carmanos
+		Carmo Celunno Cerdo Cilurnos Contessilo Dago Dagodubnos Dagodurnos Dosso
+		Dubnorix Garomaros Magurix Oclinos Samorix Segomaros Talos Tanisius Tasco
+		Garos Iantumaros Katumaros Kintugenos Kintugnatos Lukotorix Lutumaros Maguno
+		Wirogalos Abesias Akatos Akkatorix Adinos Apillos Aremagios Arivos Artoiamos
+		Ateiatos Atesos Attiorix Apamos Aviacos Aurtemaros Auscrocos Belenos Bollos
+		Branderix Brigios Cannatos Carantios Carantos Carbios Carilos Cattos Ceavacos
+		Cintullos Cintumaros Comios Connos Ategnatos Diarilos Giamos Licutanos Lugurix
+		Maratillos Mutinos Nertibritos Vindiorix Imirix Rupios Setubogios Sollos
+		Sutticos Tatinos Tessilos Togiantos Togosa Toutorix Vabros Vanaicos Vigedos Voronantos Vrippanos
+
+		Commios Caliaco Camulos Canauos Cano Caros Caruos Catumaros Cauaros Catuuolcos Cunobarros Ceno Cenobarbi Cintugenos Circos Cocos Coilos Couiros Comaros
+		Cobnertos Comagios Comargos Comnertos Condollos Contessos Contutos Corolamos Cotillos Craxsantos Cridiantos Crixos Crodios Cunomaros Cunobelinos Curmissos
+		Curmisagios Dagodurnos Deiotaros Dagomaros Dammo Damanos Drutalos Deprosagios Dervios Deuos Diacos Donnios Drucco Drutos Dructinos Dumnorix Dunnon Ducarios
+		Eburo Egeios Enignos Eporedo Eporedorix Eporenos Epos Eribogios Eridubnos Ernos Etnos Etios Excingos Excingomaros Eloppo Gabros Gaisio Gargo Garomaros Gartos
+		Genos Giamos Gnatos Gobannitio Iaccos Iannutios Iago Iaros Iblio Ico Iemmos Iestinos Iurcos Iuantos Iuincos Isarnos Iugo Iuinos Iuocatos Iutumaros
+		Labrios Ladanos Lamatutos Lamaueros Lanoualos Latis Latomaros Lauenos Lemonios Letios Leucanos Leuacos Liccaios Lisco Litanos Litogenos Liomaros
+		Lionos Luernios Loscios Louocatos Lucotios Lucterios Lutumaros Magalos Maglocune Magetio Magios Magos Mallo Catumandos Mantos Maponos Marcos Maros Martalos
+		Matugenos Medugenos Mellissos Meros Moccios Moricos Mottos Namantobogios Nantios Nemedios Nemesios Nimo Nertomaros Ninnos Nitiogenos Neobios
+		Oclos Odobeccos Odomottos Oinos Ollos Ollodagos Onomaros Onnios Orbios Orcos Ordilos Oico Oimnos Oxos Orgetorix Pennos Poppo Prinnilettios Prittio
+		Retugenos Remos Remicos Renicos Ritogenos Ritomaros Rotalos Rotanos Rudos Roburos Sagarios Segouesos Saguros Salico Samicios Samillos Samos Samogenos Sattos
+		Satigenos Sucellos Scublios Sedullos Segomaros Segos Senos Sentubogios Sergios Serros Silos Siros Smerios Sounos Suagros Subaros Sucaros Sumotto Suadugenos
+		Succos Tancos Tannogenos Taranucos Tartos Taruos Tasgos Tascos Tauenos Teutos Toutios Trexios Trenos Troucetimaros Turcos Uallo Uanos Uassos Uiridorrix
+		Uebrumaros Uenicaros Uepolitanos Uerno Uesos Uimpos Uindos Uitto Ulatos Uolcos Uolcenios Uoltios Uritto Uros Urogenos Urogenonertos Uxellos Ussomaros Ussos
+		Uendubarros
+	}
+	female_names = {
+		Aingeal Allium Aoibh Arely Brianda Caol Cessily Eimh Kiarra
+		Sabia Seang Shanell Auni
+		Boudilatis Abbula Abrexta Abrext Acaunissa Adbugissa Banna Blanda Boudiaca Cantismerta Carata Cloustria Contuinda Dousonna Dunnonia
+		Lita Luguselwa Manta Oclauia Peccia Sucaria Uesuca Uinda Uindilla Uiscareua
+	}
+	dynasty_names = {
+		Adari Biorachae Brani Breanai Brigh Maccae Faoli Chadhi Artoi
+		Craegoi Cadi Caoli Brani Brianoi Brighoi Chadhoi Faoli Fearoi
+		Keelandoi Edganoi Eganoi Eimhi Dorranoi Dougalae Lugoi Maccui
+		Raigoi Seaghoi Teigoi
+	}
+}
+
 etruscan_culture_group = {
 
 	graphical_culture = italicgfx
@@ -1265,7 +1194,7 @@ etruscan_culture_group = {
 	etruscan = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = ETR
+		#primary =ETR
 		dynasty_names = {
 			Lausa Luchre Matuna Melacinas Porsenna Pulenas Rumulna Spedo Thelesa Titie Tlesnasa Velianas Vipinas
 		}
@@ -1280,23 +1209,23 @@ etruscan_culture_group = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 		graphical_culture = hellenicgfx
-		primary = HPS
+		#primary =HPS
 	}
 	pelasgian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 		graphical_culture = hellenicgfx
-		primary = PLS
+		#primary =PLS
 	}
 	eteocypriot = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 		graphical_culture = hellenicgfx
-		primary = ZY4
+		#primary =ZY4
 	}
 
 	raeti = {
-		primary = RAE
+		#primary =RAE
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 		male_names = {
@@ -1344,7 +1273,7 @@ anatolian_group = {
 	carian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = CRI
+		#primary =CRI
 		male_names = {
 			Hekatomnos Mausolus Aktausol Aors Apmen Arbikarms Ardybyrs Arjoms Arkilas Arlish Arliom Armapiya Arris Arselis Artays Artmon Besol Bejeym Bziom
 			Dbiks Dybr Dtybr Idmuons Idusol Idyess Idyrik Inuts Maqlys Mareus Mers Mikss Ninut Niqaus Nprosns Obrbis Orsh Palss Panablemis Paraeym Paraimbrel
@@ -1358,7 +1287,7 @@ anatolian_group = {
 	lycian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = LYC
+		#primary =LYC
 		male_names = {
 			Adamna Abaqmame Ahamasi Anqqadi Ahbalawija Arnnas Akkazuma Armpa Arppaxu Arssama Arttumpara Alaxssantra Anuzaba Apnnatama Apuwaza Dapara Ddaqasa Ddawahama
 			Ddawaparta Elpuweti Erikle Ermmeneni Ertleni Erttimeli Esedepleme Essemija Galandrema Habuda Hanadaza Haqaduwehe Haxana Idaxre Ijetruxle Ikkuwemi Ikuwe
@@ -1375,7 +1304,7 @@ anatolian_group = {
 	pisidian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = PSD
+		#primary =PSD
 		male_names = {
 			#Lycian
 			Adamna Abaqmame Ahamasi Anqqadi Ahbalawija Arnnas Akkazuma Armpa Arppaxu Arssama Arttumpara Alaxssantra Anuzaba Apnnatama Apuwaza Dapara Ddaqasa Ddawahama
@@ -1400,7 +1329,7 @@ anatolian_group = {
 	lycaonian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = LYA
+		#primary =LYA
 		male_names = {
 			Appas Kibas Kilamosis Mamoas Ouitres Pigramos Aimthe Taxeaso Nestor Sis Pigramos Trokondas Oadas Koudeis Moasis Baboas Keibadasis Kodisa Tarasis
 			Kibadas Serapios Nenios Tas Inne Vitres Sandes Reontas Indus Indacos Las Mas Nas
@@ -1415,7 +1344,7 @@ anatolian_group = {
 	isaurian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = ISU
+		#primary =ISU
 		male_names = {
 			Appas Kibas Kilamosis Mamoas Ouitres Pigramos Aimthe Taxeaso Nestor Sis Pigramos Trokondas Oadas Koudeis Moasis Baboas Keibadasis Kodisa Tarasis
 			Kibadas Serapios Nenios Tas Inne Vitres Sandes Reontas Indus Indacos Las Mas Nas
@@ -1430,7 +1359,7 @@ anatolian_group = {
 	lydian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = LYD
+		#primary =LYD
 		male_names = {
 			Acvi Aliksantru Alulis Artabana Artakshassa Atelis Atrashtal Bartaras Kardal Kumlilis Kukash Manelis Mitridastash Nannas Shrkastush Timlesh Titish
 			Kandaules Gugisha Ardus Saduatta Walvetesh Krowishash
@@ -1448,7 +1377,7 @@ anatolian_group = {
 	chalybean = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = CLB
+		#primary =CLB
 		male_names = {
 			Labarna Hattusili Mursili Hantili Zidanta Ammuna Huzziya Telipinu Alluwamna Tahurwaili Muwatalli Arnuwanda Suppiluliuma "Urhi-Teshub" Kurunta Nerikkaili
 			Halpasulupi Piyassili Hartapu Sahurunuwa "Ini-Teshshub" "Talmi-Teshshub" "Kuzi-Teshshub" "Ir-Teshshub" Mazakarhuha Sapaziti Uratarhunza Suhi Katuwa
@@ -1466,7 +1395,7 @@ anatolian_group = {
 	paphlagonian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = PPH
+		#primary =PPH
 		male_names = {
 			Artoxares Alexandros Atys Pylaemenes Corylas Cotys Thyos Sysinas Morzios Astreodon Castor Bagas Ntarijeus
 		}
@@ -1477,7 +1406,7 @@ anatolian_group = {
 	kilikian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = KIL
+		#primary =KIL
 		male_names = {
 			Kate Kirri Awariku Azatiwata Pihirim Ambaris Sandasarme Tulli Kirua Sanduarri Appuwasu
 		}
@@ -1488,7 +1417,7 @@ anatolian_group = {
 	kappadokian = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = KPP
+		#primary =KPP
 		male_names = {
 			Tuwati Kikki Wasusarma Hulli Ambaris Ishkallu Mugallu Ussi Tuhamme Kiyakiya Kurti Ashwis Ushitti Warpalawa Saruwani Muwaharani Puhamme Urimme Gurdi Dadi-Ilu
 		}
@@ -1497,7 +1426,7 @@ anatolian_group = {
 		}
 	}
 	luwian = {
-		primary = U20
+		#primary =U20
 		male_names = {
 			Ababa Appuwasu Armanani Armaziti "Arma-Tarhunta" Awariku Azatiwada Halpamuwa Halparuntiya Halpaziti Hartapu Hattusili Hulli Hupisnuman Iyapiyammai Iyawasu
 			Kiyakiya Kukkuni Kuruntiya Mulili Murmura Mursili Muwaharanis Nerikkaili Niya Pariyamuwa Pihamuwa Pupuli Sandasarme Sauskamuwa Sauskawasu
@@ -1527,37 +1456,13 @@ anatolian_group = {
 	}
 }
 
-armenian_group = {
-	graphical_culture = iraniangfx
-
-	armenian = {
-		primary = ARM
-	}
-	sophene = {
-		primary = SPH
-	}
-	male_names = {
-		Orontes Artaxias Tigranes Artavasdes Artasyrus Vahagn Perdiccas
-		Mithrenes Sames Abdissares Sanatruk Parthamasiris Khosrov Arame Argishti
-		Ishpuini Lutipri Menua Sarduri Rusa
-		#Iranian
-		Kiwros Dareh Bagarat Spandarat Spandiat Vahagn Vahan Vahram Vram Atrormizd
-	}
-	female_names = {
-		Iotapa Isias Antiochis Rodogune Erato Zenobia Ashkhen Pharantzem Zarmandukht
-	}
-	dynasty_names = {
-		Yervanduni Artashesai Arshakuni Mirioi Artaxoi Archilae Dachoi Van
-	}
-}
-
 semitic = {
 	graphical_culture = punicgfx
 
 	phoenician = {
-		country = { has_banners = yes  }
+		#country = { has_banners = yes  }
 
-		primary = PHO
+		#primary =PHO
 		male_names = {
 			Abdalonymus Abimiki Achololim Admago Agbal Anysus Arabo Asdrubal Astegal Baalhaan Bomilcar Boodes Bostar
 			Carthalo Eshmunazar Fierelus Fuabal Fuano Haggith Hamilax Hamilcar Hamiscora Hampsicora Hannibal Hanno Hannon
@@ -1574,7 +1479,7 @@ semitic = {
 	punic = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = CAR
+		#primary =CAR
 		male_names = {
 			Abdalonim Abdeshmun "Abdi-Milki" Abdmelqart Abdosir Aderbaal Adonibaal Ahiram Akbar Aqhat Ashtartyaton Ashtzaph Azemilk Baalhanno Baalshillek Bodashtart Bodeshmun Bodinelqart
 			Bodmelqart Danel Elulaios Eshmunamash Germelqart Kanmi Khilletzbaal Maharbaal Melqartpilles Milkherem Milkpilles Milkyaton Philosir Poumyathon "Rib-Addi" Sakarbaal Tabnit
@@ -1591,7 +1496,7 @@ semitic = {
 	sardo_phoenician = { #Sardo-Punic
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = ROD
+		#primary =ROD
 		male_names = {
 			Abdalonim Abdeshmun "Abdi-Milki" Abdmelqart Abdosir Aderbaal Adonibaal Ahiram Akbar Aqhat Ashtartyaton Ashtzaph Azemilk Baalhanno Baalshillek Bodashtart Bodeshmun Bodinelqart
 			Bodmelqart Danel Elulaios Eshmunamash Germelqart Kanmi Khilletzbaal Maharbaal Melqartpilles Milkherem Milkpilles Milkyaton Philosir Poumyathon "Rib-Addi" Sakarbaal Tabnit
@@ -1607,7 +1512,7 @@ semitic = {
 	ibero_phoenician = { #Ibero-Punic
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = JD1
+		#primary =JD1
 		male_names = {
 			Abdalonymus Abimiki Achololim Admago Agbal Anysus Arabo Asdrubal Astegal Baalhaan Bomilcar Boodes Bostar
 			Carthalo Eshmunazar Fierelus Fuabal Fuano Haggith Hamilax Hamilcar Hamiscora Hampsicora Hannibal Hanno Hannon
@@ -1657,7 +1562,7 @@ semitic = {
 		}
 	}
 	syriac = {
-		primary = SYI
+		#primary =SYI
 		male_names = {
 			Abba Abdes Abgar Acar Addai Ahiqar Aqiba Avira "Bar-Abba" Barsoum Boanerges Eashoa Ghiwargis Ieshua Kepha Maccabee Marqos Mirhbandaq
 			Nisroch Nohra Qardagh Quriaqos Renda Sahdona Samyaza "She'ila" Thaddai Yachouh Yohanan Yohannan
@@ -1675,7 +1580,7 @@ semitic = {
 		}
 	}
 	syro_hittite = {
-		primary = QAR
+		#primary =QAR
 		male_names = {
 			Abdalonymus Abimiki Achololim Admago Agbal Aleksandu Anysus Arabo Asdrubal Astegal Baalhaan Bomilcar Boodes Bostar
 			Carthalo Eshmunazar Fierelus Fuabal Fuano Haggith Hamilax Hamilcar Hamiscora Hampsicora Hannibal Hanno Hannon Hattush
@@ -1690,7 +1595,7 @@ semitic = {
 		}
 	}
 	chaldean = {
-		primary = CAL
+		#primary =CAL
 		male_names = {
 			"Ana-Bel-atkal" "Ana-Bel-eres" "Abi-ummi-aqar" "Abu-Enlil-dari-libur" "Abu-ul-ide" Abunaya Abunu "Adad-dayyanu" Ahiabia "Ahi-sadi-ili" "Ahhe-lumur" "Ahhu-tabu"
 			"Ahu-ki-Sin" "Ahu-duru" Ahusunu Ahutu "Alu-lumur" "Amil-Nanaya" "Ammeni-ili" "Ana-muhhi-Nergal-amur" "Anu-ahhe-iddin" "Anu-balassu-iqbi" "Anu-belsunu"
@@ -1737,7 +1642,7 @@ semitic = {
 	hebrew = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = JUD
+		#primary =JUD
 		male_names = {
 			Aharon Asher Azariah Avraham Avshalom Binyamin Dan "Dani'el" Dawid Efrayim "El'azar" Eli Elisha Eliyahu Gad "Gid'on" Ham Hizzqiyyahu Levi
 			"Mal'aki" Matityahu Menasheh "Mikha'el" Moshe Naftali "Natan'el" Nechemyah Noach Obadyahu "Re'uven" Shaul Shem "Shemu'el" Shimon Shlomo Tobiyyahu
@@ -1763,7 +1668,7 @@ semitic = {
 	samaritan = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = ISR
+		#primary =ISR
 		male_names = {
 			Aharon Asher Azariah Avraham Avshalom Binyamin Dan "Dani'el" Dawid Efrayim "El'azar" Eli Elisha Eliyahu Gad "Gid'on" Ham Hizzqiyyahu Levi
 			"Mal'aki" Matityahu Menasheh "Mikha'el" Moshe Naftali "Natan'el" Nechemyah Noach Obadyahu "Re'uven" Shaul Shem "Shemu'el" Shimon Shlomo Tobiyyahu
@@ -1787,7 +1692,7 @@ semitic = {
 		}
 	}
 	moabite = {
-		primary = MOA
+		#primary =MOA
 		male_names = {
 			Reuben Simeon Levi Judah Issachar Zebulun Joseph Benjamin Dan Naphtali Gad Asher David
 			Jacob Jethro Moses Aaron Noah Shem Ham Japheth Terah Abram Nahor Haran Ishmeal Zimran
@@ -1803,7 +1708,7 @@ semitic = {
 		}
 	}
 	ammonite = {
-		primary = AMM
+		#primary =AMM
 		male_names = {
 			Reuben Simeon Levi Judah Issachar Zebulun Joseph Benjamin Dan Naphtali Gad Asher David
 			Jacob Jethro Moses Aaron Noah Shem Ham Japheth Terah Abram Nahor Haran Ishmeal Zimran
@@ -1834,7 +1739,7 @@ semitic = {
 	philistia = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = PHI
+		#primary =PHI
 		male_names = {
 			Sidqa Padi Hanun Mitinti Casluhim Caphtor Pelethit Goliat Pathrus Abimelech Etam Hershabenek Panantadanas Salmanah Baalmasgas Rihsmus "Baal-Ymas" Netenpapas Tebash Mepeqeda Apekh Taita Ficol
 			Serenos Elhanan Achish Maoch Maacah Padi Ysd Ada Yair Ikausu
@@ -1849,229 +1754,27 @@ semitic = {
 
 }
 
-viet_group = {
-	graphical_culture = indiangfx
+armenian_group = {
+	graphical_culture = iraniangfx
 
-	funanese = {
-		primary = FUN
-		male_names = {
-			Kaundinya "Pan-Pan" "Hun Pan-Huang" "Preah Thong" Meara Srindravarman Candanavarman Indravarman Jayavarman Rudravarman Gunavarman Viravarman Bhavavarman
-			Mahendravarman "Chet Sen" Isanavarman Candravarman Sambhuvarman Pushkaraksha Rajendravarman Mahipati Sakrasvamin Indraloka Prithivindra Yasovarman
-			Harshavarman Jayavirahvarman Udayadityavarman Hiranya Ksitindratiya Dharanindravarman Suryavarman Mahidharaditya Indrabhupesvera Indrajaya Dhamkat
-			Jayavarmadiparamesvara Tribhuvanaditya Privakvarman Mhenteractvarman Nteractvarman Shrutavarman Shreshtavarman Viravarman Parameshvara Sidhanta Chea
-			Kreak Nripatindravarman
-		}
-		female_names = {
-			Neang Neak Puteri Nurul Rania Khadijah Dhia Soma Kulaprabhavati Jayadevi Sobhajaya Indrani Nrpatendradevi  Narendradevi Jayendrabha Jyestharya
-			Dharanindradevi Indradevi Mahendradevi Jayaracudamani Siraniama Lakshmi
-		}
-		dynasty_names = {
-			Varman Varman Srei Reacha Ponhea Kamboja
-		}
+	armenian = {
+		#primary =ARM
 	}
-	moken = {
-		primary = MY7
-		male_names = {
-			Thiha Dhammathawka Titha Einkura Upadeva Thiwa Zawta Uttara Kathawunna Mahathala Araka Narathu Mahabeinda Adara Angula Urunnata Thuganda Bramahdatta
-			Manya Adika Dipa Athinkha Bomma Manda Mahintha Dhammasekka Dhammadaza Dhammapala Thusanbadi Baddara Zambudipa Ketharit Wizaya Mani Tekka Kutha Nara
-			Thura Seitta Diga Ottama Thiri Dhammayaza Mahaseitta Ganda Zeya Thumana Maddaka Aminna Udinna Manuha
-		}
-		female_names = {
-			Neang Neak Puteri Nurul Rania Khadijah Dhia Soma Kulaprabhavati Jayadevi Sobhajaya Indrani Nrpatendradevi  Narendradevi Jayendrabha Jyestharya
-			Dharanindradevi Indradevi Mahendradevi Jayaracudamani Siraniama Lakshmi
-		}
-		dynasty_names = {
-			Yaza Min Kumma
-		}
+	sophene = {
+		#primary =SPH
 	}
-	mon_culture = {
-		primary = MY6
-		male_names = {
-			Thiha Dhammathawka Titha Einkura Upadeva Thiwa Zawta Uttara Kathawunna Mahathala Araka Narathu Mahabeinda Adara Angula Urunnata Thuganda Bramahdatta
-			Manya Adika Dipa Athinkha Bomma Manda Mahintha Dhammasekka Dhammadaza Dhammapala Thusanbadi Baddara Zambudipa Ketharit Wizaya Mani Tekka Kutha Nara
-			Thura Seitta Diga Ottama Thiri Dhammayaza Mahaseitta Ganda Zeya Thumana Maddaka Aminna Udinna Manuha
-		}
-		female_names = {
-			Neang Neak Puteri Nurul Rania Khadijah Dhia Soma Kulaprabhavati Jayadevi Sobhajaya Indrani Nrpatendradevi  Narendradevi Jayendrabha Jyestharya
-			Dharanindradevi Indradevi Mahendradevi Jayaracudamani Siraniama Lakshmi
-		}
-		dynasty_names = {
-			Yaza Min Kumma
-		}
+	male_names = {
+		Orontes Artaxias Tigranes Artavasdes Artasyrus Vahagn Perdiccas
+		Mithrenes Sames Abdissares Sanatruk Parthamasiris Khosrov Arame Argishti
+		Ishpuini Lutipri Menua Sarduri Rusa
+		#Iranian
+		Kiwros Dareh Bagarat Spandarat Spandiat Vahagn Vahan Vahram Vram Atrormizd
 	}
-	munda = {
-		primary = MND
-		male_names = {
-			Arsal Jultan Junul Jidan Marsal Maskal Apum Hagga Guya Gatin Daru Sakam Dayir Hedem Rimil Singi Chandu
-			Amrit Anuj Arjun Birsa Jaipal Kariya Nilkanth Ram Dayal Sukra Rohadis Bhumji Asuri Korwa Turi Ho Koda Birhor
-			Mahali
-		}
-		female_names = {
-			Baha Bahalen Jinid Ipil Iril Namlen Rimil Rasika Enga Missi Dayamani Tulasi
-		}
-		dynasty_names = {
-			Munda Baa Baba Bodra Balamchu Barla Bhengra Bulung Dang Dungdung Gudia Hans Hemrom Hembram Herenz Horo Hundar Jojo
-			Kauwa Kerketta Kula Nil Mus Nag Pandu Sandil Purty Runda Sanga Surin Soren Soreng Tiru Tuti Kongari
-		}
+	female_names = {
+		Iotapa Isias Antiochis Rodogune Erato Zenobia Ashkhen Pharantzem Zarmandukht
 	}
-	khasi = {
-		primary = JU6
-		male_names = {
-			Khla Sla Tham Sim Khmat Kha Sing Khaw Jymphong Snem
-			Shillong Nehru Durga Mumtaz Elaka "U Tirot" "U Kiang"
-		}
-		female_names = {
-			Jainsem Dhara Mei Khun Khon Kon Phok Shuki
-		}
-		dynasty_names = {
-			Khynraim Pnar Bhoi War Maram Lyngngam Diko Synteng Jaintia Garo Khasi
-			Rymbai Sutnga Nartiang Pohtamn Sangma Khiewtam Dkhar Rimen Mawiang Khatsawphra
-		}
-	}
-	wa = { #no longer used at start date, appears later on splitting off from palaungic
-		primary = MMW
-		male_names = {
-			Thiha Dhammathawka Titha Einkura Upadeva Thiwa Zawta Uttara "Katha Wunna" Mahathala Araka Narathu Mahabeinda Adara Angula Urunnata Thuganda Bramahdatta
-			Manya Adika Dipa Athinkha Bomma Manda Mahintha Dhammasekka Dhammadaza Dhammapala Thusanbadi Baddara Zambudipa Ketharit Wizaya Mani Tekka Kutha Nara
-			Thura Seitta Diga Ottama Thiri Dhammayaza Mahaseitta Ganda Zeya Thumana Maddaka Aminna Udinna Manuha
-		}
-		female_names = {
-			Neang Neak Puteri Nurul Rania Khadijah Dhia Soma Kulaprabhavati Jayadevi Sobhajaya Indrani Nrpatendradevi  Narendradevi Jayendrabha Jyestharya
-			Dharanindradevi Indradevi Mahendradevi Jayaracudamani Siraniama Lakshmi
-		}
-		dynasty_names = {
-			Yaza Min Kumma
-		}
-	}
-	palaungic = {
-		primary = TGG
-		male_names = {
-			Ai-Kap Ai-Nap Ai-Rai Ai-Meung Ai-Pleek Ai-Kat Ai-Qat Ai-Khwat Ai-Rong Ai-Tao Ai-Ka Ai-Qa Ahi-Kap Ahi-Nap Ahi-Rai Ahi-Meung Ahi-Pleek Ahi-Kat Ahi-Qat Ahi-Khwat Ahi-Rong Ahi-Tao Ahi-Ka Ahi-Qa Nyi-Kap Nyi-Nap Nyi-Rai Nyi-Meung Nyi-Pleek Nyi-Kat Nyi-Qat Nyi-Khwat Nyi-Rong Nyi-Tao Nyi-Ka Nyi-Qa Sam-Kap Sam-Nap Sam-Rai Sam-Meung Sam-Pleek Sam-Kat Sam-Qat Sam-Khwat Sam-Rong Sam-Tao Sam-Ka Sam-Qa Sai-Kap Sai-Nap Sai-Rai Sai-Meung Sai-Pleek Sai-Kat Sai-Qat Sai-Khwat Sai-Rong Sai-Tao Sai-Ka Sai-Qa Ngaox-Kap Ngaox-Nap Ngaox-Rai Ngaox-Meung Ngaox-Pleek Ngaox-Kat Ngaox-Qat Ngaox-Khwat Ngaox-Rong Ngaox-Tao Ngaox-Ka Ngaox-Qa Ngox-Kap Ngox-Nap Ngox-Rai Ngox-Meung Ngox-Pleek Ngox-Kat Ngox-Qat Ngox-Khwat Ngox-Rong Ngox-Tao Ngox-Ka Ngox-Qa Log-Kap Log-Nap Log-Rai Log-Meung Log-Pleek Log-Kat Log-Qat Log-Khwat Log-Rong Log-Tao Log-Ka Log-Qa Lok-Kap Lok-Nap Lok-Rai Lok-Meung Lok-Pleek Lok-Kat Lok-Qat Lok-Khwat Lok-Rong Lok-Tao Lok-Ka Lok-Qa Ciiet-Kap Ciiet-Nap Ciiet-Rai Ciiet-Meung Ciiet-Pleek Ciiet-Kat Ciiet-Qat Ciiet-Khwat Ciiet-Rong Ciiet-Tao Ciiet-Ka Ciiet-Qa Tciat-Kap Tciat-Nap Tciat-Rai Tciat-Meung Tciat-Pleek Tciat-Kat Tciat-Qat Tciat-Khwat Tciat-Rong Tciat-Tao Tciat-Ka Tciat-Qa Piet-Kap Piet-Nap Piet-Rai Piet-Meung Piet-Pleek Piet-Kat Piet-Qat Piet-Khwat Piet-Rong Piet-Tao Piet-Ka Piet-Qa Pet-Kap Pet-Nap Pet-Rai Pet-Meung Pet-Pleek Pet-Kat Pet-Qat Pet-Khwat Pet-Rong Pet-Tao Pet-Ka Pet-Qa Kao-Kap Kao-Nap Kao-Rai Kao-Meung Kao-Pleek Kao-Kat Kao-Qat Kao-Khwat Kao-Rong Kao-Tao Kao-Ka Kao-Qa Kau-Kap Kau-Nap Kau-Rai Kau-Meung Kau-Pleek Kau-Kat Kau-Qat Kau-Khwat Kau-Rong Kau-Tao Kau-Ka Kau-Qa
-
-			Ai-Cau Ai-Tcau Ai-Plao Ai-Nyi Ai-Nhi Ai-Mao Ai-Si Ai-Seu Ai-Nga Ai-Sna Ai-Mawt Ai-Mot Ai-Sang Ai-San Ai-Rao Ai-Mied Ai-Kau Ai-Kaw Ahi-Cau Ahi-Tcau Ahi-Plao Ahi-Nyi Ahi-Nhi Ahi-Mao Ahi-Si Ahi-Seu Ahi-Nga Ahi-Sna Ahi-Mawt Ahi-Mot Ahi-Sang Ahi-San Ahi-Rao Ahi-Mied Ahi-Kau Ahi-Kaw Nyi-Cau Nyi-Tcau Nyi-Plao Nyi-Nyi Nyi-Nhi Nyi-Mao Nyi-Si Nyi-Seu Nyi-Nga Nyi-Sna Nyi-Mawt Nyi-Mot Nyi-Sang Nyi-San Nyi-Rao Nyi-Mied Nyi-Kau Nyi-Kaw Sam-Cau Sam-Tcau Sam-Plao Sam-Nyi Sam-Nhi Sam-Mao Sam-Si Sam-Seu Sam-Nga Sam-Sna Sam-Mawt Sam-Mot Sam-Sang Sam-San Sam-Rao Sam-Mied Sam-Kau Sam-Kaw Sai-Cau Sai-Tcau Sai-Plao Sai-Nyi Sai-Nhi Sai-Mao Sai-Si Sai-Seu Sai-Nga Sai-Sna Sai-Mawt Sai-Mot Sai-Sang Sai-San Sai-Rao Sai-Mied Sai-Kau Sai-Kaw Ngaox-Cau Ngaox-Tcau Ngaox-Plao Ngaox-Nyi Ngaox-Nhi Ngaox-Mao Ngaox-Si Ngaox-Seu Ngaox-Nga Ngaox-Sna Ngaox-Mawt Ngaox-Mot Ngaox-Sang Ngaox-San Ngaox-Rao Ngaox-Mied Ngaox-Kau Ngaox-Kaw Log-Cau Log-Tcau Log-Plao Log-Nyi Log-Nhi Log-Mao Log-Si Log-Seu Log-Nga Log-Sna Log-Mawt Log-Mot Log-Sang Log-San Log-Rao Log-Mied Log-Kau Log-Kaw Lok-Cau Lok-Tcau Lok-Plao Lok-Nyi Lok-Nhi Lok-Mao Lok-Si Lok-Seu Lok-Nga Lok-Sna Lok-Mawt Lok-Mot Lok-Sang Lok-San Lok-Rao Lok-Mied Lok-Kau Lok-Kaw Ciiet-Cau Ciiet-Tcau Ciiet-Plao Ciiet-Nyi Ciiet-Nhi Ciiet-Mao Ciiet-Si Ciiet-Seu Ciiet-Nga Ciiet-Sna Ciiet-Mawt Ciiet-Mot Ciiet-Sang Ciiet-San Ciiet-Rao Ciiet-Mied Ciiet-Kau Ciiet-Kaw Tciat-Cau Tciat-Tcau Tciat-Plao Tciat-Nyi Tciat-Nhi Tciat-Mao Tciat-Si Tciat-Seu Tciat-Nga Tciat-Sna Tciat-Mawt Tciat-Mot Tciat-Sang Tciat-San Tciat-Rao Tciat-Mied Tciat-Kau Tciat-Kaw Piet-Cau Piet-Tcau Piet-Plao Piet-Nyi Piet-Nhi Piet-Mao Piet-Si Piet-Seu Piet-Nga Piet-Sna Piet-Mawt Piet-Mot Piet-Sang Piet-San Piet-Rao Piet-Mied Piet-Kau Piet-Kaw Pet-Cau Pet-Tcau Pet-Plao Pet-Nyi Pet-Nhi Pet-Mao Pet-Si Pet-Seu Pet-Nga Pet-Sna Pet-Mawt Pet-Mot Pet-Sang Pet-San Pet-Rao Pet-Mied Pet-Kau Pet-Kaw Kao-Cau Kao-Tcau Kao-Plao Kao-Nyi Kao-Nhi Kao-Mao Kao-Si Kao-Seu Kao-Nga Kao-Sna Kao-Mawt Kao-Mot Kao-Sang Kao-San Kao-Rao Kao-Mied Kao-Kau Kao-Kaw Kau-Cau Kau-Tcau Kau-Plao Kau-Nyi Kau-Nhi Kau-Mao Kau-Si Kau-Seu Kau-Nga Kau-Sna Kau-Mawt Kau-Mot Kau-Sang Kau-San Kau-Rao Kau-Mied Kau-Kau Kau-Kaw
-		}
-
-		female_names = {
-			Yex-Kap Yex-Nap Yex-Rai Yex-Meung Yex-Pleek Yex-Kat Yex-Qat Yex-Khwat Yex-Rong Yex-Tao Yex-Ka Yex-Qa Yeix-Kap Yeix-Nap Yeix-Rai Yeix-Meung Yeix-Pleek Yeix-Kat Yeix-Qat Yeix-Khwat Yeix-Rong Yeix-Tao Yeix-Ka Yeix-Qa Ih-Kap Ih-Nap Ih-Rai Ih-Meung Ih-Pleek Ih-Kat Ih-Qat Ih-Khwat Ih-Rong Ih-Tao Ih-Ka Ih-Qa Am-Kap Am-Nap Am-Rai Am-Meung Am-Pleek Am-Kat Am-Qat Am-Khwat Am-Rong Am-Tao Am-Ka Am-Qa Ahm-Kap Ahm-Nap Ahm-Rai Ahm-Meung Ahm-Pleek Ahm-Kat Ahm-Qat Ahm-Khwat Ahm-Rong Ahm-Tao Ahm-Ka Ahm-Qa Ok-Kap Ok-Nap Ok-Rai Ok-Meung Ok-Pleek Ok-Kat Ok-Qat Ok-Khwat Ok-Rong Ok-Tao Ok-Ka Ok-Qa Ohk-Kap Ohk-Nap Ohk-Rai Ohk-Meung Ohk-Pleek Ohk-Kat Ohk-Qat Ohk-Khwat Ohk-Rong Ohk-Tao Ohk-Ka Ohk-Qa Iiet-Kap Iiet-Nap Iiet-Rai Iiet-Meung Iiet-Pleek Iiet-Kat Iiet-Qat Iiet-Khwat Iiet-Rong Iiet-Tao Iiet-Ka Iiet-Qa Iiat-Kap Iiat-Nap Iiat-Rai Iiat-Meung Iiat-Pleek Iiat-Kat Iiat-Qat Iiat-Khwat Iiat-Rong Iiat-Tao Iiat-Ka Iiat-Qa Vox-Kap Vox-Nap Vox-Rai Vox-Meung Vox-Pleek Vox-Kat Vox-Qat Vox-Khwat Vox-Rong Vox-Tao Vox-Ka Vox-Qa Voux-Kap Voux-Nap Voux-Rai Voux-Meung Voux-Pleek Voux-Kat Voux-Qat Voux-Khwat Voux-Rong Voux-Tao Voux-Ka Voux-Qa Ip-Kap Ip-Nap Ip-Rai Ip-Meung Ip-Pleek Ip-Kat Ip-Qat Ip-Khwat Ip-Rong Ip-Tao Ip-Ka Ip-Qa Ihp-Kap Ihp-Nap Ihp-Rai Ihp-Meung Ihp-Pleek Ihp-Kat Ihp-Qat Ihp-Khwat Ihp-Rong Ihp-Tao Ihp-Ka Ihp-Qa Uh-Kap Uh-Nap Uh-Rai Uh-Meung Uh-Pleek Uh-Kat Uh-Qat Uh-Khwat Uh-Rong Uh-Tao Uh-Ka Uh-Qa
-
-			Yex-Cau Yex-Tcau Yex-Plao Yex-Nyi Yex-Nhi Yex-Mao Yex-Si Yex-Seu Yex-Nga Yex-Sna Yex-Mawt Yex-Mot Yex-Sang Yex-San Yex-Rao Yex-Mied Yex-Kau Yex-Kaw Ih-Cau Ih-Tcau Ih-Plao Ih-Nyi Ih-Nhi Ih-Mao Ih-Si Ih-Seu Ih-Nga Ih-Sna Ih-Mawt Ih-Mot Ih-Sang Ih-San Ih-Rao Ih-Mied Ih-Kau Ih-Kaw Am-Cau Am-Tcau Am-Plao Am-Nyi Am-Nhi Am-Mao Am-Si Am-Seu Am-Nga Am-Sna Am-Mawt Am-Mot Am-Sang Am-San Am-Rao Am-Mied Am-Kau Am-Kaw Ahm-Cau Ahm-Tcau Ahm-Plao Ahm-Nyi Ahm-Nhi Ahm-Mao Ahm-Si Ahm-Seu Ahm-Nga Ahm-Sna Ahm-Mawt Ahm-Mot Ahm-Sang Ahm-San Ahm-Rao Ahm-Mied Ahm-Kau Ahm-Kaw Ok-Cau Ok-Tcau Ok-Plao Ok-Nyi Ok-Nhi Ok-Mao Ok-Si Ok-Seu Ok-Nga Ok-Sna Ok-Mawt Ok-Mot Ok-Sang Ok-San Ok-Rao Ok-Mied Ok-Kau Ok-Kaw Ohk-Cau Ohk-Tcau Ohk-Plao Ohk-Nyi Ohk-Nhi Ohk-Mao Ohk-Si Ohk-Seu Ohk-Nga Ohk-Sna Ohk-Mawt Ohk-Mot Ohk-Sang Ohk-San Ohk-Rao Ohk-Mied Ohk-Kau Ohk-Kaw Iiet-Cau Iiet-Tcau Iiet-Plao Iiet-Nyi Iiet-Nhi Iiet-Mao Iiet-Si Iiet-Seu Iiet-Nga Iiet-Sna Iiet-Mawt Iiet-Mot Iiet-Sang Iiet-San Iiet-Rao Iiet-Mied Iiet-Kau Iiet-Kaw Vox-Cau Vox-Tcau Vox-Plao Vox-Nyi Vox-Nhi Vox-Mao Vox-Si Vox-Seu Vox-Nga Vox-Sna Vox-Mawt Vox-Mot Vox-Sang Vox-San Vox-Rao Vox-Mied Vox-Kau Vox-Kaw Voux-Cau Voux-Tcau Voux-Plao Voux-Nyi Voux-Nhi Voux-Mao Voux-Si Voux-Seu Voux-Nga Voux-Sna Voux-Mawt Voux-Mot Voux-Sang Voux-San Voux-Rao Voux-Mied Voux-Kau Voux-Kaw Ip-Cau Ip-Tcau Ip-Plao Ip-Nyi Ip-Nhi Ip-Mao Ip-Si Ip-Seu Ip-Nga Ip-Sna Ip-Mawt Ip-Mot Ip-Sang Ip-San Ip-Rao Ip-Mied Ip-Kau Ip-Kaw Ihp-Cau Ihp-Tcau Ihp-Plao Ihp-Nyi Ihp-Nhi Ihp-Mao Ihp-Si Ihp-Seu Ihp-Nga Ihp-Sna Ihp-Mawt Ihp-Mot Ihp-Sang Ihp-San Ihp-Rao Ihp-Mied Ihp-Kau Ihp-Kaw Uh-Cau Uh-Tcau Uh-Plao Uh-Nyi Uh-Nhi Uh-Mao Uh-Si Uh-Seu Uh-Nga Uh-Sna Uh-Mawt Uh-Mot Uh-Sang Uh-San Uh-Rao Uh-Mied Uh-Kau Uh-Kaw
-		}
-
-		dynasty_names = {
-			Kapcau Kaptcau Kapplao Kapnyi Kapnhi Kapmao Kapsi Kapseu Kapnga Kapsna Kapmawt Kapmot Kapsang Kapsan Kaprao Kapmied Kapkau Kapkaw Napcau Naptcau Napplao Napnyi Napnhi Napmao Napsi Napseu Napnga Napsna Napmawt Napmot Napsang Napsan Naprao Napmied Napkau Napkaw Raicau Raitcau Raiplao Rainyi Rainhi Raimao Raisi Raiseu Rainga Raisna Raimawt Raimot Raisang Raisan Rairao Raimied Raikau Raikaw Meungcau Meungtcau Meungplao Meungnyi Meungnhi Meungmao Meungsi Meungseu Meungnga Meungsna Meungmawt Meungmot Meungsang Meungsan Meungrao Meungmied Meungkau Meungkaw Pleekcau Pleektcau Pleekplao Pleeknyi Pleeknhi Pleekmao Pleeksi Pleekseu Pleeknga Pleeksna Pleekmawt Pleekmot Pleeksang Pleeksan Pleekrao Pleekmied Pleekkau Pleekkaw Katcau Kattcau Katplao Katnyi Katnhi Katmao Katsi Katseu Katnga Katsna Katmawt Katmot Katsang Katsan Katrao Katmied Katkau Katkaw Qatcau Qattcau Qatplao Qatnyi Qatnhi Qatmao Qatsi Qatseu Qatnga Qatsna Qatmawt Qatmot Qatsang Qatsan Qatrao Qatmied Qatkau Qatkaw Khwatcau Khwattcau Khwatplao Khwatnyi Khwatnhi Khwatmao Khwatsi Khwatseu Khwatnga Khwatsna Khwatmawt Khwatmot Khwatsang Khwatsan Khwatrao Khwatmied Khwatkau Khwatkaw Rongcau Rongtcau Rongplao Rongnyi Rongnhi Rongmao Rongsi Rongseu Rongnga Rongsna Rongmawt Rongmot Rongsang Rongsan Rongrao Rongmied Rongkau Rongkaw Taocau Taotcau Taoplao Taonyi Taonhi Taomao Taosi Taoseu Taonga Taosna Taomawt Taomot Taosang Taosan Taorao Taomied Taokau Taokaw Kacau Katcau Kaplao Kanyi Kanhi Kamao Kasi Kaseu Kanga Kasna Kamawt Kamot Kasang Kasan Karao Kamied Kakau Kakaw Qacau Qatcau Qaplao Qanyi Qanhi Qamao Qasi Qaseu Qanga Qasna Qamawt Qamot Qasang Qasan Qarao Qamied Qakau Qakaw Caukap Caunap Caurai Caumeung Caupleek Caukat Cauqat Caukhwat Caurong Cautao Cauka Cauqa Tcaukap Tcaunap Tcaurai Tcaumeung Tcaupleek Tcaukat Tcauqat Tcaukhwat Tcaurong Tcautao Tcauka Tcauqa Plaokap Plaonap Plaorai Plaomeung Plaopleek Plaokat Plaoqat Plaokhwat Plaorong Plaotao Plaoka Plaoqa Nyikap Nyinap Nyirai Nyimeung Nyipleek Nyikat Nyiqat Nyikhwat Nyirong Nyitao Nyika Nyiqa Nhikap Nhinap Nhirai Nhimeung Nhipleek Nhikat Nhiqat Nhikhwat Nhirong Nhitao Nhika Nhiqa Maokap Maonap Maorai Maomeung Maopleek Maokat Maoqat Maokhwat Maorong Maotao Maoka Maoqa Sikap Sinap Sirai Simeung Sipleek Sikat Siqat Sikhwat Sirong Sitao Sika Siqa Seukap Seunap Seurai Seumeung Seupleek Seukat Seuqat Seukhwat Seurong Seutao Seuka Seuqa Ngakap Nganap Ngarai Ngameung Ngapleek Ngakat Ngaqat Ngakhwat Ngarong Ngatao Ngaka Ngaqa Snakap Snanap Snarai Snameung Snapleek Snakat Snaqat Snakhwat Snarong Snatao Snaka Snaqa Mawtkap Mawtnap Mawtrai Mawtmeung Mawtpleek Mawtkat Mawtqat Mawtkhwat Mawtrong Mawttao Mawtka Mawtqa Motkap Motnap Motrai Motmeung Motpleek Motkat Motqat Motkhwat Motrong Mottao Motka Motqa Sangkap Sangnap Sangrai Sangmeung Sangpleek Sangkat Sangqat Sangkhwat Sangrong Sangtao Sangka Sangqa Sankap Sannap Sanrai Sanmeung Sanpleek Sankat Sanqat Sankhwat Sanrong Santao Sanka Sanqa Raokap Raonap Raorai Raomeung Raopleek Raokat Raoqat Raokhwat Raorong Raotao Raoka Raoqa Miedkap Miednap Miedrai Miedmeung Miedpleek Miedkat Miedqat Miedkhwat Miedrong Miedtao Miedka Miedqa Kaukap Kaunap Kaurai Kaumeung Kaupleek Kaukat Kauqat Kaukhwat Kaurong Kautao Kauka Kauqa Kawkap Kawnap Kawrai Kawmeung Kawpleek Kawkat Kawqat Kawkhwat Kawrong Kawtao Kawka Kawqa
-
-			Parax Kumma Paarhax Pangpla Moegton Saisaw Saisauting Saisawtin Sigu Siniex Sgniex Yaongprak Yaongkaung Yaongrung Yaong Aihsoi Ambaing Amblaog Amgoi Amhloung Amkhrawn Amkoi Amkrom Amlhong Ampaing Amplaog Andun Anggrag Angkrak Angriad Ang-Riied Angvax Angwax Angyeei Baaex Badiag Baduhng Baleen Baleix Banbahe Bangbad Bangdob Banggang Banghnai Bangkreim Bangkri Banglao Bangloung Bangmoi Bangnghox Bangplai Bangsang Bangvai Banhong Bexcing Cawng-Cingqang Cawngcinqang Cingproi Cingtung Cinhbroui Dalih Daohlaung Daohmiie Daohnqax Dauxli Daxai Diagmiam Doidawng Doidum Doungmun Gaeng-Daohmie Gaengdhum Gaenggoh Gaengliem Gaengmax Gaengmiex Gaengngim Gaengsaeng Gaengsiem Ganghne Gawngcag Gawnghan Gawngmoeknu Gawng-Nhawngngit Gawng-Panglong Gawngsigang Gawng-Sigang Gawnmae Geingdung Gelongpa Gengge Gengma Gienhne Giensigien Ginggrum Glingqlang Glonghmaig Glongpa Glongpung Granggoh Hmaigbaing Hnimhlaong Hnimseh Hnongnblux Hnongngid Hnongsei Hobang Hopang Huulu Kaengtaoh Kaengtaohmie Kaingtung Kalaungpa Kangnheu Katdow Kattaw Kaungkaw Kaung-Kawnmau Kaungklak Kaungliiem Kaungmax Kaungmiex Kaungmingxan Kaungnamteek Kaung-Namteek Kaungngim Kaungsaung Kaungsiiem Kaungtaw Kaungting Kaungtum Kawnmau Kheukai Kiensikien Kingkrum Klawngmhaik Klawng-Mhaikpaing Klawngpa Klawngpung Klingklang Kokang Krawng Krawngkrong Krawngrawm Krumlong Kyaingtong Laihklawng Laihmaox Laihqlong Laxshio Laxsiou Lingqang Loimu Loishiang Loisiang Lunghlaog Lunglhaok Maingmaw Mandoung Mandun Manghong Manghoung Mangseng Mangshiang Mangshieang Manhlim Manleing Manleng Manlhim Mannawngpat Manngekang Manpha Manrai Manraix Mansiya Mantong Mantun Manyang Mawlhong Mengdoung Mengga Menggang Menggerang Menggien Menghox Mengka Mengkeen Menglai Menglam Menglao Menglian Mengmao Mengmian Mengmo Mengpawk Mengsei Mengshehg Mengtala Mengtum Mengxiau-Mengko Mengxing Meungbog Meungdian Meunggrang Meunghawx Meunghmae Meungka Meungkha Meungkheen Meungkien Meungkien Meungklang Meungkrang Meunglam Meunglao Meungling Meungman Meungmeed Meungmeet Meungmeng Meungmeung Meungmhau Meungnoi Meungpauk Meungpawg Meungqa Meungqang Meungqien Meungse Meungsiieh Meungtao Meungthala Meungting Meungtong Meungyang Mgangraix Mgong-Banloung Mgong-Cinhjang Mgongcinjang Mgonghan Mgong-Hnongngid Mgongsi-Mgang Mgrang-Mgouh Moeknu Moekraix Mohloung Mongkar Monglem Mongmai Mongmaw Mongmong Mongpawk Mouignu Mouigraix Mulung Namaw Namcak Namcie Namdeeg Namduong Namgrum Namhmad Namhmad Namjag Namkhamwu Namla Namlei Namlin Nammhat Namnan Namoh Namting Namtum Namtung Namxie Nangbula Nangpla Nangun Nanmaie Narwi Naungkhit Navi Nawnghkeo Nawngkheo Nawngpat Nbangblai Nbang-Hngoux Nbangmoi Nblaeng Ndaexli Ngekkang Ngimdae Ngimhne Ngimnheu Ngimtau Ngongcag Nhawngblux Nhawngngit Nhawngse Nhimlhaong Nhimseh Numkum Nyasai Paaux Pakkate Paleen Palex Pangkham Pangkhreng Pangkhri Pangkreing Panglag Pangloung Pangnhai Pangpat Pangrung Pangsang Pangtawp Pangvai Pangwai Pangyang Papheg Parngwai Patiag Peuxcing Phace Phajei Phapheuk Piangpiieg Plagdieh Plakte Plaktieh Rainga Rammawng Rangkhroi Rangqroi Rawmawng Rawmdaw Rawmhnong Rawmjhax Rawmkrawng Rawmkrong Rawmkrum Rawmkrum Rawmkum Rawmloe Rawmmaox Rawmmeed Rawmmie Rawmnang Rawmnga Rawmngid Rawm-Nhawngngit Rawmsaung Rawmsiviex Rawmtawng Rawmting Rawmtum Romawng Romdoung Romdum Romgrum Romgun Romhnong Romloui Rommaox Rommeed Rommoung Romnang Romndo Romnga Romnqax Rowmding Rowmgrong Rowmie Rowmsaeng Rowmsiviex Rudoung Rumong Rumoung Rutong Sabhloung Saeng Salween Samtao Saohin Saoxin Saplhong Saung Saunhpa Seemaox Siblaung Sibox Sigangraix Sigho Sigiendae Sigiewm Sikien Simgangraix Simong Simongsan Simoung Simoungsang Sinblaeng Sinkou Sipaixan Sipawx Tacai Taimanva Taohjhax Taohlang Taohmie Taohmie Tawli Tawng Taxairong Taxkrai Thovow Tiiegmiiem Toitawng Toitum Tongmun Touvou Vanhong Vanhoung Vanpha Veinggao Vengkao Vengpangkham Viangngem Vingngun Vinkao Vinngeu Viskesjo Weinkao Xioxgan Xipaw Yangkon Yangoun Yankon Yanshuai Yaonbeing Yaong Yaongbrox Yaongchaox Yaonggaeng Yaonggrai Yaonghlaig Yaonghlax Yaonghmang Yaongkaung Yaongkhraox Yaongkrai Yaongkua Yaongleen Yaonglhaik Yaonglhax Yaongmhang Yaongngeeh Yaongnong Yaongpeng Yaongprawx Yaongqaox Yaongrai Yaongseh Yaongshiao Yaongsiao Yaongsikho Yaongsoi Yaongsoi Yaongting Yaongung Yaonkroax Yaonngeeih Yaonnoung Yaonseih Yaonsikou Yaungwin Yownggua
-
-
-		}
-	}
-	riang = { #west palaungic, unknown native group, presumed to be austroasiatic because theres absolutely no information i can find on them as of yet
-		primary = MY6
-		male_names = {
-			Ai-Kap Ai-Nap Ai-Rai Ai-Meung Ai-Pleek Ai-Kat Ai-Qat Ai-Khwat Ai-Rong Ai-Tao Ai-Ka Ai-Qa Ahi-Kap Ahi-Nap Ahi-Rai Ahi-Meung Ahi-Pleek Ahi-Kat Ahi-Qat Ahi-Khwat Ahi-Rong Ahi-Tao Ahi-Ka Ahi-Qa Nyi-Kap Nyi-Nap Nyi-Rai Nyi-Meung Nyi-Pleek Nyi-Kat Nyi-Qat Nyi-Khwat Nyi-Rong Nyi-Tao Nyi-Ka Nyi-Qa Sam-Kap Sam-Nap Sam-Rai Sam-Meung Sam-Pleek Sam-Kat Sam-Qat Sam-Khwat Sam-Rong Sam-Tao Sam-Ka Sam-Qa Sai-Kap Sai-Nap Sai-Rai Sai-Meung Sai-Pleek Sai-Kat Sai-Qat Sai-Khwat Sai-Rong Sai-Tao Sai-Ka Sai-Qa Ngaox-Kap Ngaox-Nap Ngaox-Rai Ngaox-Meung Ngaox-Pleek Ngaox-Kat Ngaox-Qat Ngaox-Khwat Ngaox-Rong Ngaox-Tao Ngaox-Ka Ngaox-Qa Ngox-Kap Ngox-Nap Ngox-Rai Ngox-Meung Ngox-Pleek Ngox-Kat Ngox-Qat Ngox-Khwat Ngox-Rong Ngox-Tao Ngox-Ka Ngox-Qa Log-Kap Log-Nap Log-Rai Log-Meung Log-Pleek Log-Kat Log-Qat Log-Khwat Log-Rong Log-Tao Log-Ka Log-Qa Lok-Kap Lok-Nap Lok-Rai Lok-Meung Lok-Pleek Lok-Kat Lok-Qat Lok-Khwat Lok-Rong Lok-Tao Lok-Ka Lok-Qa Ciiet-Kap Ciiet-Nap Ciiet-Rai Ciiet-Meung Ciiet-Pleek Ciiet-Kat Ciiet-Qat Ciiet-Khwat Ciiet-Rong Ciiet-Tao Ciiet-Ka Ciiet-Qa Tciat-Kap Tciat-Nap Tciat-Rai Tciat-Meung Tciat-Pleek Tciat-Kat Tciat-Qat Tciat-Khwat Tciat-Rong Tciat-Tao Tciat-Ka Tciat-Qa Piet-Kap Piet-Nap Piet-Rai Piet-Meung Piet-Pleek Piet-Kat Piet-Qat Piet-Khwat Piet-Rong Piet-Tao Piet-Ka Piet-Qa Pet-Kap Pet-Nap Pet-Rai Pet-Meung Pet-Pleek Pet-Kat Pet-Qat Pet-Khwat Pet-Rong Pet-Tao Pet-Ka Pet-Qa Kao-Kap Kao-Nap Kao-Rai Kao-Meung Kao-Pleek Kao-Kat Kao-Qat Kao-Khwat Kao-Rong Kao-Tao Kao-Ka Kao-Qa Kau-Kap Kau-Nap Kau-Rai Kau-Meung Kau-Pleek Kau-Kat Kau-Qat Kau-Khwat Kau-Rong Kau-Tao Kau-Ka Kau-Qa
-
-			Ai-Cau Ai-Tcau Ai-Plao Ai-Nyi Ai-Nhi Ai-Mao Ai-Si Ai-Seu Ai-Nga Ai-Sna Ai-Mawt Ai-Mot Ai-Sang Ai-San Ai-Rao Ai-Mied Ai-Kau Ai-Kaw Ahi-Cau Ahi-Tcau Ahi-Plao Ahi-Nyi Ahi-Nhi Ahi-Mao Ahi-Si Ahi-Seu Ahi-Nga Ahi-Sna Ahi-Mawt Ahi-Mot Ahi-Sang Ahi-San Ahi-Rao Ahi-Mied Ahi-Kau Ahi-Kaw Nyi-Cau Nyi-Tcau Nyi-Plao Nyi-Nyi Nyi-Nhi Nyi-Mao Nyi-Si Nyi-Seu Nyi-Nga Nyi-Sna Nyi-Mawt Nyi-Mot Nyi-Sang Nyi-San Nyi-Rao Nyi-Mied Nyi-Kau Nyi-Kaw Sam-Cau Sam-Tcau Sam-Plao Sam-Nyi Sam-Nhi Sam-Mao Sam-Si Sam-Seu Sam-Nga Sam-Sna Sam-Mawt Sam-Mot Sam-Sang Sam-San Sam-Rao Sam-Mied Sam-Kau Sam-Kaw Sai-Cau Sai-Tcau Sai-Plao Sai-Nyi Sai-Nhi Sai-Mao Sai-Si Sai-Seu Sai-Nga Sai-Sna Sai-Mawt Sai-Mot Sai-Sang Sai-San Sai-Rao Sai-Mied Sai-Kau Sai-Kaw Ngaox-Cau Ngaox-Tcau Ngaox-Plao Ngaox-Nyi Ngaox-Nhi Ngaox-Mao Ngaox-Si Ngaox-Seu Ngaox-Nga Ngaox-Sna Ngaox-Mawt Ngaox-Mot Ngaox-Sang Ngaox-San Ngaox-Rao Ngaox-Mied Ngaox-Kau Ngaox-Kaw Log-Cau Log-Tcau Log-Plao Log-Nyi Log-Nhi Log-Mao Log-Si Log-Seu Log-Nga Log-Sna Log-Mawt Log-Mot Log-Sang Log-San Log-Rao Log-Mied Log-Kau Log-Kaw Lok-Cau Lok-Tcau Lok-Plao Lok-Nyi Lok-Nhi Lok-Mao Lok-Si Lok-Seu Lok-Nga Lok-Sna Lok-Mawt Lok-Mot Lok-Sang Lok-San Lok-Rao Lok-Mied Lok-Kau Lok-Kaw Ciiet-Cau Ciiet-Tcau Ciiet-Plao Ciiet-Nyi Ciiet-Nhi Ciiet-Mao Ciiet-Si Ciiet-Seu Ciiet-Nga Ciiet-Sna Ciiet-Mawt Ciiet-Mot Ciiet-Sang Ciiet-San Ciiet-Rao Ciiet-Mied Ciiet-Kau Ciiet-Kaw Tciat-Cau Tciat-Tcau Tciat-Plao Tciat-Nyi Tciat-Nhi Tciat-Mao Tciat-Si Tciat-Seu Tciat-Nga Tciat-Sna Tciat-Mawt Tciat-Mot Tciat-Sang Tciat-San Tciat-Rao Tciat-Mied Tciat-Kau Tciat-Kaw Piet-Cau Piet-Tcau Piet-Plao Piet-Nyi Piet-Nhi Piet-Mao Piet-Si Piet-Seu Piet-Nga Piet-Sna Piet-Mawt Piet-Mot Piet-Sang Piet-San Piet-Rao Piet-Mied Piet-Kau Piet-Kaw Pet-Cau Pet-Tcau Pet-Plao Pet-Nyi Pet-Nhi Pet-Mao Pet-Si Pet-Seu Pet-Nga Pet-Sna Pet-Mawt Pet-Mot Pet-Sang Pet-San Pet-Rao Pet-Mied Pet-Kau Pet-Kaw Kao-Cau Kao-Tcau Kao-Plao Kao-Nyi Kao-Nhi Kao-Mao Kao-Si Kao-Seu Kao-Nga Kao-Sna Kao-Mawt Kao-Mot Kao-Sang Kao-San Kao-Rao Kao-Mied Kao-Kau Kao-Kaw Kau-Cau Kau-Tcau Kau-Plao Kau-Nyi Kau-Nhi Kau-Mao Kau-Si Kau-Seu Kau-Nga Kau-Sna Kau-Mawt Kau-Mot Kau-Sang Kau-San Kau-Rao Kau-Mied Kau-Kau Kau-Kaw
-		}
-
-		female_names = {
-			Yex-Kap Yex-Nap Yex-Rai Yex-Meung Yex-Pleek Yex-Kat Yex-Qat Yex-Khwat Yex-Rong Yex-Tao Yex-Ka Yex-Qa Yeix-Kap Yeix-Nap Yeix-Rai Yeix-Meung Yeix-Pleek Yeix-Kat Yeix-Qat Yeix-Khwat Yeix-Rong Yeix-Tao Yeix-Ka Yeix-Qa Ih-Kap Ih-Nap Ih-Rai Ih-Meung Ih-Pleek Ih-Kat Ih-Qat Ih-Khwat Ih-Rong Ih-Tao Ih-Ka Ih-Qa Am-Kap Am-Nap Am-Rai Am-Meung Am-Pleek Am-Kat Am-Qat Am-Khwat Am-Rong Am-Tao Am-Ka Am-Qa Ahm-Kap Ahm-Nap Ahm-Rai Ahm-Meung Ahm-Pleek Ahm-Kat Ahm-Qat Ahm-Khwat Ahm-Rong Ahm-Tao Ahm-Ka Ahm-Qa Ok-Kap Ok-Nap Ok-Rai Ok-Meung Ok-Pleek Ok-Kat Ok-Qat Ok-Khwat Ok-Rong Ok-Tao Ok-Ka Ok-Qa Ohk-Kap Ohk-Nap Ohk-Rai Ohk-Meung Ohk-Pleek Ohk-Kat Ohk-Qat Ohk-Khwat Ohk-Rong Ohk-Tao Ohk-Ka Ohk-Qa Iiet-Kap Iiet-Nap Iiet-Rai Iiet-Meung Iiet-Pleek Iiet-Kat Iiet-Qat Iiet-Khwat Iiet-Rong Iiet-Tao Iiet-Ka Iiet-Qa Iiat-Kap Iiat-Nap Iiat-Rai Iiat-Meung Iiat-Pleek Iiat-Kat Iiat-Qat Iiat-Khwat Iiat-Rong Iiat-Tao Iiat-Ka Iiat-Qa Vox-Kap Vox-Nap Vox-Rai Vox-Meung Vox-Pleek Vox-Kat Vox-Qat Vox-Khwat Vox-Rong Vox-Tao Vox-Ka Vox-Qa Voux-Kap Voux-Nap Voux-Rai Voux-Meung Voux-Pleek Voux-Kat Voux-Qat Voux-Khwat Voux-Rong Voux-Tao Voux-Ka Voux-Qa Ip-Kap Ip-Nap Ip-Rai Ip-Meung Ip-Pleek Ip-Kat Ip-Qat Ip-Khwat Ip-Rong Ip-Tao Ip-Ka Ip-Qa Ihp-Kap Ihp-Nap Ihp-Rai Ihp-Meung Ihp-Pleek Ihp-Kat Ihp-Qat Ihp-Khwat Ihp-Rong Ihp-Tao Ihp-Ka Ihp-Qa Uh-Kap Uh-Nap Uh-Rai Uh-Meung Uh-Pleek Uh-Kat Uh-Qat Uh-Khwat Uh-Rong Uh-Tao Uh-Ka Uh-Qa
-
-			Yex-Cau Yex-Tcau Yex-Plao Yex-Nyi Yex-Nhi Yex-Mao Yex-Si Yex-Seu Yex-Nga Yex-Sna Yex-Mawt Yex-Mot Yex-Sang Yex-San Yex-Rao Yex-Mied Yex-Kau Yex-Kaw Ih-Cau Ih-Tcau Ih-Plao Ih-Nyi Ih-Nhi Ih-Mao Ih-Si Ih-Seu Ih-Nga Ih-Sna Ih-Mawt Ih-Mot Ih-Sang Ih-San Ih-Rao Ih-Mied Ih-Kau Ih-Kaw Am-Cau Am-Tcau Am-Plao Am-Nyi Am-Nhi Am-Mao Am-Si Am-Seu Am-Nga Am-Sna Am-Mawt Am-Mot Am-Sang Am-San Am-Rao Am-Mied Am-Kau Am-Kaw Ahm-Cau Ahm-Tcau Ahm-Plao Ahm-Nyi Ahm-Nhi Ahm-Mao Ahm-Si Ahm-Seu Ahm-Nga Ahm-Sna Ahm-Mawt Ahm-Mot Ahm-Sang Ahm-San Ahm-Rao Ahm-Mied Ahm-Kau Ahm-Kaw Ok-Cau Ok-Tcau Ok-Plao Ok-Nyi Ok-Nhi Ok-Mao Ok-Si Ok-Seu Ok-Nga Ok-Sna Ok-Mawt Ok-Mot Ok-Sang Ok-San Ok-Rao Ok-Mied Ok-Kau Ok-Kaw Ohk-Cau Ohk-Tcau Ohk-Plao Ohk-Nyi Ohk-Nhi Ohk-Mao Ohk-Si Ohk-Seu Ohk-Nga Ohk-Sna Ohk-Mawt Ohk-Mot Ohk-Sang Ohk-San Ohk-Rao Ohk-Mied Ohk-Kau Ohk-Kaw Iiet-Cau Iiet-Tcau Iiet-Plao Iiet-Nyi Iiet-Nhi Iiet-Mao Iiet-Si Iiet-Seu Iiet-Nga Iiet-Sna Iiet-Mawt Iiet-Mot Iiet-Sang Iiet-San Iiet-Rao Iiet-Mied Iiet-Kau Iiet-Kaw Vox-Cau Vox-Tcau Vox-Plao Vox-Nyi Vox-Nhi Vox-Mao Vox-Si Vox-Seu Vox-Nga Vox-Sna Vox-Mawt Vox-Mot Vox-Sang Vox-San Vox-Rao Vox-Mied Vox-Kau Vox-Kaw Voux-Cau Voux-Tcau Voux-Plao Voux-Nyi Voux-Nhi Voux-Mao Voux-Si Voux-Seu Voux-Nga Voux-Sna Voux-Mawt Voux-Mot Voux-Sang Voux-San Voux-Rao Voux-Mied Voux-Kau Voux-Kaw Ip-Cau Ip-Tcau Ip-Plao Ip-Nyi Ip-Nhi Ip-Mao Ip-Si Ip-Seu Ip-Nga Ip-Sna Ip-Mawt Ip-Mot Ip-Sang Ip-San Ip-Rao Ip-Mied Ip-Kau Ip-Kaw Ihp-Cau Ihp-Tcau Ihp-Plao Ihp-Nyi Ihp-Nhi Ihp-Mao Ihp-Si Ihp-Seu Ihp-Nga Ihp-Sna Ihp-Mawt Ihp-Mot Ihp-Sang Ihp-San Ihp-Rao Ihp-Mied Ihp-Kau Ihp-Kaw Uh-Cau Uh-Tcau Uh-Plao Uh-Nyi Uh-Nhi Uh-Mao Uh-Si Uh-Seu Uh-Nga Uh-Sna Uh-Mawt Uh-Mot Uh-Sang Uh-San Uh-Rao Uh-Mied Uh-Kau Uh-Kaw
-		}
-
-		dynasty_names = {
-			Kapcau Kaptcau Kapplao Kapnyi Kapnhi Kapmao Kapsi Kapseu Kapnga Kapsna Kapmawt Kapmot Kapsang Kapsan Kaprao Kapmied Kapkau Kapkaw Napcau Naptcau Napplao Napnyi Napnhi Napmao Napsi Napseu Napnga Napsna Napmawt Napmot Napsang Napsan Naprao Napmied Napkau Napkaw Raicau Raitcau Raiplao Rainyi Rainhi Raimao Raisi Raiseu Rainga Raisna Raimawt Raimot Raisang Raisan Rairao Raimied Raikau Raikaw Meungcau Meungtcau Meungplao Meungnyi Meungnhi Meungmao Meungsi Meungseu Meungnga Meungsna Meungmawt Meungmot Meungsang Meungsan Meungrao Meungmied Meungkau Meungkaw Pleekcau Pleektcau Pleekplao Pleeknyi Pleeknhi Pleekmao Pleeksi Pleekseu Pleeknga Pleeksna Pleekmawt Pleekmot Pleeksang Pleeksan Pleekrao Pleekmied Pleekkau Pleekkaw Katcau Kattcau Katplao Katnyi Katnhi Katmao Katsi Katseu Katnga Katsna Katmawt Katmot Katsang Katsan Katrao Katmied Katkau Katkaw Qatcau Qattcau Qatplao Qatnyi Qatnhi Qatmao Qatsi Qatseu Qatnga Qatsna Qatmawt Qatmot Qatsang Qatsan Qatrao Qatmied Qatkau Qatkaw Khwatcau Khwattcau Khwatplao Khwatnyi Khwatnhi Khwatmao Khwatsi Khwatseu Khwatnga Khwatsna Khwatmawt Khwatmot Khwatsang Khwatsan Khwatrao Khwatmied Khwatkau Khwatkaw Rongcau Rongtcau Rongplao Rongnyi Rongnhi Rongmao Rongsi Rongseu Rongnga Rongsna Rongmawt Rongmot Rongsang Rongsan Rongrao Rongmied Rongkau Rongkaw Taocau Taotcau Taoplao Taonyi Taonhi Taomao Taosi Taoseu Taonga Taosna Taomawt Taomot Taosang Taosan Taorao Taomied Taokau Taokaw Kacau Katcau Kaplao Kanyi Kanhi Kamao Kasi Kaseu Kanga Kasna Kamawt Kamot Kasang Kasan Karao Kamied Kakau Kakaw Qacau Qatcau Qaplao Qanyi Qanhi Qamao Qasi Qaseu Qanga Qasna Qamawt Qamot Qasang Qasan Qarao Qamied Qakau Qakaw Caukap Caunap Caurai Caumeung Caupleek Caukat Cauqat Caukhwat Caurong Cautao Cauka Cauqa Tcaukap Tcaunap Tcaurai Tcaumeung Tcaupleek Tcaukat Tcauqat Tcaukhwat Tcaurong Tcautao Tcauka Tcauqa Plaokap Plaonap Plaorai Plaomeung Plaopleek Plaokat Plaoqat Plaokhwat Plaorong Plaotao Plaoka Plaoqa Nyikap Nyinap Nyirai Nyimeung Nyipleek Nyikat Nyiqat Nyikhwat Nyirong Nyitao Nyika Nyiqa Nhikap Nhinap Nhirai Nhimeung Nhipleek Nhikat Nhiqat Nhikhwat Nhirong Nhitao Nhika Nhiqa Maokap Maonap Maorai Maomeung Maopleek Maokat Maoqat Maokhwat Maorong Maotao Maoka Maoqa Sikap Sinap Sirai Simeung Sipleek Sikat Siqat Sikhwat Sirong Sitao Sika Siqa Seukap Seunap Seurai Seumeung Seupleek Seukat Seuqat Seukhwat Seurong Seutao Seuka Seuqa Ngakap Nganap Ngarai Ngameung Ngapleek Ngakat Ngaqat Ngakhwat Ngarong Ngatao Ngaka Ngaqa Snakap Snanap Snarai Snameung Snapleek Snakat Snaqat Snakhwat Snarong Snatao Snaka Snaqa Mawtkap Mawtnap Mawtrai Mawtmeung Mawtpleek Mawtkat Mawtqat Mawtkhwat Mawtrong Mawttao Mawtka Mawtqa Motkap Motnap Motrai Motmeung Motpleek Motkat Motqat Motkhwat Motrong Mottao Motka Motqa Sangkap Sangnap Sangrai Sangmeung Sangpleek Sangkat Sangqat Sangkhwat Sangrong Sangtao Sangka Sangqa Sankap Sannap Sanrai Sanmeung Sanpleek Sankat Sanqat Sankhwat Sanrong Santao Sanka Sanqa Raokap Raonap Raorai Raomeung Raopleek Raokat Raoqat Raokhwat Raorong Raotao Raoka Raoqa Miedkap Miednap Miedrai Miedmeung Miedpleek Miedkat Miedqat Miedkhwat Miedrong Miedtao Miedka Miedqa Kaukap Kaunap Kaurai Kaumeung Kaupleek Kaukat Kauqat Kaukhwat Kaurong Kautao Kauka Kauqa Kawkap Kawnap Kawrai Kawmeung Kawpleek Kawkat Kawqat Kawkhwat Kawrong Kawtao Kawka Kawqa
-
-			Parax Kumma Paarhax Pangpla Moegton Saisaw Saisauting Saisawtin Sigu Siniex Sgniex Yaongprak Yaongkaung Yaongrung Yaong Aihsoi Ambaing Amblaog Amgoi Amhloung Amkhrawn Amkoi Amkrom Amlhong Ampaing Amplaog Andun Anggrag Angkrak Angriad Ang-Riied Angvax Angwax Angyeei Baaex Badiag Baduhng Baleen Baleix Banbahe Bangbad Bangdob Banggang Banghnai Bangkreim Bangkri Banglao Bangloung Bangmoi Bangnghox Bangplai Bangsang Bangvai Banhong Bexcing Cawng-Cingqang Cawngcinqang Cingproi Cingtung Cinhbroui Dalih Daohlaung Daohmiie Daohnqax Dauxli Daxai Diagmiam Doidawng Doidum Doungmun Gaeng-Daohmie Gaengdhum Gaenggoh Gaengliem Gaengmax Gaengmiex Gaengngim Gaengsaeng Gaengsiem Ganghne Gawngcag Gawnghan Gawngmoeknu Gawng-Nhawngngit Gawng-Panglong Gawngsigang Gawng-Sigang Gawnmae Geingdung Gelongpa Gengge Gengma Gienhne Giensigien Ginggrum Glingqlang Glonghmaig Glongpa Glongpung Granggoh Hmaigbaing Hnimhlaong Hnimseh Hnongnblux Hnongngid Hnongsei Hobang Hopang Huulu Kaengtaoh Kaengtaohmie Kaingtung Kalaungpa Kangnheu Katdow Kattaw Kaungkaw Kaung-Kawnmau Kaungklak Kaungliiem Kaungmax Kaungmiex Kaungmingxan Kaungnamteek Kaung-Namteek Kaungngim Kaungsaung Kaungsiiem Kaungtaw Kaungting Kaungtum Kawnmau Kheukai Kiensikien Kingkrum Klawngmhaik Klawng-Mhaikpaing Klawngpa Klawngpung Klingklang Kokang Krawng Krawngkrong Krawngrawm Krumlong Kyaingtong Laihklawng Laihmaox Laihqlong Laxshio Laxsiou Lingqang Loimu Loishiang Loisiang Lunghlaog Lunglhaok Maingmaw Mandoung Mandun Manghong Manghoung Mangseng Mangshiang Mangshieang Manhlim Manleing Manleng Manlhim Mannawngpat Manngekang Manpha Manrai Manraix Mansiya Mantong Mantun Manyang Mawlhong Mengdoung Mengga Menggang Menggerang Menggien Menghox Mengka Mengkeen Menglai Menglam Menglao Menglian Mengmao Mengmian Mengmo Mengpawk Mengsei Mengshehg Mengtala Mengtum Mengxiau-Mengko Mengxing Meungbog Meungdian Meunggrang Meunghawx Meunghmae Meungka Meungkha Meungkheen Meungkien Meungkien Meungklang Meungkrang Meunglam Meunglao Meungling Meungman Meungmeed Meungmeet Meungmeng Meungmeung Meungmhau Meungnoi Meungpauk Meungpawg Meungqa Meungqang Meungqien Meungse Meungsiieh Meungtao Meungthala Meungting Meungtong Meungyang Mgangraix Mgong-Banloung Mgong-Cinhjang Mgongcinjang Mgonghan Mgong-Hnongngid Mgongsi-Mgang Mgrang-Mgouh Moeknu Moekraix Mohloung Mongkar Monglem Mongmai Mongmaw Mongmong Mongpawk Mouignu Mouigraix Mulung Namaw Namcak Namcie Namdeeg Namduong Namgrum Namhmad Namhmad Namjag Namkhamwu Namla Namlei Namlin Nammhat Namnan Namoh Namting Namtum Namtung Namxie Nangbula Nangpla Nangun Nanmaie Narwi Naungkhit Navi Nawnghkeo Nawngkheo Nawngpat Nbangblai Nbang-Hngoux Nbangmoi Nblaeng Ndaexli Ngekkang Ngimdae Ngimhne Ngimnheu Ngimtau Ngongcag Nhawngblux Nhawngngit Nhawngse Nhimlhaong Nhimseh Numkum Nyasai Paaux Pakkate Paleen Palex Pangkham Pangkhreng Pangkhri Pangkreing Panglag Pangloung Pangnhai Pangpat Pangrung Pangsang Pangtawp Pangvai Pangwai Pangyang Papheg Parngwai Patiag Peuxcing Phace Phajei Phapheuk Piangpiieg Plagdieh Plakte Plaktieh Rainga Rammawng Rangkhroi Rangqroi Rawmawng Rawmdaw Rawmhnong Rawmjhax Rawmkrawng Rawmkrong Rawmkrum Rawmkrum Rawmkum Rawmloe Rawmmaox Rawmmeed Rawmmie Rawmnang Rawmnga Rawmngid Rawm-Nhawngngit Rawmsaung Rawmsiviex Rawmtawng Rawmting Rawmtum Romawng Romdoung Romdum Romgrum Romgun Romhnong Romloui Rommaox Rommeed Rommoung Romnang Romndo Romnga Romnqax Rowmding Rowmgrong Rowmie Rowmsaeng Rowmsiviex Rudoung Rumong Rumoung Rutong Sabhloung Saeng Salween Samtao Saohin Saoxin Saplhong Saung Saunhpa Seemaox Siblaung Sibox Sigangraix Sigho Sigiendae Sigiewm Sikien Simgangraix Simong Simongsan Simoung Simoungsang Sinblaeng Sinkou Sipaixan Sipawx Tacai Taimanva Taohjhax Taohlang Taohmie Taohmie Tawli Tawng Taxairong Taxkrai Thovow Tiiegmiiem Toitawng Toitum Tongmun Touvou Vanhong Vanhoung Vanpha Veinggao Vengkao Vengpangkham Viangngem Vingngun Vinkao Vinngeu Viskesjo Weinkao Xioxgan Xipaw Yangkon Yangoun Yankon Yanshuai Yaonbeing Yaong Yaongbrox Yaongchaox Yaonggaeng Yaonggrai Yaonghlaig Yaonghlax Yaonghmang Yaongkaung Yaongkhraox Yaongkrai Yaongkua Yaongleen Yaonglhaik Yaonglhax Yaongmhang Yaongngeeh Yaongnong Yaongpeng Yaongprawx Yaongqaox Yaongrai Yaongseh Yaongshiao Yaongsiao Yaongsikho Yaongsoi Yaongsoi Yaongting Yaongung Yaonkroax Yaonngeeih Yaonnoung Yaonseih Yaonsikou Yaungwin Yownggua
-
-
-		}
-	}
-	pearic = {
-		male_names = {
-			Kaundinya "Pan-Pan" "Hun Pan-Huang" "Preah Thong" Meara Srindravarman Candanavarman Indravarman Jayavarman Rudravarman Gunavarman Viravarman Bhavavarman
-			Mahendravarman "Chet Sen" Isanavarman Candravarman Sambhuvarman Pushkaraksha Rajendravarman Mahipati Sakrasvamin Indraloka Prithivindra Yasovarman
-			Harshavarman Jayavirahvarman Udayadityavarman Hiranya Ksitindratiya Dharanindravarman Suryavarman Mahidharaditya Indrabhupesvera Indrajaya Dhamkat
-			Jayavarmadiparamesvara Tribhuvanaditya Privakvarman Mhenteractvarman Nteractvarman Shrutavarman Shreshtavarman Viravarman Parameshvara Sidhanta Chea
-			Kreak Nripatindravarman
-		}
-		female_names = {
-			Neang Neak Puteri Nurul Rania Khadijah Dhia Soma Kulaprabhavati Jayadevi Sobhajaya Indrani Nrpatendradevi  Narendradevi Jayendrabha Jyestharya
-			Dharanindradevi Indradevi Mahendradevi Jayaracudamani Siraniama Lakshmi
-		}
-		dynasty_names = {
-			Varman Varman Srei Reacha Ponhea Kamboja
-		}
-	}
-	bahnaric = {
-		male_names = {
-			Kaundinya "Pan-Pan" "Hun Pan-Huang" "Preah Thong" Meara Srindravarman Candanavarman Indravarman Jayavarman Rudravarman Gunavarman Viravarman Bhavavarman
-			Mahendravarman "Chet Sen" Isanavarman Candravarman Sambhuvarman Pushkaraksha Rajendravarman Mahipati Sakrasvamin Indraloka Prithivindra Yasovarman
-			Harshavarman Jayavirahvarman Udayadityavarman Hiranya Ksitindratiya Dharanindravarman Suryavarman Mahidharaditya Indrabhupesvera Indrajaya Dhamkat
-			Jayavarmadiparamesvara Tribhuvanaditya Privakvarman Mhenteractvarman Nteractvarman Shrutavarman Shreshtavarman Viravarman Parameshvara Sidhanta Chea
-			Kreak Nripatindravarman
-		}
-		female_names = {
-			Neang Neak Puteri Nurul Rania Khadijah Dhia Soma Kulaprabhavati Jayadevi Sobhajaya Indrani Nrpatendradevi  Narendradevi Jayendrabha Jyestharya
-			Dharanindradevi Indradevi Mahendradevi Jayaracudamani Siraniama Lakshmi
-		}
-		dynasty_names = {
-			Varman Varman Srei Reacha Ponhea Kamboja
-		}
-	}
-	katuic = {
-		male_names = {
-			Samantaraja Kuruvamsa Sirivamsa Indravamsa Indrapathom Aya Uparaja Suvarnamugadeva Bahirabrahman Phramahajaijana "Praong-Pung"
-		}
-		female_names = {
-			Neang Neak Puteri Nurul Rania Khadijah Dhia Soma Kulaprabhavati Jayadevi Sobhajaya Indrani Nrpatendradevi  Narendradevi Jayendrabha Jyestharya
-			Dharanindradevi Indradevi Mahendradevi Jayaracudamani Siraniama Lakshmi
-		}
-		dynasty_names = {
-			Varman Varman Srei Reacha Ponhea Kamboja
-		}
-	}
-	aslian = {
-		male_names = {
-			Kaundinya "Pan-Pan" "Hun Pan-Huang" "Preah Thong" Meara Srindravarman Candanavarman Indravarman Jayavarman Rudravarman Gunavarman Viravarman Bhavavarman
-			Mahendravarman "Chet Sen" Isanavarman Candravarman Sambhuvarman Pushkaraksha Rajendravarman Mahipati Sakrasvamin Indraloka Prithivindra Yasovarman
-			Harshavarman Jayavirahvarman Udayadityavarman Hiranya Ksitindratiya Dharanindravarman Suryavarman Mahidharaditya Indrabhupesvera Indrajaya Dhamkat
-			Jayavarmadiparamesvara Tribhuvanaditya Privakvarman Mhenteractvarman Nteractvarman Shrutavarman Shreshtavarman Viravarman Parameshvara Sidhanta Chea
-			Kreak Nripatindravarman
-		}
-		female_names = {
-			Neang Neak Puteri Nurul Rania Khadijah Dhia Soma Kulaprabhavati Jayadevi Sobhajaya Indrani Nrpatendradevi  Narendradevi Jayendrabha Jyestharya
-			Dharanindradevi Indradevi Mahendradevi Jayaracudamani Siraniama Lakshmi
-		}
-		dynasty_names = {
-			Varman Varman Srei Reacha Ponhea Kamboja
-		}
-	}
-	mangic = {
-		primary = BKT
-		male_names = {
-			Samantaraja Kuruvamsa Sirivamsa Indravamsa Indrapathom Aya Uparaja Suvarnamugadeva Bahirabrahman Phramahajaijana "Praong-Pung"
-		}
-		female_names = {
-			Neang Neak Puteri Nurul Rania Khadijah Dhia Soma Kulaprabhavati Jayadevi Sobhajaya Indrani Nrpatendradevi  Narendradevi Jayendrabha Jyestharya
-			Dharanindradevi Indradevi Mahendradevi Jayaracudamani Siraniama Lakshmi
-		}
-		dynasty_names = {
-			Varman Varman Srei Reacha Ponhea Kamboja
-		}
-	}
-	lac_viet = {
-		primary = LYU
-		graphical_culture = asiangfx
-		male_names = {
-			Duong Dien Lan Hy Huy Chieu Vy Dinh Trinh Vo Viet Anh Trieu Tao Nghi Due Minh
-		}
-		female_names = {
-			Cong Dung Hanh Ly
-		}
-		dynasty_names = {
-			"Hong Bang" Ngo Tran Ho Thuc Dinh
-		}
+	dynasty_names = {
+		Yervanduni Artashesai Arshakuni Mirioi Artaxoi Archilae Dachoi Van
 	}
 }
 
@@ -2079,13 +1782,13 @@ north_african_group = {
 	graphical_culture = berbergfx
 
 	numidian = {
-		primary = MAA
+		#primary =MAA
 	}
 	gaetuli = {
-		primary = GAT
+		#primary =GAT
 	}
 	lybian = {
-		primary = LYB
+		#primary =LYB
 		male_names = {
 			Buyuwawa Mawasun Nebneshi Paihuty Shoshenq Nimlot Osorkon Takelot Tefnakht Nesbanebdjed Hedjkheperre Menkheperre Iuput Shepsesre Bakanranef
 			Gemnefsutkapu Nekauba Perdu Pami Pedubast Usermaatre
@@ -2094,13 +1797,13 @@ north_african_group = {
 	mauretanian = {
 	}
 	salathian = {
-		#primary = MRT
+		##primary =MRT
 	}
 	garamantes = {
-		primary = GAR
+		#primary =GAR
 	}
 	nasamones = {
-		primary = NAS
+		#primary =NAS
 	}
 
 	male_names = {
@@ -2121,7 +1824,7 @@ western_iranian = {
 	graphical_culture = iraniangfx
 
 	medians = {
-		primary = MDI
+		#primary =MDI
 		male_names = {
 			#Median lords, nobles and kings
 			Rishtivaiga Uvakhkshatra Fravartish Dayuka Chithrantakhma Arbaka Takhmaspada Gaumata Dusanna Mamitiarshu Uppis Zanasana Ramataya
@@ -2134,23 +1837,23 @@ western_iranian = {
 		}
 	}
 	baloch = {
-		primary = GED
+		#primary =GED
 	}
 	cadusian = {
-		primary = CDS
+		#primary =CDS
 		dynasty_names = {
 			"of Cadusia"
 		}
 	}
 	elymaite = {
-		primary = ELY
+		#primary =ELY
 		male_names = {
 			Kamnaskires Okkonapses Tigraios Darayavahus Orodes Phraates Ariyobarzanes Osroes Abarbasi Vologases Hyspaosines Apodakos
 			Tiraios Artabazos Attambelos Abinergaos Orabazes Pakoros Meredates Maga Theonesios
 		}
 	}
 	persian = {
-		primary = PRS
+		#primary =PRS
 		male_names = {
 			#Old Persian
 			Kambujiya Tsishpish Bagabukhsha Marduniya Ariyabardana Vindapana Utana Karaina Vishtaspa Vakauka Ardumanish Gaubaruva Vidarna Ariyaramna Arshama
@@ -2170,7 +1873,7 @@ western_iranian = {
 		}
 	}
 	parthian = {
-		primary = PRT
+		#primary =PRT
 		male_names = {
 			Frahatak Farnaxw Artapan Humayak Mihrfarn Wahman Arsham Vishtasp Atardat Bagdat Kofzat Mihrdat Spandatak Mihrbandak Aryabarzan
 			Mihrbozhan Fradaramn Windafarnak Dareh Baxtsasan Bozhan Fravart Varhragnak Arshak Buxtak Mihrak Mihren Ahrinak Karin Arshen
@@ -2185,28 +1888,28 @@ western_iranian = {
 		}
 	}
 	karamanian = {
-		primary = KRM
+		#primary =KRM
 		dynasty_names = {
 			"of Karmania"
 		}
 	}
 	hyrcanian = {
-		primary = HYR
+		#primary =HYR
 		dynasty_names = {
 			"of Hyrcania"
 		}
 	}
 	tapurian = {
-		primary = TAP
+		#primary =TAP
 		dynasty_names = {
 			"the Tapuri"
 		}
 	}
 	cyrtian = {
-		primary = CYR
+		#primary =CYR
 	}
 	carduchi = {
-		primary = CDH
+		#primary =CDH
 	}
 
 	male_names = {
@@ -2232,37 +1935,37 @@ steppe_people = {
 	graphical_culture = scythiangfx
 
 	scythian = {
-		primary = TSC
+		#primary =TSC
 	}
 	east_scythian = { #Perhaps the most ancient of scythians
-		primary = ISD
+		#primary =ISD
 	}
 	sarmatian = {
-		primary = SRM
+		#primary =SRM
 	}
 	saka = {
-		primary = SAK
+		#primary =SAK
 	}
 	ishkuzan = { #More ancient group of scythians
-		primary = SX2
+		#primary =SX2
 	}
 	parni = {
-		primary = DAH
+		#primary =DAH
 	}
 	chorasmian = {
-		primary = KHR
+		#primary =KHR
 	}
 	tauri = {
-		primary = TUI
+		#primary =TUI
 	}
 	amard = {
-		primary = DH3
+		#primary =DH3
 	}
 	scolotae = {
-		primary = GLN
+		#primary =GLN
 	}
 	getoscythian = {
-		primary = AGF
+		#primary =AGF
 	}
 
 	male_names = {
@@ -2339,7 +2042,7 @@ caucasian_group = {
 	graphical_culture = iraniangfx
 
 	kartvelian = {
-		primary = IBE
+		#primary =IBE
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -2350,7 +2053,7 @@ caucasian_group = {
 		}
 	}
 	lazi = {
-		primary = COL
+		#primary =COL
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -2361,7 +2064,7 @@ caucasian_group = {
 		}
 	}
 	svan = {
-		primary = GC7
+		#primary =GC7
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -2372,7 +2075,7 @@ caucasian_group = {
 		}
 	}
 	mingrelian = {
-		primary = AB9
+		#primary =AB9
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -2406,19 +2109,19 @@ cushitic_group = {
 	graphical_culture = berbergfx
 
 	axumite = {
-		primary = AXU
+		#primary =AXU
 		male_names = {
 			Zoskales Gadarat Adhebah Azaba Datawnas Mehadeyis "Wa`zeb" Ousana Saifu Hataz Ioel Hataz Wazena "Alla Amidas" Nezool Ebana Eon
 		}
 	}
 	habesha = {
-		primary = CYE
+		#primary =CYE
 		male_names = {
 			Zoskales Gadarat Adhebah Azaba Datawnas Mehadeyis "Wa`zeb" Ousana Saifu Hataz Ioel Hataz Wazena "Alla Amidas" Nezool Ebana Eon
 		}
 	}
 	afar = {
-		primary = AKI
+		#primary =AKI
 		male_names = {
 			Zoskales Gadarat Adhebah Azaba Datawnas Mehadeyis "Wa`zeb" Ousana Saifu Hataz Ioel Hataz Wazena "Alla Amidas" Nezool Ebana Eon
 		}
@@ -2429,7 +2132,7 @@ cushitic_group = {
 		}
 	}
 	blemmyes = {
-		primary = BLE
+		#primary =BLE
 		male_names = {
 			Kaa Teriahi Awawa Utatrerses Nedjeh Kandake Makeda Aserkamani Seb Alara Kashta Piye Shabaka Taharqa Tantamani Atlanersa Senkamanisken
 			Anlamani Aspelta Malonaqen Analmaye Karkamani Amaniastabarqa Siaspiqa Nasakhma Talakhamani Baskakeren Akhraten Amanibakhi Nastasen
@@ -2449,7 +2152,7 @@ dravidian_group = {
 	graphical_culture = indiangfx
 
 	tamil = {
-		primary = TAM
+		#primary =TAM
 		male_names = {
 			Amarapuyankan Aparacita Aparacitavarman Apputaiyan Arikecari Arincaya Arulmolitevar Arulmolivarman Atiracentira Atitta Avaniyalappirantar Brahmamarayar
 			Cadayan Cankili Cataiyavarman Catturukalamakalatittan Cayantavarman Celiyancentan Cekaracacekaran Cevakattevan Ceyavira Cimmavisnu Cinkapaku Civakkoluntan
@@ -2480,7 +2183,7 @@ dravidian_group = {
 		}
 	}
 	telugu = {
-		primary = ANX
+		#primary =ANX
 		male_names = {
 			Allada Allayavema Amma Ammaraja Anavema Anavota Ayyapayya Baladitya Ballaladeva Beta Bhima Bhandanaditya Chennappa Danamava Devanayaka Durgaraja
 			Ganapathideva Ganapathinayaka Indrabhattaraka Jayasimha Kaapayanayaka Kadeyaraja Kalakampa Kammanayaka Katayavema Kumaragiri Kubjavishnuvardhana
@@ -2492,7 +2195,7 @@ dravidian_group = {
 		}
 	}
 	kannada = {
-		primary = KAN
+		#primary =KAN
 		male_names = {
 			Achugi Adikavi Ahavamalla Amoghavarsha Anekonda Asaga Avinita Ayanna Bhuvikrama Bijjama Bukka Butuga Chavundaraya Dantidurga Dashavarman Dhruva Durgasimha
 			Durvinita Ereganga Ereyanga Gangaraja Gajankusha Gobburi Govinda Hakka Harihara Harivarman Indra Jagadhekamalla Jagaraya Jagattunga Jayasimha Jogama
@@ -2508,7 +2211,7 @@ dravidian_group = {
 		}
 	}
 	gondi = {
-		primary = GND
+		#primary =GND
 		male_names = {
 			Allada Allayavema Amma Ammaraja Anavema Anavota Ayyapayya Baladitya Ballaladeva Beta Bhima Bhandanaditya Chennappa Danamava Devanayaka Durgaraja
 			Ganapathideva Ganapathinayaka Indrabhattaraka Jayasimha Kaapayanayaka Kadeyaraja Kalakampa Kammanayaka Katayavema Kumaragiri Kubjavishnuvardhana
@@ -2529,7 +2232,7 @@ dravidian_group = {
 		}
 	}
 	tuluva = {
-		primary = ST8
+		#primary =ST8
 		male_names = {
 			Amarapuyankan Aparacita Aparacitavarman Apputaiyan Arikecari Arincaya Arulmolitevar Arulmolivarman Atiracentira Atitta Avaniyalappirantar Brahmamarayar
 			Cadayan Cankili Cataiyavarman Catturukalamakalatittan Cayantavarman Celiyancentan Cekaracacekaran Cevakattevan Ceyavira Cimmavisnu Cinkapaku Civakkoluntan
@@ -2557,7 +2260,7 @@ dravidian_group = {
 		}
 	}
 	kui = {
-		primary = JM8
+		#primary =JM8
 		male_names = {
 			Allada Allayavema Amma Ammaraja Anavema Anavota Ayyapayya Baladitya Ballaladeva Beta Bhima Bhandanaditya Chennappa Danamava Devanayaka Durgaraja
 			Ganapathideva Ganapathinayaka Indrabhattaraka Jayasimha Kaapayanayaka Kadeyaraja Kalakampa Kammanayaka Katayavema Kumaragiri Kubjavishnuvardhana
@@ -2578,7 +2281,7 @@ dravidian_group = {
 		}
 	}
 	duruwa = {
-		primary = DN6
+		#primary =DN6
 		male_names = {
 			Allada Allayavema Amma Ammaraja Anavema Anavota Ayyapayya Baladitya Ballaladeva Beta Bhima Bhandanaditya Chennappa Danamava Devanayaka Durgaraja
 			Ganapathideva Ganapathinayaka Indrabhattaraka Jayasimha Kaapayanayaka Kadeyaraja Kalakampa Kammanayaka Katayavema Kumaragiri Kubjavishnuvardhana
@@ -2599,7 +2302,7 @@ dravidian_group = {
 		}
 	}
 	brahui = { #Asian Ethiopians
-		primary = ORI
+		#primary =ORI
 		male_names = {
 			Bizanjar Haruni Hasni Mengal Nichari Pandrani Sajdi Zahri Bangul Kurd Lahri Langav Raisan Rustam Sarpor Satakzai Zagar Mengal
 		}
@@ -2609,35 +2312,35 @@ dravidian_group = {
 		}
 	}
 	chenchu = {
-		primary = ID5
+		#primary =ID5
 		male_names = {
 			Aind Bakula Bara Barwa Beck Chidra Dhan Edgo Ekka Gede Halman Khoya Kiro Kachhap Kerketta Khakha Khalko Khess
 			Kujur Lakra Minz Nag Panna Tido Tirkey Toppo Tigga
 		}
 	}
 	naiki = {
-		primary = HD8
+		#primary =HD8
 		male_names = {
 			Aind Bakula Bara Barwa Beck Chidra Dhan Edgo Ekka Gede Halman Khoya Kiro Kachhap Kerketta Khakha Khalko Khess
 			Kujur Lakra Minz Nag Panna Tido Tirkey Toppo Tigga
 		}
 	}
 	kolami = {
-		primary = KUT
+		#primary =KUT
 		male_names = {
 			Aind Bakula Bara Barwa Beck Chidra Dhan Edgo Ekka Gede Halman Khoya Kiro Kachhap Kerketta Khakha Khalko Khess
 			Kujur Lakra Minz Nag Panna Tido Tirkey Toppo Tigga
 		}
 	}
 	kurukh = {
-		primary = DF3
+		#primary =DF3
 		male_names = {
 			Aind Bakula Bara Barwa Beck Chidra Dhan Edgo Ekka Gede Halman Khoya Kiro Kachhap Kerketta Khakha Khalko Khess
 			Kujur Lakra Minz Nag Panna Tido Tirkey Toppo Tigga
 		}
 	}
 	malto = {
-		primary = II6
+		#primary =II6
 		male_names = {
 			Aind Bakula Bara Barwa Beck Chidra Dhan Edgo Ekka Gede Halman Khoya Kiro Kachhap Kerketta Khakha Khalko Khess
 			Kujur Lakra Minz Nag Panna Tido Tirkey Toppo Tigga
@@ -2662,7 +2365,7 @@ xiongnu_group = { #Yeniseian
 	graphical_culture = scythiangfx
 
 	xiongnu = {
-		primary = XIO
+		#primary =XIO
 	}
 
 	male_names = {
@@ -2687,55 +2390,55 @@ chinese_group = {
 	graphical_culture = asiangfx
 
 	guanzhong = {  ##
-		primary = QIN
+		#primary =QIN
 	}
 	zhongyuan = {  ##
-		primary = ZHO
+		#primary =ZHO
 	}
 	dongtu = {  ##
-		primary = WEY
+		#primary =WEY
 	}
 	jianghan = {   ##
-		primary = CAI
+		#primary =CAI
 	}
 	hebei = {  ##
-		primary = YAN
+		#primary =YAN
 	}
 	shanxi = {  ##
-		primary = JIN
+		#primary =JIN
 	}
 	qilu = {  ##
-		primary = QII
+		#primary =QII
 	}
 	nanchu = {  #moved from jingman
-		primary = CHU
+		#primary =CHU
 	}
 	yinyi = {  #moved from dongyi
-		primary = SON
+		#primary =SON
 	}
 
 	dongyi = {  #moved from dongyi
-		primary = TAG
+		#primary =TAG
 	}
 
 	yue_chinese = {
-		primary = YUE
+		#primary =YUE
 	}
 
 	xinan_chinese = {
-		primary = SHU
+		#primary =SHU
 	}
 
 	baiyue_chinese = {
-		#primary = SHU
+		##primary =SHU
 	}
 
 	liangzhou_chinese = {
-		#primary = SHU
+		##primary =SHU
 	}
 
 	xuzhou_chinese = {
-		#primary = SHU
+		##primary =SHU
 	}
 
 	male_names = {
@@ -2760,13 +2463,13 @@ jingman_group = {
 
 
 	li = {
-		primary = MIO
+		#primary =MIO
 	}
 	jingman = { #moved from jingman
-		primary = BII
+		#primary =BII
 	}
 	yangyue = {
-		primary = YYG
+		#primary =YYG
 	}
 	male_names = {
 		"Alang" "Blong" "Jong" "Choj" "Ci" "Fei" "Mi" "Bo" "Ji" "Jing"
@@ -2788,7 +2491,7 @@ dongyi_group = {
 	graphical_culture = asiangfx
 
 	chaoxian = {
-		primary = JSG
+		#primary =JSG
 		male_names = {
 			Hyeokgeose Namhae Yuri Talhae Pasa Jima Ilseong Adalla Beolhyu Naehae Jobun Cheomhae Michu Yurye
 			Girim Heulhae Naemul Silseong Nulji Jabi Soji Jijeung Beopheung Jinheung Jinji Jinpyeong Gyeongae
@@ -2805,10 +2508,10 @@ dongyi_group = {
 		}
 	}
 	huaiyi = {
-		primary = HYI
+		#primary =HYI
 	}
 	laiyi = {  #moved from dongyi
-		primary = LAI
+		#primary =LAI
 	}
 	male_names = {
 		"Yiru" "Si" "Zhi" "Wu" "Fanghou" "Fei" "Mi" "Bo" "Ji" "Jing" "Renchen" "Huqi" "Tuo" "Lin"
@@ -2830,22 +2533,22 @@ beidixirong_group = {
 	graphical_culture = asiangfx
 
 	chidi = {
-		primary = CDI
+		#primary =CDI
 	}
 	baidi = {
-		primary = DII
+		#primary =DII
 	}
 	changdi = {
-		primary = CHD
+		#primary =CHD
 	}
 	beidi = {
-		primary = LOU
+		#primary =LOU
 	}
 	shanrong = {
-		primary = GUZ
+		#primary =GUZ
 	}
 	xirong = {
-		primary = YQU
+		#primary =YQU
 	}
 
 	male_names = {
@@ -2868,13 +2571,13 @@ baipu_group = {
 	graphical_culture = asiangfx
 
 	ba = {
-		primary = BAA
+		#primary =BAA
 	}
 	shu = {
-		primary = SHU
+		#primary =SHU
 	}
 	boliao = {
-		primary = YEL
+		#primary =YEL
 		male_names = {
 			"Wu Yu" "Wu Ren" "Wu Tan" "Fu Tan" "Yun Chang" "Gou Jian" "Lu Ying" "Bu Shou" "Zhu Gou" "Zhou Gou" Yi Weng "Cuo Zhi" "Wu Yu Zhi" "Wu Zhuan"
 			"Wu Qiang" Gunag Chen "Zhong Lei" Shan You Di "Gu Cao" "Jue You" "Zhou Yong" "Yan Yu" "Shou Yue" Dang Zhu "Ku Qin" Yuan
@@ -2884,10 +2587,10 @@ baipu_group = {
 		}
 	}
 	yong = {
-		primary = YON
+		#primary =YON
 	}
 	kunxi = {
-		primary = KUX
+		#primary =KUX
 	}
 	male_names = {
 		"YiRu" "Si" "Zhi" "Wu" "Fanghou" "Fei" "Mi" "Bo" "Ji" "Jing"
@@ -2908,10 +2611,10 @@ baipu_group = {
 malay_group = {
 	graphical_culture = asiangfx
 	malay = {
-		primary = LGK
+		#primary =LGK
 	}
 	chamic = {
-		primary = CHP
+		#primary =CHP
 		male_names = {
 			Srimara Bhadravarman Gangarajavarman Manorathavarman Jayavarman Devavarman Vijayavarman Rudravarman Sambhuvarman Kandarpadharmavarman Bhadresvaravarman
 			Vikrantavarman Prithindravarman Satyavarman Indravarman Harivarman Simhavarman Bhavavarman Paramesvaravarman Paramabhodhisatvavarman Suryajayavarman
@@ -2930,7 +2633,7 @@ malay_group = {
 		}
 	}
 	sa_hyunh = {
-		primary = MY9
+		#primary =MY9
 		male_names = {
 			Nur Putri Amado Akira Abe Vy Ansel Balagtas Bayani Jago Raaka Raanan Kalantiaw Manduyog Padoyinog Kabnayag Lubay Puti Bangkaya Paiburong Balengkaka
 			Samanga Dailisan Pagbuaya Manooc Bantug Humabon Tupas Sikatuna Lumay Alho Ukob Parang "Lapu Lapu" Zula Chilapulapu Mangal Salilla Matanda Avirjirkaya
@@ -3030,7 +2733,7 @@ tibetan_group = {
 	graphical_culture = indiangfx
 
 	kiratan = {
-		primary = KIR
+		#primary =KIR
 		male_names = {
 			Yalamber Humati Jitedasti Sthunko Luka Patuka Gasti Yela Pelam Melam Changming Dhakang Walangcha Hungting Hoorma Tooske Prasaphung Pawa Daasti
 			Chamba Kongkong Swananda Phukong Singhu Joolam Lookang Thoram Thuko Barmma Gunjong Pushka Tyapamee Moogmam Shasaru Goongoong Khimbung Girijung
@@ -3042,32 +2745,32 @@ tibetan_group = {
 	}
 	tibetan = {
 		graphical_culture = asiangfx
-		primary = NEP
+		#primary =NEP
 	}
 	sumpa = {
 		graphical_culture = asiangfx
 	}
 	zhangzhung = {
 		graphical_culture = asiangfx
-		primary = ZHN
+		#primary =ZHN
 	}
 	qiang = {
 		graphical_culture = asiangfx
-		primary = QIA
+		#primary =QIA
 	}
 	dian = {
-		primary = DIA
+		#primary =DIA
 	}
 	north_qiang = {
 		graphical_culture = asiangfx
-		#primary = QIA
+		##primary =QIA
 	}
 	qiongzuo = {
 		graphical_culture = asiangfx
-		primary = QIO
+		#primary =QIO
 	}
 	burmese = {
-		primary = BNN
+		#primary =BNN
 		male_names = {
 			Abhiyaza Dazayaza Maha Sula Thuriya Hayi Thiha Thamoddarit Pyusawhti Htiminyin Zambudipa Thingatha Weippanna Dewata Munika Naga Einda Thamuti Dewa
 			Maheindra Wimala Thihanu Mingana Kantha Kaleinga Thindwe Thihala Thamuti Hantha Wara Alaung Kawlaka Thingyi Taingchit Madu Minhlagyi "Thanthu Thiha"
@@ -3098,7 +2801,7 @@ tibetan_group = {
 		}
 	}
 	kachin = {
-		primary = INW
+		#primary =INW
 		male_names = {
 			Abhiyaza Dazayaza Maha Sula Thuriya Hayi Thiha Thamoddarit Pyusawhti Htiminyin Zambudipa Thingatha Weippanna Dewata Munika Naga Einda Thamuti Dewa
 			Maheindra Wimala Thihanu Mingana Kantha Kaleinga Thindwe Thihala Thamuti Hantha Wara Alaung Kawlaka Thingyi Taingchit Madu Minhlagyi "Thanthu Thiha"
@@ -3114,7 +2817,7 @@ tibetan_group = {
 		}
 	}
 	pyu = {
-		primary = PYU
+		#primary =PYU
 		male_names = {
 			Abhiyaza Dazayaza Maha Sula Thuriya Hayi Thiha Thamoddarit Pyusawhti Htiminyin Zambudipa Thingatha Weippanna Dewata Munika Naga Einda Thamuti Dewa
 			Maheindra Wimala Thihanu Mingana Kantha Kaleinga Thindwe Thihala Thamuti Hantha Wara Alaung Kawlaka Thingyi Taingchit Madu Minhlagyi "Thanthu Thiha"
@@ -3130,7 +2833,7 @@ tibetan_group = {
 		}
 	}
 	tripuri = {
-		primary = ARK
+		#primary =ARK
 		male_names = {
 			"Taang-Chaa Leela Pakhangpa" Kangba "Maliya Fampalcha" "Kaksu Tonkonpa" "Koilou Nongtailen Pakhangpa" Samlungpha Ayangpa
 			"Chingkhong Poireiton" Singtabung Paangminnaba Khunthipa Punshipa "Nongta Lailen Pakhangpa" "Khuiyoi Tompok" Taothingmang
@@ -3148,7 +2851,7 @@ tibetan_group = {
 		}
 	}
 	manipuri = {
-		primary = BT5
+		#primary =BT5
 		dynasty_names = {
 			Mangang "Khuman Salai" Luwang Angom Moilang "Khaba Nganba" "Salai Leishangthem"
 		}
@@ -3183,22 +2886,22 @@ eastern_iranian_group = {
 	graphical_culture = iraniangfx
 
 	sogdian = {
-		primary = SOG
+		#primary =SOG
 	}
 	pashtuns = {
-		primary = ARA
+		#primary =ARA
 	}
 	bactrian = {
-		primary = BAK
+		#primary =BAK
 	}
 	drangian = {
-		primary = DRN
+		#primary =DRN
 	}
 	arian = {
-		primary = ARI
+		#primary =ARI
 	}
 	margianan = {
-		primary = MRG
+		#primary =MRG
 	}
 
 	male_names = {
@@ -3226,13 +2929,13 @@ egyptian_group = {
 	graphical_culture = egyptgfx
 
 	egyptian = {
-		primary = MEM
+		#primary =MEM
 	}
 	wasetic = {
-		primary = THB
+		#primary =THB
 	}
 	lybio_egyptian = {
-		primary = MSW
+		#primary =MSW
 		male_names = {
 			Buyuwawa Mawasun Nebneshi Paihuty Shoshenq Nimlot Osorkon Takelot Tefnakht Nesbanebdjed Hedjkheperre Menkheperre Iuput Shepsesre Bakanranef
 			Gemnefsutkapu Nekauba Perdu Pami Pedubast Usermaatre Ramsses Setnakhte Khaemwaset Amenhirkhepeshef Itamun Amenhirkhepeshef Ammeris Stephinates
@@ -3241,7 +2944,7 @@ egyptian_group = {
 		}
 	}
 	coptic = {
-		primary = PTO
+		#primary =PTO
 		male_names = {
 			Abadir Apamoun Apanoub Amoun Anoub Apamoun Apanoub Papnoute Patape Pamoun Pennouti Panoub Barsanouphios Psote Pishoy Panoute Phnouti
 			Girgis Khail Mina Paisos Pigol Ruweis Sarjoun Shenoute Shenouti Sidhom Tawadros Tepio Usire Iakobos Iaraklas Dionisios Dioskoros
@@ -3278,11 +2981,11 @@ akkadian_group = {
 	graphical_culture = iraniangfx
 
 	hurrian = {
-		primary = MIT
+		#primary =MIT
 	}
 
 	assyrian = {
-		primary = AS4
+		#primary =AS4
 		male_names = {
 			"Ana-Bel-atkal" "Ana-Bel-eres" "Abi-ummi-aqar" "Abu-Enlil-dari-libur" "Abu-ul-ide" Abunaya Abunu "Adad-dayyanu" Ahiabia "Ahi-sadi-ili" "Ahhe-lumur" "Ahhu-tabu"
 			"Ahu-ki-Sin" "Ahu-duru" Ahusunu Ahutu "Alu-lumur" "Amil-Nanaya" "Ammeni-ili" "Ana-muhhi-Nergal-amur" "Anu-ahhe-iddin" "Anu-balassu-iqbi" "Anu-belsunu"
@@ -3316,7 +3019,7 @@ akkadian_group = {
 		}
 	}
 	babylonian = {
-		primary = BAB
+		#primary =BAB
 		male_names = {
 			"Ana-Bel-atkal" "Ana-Bel-eres" "Abi-ummi-aqar" "Abu-Enlil-dari-libur" "Abu-ul-ide" Abunaya Abunu "Adad-dayyanu" Ahiabia "Ahi-sadi-ili" "Ahhe-lumur" "Ahhu-tabu"
 			"Ahu-ki-Sin" "Ahu-duru" Ahusunu Ahutu "Alu-lumur" "Amil-Nanaya" "Ammeni-ili" "Ana-muhhi-Nergal-amur" "Anu-ahhe-iddin" "Anu-balassu-iqbi" "Anu-belsunu"
@@ -3348,8 +3051,51 @@ akkadian_group = {
 			"Tab-silli-Marduk" "Tabih-Marduk"
 		}
 	}
+
+	babylo_persian = {
+		graphical_culture = iraniangfx
+		male_names = { }
+		female_names = { }
+		dynasty_names = { }
+	}
+
+	babylo_greek = {
+		graphical_culture = hellenicgfx
+	}
+
+	babylo_hebrew = {
+		graphical_culture = punicgfx
+	}
+
+	babylo_arabic = {
+		graphical_culture = berbergfx
+	}
+
+	babylo_egyptian = {
+		graphical_culture = egyptgfx
+	}
+
+	babylo_phoenician = {
+		graphical_culture = punicgfx
+	}
+
+	babylo_assyrian = {
+		graphical_culture = iraniangfx
+	}
+
+	babylo_hurrian = {
+		graphical_culture = iraniangfx
+	}
+
+	babylo_elamite = {
+		graphical_culture = iraniangfx
+	}
+
+	babylo_median = {
+		graphical_culture = iraniangfx
+	}
 	sutean = {
-		primary = SY4
+		#primary =SY4
 	}
 
 	male_names = {
@@ -3404,7 +3150,7 @@ aquitani_group = {
 	aquitani = {
 	}
 	vascones = {
-		primary = VAQ
+		#primary =VAQ
 	}
 
 	male_names = {
@@ -3429,11 +3175,178 @@ aquitani_group = {
 	}
 }
 
+ibero_celtic_group = {
+	graphical_culture = celticgfx
+
+	celtiberian = {
+		#primary =CLI
+	}
+	asturi = {
+		#primary =ASQ
+	}
+	celtici = {
+		#primary =CLQ
+	}
+	callaeci = {
+		#primary =GLQ
+	}
+	
+	carpetani ={
+	}
+
+	male_names = {
+		Commios Caliaco Camulos Canauos Cano Caros Caruos Catumaros Cauaros Catuuolcos Cunobarros Ceno Cenobarbi Cintugenos Circos Cocos Coilos Couiros Comaros
+		Cobnertos Comagios Comargos Comnertos Condollos Contessos Contutos Corolamos Cotillos Craxsantos Cridiantos Crixos Crodios Cunomaros Cunobelinos Curmissos
+		Curmisagios Dagodurnos Deiotaros Dagomaros Dammo Damanos Drutalos Deprosagios Dervios Deuos Diacos Donnios Drucco Drutos Dructinos Dumnorix Dunnon Ducarios
+		Eburo Egeios Enignos Eporedo Eporedorix Eporenos Epos Eribogios Eridubnos Ernos Etnos Etios Excingos Excingomaros Eloppo Gabros Gaisio Gargo Garomaros Gartos
+		Genos Giamos Gnatos Gobannitio Iaccos Iannutios Iago Iaros Iblio Ico Iemmos Iestinos Iurcos Iuantos Iuincos Isarnos Iugo Iuinos Iuocatos Iutumaros
+		Labrios Ladanos Lamatutos Lamaueros Lanoualos Latis Latomaros Lauenos Lemonios Letios Leucanos Leuacos Liccaios Lisco Litanos Litogenos Liomaros
+		Lionos Luernios Loscios Louocatos Lucotios Lucterios Lutumaros Magalos Maglocune Magetio Magios Magos Mallo Catumandos Mantos Maponos Marcos Maros Martalos
+		Matugenos Medugenos Mellissos Meros Moccios Moricos Mottos Namantobogios Nantios Nemedios Nemesios Nimo Nertomaros Ninnos Nitiogenos Neobios
+		Oclos Odobeccos Odomottos Oinos Ollos Ollodagos Onomaros Onnios Orbios Orcos Ordilos Oico Oimnos Oxos Orgetorix Pennos Poppo Prinnilettios Prittio
+		Retugenos Remos Remicos Renicos Ritogenos Ritomaros Rotalos Rotanos Rudos Roburos Sagarios Segouesos Saguros Salico Samicios Samillos Samos Samogenos Sattos
+		Satigenos Sucellos Scublios Sedullos Segomaros Segos Senos Sentubogios Sergios Serros Silos Siros Smerios Sounos Suagros Subaros Sucaros Sumotto Suadugenos
+		Succos Tancos Tannogenos Taranucos Tartos Taruos Tasgos Tascos Tauenos Teutos Toutios Trexios Trenos Troucetimaros Turcos Uallo Uanos Uassos Uiridorrix
+		Uebrumaros Uenicaros Uepolitanos Uerno Uesos Uimpos Uindos Uitto Ulatos Uolcos Uolcenios Uoltios Uritto Uros Urogenos Urogenonertos Uxellos Ussomaros Ussos
+		Uendubarros
+	}
+	female_names = {
+		Aingeal Allium Aoibh Arely Brianda Caol Cessily Eimh Kiarra
+		Sabia Seang Shanell Aunia
+	}
+	dynasty_names = {
+		Adari Biorachae Brani Breanai Brigh Maccae Faoli Chadhi Artoi
+		Craegoi Cadi Caoli Brani Brianoi Brighoi Chadhoi Faoli Fearoi
+		Keelandoi Edganoi Eganoi Eimhi Dorranoi Dougalae Lugoi Maccui
+		Raigoi Seaghoi Teigoi
+	}
+}
+
+germanic_group = {
+	graphical_culture = celticgfx
+
+	# Nordsee germanen
+	ingaevones = {
+		#primary =AUI
+	}
+	# Westrhein germanen
+	istvaeonic = {
+		#primary =CHA
+	}
+	# Sueben
+	irminonic = {
+		#primary =SEM
+	}
+	# Lugi
+	lugian = { # lugian arch culture, germanized lusatians
+		#primary =HLV
+	}
+	# Gotones
+	gotones = {
+		#primary =GOT
+	}
+	langobardic = {
+		
+	}
+	# Northern Germanic
+	nordic = {
+		#primary =DAN
+	}
+	saxonic = {
+		#primary =ENG
+	}
+	tenochlandic = { # mexican
+
+	}
+	jormungandian = { # mayan
+
+	}
+	sunnlandish = { # incan
+
+	}
+	stromlandic = { # central american
+
+	}
+
+	anglisk = {
+
+	}
+
+	frankish = {
+
+	}
+
+	ostrogothic = {
+
+	}
+
+	teutonic = {
+		
+	}
+
+	germano_gaul = { 
+
+	}
+
+	germano_italic = { # walhisk
+
+	}
+
+	germano_etruscan = { # Tuscidic
+
+	}
+
+	germano_iberic = {
+
+	}
+
+	germano_illyrian = {
+
+	}
+
+	britto_germanic = {
+		
+	}
+
+	neustrian = {
+		
+	}
+
+	frisian = {
+		
+	}
+
+	male_names = {
+		Agilaz Agithewaz Alariks Albigaizaz Albiharjaz Andaswaraz Ansulaibaz Audariks Audawarduz Audawiniz Athalaberhtaz Athalagaizaz Athalawulfaz
+		Erknabalthaz Frithugaizaz Frithuriks Frodo Gaizaharduz Gaizariks Gautafrithuz Grimaz Gunthilaibaz Gunthiwulfaz Haimariks Harjamodaz Harjawaldaz
+		Helpariks Hildiriks Hludawiga Hrothiberhtaz Hrothigaizaz Hrothilanda Hrothiriks Hrothiwulfaz Kunjamunduz Merijawiga Raginaharduz Raginaharjaz
+		Raginawalda Redawulfaz Rikaharduz Sigiwarduz Stainawarjaz Uzdagaizaz Uzdawulfaz Waldaharjaz Wiljahelmaz Theudariks Theudobalthaz Theudoberhtaz
+		Wulfagangaz Othalariks Wulfariks Karlaz Karilaz Widuhundaz Wulthuthuwaz Welahanduz Sawiligaz Laguthewaz Halethewaz Harkilaz Hagiradaz Harjabokiz
+		Hadaz Habukaz Gabaharjaz Bidawarjiaz Akaz Aniwulfaz Audagisilaz Wagagastiz Widuhundaz Karlaz Hugiberhtaz
+		Ado Adujislu Aebi Aeko Aeniwulf Aib Aigil Akaz Arogisl Arwi Awimund Bekka Bera Bidawarijaz
+		Boso Dado Danilo Datha Eda Epa Gabar Habukaz Hada Haeriboki Hagiradaz Hahwar Hamal Hariso
+		Hariuha Harkilaz Halethewaz Kolo Laguthewa Lamo Lethro Leubo Liano Ludda Muha
+		Nithijo Noru Oka Pada Rasuwamund Sawilagaz Segalo Sekka Sigibald Sigimer Siethaebald
+		Skanomodu Swarta Taepa Tuda Ura Wagagastiz Wagnijo Wekka Welandu Widuhundaz Witro
+		Wiwogan Wolthuthewaz
+	}
+	female_names = {
+		Hathuwiga Thusnelda Athalahaiduz Berhta Brunahilda Theudolinda Linda Thrutha Albithrutha Ermana Ermagarda Erthomoda Aizariko Frithuriko Rikahardo
+		Raginawalda Frawjo Berhta Hiltjagardaz Gaizathruthitho Grewahildiz Sigifridaz Ingwifridaz Linthiz Frithulinthiz Ermulinthiz Theudalinthiz Sigilinthiz
+		Agilathruth Alagunth Aergunth Agilathruth Aielrun Alagunth Arsiboda Awa Awijabirg Bada
+		Birgina Blithgunth Buriso Eho Feha Fiaginth Goda Godahild Haribrig Hiba Idda Iduni Imuba
+		Jisuhild Leuba Thuruthhild Winka Brunjahildiz Ermunagardaz Ermunahildiz Gundagebo Kunjagunthiz
+	}
+	dynasty_names = {
+		Beroning Theuding Audaring Frithing Hrothing Amal Terving Greuthung Ermunasunuz Ermuning Agilwulfing
+	}
+}
+
 eastern_celtic = {
 	graphical_culture = celticgfx
 
 	galatian = {
-		primary = GAL
+		#primary =GAL
 		male_names = {
 			Deiotaros Brogitaros Kastor Amyntas Eposognatos Sinorix Morzi Gezatorix Pylaimenes Mithridates Adiatorix Dyteutos Domnilaos Ortiagontos Kambaules
 			Kerethrios Bolgios Leonnarios Kommotorios Ariopharnes Kavaros Sinatos Bitorix Brogimaros Olorix Tektomaros Akitorix Artiknos Aubikatos Authikatos
@@ -3441,7 +3354,7 @@ eastern_celtic = {
 		}
 	}
 	tylian = {
-		primary = TYL
+		#primary =TYL
 		male_names = {
 			Deiotaros Brogitaros Kastor Amyntas Eposognatos Sinorix Morzi Gezatorix Pylaimenes Mithridates Adiatorix Dyteutos Domnilaos Ortiagontos Kambaules
 			Kerethrios Bolgios Leonnarios Kommotorios Ariopharnes Kavaros Sinatos Bitorix Brogimaros Olorix Tektomaros Akitorix Artiknos Aubikatos Authikatos
@@ -3479,7 +3392,7 @@ arabic_group = {
 	graphical_culture = berbergfx
 
 	qedarite = {
-		primary = QED
+		#primary =QED
 		male_names = {
 			Haritat Abadat Rabbil Maliku Natnu Nuhuru Nebajot Harthah Obodas
 			Abdharetat Abdmaliku Afsa "An'am" Ayshu Fara Haddanu Hagay Haniu
@@ -3499,43 +3412,43 @@ arabic_group = {
 		}
 	}
 	nabataean = {
-		primary = NAB
+		#primary =NAB
 	}
 	dadanitic = {
-		primary = LIH
+		#primary =LIH
 	}
 	saracenean = {
-		primary = SRC
+		#primary =SRC
 	}
 	sabaean = {
-		primary = ASA
+		#primary =ASA
 	}
 	daamat = {
-		primary = DAA
+		#primary =DAA
 		male_names = {
 			Zoskales Gadarat Adhebah Azaba Datawnas Mehadeyis "Wa`zeb" Ousana Saifu Hataz Ioel Hataz Wazena "Alla Amidas" Nezool Ebana Eon
 		}
 	}
 	minaean = {
-		primary = MIN
+		#primary =MIN
 	}
 	qatabanian = {
-		primary = QAT
+		#primary =QAT
 	}
 	andanite = {
-		primary = SML
+		#primary =SML
 	}
 	qahtanite = {
-		primary = KND
+		#primary =KND
 	}
 	hadramitic = {
-		primary = HAT
+		#primary =HAT
 	}
 	mykians = {
-		primary = KUZ
+		#primary =KUZ
 	}
 	gerrhan = {
-		primary = HAJ
+		#primary =HAJ
 	}
 
 	male_names = {
@@ -3568,13 +3481,13 @@ britannic_group = {
 	graphical_culture = celticgfx
 
 	britannic = {
-		primary = BRT
+		#primary =BRT
 	}
 	caledonian = {
-		primary = CLD
+		#primary =CLD
 	}
 	hibernian = {
-		primary = BRY
+		#primary =BRY
 	}
 
 	male_names = {
@@ -3609,10 +3522,10 @@ lusitanian_group = {
 	graphical_culture = iberiangfx
 
 	lusitani = {
-		primary = LUS
+		#primary =LUS
 	}
 	vettones = {
-		primary = CVQ
+		#primary =CVQ
 	}
 
 	male_names = {
@@ -3647,29 +3560,29 @@ ligures_group = {
 	graphical_culture = italicgfx
 
 	ligures = {
-		primary = GE2
+		#primary =GE2
 	}
 	corsi = {
-		primary = CRS
+		#primary =CRS
 	}
 	elesyces = {
-		primary = EY8
+		#primary =EY8
 	}
 	rutuli = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = ARD
+		#primary =ARD
 	}
 	oenotrian = {
 		graphical_culture = hellenicgfx
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = OEN
+		#primary =OEN
 	}
 	sicani = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = SII
+		#primary =SII
 		male_names = {
 			Nanerotos Otylos Tanirantos Kailios Pykeleios Pomis Minatos Korouios Atos Rotylos Titelos Sapis Ponios Apelos Elos Katelos Magon Heios Souettios Pipa
 			Phimes Grosphos Matylaios Ekotis Kadasis Ata Tuka Halos Eielos Kipos Pakkios Leukios Nannelaios
@@ -3696,13 +3609,13 @@ nuragic_group = {
 	graphical_culture = italicgfx
 
 	ilienses = {
-		primary = ILI
+		#primary =ILI
 	}
 	balares = {
-		primary = BAL
+		#primary =BAL
 	}
 	talaiotic = {
-		primary = GYM
+		#primary =GYM
 	}
 
 	male_names = {
@@ -3728,9 +3641,9 @@ macedon_group = {
 	old_macedon = {
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
-		primary = MAC
+		#primary =MAC
 		dynasty_names = {
-			Argeadai Antipatridai Ptolemaioi Antigonidai Seleucidae Agiadai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
+			Argeadai Antipatridai Eurypontidai Atreidai Lacedaemonidai Melanthidai Dionysii Deinomenidai Hieronidai
 		}
 		male_names = {
 			Aristonous Arybbas Balacrus Demetrius Hephaestion Leonnatus Lysmachus Menes Pausanias
@@ -3758,10 +3671,10 @@ turdetani_group = {
 	graphical_culture = iberiangfx
 
 	turdetani = {
-		primary = TRQ
+		#primary =TRQ
 	}
 	tartessian = {
-		primary = TTQ
+		#primary =TTQ
 	}
 
 	male_names = {
@@ -3785,22 +3698,22 @@ thraco_phrygian_group = {
 	graphical_culture = hellenicgfx
 
 	phrygian = {
-		primary = PHR
+		#primary =PHR
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 	}
 	mygdonian = {
-		primary = MGD
+		#primary =MGD
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 	}
 	mysian = {
-		primary = MYS
+		#primary =MYS
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 	}
 	mariandynian = {
-		primary = MRY
+		#primary =MRY
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 	}
@@ -3832,7 +3745,7 @@ tungusic_group = {
 	graphical_culture = asiangfx
 
 	sushen = {
-		primary = SSH
+		#primary =SSH
 	}
 
 	male_names = {
@@ -3873,7 +3786,7 @@ balto_slavic_group = {
 		}
 	}
 	baltic = {
-		primary = AES
+		#primary =AES
 		male_names = {
 			Aigolas Daugomantas Gietaras Meirovaltas Mintidaugas Ramunas
 		}
@@ -3885,7 +3798,7 @@ balto_slavic_group = {
 		}
 	}
 	neuri = {
-		primary = NEU
+		#primary =NEU
 		male_names = {
 			Neuros Aigolas Daugomantas Gietaras Meirovaltas Mintidaugas Ramunas Ishpaka Partatua Madea Eruvand Tigran Tar Torram Tiermes Tarem Tarsua Sco Ra Pada Ada Abavhos Abaris Agaphirsos Agaros Akkas Akrosas Amizok Anacharsis Argot Ariages Ariantas Ariapeithes Arihos Arpoksais Arsakom Asaros Aspamitharis Atakeos Atheas Avasios Avhos Avrosas Bastas Bastakas Belittas Carthasis Dandamis Daraps Elios Eminakos Gelones Gindanos Gnouros Hanakes Haraspes Hodarz Holk Idanthyrsus Idanthemes Igdampais Kanita Kimeros Kolandakos Kolaxais Likos Lipoxais Lonhat Maduis Maises Makent Mariantas Marsagetas Matasis Mazis Oktomasades Olgases Olkaba Ompsalak Orikos Palakos Pataikos Perisades Phrinos Plinos Protophios Salmos Sanerges Sanon Sason Satrabates Savlios Savmakos Saytapharnes Scolopites Sindos Skiles Skilouros Skitarb Spargapis Tanos Tanusa Toxaris Toxamis Turos Targitaos Zariaxes
 		}
@@ -3906,25 +3819,25 @@ central_african_group = {
 	graphical_culture = berbergfx
 
 	agisymbian = {
-		primary = AGS
+		#primary =AGS
 	}
 	troglodytian = {
-		primary = TRO
+		#primary =TRO
 	}
 	fur_culture = {
-		primary = ZAN
+		#primary =ZAN
 	}
 	bagirmi = {
-		primary = AFS
+		#primary =AFS
 	}
 	bornu = {
-		primary = PYR
+		#primary =PYR
 	}
 	daza = {
-		primary = CYE
+		#primary =CYE
 	}
 	tiv = {
-		primary = XYL
+		#primary =XYL
 	}
 
 	male_names = {
@@ -3943,27 +3856,27 @@ western_african_group = {
 
 	#Nigeria Mande/Mali
 	bozo = {
-		primary = WGD
+		#primary =WGD
 	}
 	#Nigeria
 	nok = {
-		primary = NOK
+		#primary =NOK
 	}
 	#Benin
 	idogo = {
-		primary = IDG
+		#primary =IDG
 	}
 	#Guinea
 	bura = {
-		primary = DJN
+		#primary =DJN
 	}
 	#Ivory Coast
 	bono = {
-		primary = WAG
+		#primary =WAG
 	}
 	#Invaders
 	daradae = {
-		primary = DRD
+		#primary =DRD
 	}
 
 	male_names = {
@@ -3996,19 +3909,19 @@ elamite_group = {
 	graphical_culture = iraniangfx
 
 	elamite_i = {
-		primary = EIM
+		#primary =EIM
 	}
 	susianian = {
-		primary = SU5
+		#primary =SU5
 	}
 	characene = {
-		primary = SUS
+		#primary =SUS
 	}
 	anshanian = {
-		primary = SU2
+		#primary =SU2
 	}
 	uxii = {
-		primary = UXI
+		#primary =UXI
 	}
 
 	male_names = {
@@ -4031,13 +3944,13 @@ zargos_group = {
 	graphical_culture = iraniangfx
 
 	gutian = {
-		primary = GTM
+		#primary =GTM
 	}
 	lullubi = {
-		primary = GZ2
+		#primary =GZ2
 	}
 	caspian = {
-		primary = CAS
+		#primary =CAS
 		male_names = {
 			#Old Iranian
 			Humayaka Artapana Mithrafarnah Vahumanah Husravah Kaufazata Mithrabauj Fradaramna Baujana Vaerthragna Mithratryn Karina Arshaina
@@ -4056,14 +3969,14 @@ zargos_group = {
 		}
 	}
 	kassite = {
-		primary = KZH
+		#primary =KZH
 		male_names = {
 			Agum-Kakrime Burnaburiash Ulamburiash Agum Karaindash Kadashman-Harbe Kurigalzu Kadashman-Enlil Kara-Hardash Nazi-Bugas Shuzigash
 			Nazi-Maruttash Kadashman-Turgu Kudur-Enlil Shagarakti-Shuriash Meli-Shipak
 		}
 	}
 	anariacae = {
-		primary = ANA
+		#primary =ANA
 		male_names = {
 			Agum-Kakrime Burnaburiash Ulamburiash Agum Karaindash Kadashman-Harbe Kurigalzu Kadashman-Enlil Kara-Hardash Nazi-Bugas Shuzigash
 			Nazi-Maruttash Kadashman-Turgu Kudur-Enlil Shagarakti-Shuriash Meli-Shipak
@@ -4096,25 +4009,25 @@ nubian_group = {
 	graphical_culture = berbergfx
 
 	meroitic = {
-		primary = MER
+		#primary =MER
 	}
 	nilotic = {
-		primary = MEL
+		#primary =MEL
 	}
 	mahas = {
-		primary = SNN
+		#primary =SNN
 	}
 	gumuz = {
-		primary = BAN
+		#primary =BAN
 	}
 	daju = {
-		primary = MGA
+		#primary =MGA
 	}
 	surmic = {
-		primary = BYL
+		#primary =BYL
 	}
 	dinka = {
-		primary = RHY
+		#primary =RHY
 	}
 
 	male_names = {
@@ -4140,7 +4053,7 @@ korean_group = {
 	graphical_culture = asiangfx
 
 	yemaek = {
-		primary = GOJ
+		#primary =GOJ
 		male_names = {
 			I Cham Jun Bu Yun Gon Sak Yo Gang Hon Pyuk Jeung Jil Seup Ha Wha Ho Uk Suk
 			Song Sun Bak Chun Gong Chang Chak Jo Sa Ryun Wul Jik U Mok Pyung
@@ -4151,7 +4064,7 @@ korean_group = {
 		}
 	}
 	ye = {
-		primary = YEE
+		#primary =YEE
 		male_names = {
 			I Cham Jun Bu Yun Gon Sak Yo Gang Hon Pyuk Jeung Jil Seup Ha Wha Ho Uk Suk
 			Song Sun Bak Chun Gong Chang Chak Jo Sa Ryun Wul Jik U Mok Pyung
@@ -4162,7 +4075,7 @@ korean_group = {
 		}
 	}
 	maek = {
-		primary = YEM
+		#primary =YEM
 		male_names = {
 			I Cham Jun Bu Yun Gon Sak Yo Gang Hon Pyuk Jeung Jil Seup Ha Wha Ho Uk Suk
 			Song Sun Bak Chun Gong Chang Chak Jo Sa Ryun Wul Jik U Mok Pyung
@@ -4173,7 +4086,7 @@ korean_group = {
 		}
 	}
 	goguryeo = {
-		primary = GOG
+		#primary =GOG
 		male_names = {
 			Jumong Chumo Sanghae Yuri Yuryu Nuri Muhyul Saekju U Aeru Mangnae Gung Eosu Suseong Baekgo Baekgu "Nam-mu" "Yeon-u"
 			Iimo Uwigeo Wigung Gyoche Yeonbul Yangno Yagu Sangbu Sapsiru Eulbul Ubul Sayu Yu Soe Gubu Yiryeon Eojiji Damdeok Georyeon
@@ -4184,13 +4097,13 @@ korean_group = {
 		}
 	}
 	dongye = {
-		primary = KO4
+		#primary =KO4
 	}
 	okjeo = {
-		primary = OKJ
+		#primary =OKJ
 	}
 	baekje = {
-		primary = BAE
+		#primary =BAE
 		male_names = {
 			Onjo Daru Giru Gaeru Chogo Sogo Sokgo Gusu Guisu Saban Sabi Sai Goi Gui Gomo Chaekgye Cheonggye
 			Bunseo Biryu Gye Gu Su Chimnyu Jinsa Hwi Asin Abang Ahwa Ami Yeong Jeon "Gu-Isin" Biyu Bi Gyeong
@@ -4202,7 +4115,7 @@ korean_group = {
 		}
 	}
 	sillan = {
-		primary = SLL
+		#primary =SLL
 		male_names = {
 			Hyeokgeose Namhae Yuri Talhae Pasa Jima Ilseong Adalla Beolhyu Naehae Jobun Cheomhae Michu Yurye
 			Girim Heulhae Naemul Silseong Nulji Jabi Soji Jijeung Beopheung Jinheung Jinji Jinpyeong "Taejong Muyeol"
@@ -4215,16 +4128,16 @@ korean_group = {
 		}
 	}
 	mahan = {
-		primary = KO6
+		#primary =KO6
 		male_names = {
 			Jun Gang An Hye Myung Hyo Yang Won Gye
 		}
 	}
 	jinhan = {
-		primary = KO7
+		#primary =KO7
 	}
 	puyo_culture = {
-		primary = GOG
+		#primary =GOG
 	}
 
 	male_names = {
@@ -4266,13 +4179,13 @@ japonic_group = {
 	tsushiman = {}
 
 	liuqiuan = {
-		primary = RYU
+		#primary =RYU
 		dynasty_names = {
 			Tenson Shunten Eiso Haniji Ozato Satto Sho "Minshi Kameya"
 		}
 	}
 	yayoi = {
-		primary = NHN
+		#primary =NHN
 		male_names = {
 			Jawaji Inose Tsan Riben Mure Kuti Iparo Ojitan Masida Yamaro Kumae Toi Kutui Jiji Anya Jujoma Gamo Mioyama
 			#Historical, local
@@ -4283,7 +4196,7 @@ japonic_group = {
 		}
 	}
 	byeonhan = {
-		primary = KO9
+		#primary =KO9
 		male_names = {
 			Geodeung Suro Mapum Geojilmi Isipum Jwaji Chwihui Jilji Gyeomji Guhyeong Ijinasi Geumnim Haji Gasil Inoe Wolgwang Doseolji
 		}
@@ -4292,10 +4205,10 @@ japonic_group = {
 		}
 	}
 	tamna = {
-		primary = KO1
+		#primary =KO1
 	}
 	gaya = {
-		primary = GYA
+		#primary =GYA
 		male_names = {
 			Geodeung Suro Mapum Geojilmi Isipum Jwaji Chwihui Jilji Gyeomji Guhyeong Ijinasi Geumnim Haji Gasil Inoe Wolgwang Doseolji
 		}
@@ -4334,7 +4247,7 @@ jomon_group = {
 	graphical_culture = asiangfx
 
 	jomon = {
-		primary = JOM
+		#primary =JOM
 	}
 
 	male_names = {
@@ -4357,11 +4270,11 @@ minoan_group = {
 	graphical_culture = hellenicgfx
 
 	eteocretan = {
-		primary = PRA
+		#primary =PRA
 	}
 
 	minoan = {
-		primary = MNO
+		#primary =MNO
 	}
 }
 
@@ -4371,22 +4284,22 @@ lanka_group = {
 	graphical_culture = indiangfx
 
 	naga = {
-		primary = NAG
+		#primary =NAG
 		dynasty_names = {
 			Naga
 		}
 	}
 	yakkha = {
-		primary = YAK
+		#primary =YAK
 		dynasty_names = {
 			Yaksha
 		}
 	}
 	vedda = { #Actual Natives of Lanka
-		primary = VDD
+		#primary =VDD
 	}
 	asura = {
-		primary = PJY
+		#primary =PJY
 		dynasty_names = {
 			Asura Daitya Danava Kalakeya Nivatakavaca Bhauma
 		}
@@ -4421,28 +4334,28 @@ mleccha_group = {
 	graphical_culture = indiangfx
 
 	pulindas = {
-		primary = PLU
+		#primary =PLU
 	}
 	sindhupulindas = {
-		primary = DV7
+		#primary =DV7
 	}
 	mleccha = {
-		primary = NSH
+		#primary =NSH
 	}
 	kambojas = {
-		primary = KAM
+		#primary =KAM
 	}
 	kashmiri = {
-		primary = KSM
+		#primary =KSM
 	}
 	daradas = {
-		primary = DAD
+		#primary =DAD
 	}
 	karnapravaranas = {
-		primary = DU2
+		#primary =DU2
 	}
 	paropamisadae = { #the white indians
-		primary = KSH
+		#primary =KSH
 		male_names = {
 			Aibixvaranah Ashanemah Haosrawh Keresaspa Vishtashpa Parshatgu Perethwarshti Syawarshan Spentoxratu Spitama Sriraoxshan Srirawanhu
 			Vohwasti Zarathushtra Viraspa Ateredata Duraesruta Hwarechithra Pairishtura Spantodata Ushtazanta Visruta Tathyawant Varaza Yima Tura
@@ -4464,16 +4377,16 @@ mleccha_group = {
 		}
 	}
 	yavanas = { #Greeks
-		primary = IGK
+		#primary =IGK
 	}
 	paratakas = { #Persians and Parthians
-		primary = IPT
+		#primary =IPT
 		dynasty_names = {
 			Ispahbudhan Varaz Karen Mihran Spandiyadh Zik Suren Arshakid Tiridatid
 		}
 	}
 	shakas = { #Scythians
-		primary = IDS
+		#primary =IDS
 	}
 
 	male_names = {
@@ -4502,7 +4415,7 @@ siberian_group = {
 	graphical_culture = scythiangfx
 
 	finnic = {
-		primary = FEN
+		#primary =FEN
 		male_names = {
 			Oksi Otso Oftanj Köndös Udmurt Zangari Arvo Bajan Chotkar Ensio Peer Lembit Keljgan Shemvyu Kaisa Raido Oftnja Tansari
 		}
@@ -4511,7 +4424,7 @@ siberian_group = {
 		}
 	}
 	sapmi = {
-		primary = FEN
+		#primary =FEN
 		male_names = {
 			Oksi Otso Oftanj Köndös Udmurt Zangari Arvo Bajan Chotkar Ensio Peer Lembit Keljgan Shemvyu Kaisa Raido Oftnja Tansari
 		}
@@ -4520,7 +4433,7 @@ siberian_group = {
 		}
 	}
 	finno_ugric = {
-		primary = AGP
+		#primary =AGP
 		male_names = {
 			Oksi Otso Oftanj Köndös Udmurt Zangari Arvo Bajan Chotkar Ensio Peer Lembit Keljgan Shemvyu Kaisa Raido Oftnja Tansari
 		}
@@ -4529,7 +4442,7 @@ siberian_group = {
 		}
 	}
 	ugric = {
-		primary = HUN
+		#primary =HUN
 		male_names = {
 			Oksi Otso Oftanj Köndös Udmurt Zangari Arvo Bajan Chotkar Ensio Peer Lembit Keljgan Shemvyu Kaisa Raido Oftnja Tansari
 		}
@@ -4543,18 +4456,18 @@ urarto_hurrian_group = {
 	graphical_culture = iraniangfx
 
 	urartian = {
-		primary = URT
+		#primary =URT
 		male_names = {
 			Abaliuqunu Andaria Anhitte Arsibi Qaquli Uduri
 		}
 	}
 	mannean = {
-		primary = MNN
+		#primary =MNN
 	}
 	alarodian = {
 	}
 	hurrite = {
-		primary = U17
+		#primary =U17
 	}
 	kaska = {
 		male_names = {
@@ -4582,7 +4495,7 @@ tai_group = {
 	graphical_culture = asiangfx
 
 	au_viet = {
-		primary = XOU
+		#primary =XOU
 		male_names = {
 			Duong Dien Lan Hy Huy Chieu Vy Dinh Trinh Vo Viet Anh Trieu Tao Nghi Due Minh
 		}
@@ -4594,15 +4507,15 @@ tai_group = {
 		}
 	}
 	kra = {
-		primary = GOU
+		#primary =GOU
 	}
 	thai = {
 	}
 	hlai = {
-		primary = PGN
+		#primary =PGN
 	}
 	shan = {
-		primary = AIL
+		#primary =AIL
 	}
 	male_names = {
 		Sao Tang Ghrom Lheaw Gab Kim Jomthap "Kham Rue" Lo Phalan Chulong Khamplong In Kom Chuang Khampong Fifah "Fa Ngum" Borom Saiphong Lung Phang Luang Klom Leo
@@ -4620,16 +4533,16 @@ tocharian_group = {
 	graphical_culture = scythiangfx
 
 	tocharian = {
-		primary = TOC
+		#primary =TOC
 	}
 	wusun = {
-		primary = WUS
+		#primary =WUS
 	}
 	yuezhi = {
-		primary = YUZ
+		#primary =YUZ
 	}
 	ordos = {
-		primary = LHU
+		#primary =LHU
 	}
 	male_names = {
 		Arkwi Erkent Karwenye Kaum Lykashke Menye Samudtar Shana Shaumo Shchirye Totka Ysassa Pyapo Swarnabuspe
@@ -4667,15 +4580,15 @@ orang_asli_group = {
 	graphical_culture = indiangfx
 
 	jahai = {}
-	temiar = { primary = ON3 }
-	semai = { primary = ON5 }
-	semaq = { primary = ON9 }
+	temiar = { #primary =ON3 }
+	semai = { #primary =ON5 }
+	semaq = { #primary =ON9 }
 	batek = {}
 	temuan = {}
 	semelai = {}
-	jakun = { primary = OS6 }
+	jakun = { #primary =OS6 }
 	seletar = {}
-	selat = { primary = OS8 }
+	selat = { #primary =OS8 }
 	orang_asli = {}
 
 	male_names = {
@@ -4699,7 +4612,7 @@ bosporan_group = {
 	graphical_culture = hellenicgfx
 
 	bosporan = {
-		primary = BOS
+		#primary =BOS
 		#country = { has_banners = yes }
 		#province = { local_has_banners = yes }
 	}
@@ -4786,7 +4699,7 @@ bosporan_group = {
 		Demadid Eupolemid Gorgid Gylippid Hekataid  Hektid Helenid Heliodorid Helioklid Herakid Hermogenid Hippalid Hyperbatid Kalliarchid Kebalinid
 		Kephisodotid Kleomenid Ktesiklid Leontid Leosthenid Lydiadid Lykurgid Menedemid Menid Menippid Mnesidemid Nearchid Nikagorid Niketid Nikid Olympiodorid
 		Onomarchid Onomastid Ophellid Orestid Parmenid Polyperchid Proteid Stratonid Xenophid Zeuxid Pheraeid Argead Airopid Agaid Agathoklid Agathonid Agelaid
-		Agenorid Agisid Aischinid Aknonid Akrotatid Alkimachid Amyntid Andragorid Andromachid Andromenid Androsthenid Antenorid Antialkidas Antigonid Antiklid
+		Agenorid Agisid Aischinid Aknonid Akrotatid Alkimachid Amyntid Andragorid Andromachid Andromenid Androsthenid Antenorid Antialkidas Antiklid
 		Antimachid Antiochid Antipatrid Antiphatid Antiphilid Antisthenid Aphrodisid Apollodotid Apollonid Apollophanid
 		Archagathid Archebid Archelaid Archid Archidamid Archimedid Archippid Aretid Aristarchid Aristobulid Aristomachid Aristonid
 		Aristophanid Aristophonid Arrhabaid Arsid Artemidorid Athenodorid Attalid Audoleonid Bakchid Balakrid
@@ -4881,62 +4794,15 @@ north_atlantic_group = {
 	}
 }
 
-ibero_celtic_group = {
-	graphical_culture = celticgfx
-
-	celtiberian = {
-		primary = CLI
-	}
-	asturi = {
-		primary = ASQ
-	}
-	celtici = {
-		primary = CLQ
-	}
-	callaeci = {
-		primary = GLQ
-	}
-	
-	carpetani ={
-	}
-
-	male_names = {
-		Commios Caliaco Camulos Canauos Cano Caros Caruos Catumaros Cauaros Catuuolcos Cunobarros Ceno Cenobarbi Cintugenos Circos Cocos Coilos Couiros Comaros
-		Cobnertos Comagios Comargos Comnertos Condollos Contessos Contutos Corolamos Cotillos Craxsantos Cridiantos Crixos Crodios Cunomaros Cunobelinos Curmissos
-		Curmisagios Dagodurnos Deiotaros Dagomaros Dammo Damanos Drutalos Deprosagios Dervios Deuos Diacos Donnios Drucco Drutos Dructinos Dumnorix Dunnon Ducarios
-		Eburo Egeios Enignos Eporedo Eporedorix Eporenos Epos Eribogios Eridubnos Ernos Etnos Etios Excingos Excingomaros Eloppo Gabros Gaisio Gargo Garomaros Gartos
-		Genos Giamos Gnatos Gobannitio Iaccos Iannutios Iago Iaros Iblio Ico Iemmos Iestinos Iurcos Iuantos Iuincos Isarnos Iugo Iuinos Iuocatos Iutumaros
-		Labrios Ladanos Lamatutos Lamaueros Lanoualos Latis Latomaros Lauenos Lemonios Letios Leucanos Leuacos Liccaios Lisco Litanos Litogenos Liomaros
-		Lionos Luernios Loscios Louocatos Lucotios Lucterios Lutumaros Magalos Maglocune Magetio Magios Magos Mallo Catumandos Mantos Maponos Marcos Maros Martalos
-		Matugenos Medugenos Mellissos Meros Moccios Moricos Mottos Namantobogios Nantios Nemedios Nemesios Nimo Nertomaros Ninnos Nitiogenos Neobios
-		Oclos Odobeccos Odomottos Oinos Ollos Ollodagos Onomaros Onnios Orbios Orcos Ordilos Oico Oimnos Oxos Orgetorix Pennos Poppo Prinnilettios Prittio
-		Retugenos Remos Remicos Renicos Ritogenos Ritomaros Rotalos Rotanos Rudos Roburos Sagarios Segouesos Saguros Salico Samicios Samillos Samos Samogenos Sattos
-		Satigenos Sucellos Scublios Sedullos Segomaros Segos Senos Sentubogios Sergios Serros Silos Siros Smerios Sounos Suagros Subaros Sucaros Sumotto Suadugenos
-		Succos Tancos Tannogenos Taranucos Tartos Taruos Tasgos Tascos Tauenos Teutos Toutios Trexios Trenos Troucetimaros Turcos Uallo Uanos Uassos Uiridorrix
-		Uebrumaros Uenicaros Uepolitanos Uerno Uesos Uimpos Uindos Uitto Ulatos Uolcos Uolcenios Uoltios Uritto Uros Urogenos Urogenonertos Uxellos Ussomaros Ussos
-		Uendubarros
-	}
-	female_names = {
-		Aingeal Allium Aoibh Arely Brianda Caol Cessily Eimh Kiarra
-		Sabia Seang Shanell Aunia
-	}
-	dynasty_names = {
-		Adari Biorachae Brani Breanai Brigh Maccae Faoli Chadhi Artoi
-		Craegoi Cadi Caoli Brani Brianoi Brighoi Chadhoi Faoli Fearoi
-		Keelandoi Edganoi Eganoi Eimhi Dorranoi Dougalae Lugoi Maccui
-		Raigoi Seaghoi Teigoi
-	}
-}
-
 mongolic_group = {
 
 	graphical_culture = scythiangfx
 
 	donghu = {
-		primary = DON
+		#primary =DON
 	}
 	xianbei = {
-		primary = XIX
+		#primary =XIX
 	}
 
 	male_names = {
@@ -4955,7 +4821,7 @@ turkic_group = {
 	graphical_culture = scythiangfx
 
 	altaic = {
-		primary = ASC
+		#primary =ASC
 	}
 
 	male_names = {
@@ -4972,7 +4838,7 @@ lusatian_group = {
 	graphical_culture = celticgfx
 
 	lusatian = { #lusatian actually
-		primary = LGI
+		#primary =LGI
 	}
 
 	male_names = {
@@ -5006,7 +4872,7 @@ north_east_caucasian_group = {
 	graphical_culture = iraniangfx
 
 	albanian = {
-		primary = ALB
+		#primary =ALB
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5017,7 +4883,7 @@ north_east_caucasian_group = {
 		}
 	}
 	nakh = {
-		primary = DRZ
+		#primary =DRZ
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5028,7 +4894,7 @@ north_east_caucasian_group = {
 		}
 	}
 	dargin_lak = {
-		primary = OLD
+		#primary =OLD
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5039,7 +4905,7 @@ north_east_caucasian_group = {
 		}
 	}
 	lezgi_rutul_tsakh = {
-		primary = LEG
+		#primary =LEG
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5050,7 +4916,7 @@ north_east_caucasian_group = {
 		}
 	}
 	andi_tsezic_khalbi = {
-		primary = GC8
+		#primary =GC8
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5061,7 +4927,7 @@ north_east_caucasian_group = {
 		}
 	}
 	udi = {
-		primary = VDN
+		#primary =VDN
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5072,7 +4938,7 @@ north_east_caucasian_group = {
 		}
 	}
 	kamak = {
-		primary = SXI
+		#primary =SXI
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5083,7 +4949,7 @@ north_east_caucasian_group = {
 		}
 	}
 	eri = {
-		primary = OS6
+		#primary =OS6
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5094,7 +4960,7 @@ north_east_caucasian_group = {
 		}
 	}
 	lpins = {
-		primary = LPN
+		#primary =LPN
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5105,7 +4971,7 @@ north_east_caucasian_group = {
 		}
 	}
 	sheki = {
-		primary = BCT
+		#primary =BCT
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5116,7 +4982,7 @@ north_east_caucasian_group = {
 		}
 	}
 	gargar = {
-		primary = SX5
+		#primary =SX5
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5140,7 +5006,7 @@ north_west_caucasian_group = {
 	graphical_culture = iraniangfx
 
 	abkhazian = {
-		primary = ABZ
+		#primary =ABZ
 		male_names = {
 			Antsel Arwa At Bab Breg Tsul Tsag Tsil Tsen Cher Gab Gon Grja Gul Gwel Kats Kuts Mad Mama Kviria Jam Jwa Iakhsari Kopala
 			Mamberi Michpa "Mindort Batoni" Ochopintre Rokapi Tetri Bagrat Lasha Malkhaz Okropir Shurab
@@ -5151,7 +5017,7 @@ north_west_caucasian_group = {
 		}
 	}
 	maeotian = {
-		primary = MAI
+		#primary =MAI
 		male_names = {
 			Ishpaka Partatua Madea Eruvand Tigran Tar Torram Tarem Tiermes Terem Tarsua Sco Ra Pada Ada
 			Ekataios Oktamasades
@@ -5168,36 +5034,36 @@ north_west_caucasian_group = {
 yue_group = {
 	graphical_culture = asiangfx
 	gouwu = {
-		primary = WUU
+		#primary =WUU
 		graphical_culture = asiangfx
 		dynasty_names = {
 			Ji Tran Ho Thuc Hua Kou Nu
 		}
 	}
 	wuyue = {
-		primary = YUE
+		#primary =YUE
 		graphical_culture = asiangfx
 		dynasty_names = {
 			Si Tran Ho Thuc Hua Kou Nu
 		}
 	}
 	shanyue = {
-		primary = SHY
+		#primary =SHY
 	}
 	nanyue = {
-		primary = KAD
+		#primary =KAD
 		graphical_culture = asiangfx
 	}
 	ganyue = {
-		primary = GAA
+		#primary =GAA
 		graphical_culture = asiangfx
 	}
 	ouyue = {
-		primary = OUY
+		#primary =OUY
 		graphical_culture = asiangfx
 	}
 	minyue = {
-		primary = MNY
+		#primary =MNY
 		graphical_culture = asiangfx
 	}
 	male_names = {

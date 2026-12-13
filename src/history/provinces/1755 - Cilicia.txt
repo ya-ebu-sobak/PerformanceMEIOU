@@ -4,7 +4,7 @@ owner = KAR
 controller = KAR
 add_core = KAR
 
-capital = "Adana"
+#capital = "Adana"
 trade_goods = cotton
 culture = kilikian
 
@@ -13,12 +13,12 @@ religion = zoroastrian
 hre = no
 
 base_tax = 5
-base_production = 1
+base_production = 3
 base_manpower = 0
 
 is_city = yes
 set_key = { lhs = Infra_Harbourage value = 1 }
-set_key = { lhs = Infra_Amenities value = 1 }
+set_key = { lhs = Infra_Amenities value = 2 }
 #workshop = yes
 fort_14th = yes
 set_key = { lhs = Infra_Pathing value = 2 }
@@ -27,6 +27,9 @@ set_key = { lhs = Infra_Irrigation value = 2 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -57,7 +60,7 @@ discovered_by = ottoman
 #	owner = RAM
 #	controller = RAM
 #	remove_core = KAR
-#	rename_capital = "Adana"
+#	rename_#capital = "Adana"
 #	change_province_name = "Adana"
 #}
 ##1453.5.29 = {

@@ -4,7 +4,7 @@ owner = NZC
 controller = NZC
 add_core = NZC
 
-capital = "Nazca"
+#capital = "Nazca"
 trade_goods = wool
 culture = nazca
 religion = inti

@@ -5,11 +5,11 @@ add_government_reform = Pol_Succession5
 add_government_reform = Pol_Assembly1
 add_government_reform = Pol_Nobility1
 add_government_reform = Pol_Centralisation1
-government_rank = 1
+government_rank = 3
 primary_culture = ptolemaic
 
 religion = lollard
-technology_group = western
+technology_group = eastern
 capital = 358
 
 historical_neutral = HAF
@@ -30,18 +30,16 @@ historical_rival = KAR
 	add_absolutism = 5
 	#add_country_modifier = { name = obstacle_shifting_loyalties duration = -1 }
 	#set_country_flag = caliph
-	add_corruption = 80
 	complete_mission = muslim_holy_makka
 	complete_mission = muslim_holy_madina
 	complete_mission = sunni_holy_jerusalem
-	add_stability -2
 }
 
 1356.11.22 = {
 	monarch = {
 		name = "Ptolemaioi"
 		dynasty = "Ptolemaioi"
-		culture = ptolemaic
+		culture = macedon
 		ADM = 6
 		DIP = 2
 		MIL = 4

@@ -1,6 +1,6 @@
 # 3508 - Tegucigalpa
 
-capital = "Tegucigalpa"
+#capital = "Tegucigalpa"
 trade_goods = unknown
 culture = misumalpan
 religion = mayan

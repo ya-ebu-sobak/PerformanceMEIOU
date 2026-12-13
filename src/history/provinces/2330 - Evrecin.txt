@@ -1,9 +1,10 @@
 # 2331 - Evrecin Vexin evreux chartres meulan mantes
 
-owner = HAI
-controller = HAI
+owner = NRM
+controller = NRM
+add_core = NRM
 
-capital = "Evreux"
+#capital = "Evreux"
 trade_goods = wax
 culture = gaul
 religion = theravada
@@ -22,18 +23,16 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
     add_province_triggered_modifier = land2x
 	set_province_flag = honey
-}
-1343.1.1 = {
-	owner = HAI
-	controller = HAI
-	add_core = HAI
-	add_core = HAI
-	#add_core = HAI
+    set_key = { lhs = NM_Ratio value = 12.000 }
+	set_key = { lhs = TN_River value = 5 }
 }
 #1378.4.20 = {
 #	owner = HAI

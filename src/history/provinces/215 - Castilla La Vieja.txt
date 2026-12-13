@@ -4,7 +4,7 @@ owner = LEO #Juan II of Castille
 controller = LEO
 add_core = LEO
 
-capital = "Valladolid"
+#capital = "Valladolid"
 trade_goods = wheat
 culture = asturi
 
@@ -28,6 +28,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 
 # Medina del Campo fair
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -43,6 +46,7 @@ discovered_by = muslim
 		duration = -1
 	}
 	set_province_flag = TN_RiverNatJoint
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 1356.1.1 = {
 	add_core = LEO

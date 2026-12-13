@@ -1,11 +1,11 @@
 # No previous file for Anapa
 
-owner = THD
-controller = THD
-add_core = THD
+owner = BSP
+controller = BSP
+add_core = BSP
 #add_permanent_claim = BYZ
 
-capital = "Mapa"
+#capital = "Mapa"
 trade_goods = fish
 culture = cimmerian_greek
 religion = lollard
@@ -13,7 +13,7 @@ religion = lollard
 hre = no
 
 base_tax = 2
-base_production = 0
+base_production = 1
 base_manpower = 0
 
 is_city = yes
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Harbourage value = 2 }
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -34,17 +37,20 @@ discovered_by = ottoman
     set_province_flag = TN_Minor
 	# Commercial
 	set_key = { lhs = pop_level value = 5 }
-	set_key = { lhs = starting_urban_pop_1350 value = 10.421 }
+	set_key = { lhs = starting_urban_pop_1350 value = 16.421 }
+	set_key = { lhs = starting_rural_pop_1350 value = 56.751 }
 	set_province_flag = mined_goods
 	set_province_flag = salt
+	set_province_flag = TN_Harbour_Important
+	set_province_flag = TN_Natural_Important
 }
 #1444.1.1 = {
 #	#add_claim = TUR
 #}
 #1475.1.1 = {
-#	owner = THD
-#	controller = THD
-#	add_core = THD
+#	owner = BSP
+#	controller = BSP
+#	add_core = BSP
 #	remove_core = GEN
 #	culture = turkish
 #	religion = sunni

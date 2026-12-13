@@ -4,7 +4,7 @@ owner = TSL
 controller = TSL
 add_core = TSL
 
-capital = "Ser"
+#capital = "Ser"
 trade_goods = wine
 culture = macedon
 religion = lollard
@@ -22,6 +22,9 @@ set_key = { lhs = Infra_Amenities value = 1 }
 set_key = { lhs = Infra_Harbourage value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

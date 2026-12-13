@@ -1,6 +1,6 @@
 # 1463 - Toboso
 
-capital = "Toboso"
+#capital = "Toboso"
 trade_goods = unknown
 culture = apache
 religion = kachina
@@ -26,7 +26,7 @@ discovered_by = mesoamerican
 #	discovered_by = SPA
 #}
 #1577.1.1 = {
-#	capital = "Monclova"
+#	#capital = "Monclova"
 #	owner = SPA
 #	controller = SPA
 #	is_city = yes
@@ -40,7 +40,7 @@ discovered_by = mesoamerican
 #1750.1.1 = {
 #	add_core = MEX
 #	culture = mexican
-#	capital = "Ciudad Victoria"
+#	#capital = "Ciudad Victoria"
 #}
 #1810.9.16 = {
 #	owner = MEX

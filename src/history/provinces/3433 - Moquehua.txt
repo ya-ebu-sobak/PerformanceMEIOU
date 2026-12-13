@@ -1,6 +1,6 @@
 # 3433 - Moquehua
 
-capital = "Moquehua"
+#capital = "Moquehua"
 trade_goods = fish
 culture = chiribaya
 religion = inti
@@ -53,7 +53,7 @@ discovered_by = south_american
 #	owner = SPA
 #	controller = SPA
 #	change_province_name = "Moquegua"
-#	rename_capital = "Moquegua"
+#	rename_#capital = "Moquegua"
 #	religion = catholic
 #	culture = castillian
 #}

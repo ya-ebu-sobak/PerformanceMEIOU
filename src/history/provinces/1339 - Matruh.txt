@@ -4,7 +4,7 @@ owner = MAM
 controller = MAM
 add_core = MAM
 
-capital = "Marsa Matruh"
+#capital = "Marsa Matruh"
 trade_goods = wheat
 culture = lybio_egyptian
 
@@ -18,6 +18,9 @@ base_manpower = 0
 is_city = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine

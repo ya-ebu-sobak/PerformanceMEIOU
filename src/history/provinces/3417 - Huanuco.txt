@@ -1,6 +1,6 @@
 # 3417 - Chupacho
 
-capital = "Chupacho"
+#capital = "Chupacho"
 trade_goods = unknown
 culture = maipurean
 religion = inti

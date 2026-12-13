@@ -22,7 +22,6 @@ SWE	= "countries/Sweden.txt"
 #
 
 ACH	= "countries/Achaia.txt"						#/*
-ALB	= "countries/Albania.txt"
 ALC	= "countries/AnjouAlbania.txt"						#/*
 ATH	= "countries/Athens.txt"
 BOS	= "countries/Bosnia.txt"
@@ -43,7 +42,6 @@ MOL	= "countries/Moldavia.txt"
 MON	= "countries/Montenegro.txt"
 NAX	= "countries/Naxos.txt"
 RAG	= "countries/Ragusa.txt"
-RHO	= "countries/Rhodes.txt"							#/*
 SER	= "countries/Serbia.txt"
 TAR	= "countries/Tarnovo.txt"						#/*
 TRA	= "countries/Transylvania.txt"
@@ -69,7 +67,7 @@ FTZ	= "countries/Desmond.txt"
 HBK	= "countries/Burke.txt"
 IRE	= "countries/Ireland.txt"
 LEI	= "countries/Leinster.txt"
-LNC = "countries/Lancaster.txt"
+#LNC = "countries/Lancaster.txt"
 MEA	= "countries/Meath.txt"							#/*
 MNS	= "countries/IreMunster.txt"
 NOL	= "countries/Northumberland.txt"				#/*
@@ -89,7 +87,6 @@ YOR	= "countries/York.txt"
 ALS	= "countries/Alsace.txt"
 AMG	= "countries/Armagnac.txt"						#/*
 ANJ	= "countries/Anjou.txt"							#/*
-ARS	= "countries/Artois.txt"						#/*
 AUV	= "countries/Auvergne.txt"
 BAR	= "countries/Bar.txt"
 BER	= "countries/Berry.txt"
@@ -154,7 +151,7 @@ HEN	= "countries/Henneberg.txt"							#/*
 HOH	= "countries/Hohenzollern.txt"						#/*
 JBC	= "countries/JulichClevesBerg.txt"					#/*
 JUL	= "countries/Julich.txt"							#/*
-HAB	= "countries/Austria.txt"
+HAB	= "countries/Langobardi.txt"
 HAM	= "countries/Hamburg.txt"
 HAN	= "countries/Hannover.txt"
 HES	= "countries/Hessen.txt"
@@ -174,7 +171,6 @@ LPP	= "countries/Lippe.txt"								#/*
 LSA	= "countries/LowerSaxony.txt"						#/*
 LUN	= "countries/Luneburg.txt"
 MAG	= "countries/Magdeburg.txt"
-MAI	= "countries/Mainz.txt"
 MBG	= "countries/Merseburg.txt"							#/*
 MDN	= "countries/Minden.txt"							#/*
 MEI	= "countries/Meissen.txt"							#/*
@@ -224,7 +220,6 @@ TRI	= "countries/Trier.txt"
 ULM	= "countries/Ulm.txt"								#/*
 WBG	= "countries/Wurzburg.txt"
 WDK	= "countries/Waldeck.txt"							#/*
-WES	= "countries/Westfalia.txt"
 
 WRL	= "countries/Werle.txt"								#/*
 WUR	= "countries/Wurttemberg.txt"
@@ -282,7 +277,6 @@ GRA	= "countries/Granada.txt"
 LEO	= "countries/Leon.txt"								#/*
 NAV	= "countries/Navarra.txt"
 POR	= "countries/Portugal.txt"
-SPA	= "countries/Spain.txt"
 
 #	
 # Italy

@@ -4,7 +4,7 @@ owner = QAR
 controller = QAR
 add_core = ARM
 
-capital = "Kapan"
+#capital = "Kapan"
 trade_goods = wool
 culture = armenian
 
@@ -23,6 +23,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -35,7 +38,7 @@ discovered_by = ottoman
 	# Features
 	set_province_flag = TN_Minor
 	set_key = { lhs = pop_level value = 2.5 }
-	set_key = { lhs = starting_urban_pop_1350 value = 3.654 }
+	set_key = { lhs = starting_rural_pop_1350 value = 45.877 }
 	set_province_flag = copper
 	set_province_flag = qanat
 }

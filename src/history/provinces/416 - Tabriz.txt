@@ -5,7 +5,7 @@ owner = QAR
 controller = QAR
 add_core = QAR
 
-capital = "Tabriz"
+#capital = "Tabriz"
 trade_goods = wool #silk
 culture = cyrtian
 
@@ -14,7 +14,7 @@ religion = zoroastrian
 hre = no
 
 base_tax = 4
-base_production = 11
+base_production = 8
 base_manpower = 2
 
 is_city = yes
@@ -27,6 +27,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 #temple = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -39,7 +42,7 @@ discovered_by = ottoman
 	# Commercial
 	set_province_flag = TN_Major
 	# Features
-	set_province_flag = TN_Natural_Important
+	set_province_flag = TN_Natural_Major
 	set_province_flag = TN_Silk
 	set_key = { lhs = NM_Ratio value = 3.000 }
 	set_key = { lhs = Prov_TRPow value = 10.000 }
@@ -59,9 +62,6 @@ discovered_by = ottoman
 	#	name = "tabriz_silk_road"
 	#	duration = -1
 	#}
-}
-1356.1.1 = {
-	controller = QAR #TODO: remove when tribal estate is a thing and White Horde has some clout
 }
 #1357.8.1 = {
 #	controller = QAR #TODO: remove when tribal estate is a thing and White Horde has some clout

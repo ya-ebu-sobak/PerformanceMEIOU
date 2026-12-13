@@ -3,12 +3,13 @@
 owner = QAR
 controller = QAR
 add_core = QAR
+add_core = ARM
 
-capital = "Vaspurakan"
+#capital = "Vaspurakan"
 trade_goods = wool
-culture = cyrtian
+culture = armenian
 
-religion = zoroastrian
+religion = khabzeism
 
 hre = no
 
@@ -22,9 +23,13 @@ discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = steppestech
 discovered_by = YUA
 discovered_by = ottoman
+fort_14th = yes
 
 200.1.1 = {
     add_province_triggered_modifier = land2x

@@ -4,7 +4,7 @@ owner = TLP
 controller = TLP
 add_core = TLP
 
-capital = "Tlalcozauhtitlan"
+#capital = "Tlalcozauhtitlan"
 trade_goods = maize
 culture = chontal
 religion = nahuatl
@@ -28,7 +28,7 @@ discovered_by = mesoamerican
 #1487.1.1 = {
 #	owner = AZT
 #	controller = AZT
-#	capital = "Tlappan"
+#	#capital = "Tlappan"
 #	base_tax = 6
 #	base_production = 6
 #	base_manpower = 2

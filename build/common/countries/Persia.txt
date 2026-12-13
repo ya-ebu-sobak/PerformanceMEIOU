@@ -2,7 +2,7 @@
 
 graphical_culture = muslimgfx
 
-color = { 28 57 187 }
+color = { 10 65 35 }
 
 revolutionary_colors = { 10  0  5 }
 
@@ -40,104 +40,148 @@ historical_units = {
 	muslim_breech_infantry
 }
 
-
 monarch_names = {
-	"Joneid #0" = 30
-	"Haidar #0" = 30
-	"Ismâ'îl #0" = 30
-	"Tamâshp #0" = 20
-	"Mohammad Kodabânda #0" = 10
-	"'Abbâs #0" = 30
-	"Safi #0" = 15
-	"Solaymân #0" = 20
-	"Hosayn #0" = 10
-	"Nâder #0 Shâh" = 10
-	"'Âdel #0 Shâh" = 10
-	"Ebrâhim #0" = 10
-	"Shâh Rukh #0" = 10
-	"Nâder Mirza #0" = 5
-	"Karim #0 Khân" = 10
-	"Abu'l Fath #0" = 10
-	"Mohammad Ali #0" = 10
-	"Mohammad Sâdiq #0" = 10
-	"'Ali Morâd #0" = 10
-	"Ja'far #0" = 10
-	"Loft Ali #0" = 10
-	"Aga Muhammad #0" = 10
-	"Fath Alî #0" = 10
-	
-	"Aybanu #0" = -1
-	"Alsou #0" = -1
-	"Arslanbika #0" = -1
-	"Alfia #0" = -1
-	"Aida #0" = -1
-	"Aziz #0" = -1
-	"Agdal #0" = -1
-	"Bakir #0" = -1
-	"Vazih #0" = -1
-	"Walia #0" = -1
-	"Gaysha #0" = -1
-	"Gulnara #0" = -1
-	"Zia #0" = -1
-	"Zifa #0" = -1
-	"Zakaria #0" = -1
-	"Zamira #0" = -1
-	"Zainulla #0" = -1
-	"Irada #0" = -1
-	"Islamia #0" = -1
-	"Katib #0" = -1
-	"Kirama #0" = -1
-	"Lyabiba #0" = -1
-	"Lutfulla #0" = -1
-	"Maysara #0" = -1
-	"Nailya #0" = -1
-	"Nasima #0" = -1
-	"Rushaniya #0" = -1
-	"Sadiq #0" = -1
-	"Salih #0" = -1
-	"Fazil #0" = -1
-	"Farida #0" = -1
-	"Hayat #0" = -1
-	"Habibullah #0" = -1
-	"Shamil #0" = -1
-	"Elvira #0" = -1
-	"Elmira #0" = -1
-	"Yuldus #0" = -1
+	"Koroush #2" = 30
+	"Kambujiya #1" = 30
+	"Darayavahus #1" = 60
+	"Khshayarsha #1" = 70
+	"Artakhshaza #1" = 70
+
+	#Old Persian
+	"Bagabukhsha" = 20
+	"Marduniya" = 20
+	"Ariyabardana" = 20
+	"Vindapana" = 20
+	"Utana" = 20
+	"Karaina" = 20
+	"Vishtaspa" = 20
+	"Vakauka" = 20
+	"Ardumanish" = 20
+	"Gaubaruva" = 20
+	"Vidarna" = 20
+	"Bardiya" = 20
+	"Fratafarnah" = 20
+	"Vivana" = 20
+	"Vidafarnah" = 20
+	"Artavardiya" = 20
+	"Dadarshi" = 20
+	"Vaumisa" = 20
+	"Sugudas" = 20
+	"Artakhshaza" = 20
+	"Ariyabigna" = 20
+	"Aryaratha" = 20
+	"Arshaka" = 20
+	"Artabanu" = 20
+	"Artavazda" = 20
+	"Artafarnah" = 20
+	"Aspachana" = 20
+	"Atrapata" = 20
+	"Bightan" = 20
+	"Kamisares" = 20
+	"Katana" = 20
+	"Chithrafarnah" = 20
+	"Hvakhshathra" = 20
+	"Datafarnah" = 20
+	"Farnabazu" = 20
+	"Farnaka" = 20
+	"Farnaspa" = 20
+	"Gautarza" = 20
+	"Gubazes" = 20
+	"Haosravah" = 20
+	"Martiya" = 20
+	"Mathista" = 20
+	"Mithrabandak" = 20
+	"Mithradata" = 20
+	"Naudar" = 20
+	"Orasmyn" = 20
+	"Orofarna" = 20
+	"Orsabaris" = 20
+	"Vakhshard" = 20
+	"Vakhshuvarda" = 20
+	"Hukhshathra" = 20
+	"Babak" = 20
+	"Fravartish" = 20
+	"Pisinah" = 20
+	"Pouruyo" = 20
+	"Sear" = 20
+	"Royintan" = 20
+	"Rastag" = 20
+	"Respendial" = 20
+	"Sennen" = 20
+	"Spitamanah" = 20
+	"Tajuyah" = 20
+	"Tiridata" = 20
+	"Varazdata" = 20
+	"Frada" = 20
+	"Atamaita" = 20
+	"Azina" = 20
+	"Arkha" = 20
+	"Thukhra" = 20
+	"Vahauka" = 20
+	"Vahyavishdapaya" = 20
+	"Vahyazdata" = 20
+	"Ainaira" = 20
+	"Vayaspara" = 20
+	"Vindahfarnah" = 20
+	"Vindarna" = 20
+	"Vahyasparuva" = 20
+	"Ukhra" = 20
+	"Bagabigna" = 20
+	"Datavahya" = 20
+	"Vahuka" = 20
+	"Aspacanah" = 20
+	"Ariyarshan" = 20
+	"Athiyabaushta" = 20
+	"Upadarama" = 20
+	"Cincakhrish" = 20
+	"Athamaita" = 20
+	"Kurukhra" = 20
+	"Cizantakhma" = 20
+	"Fradafarnah" = 20
+	"Khshathrita" = 20
+	"Arbaka" = 20
+	"Zuticha" = 20
+	"Zutayauda" = 20
+	"Aspasta" = 20
+	"Ushtra" = 20
+
+	"Shirin" = -1
+	"Azarmigdukht" = -1
+	"Boran" = -1
+	"Shahendukht" = -1
+	"Denag" = -1
+	"Amastri" = -1
+	"Apama" = -1
+	"Artastuna" = -1
+	"Atossa" = -1
+	"Jamaspi" = -1
+	"Raoxshna" = -2
+	"Sisygambis" = -1
+
 }
 
 leader_names = {
-	Sabiri
-	Jalili
-	Azizi
-	Shahy
-	Daei
-	Qazai
-	Dalwand
-	Ahrari
-	Fatemi
-	Sabet
-	Ansari
+	Hakhamanish Ashkanian Sasani Suren Surena Mihran Chosroid
+	Karen Ispahbudhan Varaz Zik Otanid Ardumanish Hydarnid
+
 }
 
 ship_names = {
-	Abathur "Adamn Kasia" "Aesma Daeva" Agas
-	Ahriman Ahura "Ahura Mazda" Ahurani Airyaman
-	"Aka Manah" Aladdin Allatum Amashaspan Ameratat
-	"Amesha Spentas" Anahita "Angra Mainyu" Anjuman
-	"Apam-natat" Apaosa Aredvi Arishtat Armaiti Arsaces
-	"Asha vahista" Asman "Asto Vidatu" "Astvat-Ereta"
-	Atar "Azi Dahaka" Baga Bahram Burijas Bushyasta Buyasta
-	Camros Daena Daevas Ahaka Dahhak Dena Dev Diwe Drug
-	Drvaspa Frashegird Fravashis Gandarewa "Gao-kerena"
-	Gayomard Gayomart "Geus-Tasan" "Geus-Urvan" Haoma
-	Haurvatat Humay Hvar Hvarekhshaeta Indar Indra Izha
-	Jamshid Jeh Karshipta Kavi Khara "Khshathra vairya"
-	Kundrav Mah Mahre Mahrianag Manu Manuchihir Mao
-	Mashyane Mashye Menog Mithra Nairyosangha Nanghaithya
-	Neriosang Ormazd Peris Peshdadians Rapithwin Rashnu
-	Rustam Saurva Simurgh "Spenta Mainyu" Sraosa Srosh
-	Tawrich Thunaupa Tistrya Tushnamatay Vanant Vata
-	Verethragna "Vohu Manah" Vouruskasha Yam Yasht Yazata
-	Yezidi Yima Zal Zam "Zam-Armatay" Zarathustra Zarich
-	"Zend-Avesta" Zurvan
+	Achaemenes Cispis Kurus Xsayarsa Darayavahus Artaxsaca Ardashir Shapur Varahran
+	Sogdyana Kambujiya Tsishpish Athurpat Bagabukhsha Marduniya Ariyobarzan Vindapana Utana
+	Vishtaspa Vakauka Ardumanish Gaubaruva Vidarna Ariyaramna Arshama Bardiya Mehrdad Ardavan
+	Farrukh Shahrwaraz Vistahm Spandiyadh Vistahm Spandiyadh Sokhrab Rodstahm Jamasp Kawad Balash
+	Yazdekert Narse Hormizd Khosrau "Baga-data" Mani
+
+	Shirin Azarmigdukht Boran Shahendukht Denag Amastri Apama Artastuna Atossa Jamaspi Raoxshna Sisygambis
+
+	"Amesha Spenta" Yazata Ahura Daeva Ahriman Ohrmazd Parsa
+}
+
+army_names = {
+	"Persian Army" "Median Army" "Army of Babylon" "Army of Lydia" "Gond-i $PROVINCE$"
+}
+
+fleet_names = {
+	"Yellow Fleet" "Black Fleet" "Red Fleet" "Ships of $PROVINCE$"
 }

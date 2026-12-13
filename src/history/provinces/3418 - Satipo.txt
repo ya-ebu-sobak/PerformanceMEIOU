@@ -1,6 +1,6 @@
 # 3418 - Satipo
 
-capital = "Satipo"
+#capital = "Satipo"
 trade_goods = unknown
 culture = maipurean
 religion = inti

@@ -4,7 +4,7 @@ owner = BOS
 controller = BOS
 add_core = BOS
 
-capital = "Livno"
+#capital = "Livno"
 trade_goods = wool
 culture = iapyges
 
@@ -20,6 +20,9 @@ is_city = yes
 set_key = { lhs = Infra_Garrison value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -30,6 +33,7 @@ discovered_by = ottoman
 	set_key = { lhs = pop_level value = 3.5 }
 	set_province_flag = game
 	set_province_flag = iron
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 #1394.1.1 = {
 #	owner = BOS

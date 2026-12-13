@@ -1,0 +1,327 @@
+namespace = corruption
+
+country_event = { 
+    id = corruption.1 # corruption is rampant, our runners face difficulties in organising their travels
+    title = corruption.1.t
+    desc = corruption.1.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+
+	trigger = {
+        OR = {
+            corruption = 70
+            check_key = { lhs = Prov_BULoy value = 70 }
+        }
+    }
+
+	option = {
+		name = corruption.1.a  #country-wide CE cringe, maybe should also kill autonomy directly because it takes a lot of time to update CE. should probably be done via sys-api to reduce naval ce as well
+        Stab_Subtract50Percent = yes
+		add_country_modifier = {
+			name = troubled_ce
+			duration = 3650
+		}
+	}
+}
+
+country_event = { 
+    id = corruption.2 # corruption breeds corruption. nepotism and stuff
+    title = corruption.2.t
+    desc = corruption.2.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+
+	trigger = {
+        OR = {
+            corruption = 70
+            check_key = { lhs = Prov_BULoy value = 70 }
+        }
+    }
+
+	option = {
+		name = corruption.2.a  # even higher corruption increase
+		add_country_modifier = {
+			name = nepotism_rampant
+			duration = 3650
+		}
+	}
+}
+
+country_event = { 
+    id = corruption.3 # army isnt an exception. people just buy the prestigious ranks
+    title = corruption.3.t
+    desc = corruption.3.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+
+	trigger = {
+        OR = {
+            corruption = 70
+            check_key = { lhs = Prov_BULoy value = 70 }
+        }
+    }
+
+	option = {
+		name = corruption.3.a
+		add_army_tradition = -20
+		add_country_modifier = {
+			name = corrupted_officers # morale and discipline decrease, general pips decrease
+			duration = 3650
+		}
+	}
+}
+
+country_event = { # corruptors steal and sell forts supply, renting them unusable. corruption already decreases fort defence(-30% on 100% corruption) so unsure about double hit
+    id = corruption.4
+    title = corruption.4.t
+    desc = corruption.4.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+    
+    trigger = {
+        OR = {
+            corruption = 70
+            check_key = { lhs = Prov_BULoy value = 70 }
+        }
+    }
+    
+    option = {
+        name = corruption.4.a
+        add_country_modifier = {
+            name = rotted_defenses
+            duration = 3650
+        }
+    }
+}
+
+country_event = { # corrupted moneymakers steal precious metals instead of using it on coins, increasing the amount of debased currency
+    id = corruption.5
+    title = corruption.5.t
+    desc = corruption.5.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+    
+    trigger = {
+        OR = {
+            corruption = 70
+            check_key = { lhs = Prov_BULoy value = 70 }
+        }
+    }
+    
+    option = {
+        name = corruption.5.a
+		add_inflation = 5
+        add_country_modifier = {
+            name = debased_currency # lots of inflation
+            duration = 3650
+        }
+    }
+}
+
+country_event = { # smugglers prosper, trade suffers
+    id = corruption.6
+    title = corruption.6.t
+    desc = corruption.6.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+    
+    trigger = {
+        OR = {
+            corruption = 70
+            check_key = { lhs = Prov_BULoy value = 70 }
+        }
+    }
+    
+    option = {
+        name = corruption.6.a
+        add_country_modifier = {
+            name = smuggling_boom # reduces trade efficiency(sector score) and trade skill
+            duration = 3650
+        }
+    }
+}
+
+country_event = {
+    id = corruption.7 # corrupted courts. should probably be tied to courts reform so it doesnt happen with local courts?
+    title = corruption.7.t
+    desc = corruption.7.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        OR = {
+            corruption = 70
+            check_key = { lhs = Prov_BULoy value = 70 }
+        }
+    }
+
+    option = {
+        name = corruption.7.a
+		Stab_Subtract50Percent = yes
+        add_country_modifier = {
+            name = bought_verdicts # kills stab and adds unrest
+            duration = 3650
+        }
+    }
+}
+
+country_event = {
+    id = corruption.8 # army again. stolen supplies makes it harder and more expensive to maintain troops
+    title = corruption.8.t
+    desc = corruption.8.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        OR = {
+            corruption = 70
+            check_key = { lhs = Prov_BULoy value = 70 }
+        }
+    }
+
+    option = {
+        name = corruption.8.a
+        add_country_modifier = {
+            name = stolen_supplies # increases army maintenance and reduces reinforce speed
+            duration = 3650
+        }
+    }
+}
+
+country_event = {
+    id = corruption.9 # nobles use corruption to promote their power
+    title = corruption.9.t
+    desc = corruption.9.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        OR = {
+            corruption = 70
+            check_key = { lhs = Prov_BULoy value = 70 }
+        }
+    }
+
+    option = {
+        name = corruption.9.a
+        add_country_modifier = {
+            name = aristocratic_dominance # increases faction influence
+            duration = 3650
+        }
+		custom_tooltip = 5_noble_power
+		hidden_effect = {
+            every_owned_province = {
+			    change_key = { lhs = Prov_NOPow value = 5 }
+            }
+		}
+    }
+}
+
+country_event = {
+    id = corruption.10 # corruption makes it harder to manage construction
+    title = corruption.10.t
+    desc = corruption.10.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        OR = {
+            corruption = 70
+            check_key = { lhs = Prov_BULoy value = 70 }
+        }
+    }
+
+    option = {
+        name = corruption.10.a
+        add_country_modifier = {
+            name = ineffective_construction # increases build costs and labour demand
+            duration = 3650
+        }
+    }
+}
+
+country_event = {
+    id = corruption.11 # long-term adm efficiency drop
+    title = corruption.11.t
+    desc = corruption.11.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        OR = {
+            corruption = 80
+            check_key = { lhs = Prov_BULoy value = 80 }
+        }
+    }
+
+    option = {
+        name = corruption.11.a
+        add_country_modifier = {
+            name = ineffective_administration
+            duration = 10950
+        }
+    }
+}
+
+country_event = {
+    id = corruption.12 # court having troubles in managing country
+    title = corruption.12.t
+    desc = corruption.12.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        OR = {
+            corruption = 80
+            check_key = { lhs = Prov_BULoy value = 80 }
+        }
+    }
+
+    option = {
+        name = corruption.12.a
+        add_country_modifier = {
+            name = managing_troubles # all power cost increase. so techs and taxes - everything is affected. also reduced free policies amount to 0 to reflect administrative strain
+            duration = 10950
+        }
+    }
+}
+
+country_event = {
+    id = corruption.13 # decay in army
+    title = corruption.13.t
+    desc = corruption.13.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        OR = {
+            corruption = 80
+            check_key = { lhs = Prov_BULoy value = 80 }
+        }
+    }
+
+    option = {
+        name = corruption.13.a
+		add_army_professionalism = -0.10
+		add_army_tradition = -20
+        add_country_modifier = {
+            name = army_in_decay # reduces professionalism and tradition growth
+            duration = 10950
+        }
+    }
+}
+
+country_event = {
+    id = corruption.14 # the vertical of power breaks because of corruption
+    title = corruption.14.t
+    desc = corruption.14.d
+    picture = CORRUPTION_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        OR = {
+            corruption = 80
+            check_key = { lhs = Prov_BULoy value = 80 }
+        }
+    }
+    option = {
+        name = corruption.14.a
+		add_absolutism = -10
+        add_country_modifier = {
+            name = broken_authority # reduces absolutism growth and reduces legitimacy
+            duration = 10950
+        }
+    }
+}

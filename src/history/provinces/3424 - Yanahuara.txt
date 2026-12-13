@@ -4,7 +4,7 @@ owner = CZC
 controller = CZC
 add_core = CZC
 
-capital = "Abancay"
+#capital = "Abancay"
 trade_goods = maize
 culture = chanka
 religion = inti

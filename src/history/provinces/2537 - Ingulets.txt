@@ -4,7 +4,7 @@ owner = WHI
 controller = WHI
 add_core = WHI
 
-capital = "Kryvyi Rih"
+#capital = "Kryvyi Rih"
 trade_goods = fish
 culture = scythian
 religion = tengri_pagan
@@ -19,6 +19,9 @@ is_city = yes
 #workshop = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -32,8 +35,8 @@ discovered_by = ottoman
         duration = -1
     }
     add_province_triggered_modifier = land2x
+	set_key = { lhs = starting_rural_pop_1350 value = 112.751 }
 	# Features
-	set_key = { lhs = TN_River value = 12 }
 	set_key = { lhs = NM_Ratio value = 75.000 }
 	set_key = { lhs = Prov_TRPow value = 85.000 }
 }
@@ -44,7 +47,7 @@ discovered_by = ottoman
 	set_province_flag = silver
 }
 1356.1.1 = {
-	add_core = CRI
+	#add_core = CRI
 	#add_claim = LIT
 }
 #1362.12.25 = {

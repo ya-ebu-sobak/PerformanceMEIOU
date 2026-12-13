@@ -7,7 +7,7 @@ add_core = EPI
 add_core = EPI
 #add_permanent_claim = BYZ
 
-capital = "Lezha"
+#capital = "Lezha"
 trade_goods = wool
 culture = illyrian
 
@@ -27,10 +27,14 @@ discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
 discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
+discovered_by = ottoman
 
 200.1.1 = {
     add_province_triggered_modifier = land2x
 	set_key = { lhs = Prov_TRPow value = 50.000 }
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 450.1.1 = {
 	set_key = { lhs = pop_level value = 4 }
@@ -38,6 +42,7 @@ discovered_by = ottoman
 	#set_key = { lhs = tribals_ratio value = 49 }
 	set_province_flag = mined_goods
 	#set_province_flag = salt #commented out - nothing confirming salt in Lezha, mines added to Durres and Vlore instead
+	set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	#add_claim = SER

@@ -4,7 +4,7 @@
 #controller = PIP
 #add_core = PIP
 
-capital = "Chinautla"
+#capital = "Chinautla"
 trade_goods = pepper #pepper
 culture = pipil
 religion = nahuatl

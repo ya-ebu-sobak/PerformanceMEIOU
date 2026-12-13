@@ -4,7 +4,7 @@ owner = FIR
 controller = FIR
 add_core = FIR
 
-capital = "Siena"
+#capital = "Siena"
 trade_goods = wine
 culture = etruscan
 religion = bogomilist
@@ -30,6 +30,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 AddCardinal = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -39,6 +42,8 @@ discovered_by = ottoman
     add_province_triggered_modifier = land2x
 	# Commercial
 	set_province_flag = TN_Important
+	set_province_flag = mined_goods
+	set_province_flag = iron
 }
 #1399.1.1 = {
 #	owner = MLO

@@ -9,86 +9,6 @@ namespace = MEC_Expeditions
 ############################################################################################################
 
 
-# Gives rare colonization of neighboring provinces for countries without colonists
-country_event = {
-	id = MEC_Expeditions.002
-	title = MEC_Expeditions.002.name
-	desc = MEC_Expeditions.002.desc
-	picture = TRADEGOODS_eventPicture
-	
-	trigger = {
-		total_development = 30
-		has_institution = Legalism
-		NOT = { has_idea = exploration_ideas_2 } # Doesn't have colonist
-		NOT = { has_idea = expansion_ideas_1 }
-		OR = {
-			AND = {
-				is_colonial_nation = yes
-				any_owned_province = {
-					has_empty_adjacent_province = yes
-				}
-			}
-			any_owned_province = {
-				any_empty_neighbor_province = {
-					NOT = {
-						has_province_flag = ColonyBecomesOwner
-						has_province_flag = NoRandomSpread
-					}
-				}
-			}
-		}
-	}
-	
-	mean_time_to_happen = {
-		years = 100 # 100 years
-	}
-	
-	immediate = {
-		hidden_effect = {
-			random_owned_province = {
-				limit = {
-					has_empty_adjacent_province = yes
-					OR = {
-						ROOT = { is_colonial_nation = yes }
-						any_empty_neighbor_province = {
-							NOT = {
-								has_province_flag = ColonyBecomesOwner
-								has_province_flag = NoRandomSpread
-							}
-						}
-					}
-				}
-				random_empty_neighbor_province = {
-					limit = {
-						OR = {
-							ROOT = { is_colonial_nation = yes }
-							NOT = {
-								has_province_flag = ColonyBecomesOwner
-								has_province_flag = NoRandomSpread
-							}
-						}
-					}
-					save_event_target_as = neighbor_province
-					discover_country = ROOT
-					if = {
-						limit = {
-							ROOT = { is_colonial_nation = yes }
-						}
-						change_religion = ROOT # Re-evaluate and probably change after religion rework is complete
-						change_culture = ROOT
-					}
-					add_territorial_core = ROOT 
-					cede_province = ROOT
-				}
-			}
-		}
-	}
-	
-	option = {
-		name = MEC_Expeditions.002.opt
-	}
-}
-
 ############################################################################################################
 #####################################      Select Expedition       #########################################
 ############################################################################################################
@@ -139,7 +59,7 @@ country_event = {
 		}
 	}
 
-	# Option for repeating sending Expedition to the British Isles
+	# Option for repeating sending Expedition to Brittannia
 	option = {
 		name = MEC_Expeditions.003.british_isles_repeat
 		#log = "MEC_Expeditions:[GetYear]:[Root.GetName]:selected expedition to:british_isles:repeated"
@@ -161,14 +81,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_30
-                            province_group = tradenode_30
+                            province_group = tradenode_mult_32
+                            province_group = tradenode_32
                         }
 					}
 				}
@@ -176,8 +96,8 @@ country_event = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_29
-                            province_group = tradenode_29
+                            province_group = tradenode_mult_31
+                            province_group = tradenode_31
                         }
 					}
 				}
@@ -208,13 +128,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.100
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.600
 						days = 242 random = 25
@@ -266,7 +186,7 @@ country_event = {
 			clr_province_flag = MEC_Expeditions_owned_by_sender_or_subjects
 		}
 	}
-	# Option for repeating sending Expedition to France
+	# Option for repeating sending Expedition to Gallia
 	option = {
 		name = MEC_Expeditions.003.france_repeat
 		#log = "MEC_Expeditions:[GetYear]:[Root.GetName]:selected expedition to:france:repeated"
@@ -288,14 +208,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_35
-                            province_group = tradenode_35
+                            province_group = tradenode_mult_37
+                            province_group = tradenode_37
                         }
 					}
 				}
@@ -303,8 +223,8 @@ country_event = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_33
-                            province_group = tradenode_33
+                            province_group = tradenode_mult_35
+                            province_group = tradenode_35
                         }
 					}
 				}
@@ -335,13 +255,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.101
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.601
 						days = 242 random = 25
@@ -415,14 +335,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_33
-                            province_group = tradenode_33
+                            province_group = tradenode_mult_35
+                            province_group = tradenode_35
                         }
 					}
 				}
@@ -430,8 +350,8 @@ country_event = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_39
-                            province_group = tradenode_39
+                            province_group = tradenode_mult_42
+                            province_group = tradenode_42
                         }
 					}
 				}
@@ -462,13 +382,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.102
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.602
 						days = 242 random = 25
@@ -542,14 +462,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_39
-                            province_group = tradenode_39
+                            province_group = tradenode_mult_42
+                            province_group = tradenode_42
                         }
 					}
 				}
@@ -580,13 +500,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.103
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.603
 						days = 242 random = 25
@@ -638,7 +558,7 @@ country_event = {
 			clr_province_flag = MEC_Expeditions_owned_by_sender_or_subjects
 		}
 	}
-	# Option for repeating sending Expedition to Northwest Africa
+	# Option for repeating sending Expedition to Northwest Lybia
 	option = {
 		name = MEC_Expeditions.003.northwest_africa_repeat
 		#log = "MEC_Expeditions:[GetYear]:[Root.GetName]:selected expedition to:northwest_africa:repeated"
@@ -660,14 +580,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_39
-                            province_group = tradenode_39
+                            province_group = tradenode_mult_42
+                            province_group = tradenode_42
                         }
 					}
 				}
@@ -698,13 +618,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.104
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.604
 						days = 242 random = 25
@@ -756,7 +676,7 @@ country_event = {
 			clr_province_flag = MEC_Expeditions_owned_by_sender_or_subjects
 		}
 	}
-	# Option for repeating sending Expedition to Cuba
+	# Option for repeating sending Expedition to Insula Longa
 	option = {
 		name = MEC_Expeditions.003.cuba_repeat
 		#log = "MEC_Expeditions:[GetYear]:[Root.GetName]:selected expedition to:cuba:repeated"
@@ -774,14 +694,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_17
-                            province_group = tradenode_17
+                            province_group = tradenode_mult_28
+                            province_group = tradenode_28
                         }
 					}
 				}
@@ -812,13 +732,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.105
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.605
 						days = 242 random = 25
@@ -870,7 +790,7 @@ country_event = {
 			clr_province_flag = MEC_Expeditions_owned_by_sender_or_subjects
 		}
 	}
-	# Option for repeating sending Expedition to Hispaniola
+	# Option for repeating sending Expedition to Antilia
 	option = {
 		name = MEC_Expeditions.003.hispaniola_repeat
 		#log = "MEC_Expeditions:[GetYear]:[Root.GetName]:selected expedition to:hispaniola:repeated"
@@ -888,14 +808,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_17
-                            province_group = tradenode_17
+                            province_group = tradenode_mult_28
+                            province_group = tradenode_28
                         }
 					}
 				}
@@ -926,13 +846,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.106
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.606
 						days = 242 random = 25
@@ -1006,14 +926,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_17
-                            province_group = tradenode_17
+                            province_group = tradenode_mult_28
+                            province_group = tradenode_28
                         }
 					}
 				}
@@ -1044,13 +964,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.107
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.607
 						days = 242 random = 25
@@ -1120,8 +1040,8 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
@@ -1158,13 +1078,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.108
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.608
 						days = 242 random = 25
@@ -1234,8 +1154,8 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
@@ -1249,8 +1169,8 @@ country_event = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_16
-                            province_group = tradenode_16
+                            province_group = tradenode_mult_27
+                            province_group = tradenode_27
                         }
 					}
 				}
@@ -1281,13 +1201,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.109
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.609
 						days = 242 random = 25
@@ -1339,7 +1259,7 @@ country_event = {
 			clr_province_flag = MEC_Expeditions_owned_by_sender_or_subjects
 		}
 	}
-	# Option for sending Expedition to the British Isles
+	# Option for sending Expedition to Brittannia
 	option = {
 		name = MEC_Expeditions.003.british_isles
 		#log = "MEC_Expeditions:[GetYear]:[Root.GetName]:selected expedition to:british_isles"
@@ -1361,14 +1281,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_30
-                            province_group = tradenode_30
+                            province_group = tradenode_mult_32
+                            province_group = tradenode_32
                         }
 					}
 				}
@@ -1376,8 +1296,8 @@ country_event = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_29
-                            province_group = tradenode_29
+                            province_group = tradenode_mult_31
+                            province_group = tradenode_31
                         }
 					}
 				}
@@ -1418,13 +1338,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.100
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.600
 						days = 242 random = 25
@@ -1476,7 +1396,7 @@ country_event = {
 			clr_province_flag = MEC_Expeditions_owned_by_sender_or_subjects
 		}
 	}
-	# Option for sending Expedition to France
+	# Option for sending Expedition to Gallia
 	option = {
 		name = MEC_Expeditions.003.france
 		#log = "MEC_Expeditions:[GetYear]:[Root.GetName]:selected expedition to:france"
@@ -1498,14 +1418,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_35
-                            province_group = tradenode_35
+                            province_group = tradenode_mult_37
+                            province_group = tradenode_37
                         }
 					}
 				}
@@ -1513,8 +1433,8 @@ country_event = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_33
-                            province_group = tradenode_33
+                            province_group = tradenode_mult_35
+                            province_group = tradenode_35
                         }
 					}
 				}
@@ -1555,13 +1475,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.101
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.601
 						days = 242 random = 25
@@ -1635,14 +1555,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_33
-                            province_group = tradenode_33
+                            province_group = tradenode_mult_35
+                            province_group = tradenode_35
                         }
 					}
 				}
@@ -1650,8 +1570,8 @@ country_event = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_39
-                            province_group = tradenode_39
+                            province_group = tradenode_mult_42
+                            province_group = tradenode_42
                         }
 					}
 				}
@@ -1692,13 +1612,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.102
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.602
 						days = 242 random = 25
@@ -1772,14 +1692,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_39
-                            province_group = tradenode_39
+                            province_group = tradenode_mult_42
+                            province_group = tradenode_42
                         }
 					}
 				}
@@ -1820,13 +1740,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.103
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.603
 						days = 242 random = 25
@@ -1878,7 +1798,7 @@ country_event = {
 			clr_province_flag = MEC_Expeditions_owned_by_sender_or_subjects
 		}
 	}
-	# Option for sending Expedition to Northwest Africa
+	# Option for sending Expedition to Northwest Lybia
 	option = {
 		name = MEC_Expeditions.003.northwest_africa
 		#log = "MEC_Expeditions:[GetYear]:[Root.GetName]:selected expedition to:northwest_africa"
@@ -1900,14 +1820,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_39
-                            province_group = tradenode_39
+                            province_group = tradenode_mult_42
+                            province_group = tradenode_42
                         }
 					}
 				}
@@ -1948,13 +1868,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.104
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.604
 						days = 242 random = 25
@@ -2006,7 +1926,7 @@ country_event = {
 			clr_province_flag = MEC_Expeditions_owned_by_sender_or_subjects
 		}
 	}
-	# Option for sending Expedition to Cuba
+	# Option for sending Expedition to Insula Longa
 	option = {
 		name = MEC_Expeditions.003.cuba
 		#log = "MEC_Expeditions:[GetYear]:[Root.GetName]:selected expedition to:cuba"
@@ -2024,14 +1944,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_17
-                            province_group = tradenode_17
+                            province_group = tradenode_mult_28
+                            province_group = tradenode_28
                         }
 					}
 				}
@@ -2095,13 +2015,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.105
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.605
 						days = 242 random = 25
@@ -2153,7 +2073,7 @@ country_event = {
 			clr_province_flag = MEC_Expeditions_owned_by_sender_or_subjects
 		}
 	}
-	# Option for sending Expedition to Hispaniola
+	# Option for sending Expedition to Antilia
 	option = {
 		name = MEC_Expeditions.003.hispaniola
 		#log = "MEC_Expeditions:[GetYear]:[Root.GetName]:selected expedition to:hispaniola"
@@ -2171,14 +2091,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_17
-                            province_group = tradenode_17
+                            province_group = tradenode_mult_28
+                            province_group = tradenode_28
                         }
 					}
 				}
@@ -2242,13 +2162,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.106
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.606
 						days = 242 random = 25
@@ -2322,14 +2242,14 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_17
-                            province_group = tradenode_17
+                            province_group = tradenode_mult_28
+                            province_group = tradenode_28
                         }
 					}
 				}
@@ -2370,13 +2290,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.107
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.607
 						days = 242 random = 25
@@ -2446,8 +2366,8 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
@@ -2517,13 +2437,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.108
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.608
 						days = 242 random = 25
@@ -2593,8 +2513,8 @@ country_event = {
 				}
 			}
 			modifier = { # Less likely to send expeditions to places you have no trade node connection with
-				factor = 0 
-				NOT = {is_year = 1650}
+				factor = 1
+				NOT = {is_year = 1356}
 				NOT = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
@@ -2608,8 +2528,8 @@ country_event = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 						value = 1
                         OR = {
-                            province_group = tradenode_mult_16
-                            province_group = tradenode_16
+                            province_group = tradenode_mult_27
+                            province_group = tradenode_27
                         }
 					}
 				}
@@ -2673,13 +2593,13 @@ country_event = {
 				has_idea = colonialism_ideas_1
 			}
 			random_list = {
-				80 = {
+				60 = {
 					country_event = {
 						id = MEC_Expeditions.109
 						days = 242 random = 25
 					}
 				}
-				10 = {
+				20 = {
 					country_event = {
 						id = MEC_Expeditions.609
 						days = 242 random = 25
@@ -2731,15 +2651,8 @@ country_event = {
 			clr_province_flag = MEC_Expeditions_owned_by_sender_or_subjects
 		}
 	}
-	after = {
-		if = {
-			limit = {
-				NOT = {
-					has_idea = colonialism_ideas_1
-				}
-			}
-			set_country_flag = MEC_Expeditions_skip_year
-		}
+	after = {set_country_flag = MEC_Expeditions_skip_year
+		
 		ROOT = {change_key = { lhs = tech_mil value = 5 }}
 	}
 }
@@ -2747,7 +2660,7 @@ country_event = {
 ##################################        Expedition Arrival       #########################################
 ############################################################################################################
 
-# Arrivals of Expedition to the British Isles
+# Arrivals of Expedition to Brittannia
 country_event = {
 	id = MEC_Expeditions.100
 	title = MEC_Expeditions.100.title
@@ -3157,7 +3070,7 @@ country_event = {
 		}
 	}
 }
-# Arrivals of Expedition to France
+# Arrivals of Expedition to Gallia
 country_event = {
 	id = MEC_Expeditions.101
 	title = MEC_Expeditions.101.title
@@ -4387,7 +4300,7 @@ country_event = {
 		}
 	}
 }
-# Arrivals of Expedition to Northwest Africa
+# Arrivals of Expedition to Northwest Lybia
 country_event = {
 	id = MEC_Expeditions.104
 	title = MEC_Expeditions.104.title
@@ -4797,7 +4710,7 @@ country_event = {
 		}
 	}
 }
-# Arrivals of Expedition to Cuba
+# Arrivals of Expedition to Insula Longa
 country_event = {
 	id = MEC_Expeditions.105
 	title = MEC_Expeditions.105.title
@@ -5207,7 +5120,7 @@ country_event = {
 		}
 	}
 }
-# Arrivals of Expedition to Hispaniola
+# Arrivals of Expedition to Antilia
 country_event = {
 	id = MEC_Expeditions.106
 	title = MEC_Expeditions.106.title
@@ -6851,7 +6764,7 @@ country_event = {
 ##################################        Expedition Landings       #########################################
 ############################################################################################################
 
-# Landings of Expedition to the British Isles
+# Landings of Expedition to Brittannia
 province_event = { # Called on province being colonized
 	id = MEC_Expeditions.200
 	title = MEC_Expeditions.200.title
@@ -7570,7 +7483,7 @@ province_event = { # Called on province being colonized
 		}
 	}
 }
-# Landings of Expedition to France
+# Landings of Expedition to Gallia
 province_event = { # Called on province being colonized
 	id = MEC_Expeditions.201
 	title = MEC_Expeditions.201.title
@@ -9727,7 +9640,7 @@ province_event = { # Called on province being colonized
 		}
 	}
 }
-# Landings of Expedition to Northwest Africa
+# Landings of Expedition to Northwest Lybia
 province_event = { # Called on province being colonized
 	id = MEC_Expeditions.204
 	title = MEC_Expeditions.204.title
@@ -10446,7 +10359,7 @@ province_event = { # Called on province being colonized
 		}
 	}
 }
-# Landings of Expedition to Cuba
+# Landings of Expedition to Insula Longa
 province_event = { # Called on province being colonized
 	id = MEC_Expeditions.205
 	title = MEC_Expeditions.205.title
@@ -11165,7 +11078,7 @@ province_event = { # Called on province being colonized
 		}
 	}
 }
-# Landings of Expedition to Hispaniola
+# Landings of Expedition to Antilia
 province_event = { # Called on province being colonized
 	id = MEC_Expeditions.206
 	title = MEC_Expeditions.206.title
@@ -14045,7 +13958,7 @@ province_event = { # Called on province being colonized
 ##################################        Expedition Success       #########################################
 ############################################################################################################
 
-# Success of Expedition to the British Isles
+# Success of Expedition to Brittannia
 country_event = {
 	id = MEC_Expeditions.300
 	title = MEC_Expeditions.300.title
@@ -14224,7 +14137,7 @@ country_event = {
 		add_prestige = 3
 	}
 }
-# Success of Expedition to France
+# Success of Expedition to Gallia
 country_event = {
 	id = MEC_Expeditions.301
 	title = MEC_Expeditions.301.title
@@ -14761,7 +14674,7 @@ country_event = {
 		add_prestige = 3
 	}
 }
-# Success of Expedition to Northwest Africa
+# Success of Expedition to Northwest Lybia
 country_event = {
 	id = MEC_Expeditions.304
 	title = MEC_Expeditions.304.title
@@ -14940,7 +14853,7 @@ country_event = {
 		add_prestige = 3
 	}
 }
-# Success of Expedition to Cuba
+# Success of Expedition to Insula Longa
 country_event = {
 	id = MEC_Expeditions.305
 	title = MEC_Expeditions.305.title
@@ -15119,7 +15032,7 @@ country_event = {
 		add_prestige = 3
 	}
 }
-# Success of Expedition to Hispaniola
+# Success of Expedition to Antilia
 country_event = {
 	id = MEC_Expeditions.306
 	title = MEC_Expeditions.306.title
@@ -15839,7 +15752,7 @@ country_event = {
 ################################        Expedition Total Failure       #######################################
 ############################################################################################################
 
-# Failure of Expedition to the British Isles
+# Failure of Expedition to Brittannia
 country_event = {
 	id = MEC_Expeditions.400
 	title = MEC_Expeditions.400.title
@@ -15856,7 +15769,7 @@ country_event = {
 		add_prestige = -3
 	}
 }
-# Failure of Expedition to France
+# Failure of Expedition to Gallia
 country_event = {
 	id = MEC_Expeditions.401
 	title = MEC_Expeditions.401.title
@@ -15907,7 +15820,7 @@ country_event = {
 		add_prestige = -3
 	}
 }
-# Failure of Expedition to Northwest Africa
+# Failure of Expedition to Northwest Lybia
 country_event = {
 	id = MEC_Expeditions.404
 	title = MEC_Expeditions.404.title
@@ -15924,7 +15837,7 @@ country_event = {
 		add_prestige = -3
 	}
 }
-# Failure of Expedition to Cuba
+# Failure of Expedition to Insula Longa
 country_event = {
 	id = MEC_Expeditions.405
 	title = MEC_Expeditions.405.title
@@ -15941,7 +15854,7 @@ country_event = {
 		add_prestige = -3
 	}
 }
-# Failure of Expedition to Hispaniola
+# Failure of Expedition to Antilia
 country_event = {
 	id = MEC_Expeditions.406
 	title = MEC_Expeditions.406.title
@@ -16013,7 +15926,7 @@ country_event = {
 ################################        Expedition Map Failure       #######################################
 ############################################################################################################
 
-# Failure of Expedition to the British Isles
+# Failure of Expedition to Brittannia
 country_event = {
 	id = MEC_Expeditions.500
 	title = MEC_Expeditions.500.title
@@ -16035,7 +15948,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to France
+# Failure of Expedition to Gallia
 country_event = {
 	id = MEC_Expeditions.501
 	title = MEC_Expeditions.501.title
@@ -16101,7 +16014,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to Northwest Africa
+# Failure of Expedition to Northwest Lybia
 country_event = {
 	id = MEC_Expeditions.504
 	title = MEC_Expeditions.504.title
@@ -16123,7 +16036,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to Cuba
+# Failure of Expedition to Insula Longa
 country_event = {
 	id = MEC_Expeditions.505
 	title = MEC_Expeditions.505.title
@@ -16145,7 +16058,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to Hispaniola
+# Failure of Expedition to Antilia
 country_event = {
 	id = MEC_Expeditions.506
 	title = MEC_Expeditions.506.title
@@ -16237,7 +16150,7 @@ country_event = {
 ################################        Expedition Trade Failure       #######################################
 ############################################################################################################
 
-# Failure of Expedition to the British Isles
+# Failure of Expedition to Brittannia
 country_event = {
 	id = MEC_Expeditions.600
 	title = MEC_Expeditions.600.title
@@ -16259,7 +16172,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to France
+# Failure of Expedition to Gallia
 country_event = {
 	id = MEC_Expeditions.601
 	title = MEC_Expeditions.601.title
@@ -16325,7 +16238,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to Northwest Africa
+# Failure of Expedition to Northwest Lybia
 country_event = {
 	id = MEC_Expeditions.604
 	title = MEC_Expeditions.604.title
@@ -16347,7 +16260,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to Cuba
+# Failure of Expedition to Insula Longa
 country_event = {
 	id = MEC_Expeditions.605
 	title = MEC_Expeditions.605.title
@@ -16369,7 +16282,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to Hispaniola
+# Failure of Expedition to Antilia
 country_event = {
 	id = MEC_Expeditions.606
 	title = MEC_Expeditions.606.title
@@ -16461,7 +16374,7 @@ country_event = {
 ################################        Expedition No Attack Failure       #######################################
 ############################################################################################################
 
-# Failure of Expedition to the British Isles
+# Failure of Expedition to Brittannia
 country_event = {
 	id = MEC_Expeditions.700
 	title = MEC_Expeditions.700.title
@@ -16483,7 +16396,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to France
+# Failure of Expedition to Gallia
 country_event = {
 	id = MEC_Expeditions.701
 	title = MEC_Expeditions.701.title
@@ -16549,7 +16462,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to Northwest Africa
+# Failure of Expedition to Northwest Lybia
 country_event = {
 	id = MEC_Expeditions.704
 	title = MEC_Expeditions.704.title
@@ -16571,7 +16484,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to Cuba
+# Failure of Expedition to Insula Longa
 country_event = {
 	id = MEC_Expeditions.705
 	title = MEC_Expeditions.705.title
@@ -16593,7 +16506,7 @@ country_event = {
 		}
 	}
 }
-# Failure of Expedition to Hispaniola
+# Failure of Expedition to Antilia
 country_event = {
 	id = MEC_Expeditions.706
 	title = MEC_Expeditions.706.title
@@ -16685,7 +16598,7 @@ country_event = {
 ################################        Expedition Decision Events      #######################################
 ############################################################################################################
 
-# Info on Expeditions to the British Isles
+# Info on Expeditions to Brittannia
 country_event = {
 	id = MEC_Expeditions.800
 	title = MEC_Expeditions.800.title
@@ -16720,7 +16633,7 @@ country_event = {
 		}
 	}
 }
-# Info on Expeditions to France
+# Info on Expeditions to Gallia
 country_event = {
 	id = MEC_Expeditions.801
 	title = MEC_Expeditions.801.title
@@ -16825,7 +16738,7 @@ country_event = {
 		}
 	}
 }
-# Info on Expeditions to Northwest Africa
+# Info on Expeditions to Northwest Lybia
 country_event = {
 	id = MEC_Expeditions.804
 	title = MEC_Expeditions.804.title
@@ -16860,7 +16773,7 @@ country_event = {
 		}
 	}
 }
-# Info on Expeditions to Cuba
+# Info on Expeditions to Insula Longa
 country_event = {
 	id = MEC_Expeditions.805
 	title = MEC_Expeditions.805.title
@@ -16895,7 +16808,7 @@ country_event = {
 		}
 	}
 }
-# Info on Expeditions to Hispaniola
+# Info on Expeditions to Antilia
 country_event = {
 	id = MEC_Expeditions.806
 	title = MEC_Expeditions.806.title

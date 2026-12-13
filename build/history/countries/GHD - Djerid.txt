@@ -10,6 +10,7 @@ primary_culture = numidian
 religion = shiite
 technology_group = soudantech
 capital = 2935
+historical_friend = GHD
 
 1000.1.1 = {
 	add_country_modifier = { name = title_3 duration = -1 }

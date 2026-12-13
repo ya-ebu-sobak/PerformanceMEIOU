@@ -3,10 +3,10 @@
 owner = VBZ
 controller = VBZ
 
-capital = "Velbazhd"
+#capital = "Velbazhd"
 trade_goods = wine
-culture = pannonian
-religion = theravada
+culture = paeonian
+religion = confucianism
 
 hre = no
 
@@ -18,6 +18,9 @@ is_city = yes
 set_key = { lhs = Infra_Pathing value = 2 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim
@@ -28,6 +31,7 @@ discovered_by = ottoman
 	set_key = { lhs = pop_level value = 4 }
 	set_province_flag = lead
 	set_key = { lhs = TN_River value = 133 }
+    set_key = { lhs = NM_Ratio value = 40.000 }
 }
 1356.1.1 = {
 	set_province_flag = add_local_autonomy_15

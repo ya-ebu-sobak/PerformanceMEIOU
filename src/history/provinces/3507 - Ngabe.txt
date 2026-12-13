@@ -1,6 +1,6 @@
 # 3507 - Ngäbe
 
-capital = "Buäbti"
+#capital = "Buäbti"
 trade_goods = unknown
 culture = muisca
 religion = chiminigagua
@@ -31,7 +31,7 @@ native_hostileness = 8
 #	culture = castillian
 #	citysize = 560
 #	change_province_name = "Veraguas"
-#	rename_capital = "Veraguas"
+#	rename_#capital = "Veraguas"
 #}
 #1516.1.23 = {
 #	discovered_by = SPA

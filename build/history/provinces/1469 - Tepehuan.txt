@@ -1,1 +1,1 @@
-owner=TPC controller=TPC add_core=TPC capital="Ubamari" trade_goods=unknown culture=chichimecha religion=cocijo hre=no base_tax=5 base_production=0 base_manpower=1 is_city=yes discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acp value=4 }}
+owner=TPC controller=TPC add_core=TPC trade_goods=unknown culture=chichimecha religion=cocijo hre=no base_tax=5 base_production=0 base_manpower=1 is_city=yes discovered_by=mesoamerican 450.1.1={add_province_triggered_modifier=land2x set_variable={which=acq value=4 }}

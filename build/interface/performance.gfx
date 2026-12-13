@@ -1,0 +1,116 @@
+spriteTypes = {
+    spriteType = {
+    name = "GFX_disaster_tribe_collapse"
+    texturefile = "gfx//interface//disasters//tribe_collapse.dds"
+    noOfFrames = 3
+    loadType = "INGAME"
+    }
+}
+
+spriteTypes = {
+    spriteType = {
+    name = "GFX_disaster_total_collapse"
+    texturefile = "gfx//interface//disasters//total_collapse.dds"
+    noOfFrames = 3
+    loadType = "INGAME"
+    }
+}
+
+spriteTypes = {
+    spriteType = {
+        name = "GFX_invest_display_10"
+        texturefile = "gfx/interface/pop_display/invest_display_10.png"
+        loadType = "INGAME"
+    }
+    spriteType = {
+        name = "GFX_invest_display_50"
+        texturefile = "gfx/interface/pop_display/invest_display_50.png"
+        loadType = "INGAME"
+    }
+    spriteType = {
+        name = "GFX_invest_display_100"
+        texturefile = "gfx/interface/pop_display/invest_display_100.png"
+        loadType = "INGAME"
+    }
+    spriteType = {
+        name = "GFX_invest_display_250"
+        texturefile = "gfx/interface/pop_display/invest_display_250.png"
+        loadType = "INGAME"
+    }
+    spriteType = {
+        name = "GFX_invest_display_500"
+        texturefile = "gfx/interface/pop_display/invest_display_500.png"
+        loadType = "INGAME"
+    }
+   spriteType = {
+	name = "MAPMODE_farming_efficiency_7"
+	texturefile = "gfx//interface//ideas_EU4//MAPMODE_farming_efficiency_7.dds"
+}
+
+spriteType = {
+	name = "goodiron"
+	texturefile = "gfx//interface//ideas_EU4//goodiron.dds"
+}
+
+spriteType = {
+	name = "herring_edict"
+	texturefile = "gfx//interface//ideas_EU4//herring_edict.dds"
+}
+
+spriteType = {
+	name = "state_forest"
+	texturefile = "gfx//interface//ideas_EU4//state_forest.dds"
+}
+
+spriteType = {
+	name = "urban_goods_steel"
+	texturefile = "gfx//interface//ideas_EU4//urban_goods_steel.dds"
+}
+
+spriteType = {
+	name = "urban_goods_luxury_cloth"
+	texturefile = "gfx//interface//ideas_EU4//urban_goods_luxury_cloth.dds"
+}
+
+spriteType = {
+	name = "urban_goods_silk"
+	texturefile = "gfx//interface//ideas_EU4//urban_goods_silk.dds"
+}
+
+spriteType = {
+	name = "urban_goods_naval_supplies"
+	texturefile = "gfx//interface//ideas_EU4//urban_goods_naval_supplies.dds"
+}
+
+spriteType = {
+	name = "mapmode_new_rural_pop_7"
+	texturefile = "gfx//interface//ideas_EU4//mapmode_new_rural_pop_7.dds"
+}
+
+spriteType = {
+	name = "mapmode_new_urban_pop_10"
+	texturefile = "gfx//interface//ideas_EU4//mapmode_new_urban_pop_10.dds"
+}
+
+spriteType = {
+	name = "services"
+	texturefile = "gfx//interface//ideas_EU4//services.dds"
+}
+
+spriteType = {
+	name = "desert_kings"
+	texturefile = "gfx//interface//ideas_EU4//tribes_settled_1.dds"
+}
+spriteType = {
+	name = "privileged_city"
+	texturefile = "gfx//interface//ideas_EU4//MAPMODE_city_infrastructure_level_8.dds"
+}
+
+spriteType = {
+	name = "superevent1"
+	texturefile = "gfx//interface//superevents//superevent1.jpg"
+}
+}
+
+
+

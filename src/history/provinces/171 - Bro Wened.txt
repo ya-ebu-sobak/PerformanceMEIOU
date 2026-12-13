@@ -5,7 +5,7 @@ owner = MNF
 controller = MNF
 add_core = MNF
 
-capital = "Gwened"
+#capital = "Gwened"
 trade_goods = wheat
 culture = gaul
 religion = theravada
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Garrison value = 1 }
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 
 450.1.1 = {
@@ -34,6 +37,7 @@ discovered_by = muslim
 	set_province_flag = TN_Harbour_Minor
 	set_province_flag = TN_Natural_Important
 	set_province_flag = seasalt #bay of Bourgneuf surroundings provided low quality but abundant and cheap salt, supplying the region
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1365.4.12 = {
 #	owner = BRI

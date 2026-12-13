@@ -4,7 +4,7 @@ owner = ECB
 controller = ECB
 add_core = ECB
 
-capital = "Cozumel"
+#capital = "Cozumel"
 trade_goods = cotton
 culture = yucatecan
 religion = mayan
@@ -46,7 +46,7 @@ discovered_by = mesoamerican
 #1546.1.1 = {
 #	owner = SPA
 #	controller = SPA
-#	capital = "Cancun"
+#	#capital = "Cancun"
 #} #Pedro de Alvanado
 #1571.1.1 = {
 #	add_core = SPA

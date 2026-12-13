@@ -1,4 +1,3 @@
-
 Pol_Nobility1 = {			#Blood; Nobility is transmitted by blood, and is unconditionally held for life.
 	icon = "man_and_children"
 	allow_normal_conversion = yes
@@ -143,6 +142,15 @@ Pol_Structure1 = {			#Confederation; A loose governing structure, consisting of 
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Structure value = 0 } }
 		Pol_CentralisationUpdate = yes
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 10
+			Stab_Subtract50Percent = yes
+		}
 	}
 }
 
@@ -168,6 +176,15 @@ Pol_Structure2 = {			#Regionalism; An informal governing structure, consisting o
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Structure value = 1 } }
 		Pol_CentralisationUpdate = yes
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 10
+			Stab_Subtract50Percent = yes
+		}
 	}
 }
 
@@ -192,6 +209,15 @@ Pol_Structure3 = {					#Federalism; A structured union of political entities, wi
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Structure value = 2 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 10
+			Stab_Subtract50Percent = yes
+		}
 		Pol_CentralisationUpdate = yes
 		if = {
 			limit = {
@@ -246,6 +272,8 @@ Pol_Structure4 = {				#Devolved Unitary; A structured state consisting of formal
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Structure value = 3 } }
+		add_corruption = 10
+		Stab_Subtract50Percent = yes
 		### Revoke non-permitted reforms
 		
 		Pol_CentralisationUpdate = yes
@@ -301,6 +329,8 @@ Pol_Structure5 = {				#Unitary; A centralised state, where the central governing
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Structure value = 4 } }
+		add_corruption = 10
+		Stab_Subtract50Percent = yes
 		if = {
 			limit = {
 				has_reform = Pol_Autonomy2
@@ -363,8 +393,20 @@ Pol_Centralisation1 = {				#Minimal Central Collection; Devolve all fiscal power
 	modifiers = {
 		yearly_absolutism = 0.1
 	}
+	# ai_will_do = {
+    #     factor = 0
+	# }
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Centralisation value = 0 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 10
+			Stab_Subtract50Percent = yes
+		}
 	}
 }
 
@@ -386,8 +428,20 @@ Pol_Centralisation2 = {				#Significant Decentralisation; Devolve the majority o
 		max_absolutism = 20
 		yearly_absolutism = 0.2
 	}
+	# ai_will_do = {
+    #     factor = 1
+	# }
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Centralisation value = 1 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 10
+			Stab_Subtract50Percent = yes
+		}
 	}
 }
 
@@ -409,8 +463,20 @@ Pol_Centralisation3 = {				#Equal Responsibilities; Share fiscal powers with the
 		max_absolutism = 40
 		yearly_absolutism = 0.3
 	}
+	# ai_will_do = {
+    #     factor = 2
+	# }
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Centralisation value = 2 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 10
+			Stab_Subtract50Percent = yes
+		}
 	}
 }
 
@@ -432,8 +498,20 @@ Pol_Centralisation4 = {					#Variable; Distribute a small degree of fiscal respo
 		max_absolutism = 60
 		yearly_absolutism = 0.4
 	}
+	# ai_will_do = {
+    #     factor = 3
+	# }
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Centralisation value = 3 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 10
+			Stab_Subtract50Percent = yes
+		}
 	}
 }
 
@@ -455,8 +533,20 @@ Pol_Centralisation5 = {				#Total Centralisation; Centralise all fiscal power wi
 		max_absolutism = 80
 		yearly_absolutism = 0.5
 	}
+	# ai_will_do = {
+    #     factor = 4
+	# }
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Centralisation value = 4 } }
+		# if = {
+		# 	limit = {
+		# 		is_year = 1357
+		# 		NOT = { has_country_modifier = needs_reforms }
+		# 		ai = no
+		# 	}
+		# 	add_corruption = 10
+		# 	Stab_Subtract50Percent = yes
+		# }
 	}
 }
 
@@ -475,6 +565,15 @@ Pol_Autonomy1 = {				#Permitted; Reserve the capacity to selectively devolve sig
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Autonomy value = 0 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 10
+			Stab_Subtract50Percent = yes
+		}
 	}
 }
 
@@ -486,6 +585,9 @@ Pol_Autonomy2 = {				#Banned; Revoke all autonomies, centralising all administra
 	}
 	trigger = {
 		Pol_Autonomy2Can = yes
+		NOT = {
+			ai = yes
+		}
 	}
 	valid_for_nation_designer = yes
 	nation_designer_cost = 0
@@ -495,6 +597,15 @@ Pol_Autonomy2 = {				#Banned; Revoke all autonomies, centralising all administra
 		hidden_effect = { set_key = { lhs = Pol_Autonomy value = 1 } }
 		if = {
 			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 10
+			Stab_Subtract50Percent = yes
+		}
+		if = {
+			limit = {
 				OR = {
 					has_reform = Pol_Structure3
 					has_reform = Pol_Structure4
@@ -502,21 +613,21 @@ Pol_Autonomy2 = {				#Banned; Revoke all autonomies, centralising all administra
 					#check_key = { lhs = Pol_Structure value = 2 }
 				}
 			}
-			every_subject_country = {
-				limit = {
-					OR = {
-						is_subject_of_type = appanage_subject
-						is_subject_of_type = daimyo_vassal
-					}
-				}
-				#log = "x enacts Pol_Autonomy2, decentralises y"
-				overlord = {
-					create_subject = {
-						subject_type = decentralized_vassal
-						subject = PREV
-					}
-				}
-			}
+			# every_subject_country = {
+			# 	limit = {
+			# 		OR = {
+			# 			is_subject_of_type = appanage_subject
+			# 			is_subject_of_type = daimyo_vassal
+			# 		}
+			# 	}
+			# 	#log = "x enacts Pol_Autonomy2, decentralises y"
+			# 	overlord = {
+			# 		create_subject = {
+			# 			subject_type = decentralized_vassal
+			# 			subject = PREV
+			# 		}
+			# 	}
+			# }
 			every_subject_country = {
 				limit = {
 					is_subject_of_type = overseas_fief
@@ -553,6 +664,15 @@ Pol_Provincial1 = {					#Local; Leave the matter of local leadership and governm
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Provincial value = 0 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 10
+			Stab_Subtract50Percent = yes
+		}
 	}
 }
 
@@ -568,10 +688,19 @@ Pol_Provincial2 = {					#Native; Allow limited self-rule for areas of differing 
 	valid_for_nation_designer = yes
 	nation_designer_cost = 0
 	modifiers = {
-		envoy_travel_time = -0.1
+		envoy_travel_time = -0.10
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Provincial value = 1 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+				ai = no
+			}
+			add_corruption = 10
+			Stab_Subtract50Percent = yes
+		}
 	}
 }
 
@@ -587,11 +716,20 @@ Pol_Provincial3 = {					#Appointed; Directly appoint all leadership for administ
 	valid_for_nation_designer = yes
 	nation_designer_cost = 0
 	modifiers = {
-		global_autonomy = -0.15
-		global_unrest = 4
+		global_autonomy = -0.10
+		global_unrest = 8
+		years_of_nationalism = 10
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Provincial value = 2 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+			}
+			add_corruption = 15
+			Stab_Subtract50Percent = yes
+		}
 	}
 }
 Pol_Military1 = {					#Local Armies; Devolve all military organisation and administration, with our provincial units obligated to marshal the troops in times of need.
@@ -628,6 +766,13 @@ Pol_Military2 = {					#Regional Militias; Centralise the administration of our a
 	}
 	effect = {
 		hidden_effect = { set_key = { lhs = Pol_Military value = 1 } }
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+			}
+			add_army_tradition = -10
+		}
 	}
 }
 
@@ -665,6 +810,13 @@ Pol_Military3 = {					#Regional Garrisons; Abolish all militias and local armies
 			}
 			country_event = { id = hee_AJU.4 } #flavor notification event
 		}
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+			}
+			add_army_tradition = -10
+		}
 	}
 }
 
@@ -697,6 +849,13 @@ Pol_Military4 = {					#Centralised; Unify and centralise all military organisati
 				NOT = { is_year = 1626 }
 			}
 			country_event = { id = flavor_hol.3507 } #flavor notification event
+		}
+		if = {
+			limit = {
+				is_year = 1357
+				NOT = { has_country_modifier = needs_reforms }
+			}
+			add_army_tradition = -10
 		}
 	}
 }

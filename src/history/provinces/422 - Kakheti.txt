@@ -3,7 +3,7 @@ owner = GEO
 controller = GEO
 add_core = GEO
 
-capital = "Telavi"
+#capital = "Telavi"
 trade_goods = wool
 culture = kartvelian
 religion = khabzeism
@@ -23,6 +23,9 @@ discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = steppestech
 discovered_by = YUA
 discovered_by = ottoman
@@ -33,6 +36,7 @@ discovered_by = ottoman
 	set_province_flag = TN_Important
 	set_key = { lhs = starting_urban_pop_1350 value = 3.500 }
 	set_key = { lhs = pop_level value = 3.5 }
+	set_key = { lhs = NM_Ratio value = 60.000 }
 }
 #1444.1.1 = {
 #	add_core = KAK

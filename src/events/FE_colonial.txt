@@ -1,0 +1,557 @@
+namespace = fecol
+
+country_event = {
+	id = fecol.1
+	desc = fecol.1.d
+	title = fecol.1.t
+	hidden = yes
+
+	trigger = {
+		tag = AAA
+	}
+
+	immediate = {
+		# jungle_flats
+		every_province = {
+			limit = {
+				OR = {
+					continent = north_america
+					continent = south_america
+				}
+				Banking = 100
+				Columbian_Exchange = 100
+				has_terrain = jungle_flats
+			}
+			add_province_triggered_modifier = deforested_jungle_flats
+		}
+		# forest_flats
+		every_province = {
+			limit = {
+				OR = {
+					continent = north_america
+					continent = south_america
+				}
+				Banking = 100
+				Columbian_Exchange = 100
+				has_terrain = forest_flats
+			}
+			add_province_triggered_modifier = deforested_forest_flats
+		}
+		# wood_flats
+		every_province = {
+			limit = {
+				OR = {
+					continent = north_america
+					continent = south_america
+				}
+				Banking = 100
+				Columbian_Exchange = 100
+				has_terrain = wood_flats
+			}
+			add_province_triggered_modifier = deforested_wood_flats
+		}
+		# jungle_hills
+		every_province = {
+			limit = {
+				OR = {
+					continent = north_america
+					continent = south_america
+				}
+				Banking = 100
+				Columbian_Exchange = 100
+				has_terrain = jungle_hills
+			}
+			add_province_triggered_modifier = deforested_jungle_hills
+		}
+		# forest_hills
+		every_province = {
+			limit = {
+				OR = {
+					continent = north_america
+					continent = south_america
+				}
+				Banking = 100
+				Columbian_Exchange = 100
+				has_terrain = forest_hills
+			}
+			add_province_triggered_modifier = deforested_forest_hills
+		}
+		# wood_hills
+		every_province = {
+			limit = {
+				OR = {
+					continent = north_america
+					continent = south_america
+				}
+				Banking = 100
+				Columbian_Exchange = 100
+				has_terrain = wood_hills
+			}
+			add_province_triggered_modifier = deforested_wood_hills
+		}
+		# forest_mountains
+		every_province = {
+			limit = {
+				OR = {
+					continent = north_america
+					continent = south_america
+				}
+				Banking = 100
+				Columbian_Exchange = 100
+				has_terrain = forest_mountains
+			}
+			add_province_triggered_modifier = deforested_forest_mountains
+		}
+		# wood_mountains
+		every_province = {
+			limit = {
+				OR = {
+					continent = north_america
+					continent = south_america
+				}
+				Banking = 100
+				Columbian_Exchange = 100
+				has_terrain = wood_mountains
+			}
+			add_province_triggered_modifier = deforested_wood_mountains
+		}
+	}
+}
+
+# country_event = {
+# 	id = fecol.1 # deforestation policy
+#     title = fecol.1.t
+#     desc = fecol.1.d
+#     picture = COLONIZATION_eventPicture
+# 	is_triggered_only = yes
+
+# 	trigger = {
+# 		has_institution = Banking
+# 		capital_scope = {
+# 			OR = {
+# 				continent = north_america
+# 				continent = south_america
+# 			}
+# 		}
+# 		NOT = {
+# 			has_country_flag = deforestation_policy
+# 		}
+# 		num_of_cities = 10
+# 	}
+
+# 	immediate = {
+# 		hidden_effect = {
+# 			set_country_flag = deforestation_policy
+# 		}
+# 	}
+
+# 	option = { # deforest everything
+# 		name = fecol.1.a
+# 		add_country_modifier = {
+# 			name = unlimited_deforestation
+# 			duration = -1
+# 		}
+# 	}
+
+# 	option = { # remove jungles, preserve forests
+# 		name = fecol.1.b
+# 		add_country_modifier = {
+# 			name = removing_jungles
+# 			duration = -1
+# 		}
+# 	}
+
+# 	option = { # limit deforestation
+# 		name = fecol.1.c
+# 		add_country_modifier = {
+# 			name = preserving_forests
+# 			duration = -1
+# 		}
+# 		ai_chance = {
+# 			factor = 0
+# 		}
+# 	}
+# }
+
+# country_event = {
+# 	id = fecol.2 # deforestation applies
+# 	is_triggered_only = yes
+# 	hidden = yes
+
+# 	trigger = {
+# 		OR = {
+# 			has_country_modifier = unlimited_deforestation
+# 			has_country_modifier = removing_jungles
+# 		}
+# 	}
+
+# 	option = {
+# 		name = "fecol.1.a"
+		
+# 		every_owned_province = {
+# 			limit = {
+# 				OR = {
+# 					continent = north_america
+# 					continent = south_america
+# 				}
+# 				NOT = {
+# 					OR = {
+# 						has_province_modifier = deforested_province
+# 						has_province_flag = potential_deforestation
+# 					}
+# 				}
+# 				OR = {
+# 					NOT = {
+# 						owner = { has_country_flag = removing_jungles }
+# 					}
+# 					terrain = jungle_flats
+# 					terrain = jungle_hills
+# 				}
+# 				OR = {
+# 					# Тот самый огромный блок проверки леса
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 100 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 200 } }
+# 						check_key = { lhs = Building_Forestry value = 50 }
+# 					}
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 200 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 300 } }
+# 						check_key = { lhs = Building_Forestry value = 100 }
+# 					}
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 300 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 400 } }
+# 						check_key = { lhs = Building_Forestry value = 150 }
+# 					}
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 400 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 500 } }
+# 						check_key = { lhs = Building_Forestry value = 200 }
+# 					}
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 500 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 600 } }
+# 						check_key = { lhs = Building_Forestry value = 250 }
+# 					}
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 600 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 700 } }
+# 						check_key = { lhs = Building_Forestry value = 300 }
+# 					}
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 700 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 800 } }
+# 						check_key = { lhs = Building_Forestry value = 350 }
+# 					}
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 800 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 900 } }
+# 						check_key = { lhs = Building_Forestry value = 400 }
+# 					}
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 900 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 1000 } }
+# 						check_key = { lhs = Building_Forestry value = 450 }
+# 					}
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 1000 }
+# 						check_key = { lhs = Building_Forestry value = 500 }
+# 					}
+# 				}
+# 			}
+# 			set_province_flag = potential_deforestation
+# 			province_event = {
+# 				id = fecol.3
+# 				days = 7300
+# 			}
+# 		}
+# 	}
+# }
+
+# province_event = {
+# 	id = fecol.3
+# 	is_triggered_only = yes
+# 	hidden = yes
+
+# 	trigger = {
+# 		OR = {
+# 			NOT = {
+# 				owner = { has_country_flag = removing_jungles }
+# 			}
+# 			terrain = jungle_flats
+# 			terrain = jungle_hills
+# 		}
+# 	}
+
+# 	option = {
+# 		name = "fecol.1.b"
+# 		if = {
+# 			limit = {
+# 				OR = {
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 100 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 200 } }
+# 						check_key = { lhs = Building_Forestry value = 50 }
+# 					}
+# 					# Леса 200-299 -> Форестри 100+
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 200 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 300 } }
+# 						check_key = { lhs = Building_Forestry value = 100 }
+# 					}
+					
+# 					# Леса 300-399 -> Форестри 150+
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 300 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 400 } }
+# 						check_key = { lhs = Building_Forestry value = 150 }
+# 					}
+					
+# 					# Леса 400-499 -> Форестри 200+
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 400 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 500 } }
+# 						check_key = { lhs = Building_Forestry value = 200 }
+# 					}
+					
+# 					# Леса 500-599 -> Форестри 250+
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 500 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 600 } }
+# 						check_key = { lhs = Building_Forestry value = 250 }
+# 					}
+					
+# 					# Леса 600-699 -> Форестри 300+
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 600 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 700 } }
+# 						check_key = { lhs = Building_Forestry value = 300 }
+# 					}
+					
+# 					# Леса 700-799 -> Форестри 350+
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 700 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 800 } }
+# 						check_key = { lhs = Building_Forestry value = 350 }
+# 					}
+					
+# 					# Леса 800-899 -> Форестри 400+
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 800 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 900 } }
+# 						check_key = { lhs = Building_Forestry value = 400 }
+# 					}
+					
+# 					# Леса 900-999 -> Форестри 450+
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 900 }
+# 						NOT = { check_key = { lhs = Land_Forest value = 1000 } }
+# 						check_key = { lhs = Building_Forestry value = 450 }
+# 					}
+					
+# 					# Леса 1000 и более -> Форестри 500+
+# 					AND = {
+# 						check_key = { lhs = Land_Forest value = 1000 }
+# 						check_key = { lhs = Building_Forestry value = 500 }
+# 					}
+# 				}
+# 			}
+# 			clr_province_flag = potential_deforestation
+# 			add_permanent_province_modifier = {
+# 				name = deforested_province
+# 				duration = -1
+# 			}
+# 		}
+# 		else = {
+# 			clr_province_flag = potential_deforestation
+# 		}
+# 	}
+# }
+
+
+country_event = {
+	id = fecol.4 # colonize incas border
+	desc = fecol.4.d
+	title = fecol.4.t
+	is_triggered_only = yes
+	fire_only_once = yes
+	picture = COLONIZATION_eventPicture
+
+	trigger = {
+		owns = 5240
+		NOT = {
+			OR = {
+				3402 = {
+					is_city = yes
+				}
+				795 = {
+					is_city = yes
+				}
+			}
+		}
+	}
+
+	option = { # colonize
+		name = fecol.4.a
+		3402 = {
+			create_colony = 1000
+		}
+		add_dip_power = -50
+	}
+
+	option = { # dont
+		name = fecol.4.b
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	id = fecol.5 # annex native ally
+	desc = fecol.5.d
+	title = fecol.5.t
+	is_triggered_only = yes
+	picture = DIPLOMACY_SIGNING_eventPicture
+
+	trigger = {
+		is_at_war = no
+		NOT = {
+			OR = {
+				technology_group = north_american
+				technology_group = mesoamerican
+				technology_group = south_american
+				technology_group = andean
+			}
+		}
+		any_country = {
+			is_at_war = no
+			OR = {
+				technology_group = north_american
+				technology_group = mesoamerican
+				technology_group = south_american
+				technology_group = andean
+			}
+			OR = {
+				is_subject_of = ROOT
+				alliance_with = ROOT
+				guaranteed_by = ROOT
+			}
+			NOT = {
+				army_size = ROOT
+			}
+			has_opinion = {
+				who = ROOT
+				value = 100
+			}
+			ai = yes
+			NOT = {
+				has_country_flag = no_annex
+			}
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			random_country = {
+				limit = {
+					is_at_war = no
+					OR = {
+						technology_group = north_american
+						technology_group = mesoamerican
+						technology_group = south_american
+						technology_group = andean
+					}
+					OR = {
+						is_subject_of = ROOT
+						alliance_with = ROOT
+						guaranteed_by = ROOT
+					}
+					has_opinion = {
+						who = ROOT
+						value = 100
+					}
+					ai = yes
+					NOT = {
+						army_size = ROOT
+					}
+					NOT = {
+						has_country_flag = no_annex
+					}
+				}
+				save_event_target_as = target_native
+			}
+		}
+	}
+
+	option = { # annex
+		name = fecol.5.a
+		inherit = event_target:target_native
+		add_dip_power = -50
+	}
+
+	option = { # annex
+		trigger = {
+			is_at_war = no
+			NOT = {
+				OR = {
+					technology_group = north_american
+					technology_group = mesoamerican
+					technology_group = south_american
+					technology_group = andean
+				}
+			}
+			any_country = {
+				is_at_war = no
+				OR = {
+					technology_group = north_american
+					technology_group = mesoamerican
+					technology_group = south_american
+					technology_group = andean
+				}
+				OR = {
+					is_subject_of = ROOT
+					alliance_with = ROOT
+					guaranteed_by = ROOT
+				}
+				NOT = {
+					army_size = ROOT
+				}
+				has_opinion = {
+					who = ROOT
+					value = 100
+				}
+				ai = yes
+				NOT = {
+					has_country_flag = no_annex
+				}
+			}
+		}
+		name = fecol.5.e
+		inherit = event_target:target_native
+		add_dip_power = -50
+		country_event = {
+			id = fecol.5
+			days = 1
+		}
+	}
+
+	option = {
+		name = fecol.5.b # dont
+		event_target:target_native = {
+			set_country_flag = no_annex
+		}
+		ai_chance = {
+			factor = 0
+		}
+		custom_tooltip = "We won't be getting this event for this country anymore"
+	}
+
+	option = {
+		name = fecol.5.c
+		ai_chance = {
+			factor = 0
+		}
+	}
+}

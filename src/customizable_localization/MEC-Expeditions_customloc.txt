@@ -75,146 +75,130 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Lahore
+		localisation_key = MEC_Expeditions_Decision_Taxila
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_9 # Lahore
+				province_group = tradenode_9 # Taxila
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Central_Asia
+		localisation_key = MEC_Expeditions_Decision_Baktria
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_10 # Central Asia
+				province_group = tradenode_10 # Baktria
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Khorasan
+		localisation_key = MEC_Expeditions_Decision_Aria
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_11 # Khorasan
+				province_group = tradenode_11 # Aria
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Sindh
+		localisation_key = MEC_Expeditions_Decision_Indus
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_12 # Sindh
+				province_group = tradenode_12 # Indus
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Persia
+		localisation_key = MEC_Expeditions_Decision_Persis
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_13 # Persia
+				province_group = tradenode_13 # Persis
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Arabia
+		localisation_key = MEC_Expeditions_Decision_Media
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_14 # Arabia
+				province_group = tradenode_14 # Media
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Mexican_Gulf
+		localisation_key = MEC_Expeditions_Decision_Caspium_Mare
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_15 # Mexican Gulf
+				province_group = tradenode_15 # Caspium Mare
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Panama
+		localisation_key = MEC_Expeditions_Decision_Sarmatia
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_16 # Panama
+				province_group = tradenode_16 # Sarmatia
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Caribbean
+		localisation_key = MEC_Expeditions_Decision_Colchis
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_17 # Caribbean
+				province_group = tradenode_17 # Colchis
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Caspian
+		localisation_key = MEC_Expeditions_Decision_Armenia_Minor
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_18 # Caspian
+				province_group = tradenode_18 # Armenia Minor
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Middle_East
+		localisation_key = MEC_Expeditions_Decision_Mesopotamia
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_19 # Middle East
+				province_group = tradenode_19 # Mesopotamia
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Algeria
+		localisation_key = MEC_Expeditions_Decision_Syria
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_20 # Algeria
+				province_group = tradenode_20 # Syria
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Dnieper
+		localisation_key = MEC_Expeditions_Decision_Asia_Minor
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_21 # Dnieper
+				province_group = tradenode_21 # Asia Minor
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Caucasus
+		localisation_key = MEC_Expeditions_Decision_Scythia
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_22 # Caucasus
+				province_group = tradenode_22 # Scythia
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Northern_Caucasus
+		localisation_key = MEC_Expeditions_Decision_Danubia
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_23 # Northern Caucasus
+				province_group = tradenode_23 # Danubia
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Lviv
+		localisation_key = MEC_Expeditions_Decision_Taurica
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_24 # Lviv
-			}
-		}
-	}
-	text = {
-		localisation_key = MEC_Expeditions_Decision_Crimea
-		trigger = {
-			capital_scope = {
-				province_group = tradenode_25 # Crimea
-			}
-		}
-	}
-	text = {
-		localisation_key = MEC_Expeditions_Decision_Anatolia
-		trigger = {
-			capital_scope = {
-				province_group = tradenode_26 # Anatolia
+				province_group = tradenode_24 # Taurica
 			}
 		}
 	}
@@ -222,175 +206,207 @@ defined_text = {
 		localisation_key = MEC_Expeditions_Decision_Pontus
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_27 # Pontus
+				province_group = tradenode_25 # Pontus
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_North_Sea
+		localisation_key = MEC_Expeditions_Decision_Mexican_Gulf
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_28 # North Sea
+				province_group = tradenode_26 # Mexican Gulf
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Northern_Britannia
+		localisation_key = MEC_Expeditions_Decision_Panama
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_29 # Northern Britannia
+				province_group = tradenode_27 # Panama
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Channel
+		localisation_key = MEC_Expeditions_Decision_Caribbean
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_30 # Channel
+				province_group = tradenode_28 # Caribbean
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Levant
+		localisation_key = MEC_Expeditions_Decision_Numidia
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_31 # Levant
+				province_group = tradenode_29 # Numidia
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Cairo
+		localisation_key = MEC_Expeditions_Decision_Mare_Germanicum
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_32 # Cairo
+				province_group = tradenode_30 # Mare Germanicum
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Gallic_Coast
+		localisation_key = MEC_Expeditions_Decision_Mare_Hibernicum
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_33 # Gallic Coast
+				province_group = tradenode_31 # Mare Hibernicum
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_France
+		localisation_key = MEC_Expeditions_Decision_Mare_Britannicum
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_34 # France
+				province_group = tradenode_32 # Mare Britannicum
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_West_France
+		localisation_key = MEC_Expeditions_Decision_Phoenicia
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_35 # West France
+				province_group = tradenode_33 # Phoenicia
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_South_France
+		localisation_key = MEC_Expeditions_Decision_Aegyptus
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_36 # South France
+				province_group = tradenode_34 # Aegyptus
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Coastal_Morocco
+		localisation_key = MEC_Expeditions_Decision_Litus_Gallicum
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_37 # Coastal Morocco
+				province_group = tradenode_35 # Litus Gallicum
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Iberia
+		localisation_key = MEC_Expeditions_Decision_Gallia_Lugdunensis
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_38 # Iberia
+				province_group = tradenode_36 # Gallia Lugdunensis
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Strait_of_Gibraltar
+		localisation_key = MEC_Expeditions_Decision_Armorica
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_39 # Strait of Gibraltar
+				province_group = tradenode_37 # Armorica
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Grenada
+		localisation_key = MEC_Expeditions_Decision_Gallia_Narbonensis
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_40 # Grenada
+				province_group = tradenode_38 # Gallia Narbonensis
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Tunis
+		localisation_key = MEC_Expeditions_Decision_Mauretania
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_41 # Tunis
+				province_group = tradenode_39 # Mauretania
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Aegean
+		localisation_key = MEC_Expeditions_Decision_Hispania
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_42 # Aegean
+				province_group = tradenode_40 # Hispania
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Lower_Danube
+		localisation_key = MEC_Expeditions_Decision_Baetica
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_43 # Lower Danube
+				province_group = tradenode_41 # Baetica
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Illyrian_Coast
+		localisation_key = MEC_Expeditions_Decision_Mare_Numidicum
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_44 # Illyrian Coast
+				province_group = tradenode_42 # Mare Numidicum
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_East_Spain
+		localisation_key = MEC_Expeditions_Decision_Lybia
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_45 # East Spain
+				province_group = tradenode_43 # Lybia
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_West_Med
+		localisation_key = MEC_Expeditions_Decision_Aegeum_Mare
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_46 # West Med
+				province_group = tradenode_44 # Aegeum Mare
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_Venezia
+		localisation_key = MEC_Expeditions_Decision_Moesia
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_47 # Venezia
+				province_group = tradenode_45 # Moesia
 			}
 		}
 	}
 	text = {
-		localisation_key = MEC_Expeditions_Decision_South_Italy
+		localisation_key = MEC_Expeditions_Decision_Illyricum
 		trigger = {
 			capital_scope = {
-				province_group = tradenode_48 # South Italy
+				province_group = tradenode_46 # Illyricum
+			}
+		}
+	}
+	text = {
+		localisation_key = MEC_Expeditions_Decision_Hispania_Tarraconensis
+		trigger = {
+			capital_scope = {
+				province_group = tradenode_47 # Hispania Tarraconensis
+			}
+		}
+	}
+	text = {
+		localisation_key = MEC_Expeditions_Decision_Massalia
+		trigger = {
+			capital_scope = {
+				province_group = tradenode_48 # Massalia
+			}
+		}
+	}
+	text = {
+		localisation_key = MEC_Expeditions_Decision_Gallia_Cisalpina
+		trigger = {
+			capital_scope = {
+				province_group = tradenode_49 # Gallia Cisalpina
+			}
+		}
+	}
+	text = {
+		localisation_key = MEC_Expeditions_Decision_Magna_Graecia
+		trigger = {
+			capital_scope = {
+				province_group = tradenode_50 # Magna Graecia
 			}
 		}
 	}

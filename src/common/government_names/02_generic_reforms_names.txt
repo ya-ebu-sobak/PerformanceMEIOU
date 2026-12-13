@@ -8,6 +8,7 @@ default_horde = {
 		3 = HORDE
 		4 = GREAT_HORDE
 		5 = EMPIRE
+		6 = EMPIRE
 	}
 
 	ruler_male = {
@@ -16,6 +17,7 @@ default_horde = {
 		3 = CHIEF_HORDE
 		4 = GREAT_CHIEF_HORDE
 		5 = GREAT_CHIEF_HORDE
+		6 = GREAT_CHIEF_HORDE
 	}
 
 	ruler_female = {
@@ -24,6 +26,7 @@ default_horde = {
 		3 = CHIEFNESS_HORDE
 		4 = GREAT_CHIEFNESS_HORDE
 		5 = GREAT_CHIEFNESS_HORDE
+		6 = GREAT_CHIEFNESS_HORDE
 	}
 
 	trigger = {
@@ -38,6 +41,7 @@ default_tribe_kingdom = {
 		3 = TRIBE_KINGDOM
 		4 = TRIBE_KINGDOM
 		5 = EMPIRE
+		6 = EMPIRE
 	}
 
 	ruler_male = {
@@ -46,6 +50,7 @@ default_tribe_kingdom = {
 		3 = CHIEF
 		4 = KING
 		5 = KING
+		6 = KING
 	}
 
 	ruler_female = {
@@ -54,6 +59,7 @@ default_tribe_kingdom = {
 		3 = CHIEFNESS
 		4 = CHIEFNESS
 		5 = CHIEFNESS
+		6 = CHIEFNESS
 	}
 
 	trigger = {
@@ -68,6 +74,7 @@ default_league = {
 		3 = CONFEDERATION
 		4 = GREAT_CONFEDERATION
 		5 = EMPIRE
+		6 = EMPIRE
 	}
 
 	ruler_male = {
@@ -76,6 +83,7 @@ default_league = {
 		3 = CONSUL
 		4 = GREAT_CONSUL
 		5 = GREAT_CONSUL
+		6 = GREAT_CONSUL
 	}
 
 	ruler_female = {
@@ -84,6 +92,7 @@ default_league = {
 		3 = CONSULESS
 		4 = GREAT_CONSULESS
 		5 = GREAT_CONSULESS
+		6 = GREAT_CONSULESS
 	}
 
 	trigger = {

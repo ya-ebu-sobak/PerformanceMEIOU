@@ -4,7 +4,7 @@ owner = TPQ
 controller = TPQ
 add_core = TPQ
 
-capital = "Tetellan"
+#capital = "Tetellan"
 trade_goods = maize
 culture = chontal
 religion = nahuatl
@@ -50,7 +50,7 @@ discovered_by = mesoamerican
 #	add_core = SPA
 #}
 #1580.1.1 = {
-#	# capital = "Valladolid"
+#	# #capital = "Valladolid"
 #} # Capital moved to a newly founded spanish city
 #1750.1.1 = {
 #	add_core = MEX

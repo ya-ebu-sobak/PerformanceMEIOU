@@ -2,7 +2,7 @@
 #file name: 1954 - Karimata Strait
 # MEIOU-FB Indonesia mod
 discovered_by = indian
-discovered_by = chinese
+#discovered_by = chinese
 discovered_by = japanese
 discovered_by = tibetan
 discovered_by = southeast_asian

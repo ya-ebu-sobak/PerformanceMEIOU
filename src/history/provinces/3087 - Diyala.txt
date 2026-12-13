@@ -3,12 +3,13 @@
 owner = SYR
 controller = SYR
 add_core = SYR
+add_core = BAB
 
-capital = "Baqubah"
+#capital = "Baqubah"
 trade_goods = cotton
 culture = babylonian
 
-religion = zoroastrian
+religion = samaritan
 
 hre = no
 
@@ -21,6 +22,9 @@ set_key = { lhs = Infra_Pathing value = 2 }
 set_key = { lhs = Infra_Irrigation value = 1 }
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 discovered_by = muslim

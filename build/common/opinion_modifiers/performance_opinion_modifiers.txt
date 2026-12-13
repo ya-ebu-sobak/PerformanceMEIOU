@@ -1,0 +1,76 @@
+gladiator_guest_accepted = {
+	opinion = 50
+	months = 24
+}
+
+gladiator_guest_refused = {
+	opinion = -50
+	months = 24
+}
+
+agreement_signed= {
+	opinion = 300
+}
+
+irritated = {
+	opinion = -30
+	yearly_decay = 5
+}
+
+phoenician_marriage = {
+	opinion = 75
+	yearly_decay = 5
+}
+
+insulted = {
+	opinion = -50
+	yearly_decay = 2
+}
+
+furious = {
+	opinion = -60
+	yearly_decay = 5
+}
+
+refused_agreement= {
+	opinion = -50
+	yearly_decay = 1
+}
+
+enforced_embargo= {
+	opinion = -200
+}
+
+silk_road= {
+	opinion = 150
+}
+
+protecting = {
+	opinion = 100
+	yearly_decay = -5
+}
+
+grateful = {
+	opinion = 75
+	yearly_decay = 1
+}
+
+supporting = {
+	opinion = 50
+	yearly_decay = 2
+}
+
+reconcilation = {
+	opinion = 100
+	yearly_decay = 1
+}
+
+opportunistic = {
+	opinion = -75
+	yearly_decay = 1
+}
+
+trade_agreements = {
+	opinion = 100
+	yearly_decay = 2
+}

@@ -9,6 +9,8 @@ revolutionary_colors = { 5  8  5 }
 historical_idea_groups = {
 	bureaucracy_ideas
 	trade_ideas
+	naval_ideas
+	exploration_ideas
 }
 
 historical_units = { #Greek group

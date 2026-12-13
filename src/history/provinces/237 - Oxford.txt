@@ -4,7 +4,7 @@ owner = ENG
 controller = ENG
 add_core = ENG
 
-capital = "Oxford"
+#capital = "Oxford"
 trade_goods = wheat
 culture = britannic
 religion = theravada
@@ -24,6 +24,9 @@ set_key = { lhs = Infra_Irrigation value = 1 }
 set_seat_in_parliament = yes
 
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = byzantine
@@ -36,6 +39,7 @@ discovered_by = byzantine
 #		duration = -1
 #	}
 	set_province_flag = beer
+    set_key = { lhs = NM_Ratio value = 12.000 }
 }
 #1356.1.1 = {
 #	add_core = OXF

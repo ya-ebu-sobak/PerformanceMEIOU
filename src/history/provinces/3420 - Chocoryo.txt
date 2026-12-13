@@ -4,7 +4,7 @@ owner = NZC
 controller = NZC
 add_core = NZC
 
-capital = "Chocoryo"
+#capital = "Chocoryo"
 trade_goods = wool
 culture = nazca
 religion = inti
@@ -53,7 +53,7 @@ discovered_by = south_american
 #	religion = catholic
 #	culture = castillian
 #	change_province_name = "Huaytará"
-#	rename_capital = "Huaytará"
+#	rename_#capital = "Huaytará"
 #}
 #1750.1.1 = {
 #	add_core = PEU

@@ -4,7 +4,7 @@ owner = MAM
 controller = MAM
 add_core = MAM
 
-capital = "Damanhu"
+#capital = "Damanhu"
 trade_goods = wool
 culture = egyptian
 
@@ -22,6 +22,9 @@ discovered_by = east_african
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = western
+discovered_by = ottoman
+discovered_by = eastern
+discovered_by = chinese
 discovered_by = eastern
 discovered_by = byzantine
 
